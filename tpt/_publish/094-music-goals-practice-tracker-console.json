@@ -1,0 +1,43 @@
+{
+  "at": "2026-11-28T19:04:54.572Z",
+  "why": "not submitted: upload of music-goals-practice-tracker.pdf (product) shown by TpT but its key never filled within 30 min (screenshot tpt/_publish/094-music-goals-practice-tracker-product-timeout.png)",
+  "step": "upload product (music-goals-practice-tracker.pdf)",
+  "console": [
+    "+0.8s warning: %cairgap.js%c Privileged API authorization checks disabled font-size:larger;font-weight:bold;border-radius:0.25em;padding:0.08em 0.25em;;color:amber;background-color:#6e3e00 ",
+    "+2.2s warning: Pinterest Tag Warning: '%s' is not a standard event name. In order to use it in Pinterest services, please go to event overview page and select as custom event. Seller Pageview",
+    "+3.7s warning: %cairgap.js%c Privileged API authorization checks disabled font-size:larger;font-weight:bold;border-radius:0.25em;padding:0.08em 0.25em;;color:amber;background-color:#6e3e00 ",
+    "+4.0s warning: Pinterest Tag Warning: '%s' is not a standard event name. In order to use it in Pinterest services, please go to event overview page and select as custom event. Seller Pageview",
+    "+7.6s warning: %cairgap.js%c Privileged API authorization checks disabled font-size:larger;font-weight:bold;border-radius:0.25em;padding:0.08em 0.25em;;color:amber;background-color:#6e3e00 ",
+    "+7.9s warning: Pinterest Tag Warning: '%s' is not a standard event name. In order to use it in Pinterest services, please go to event overview page and select as custom event. Seller Pageview",
+    "+13.7s warning: %cairgap.js%c Privileged API authorization checks disabled font-size:larger;font-weight:bold;border-radius:0.25em;padding:0.08em 0.25em;;color:amber;background-color:#6e3e00 ",
+    "+14.0s warning: Pinterest Tag Warning: '%s' is not a standard event name. In order to use it in Pinterest services, please go to event overview page and select as custom event. Seller Pageview"
+  ],
+  "failed_requests": [
+    "+1.4s POST https://www.google.com/ccm/collect net::ERR_ABORTED",
+    "+1.8s POST https://www.google.com/ccm/collect net::ERR_ABORTED",
+    "+1.8s POST https://www.google.com/rmkt/collect/970729717/ net::ERR_ABORTED",
+    "+1.8s POST https://www.google.com/ccm/collect net::ERR_ABORTED",
+    "+2.2s POST https://www.google.com/recaptcha/enterprise/clr net::ERR_ABORTED",
+    "+2.7s GET https://www.google.com/pagead/1p-conversion/970729717/ net::ERR_ABORTED",
+    "+3.9s POST https://www.google.com/ccm/collect net::ERR_ABORTED",
+    "+3.9s POST https://www.google.com/ccm/collect net::ERR_ABORTED",
+    "+3.9s POST https://www.google.com/ccm/collect net::ERR_ABORTED",
+    "+4.0s POST https://www.google.com/rmkt/collect/970729717/ net::ERR_ABORTED",
+    "+4.4s GET https://www.google.com/pagead/1p-conversion/970729717/ net::ERR_ABORTED",
+    "+4.4s POST https://www.google.com/recaptcha/enterprise/clr net::ERR_ABORTED",
+    "+7.8s POST https://www.google.com/ccm/collect net::ERR_ABORTED",
+    "+7.8s POST https://www.google.com/ccm/collect net::ERR_ABORTED",
+    "+7.8s POST https://www.google.com/ccm/collect net::ERR_ABORTED",
+    "+7.9s POST https://www.google.com/rmkt/collect/970729717/ net::ERR_ABORTED",
+    "+8.3s POST https://www.google.com/recaptcha/enterprise/clr net::ERR_ABORTED",
+    "+8.3s GET https://www.google.com/pagead/1p-conversion/970729717/ net::ERR_ABORTED",
+    "+13.8s POST https://www.google.com/ccm/collect net::ERR_ABORTED",
+    "+13.8s POST https://www.google.com/ccm/collect net::ERR_ABORTED",
+    "+13.8s POST https://www.google.com/rmkt/collect/970729717/ net::ERR_ABORTED",
+    "+13.8s POST https://www.google.com/ccm/collect net::ERR_ABORTED",
+    "+14.3s GET https://www.google.com/pagead/1p-conversion/970729717/ net::ERR_ABORTED",
+    "+14.3s POST https://www.google.com/recaptcha/enterprise/clr net::ERR_ABORTED",
+    "+1091.9s POST https://www.google.com/rmkt/collect/970729717/ net::ERR_ABORTED",
+    "+2986.8s POST https://bat.bing.com/p/insights/c/i: net::ERR_ABORTED"
+  ]
+}
