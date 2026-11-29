@@ -6,7 +6,13 @@
   "pid": 80384,
   "clone": "/Users/brianlotze/tpt-nightly/waltycal",
   "state": "no answer",
-  "looks": [],
+  "looks": [
+    {
+      "at": "2026-11-29T17:15:39.248Z",
+      "my_products": "absent",
+      "store": "absent"
+    }
+  ],
   "why": "no answer from TpT within 25 min",
   "saves": [],
   "blocked": [],

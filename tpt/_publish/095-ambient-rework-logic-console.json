@@ -1,0 +1,43 @@
+{
+  "at": "2026-11-29T18:07:19.534Z",
+  "why": "not submitted: upload of cover.png (thumb1) shown by TpT but its key never filled within 6 min (screenshot tpt/_publish/095-ambient-rework-logic-thumb1-timeout.png)",
+  "step": "upload thumb1 (cover.png)",
+  "console": [
+    "+0.9s warning: %cairgap.js%c Privileged API authorization checks disabled font-size:larger;font-weight:bold;border-radius:0.25em;padding:0.08em 0.25em;;color:amber;background-color:#6e3e00 ",
+    "+1.5s warning: Pinterest Tag Warning: '%s' is not a standard event name. In order to use it in Pinterest services, please go to event overview page and select as custom event. Seller Pageview",
+    "+3.7s warning: %cairgap.js%c Privileged API authorization checks disabled font-size:larger;font-weight:bold;border-radius:0.25em;padding:0.08em 0.25em;;color:amber;background-color:#6e3e00 ",
+    "+4.0s warning: Pinterest Tag Warning: '%s' is not a standard event name. In order to use it in Pinterest services, please go to event overview page and select as custom event. Seller Pageview",
+    "+7.8s warning: %cairgap.js%c Privileged API authorization checks disabled font-size:larger;font-weight:bold;border-radius:0.25em;padding:0.08em 0.25em;;color:amber;background-color:#6e3e00 ",
+    "+8.2s warning: Pinterest Tag Warning: '%s' is not a standard event name. In order to use it in Pinterest services, please go to event overview page and select as custom event. Seller Pageview",
+    "+2223.4s warning: %cairgap.js%c Privileged API authorization checks disabled font-size:larger;font-weight:bold;border-radius:0.25em;padding:0.08em 0.25em;;color:amber;background-color:#6e3e00 ",
+    "+2224.3s warning: Pinterest Tag Warning: '%s' is not a standard event name. In order to use it in Pinterest services, please go to event overview page and select as custom event. Seller Pageview"
+  ],
+  "failed_requests": [
+    "+1.2s POST https://www.google.com/ccm/collect net::ERR_ABORTED",
+    "+1.2s POST https://www.google.com/ccm/collect net::ERR_ABORTED",
+    "+1.2s POST https://www.google.com/ccm/collect net::ERR_ABORTED",
+    "+1.2s POST https://www.google.com/rmkt/collect/970729717/ net::ERR_ABORTED",
+    "+1.9s POST https://www.google.com/recaptcha/enterprise/clr net::ERR_ABORTED",
+    "+2.0s GET https://www.google.com/pagead/1p-conversion/970729717/ net::ERR_ABORTED",
+    "+4.0s POST https://www.google.com/ccm/collect net::ERR_ABORTED",
+    "+4.0s POST https://www.google.com/ccm/collect net::ERR_ABORTED",
+    "+4.0s POST https://www.google.com/ccm/collect net::ERR_ABORTED",
+    "+4.0s POST https://www.google.com/rmkt/collect/970729717/ net::ERR_ABORTED",
+    "+4.5s POST https://www.google.com/recaptcha/enterprise/clr net::ERR_ABORTED",
+    "+4.5s GET https://www.google.com/pagead/1p-conversion/970729717/ net::ERR_ABORTED",
+    "+8.0s POST https://www.google.com/ccm/collect net::ERR_ABORTED",
+    "+8.0s POST https://www.google.com/ccm/collect net::ERR_ABORTED",
+    "+8.0s POST https://www.google.com/ccm/collect net::ERR_ABORTED",
+    "+8.0s POST https://www.google.com/rmkt/collect/970729717/ net::ERR_ABORTED",
+    "+8.5s POST https://www.google.com/recaptcha/enterprise/clr net::ERR_ABORTED",
+    "+8.5s GET https://www.google.com/pagead/1p-conversion/970729717/ net::ERR_ABORTED",
+    "+8.6s POST https://ct.pinterest.com/stats/: net::ERR_ABORTED",
+    "+2223.5s POST https://www.google.com/ccm/collect net::ERR_ABORTED",
+    "+2224.0s POST https://www.google.com/ccm/collect net::ERR_ABORTED",
+    "+2224.1s POST https://www.google.com/ccm/collect net::ERR_ABORTED",
+    "+2224.1s POST https://www.google.com/rmkt/collect/970729717/ net::ERR_ABORTED",
+    "+2224.5s POST https://www.google.com/recaptcha/enterprise/clr net::ERR_ABORTED",
+    "+2224.7s GET https://www.google.com/pagead/1p-conversion/970729717/ net::ERR_ABORTED",
+    "+2411.7s POST https://www.google.com/rmkt/collect/970729717/ net::ERR_ABORTED"
+  ]
+}
