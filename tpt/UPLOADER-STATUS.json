@@ -1,35 +1,19 @@
 {
-  "ran_at": "2026-11-29T20:15:03.880Z",
+  "ran_at": "2026-11-29T22:45:01.404Z",
   "published": [
     {
-      "item": "096-dmp2-projects-bundle",
-      "url": "https://www.teacherspayteachers.com/Product/Logic-Pro-Projects-Bundle-13-Music-Production-Projects-High-School-18559312"
-    },
-    {
-      "item": "097-no-tech-sub-plan-how-a-song-gets-made",
-      "url": "https://www.teacherspayteachers.com/Product/No-Tech-Music-Sub-Plan-Grades-6-8-How-A-Song-Gets-Made-Audio-Careers-18559347"
-    },
-    {
-      "item": "098-write-a-holiday-song-logic",
-      "url": "https://www.teacherspayteachers.com/Product/Logic-Pro-Songwriting-Project-Aaba-Form-Chords-Melody-High-School-18559367"
-    }
-  ],
-  "failed": [
-    {
       "item": "094-music-goals-practice-tracker",
-      "error": "publish stopped at step \"answer_key\" (nothing was submitted): locator.click: Timeout 30000ms exceeded. Screenshot: tpt/_publish/094-music-goals-practice-tracker-failed.png File inputs on the page: #ItemDigitalProduct name=- (hidden), #ItemDigitalPreview name=- (hidden), #UploadVideopreview name=- (hidden), #ItemDigitalThumb1 name=- (hidden), #ItemDigitalThumb2 name=- (hidden), #ItemDigitalThumb3 n"
+      "url": "https://www.teacherspayteachers.com/Product/Music-Goals-And-Practice-Tracker-30-Day-Practice-Logs-Reflection-Gr-5-8-18560800"
     }
   ],
+  "failed": [],
   "needs_login": false,
   "paused": false,
   "pending_before": [
-    "094-music-goals-practice-tracker",
-    "096-dmp2-projects-bundle",
-    "097-no-tech-sub-plan-how-a-song-gets-made",
-    "098-write-a-holiday-song-logic"
+    "094-music-goals-practice-tracker"
   ],
   "reupload": {
-    "ran_at": "2026-11-29T20:36:27.669Z",
+    "ran_at": "2026-11-29T22:47:38.824Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -49,7 +33,7 @@
     {
       "item": "093-color-by-note-growing-bundle",
       "submitted_at": "2026-11-29T15:02:24.761Z",
-      "state": "final-absent",
+      "state": "not-due",
       "looks": 2
     }
   ],

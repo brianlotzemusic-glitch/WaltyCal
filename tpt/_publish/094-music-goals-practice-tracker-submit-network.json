@@ -1,0 +1,47 @@
+{
+  "at": "2026-11-29T22:46:50.993Z",
+  "outcome": "created",
+  "id": "18560800",
+  "ids": [
+    "18560800"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Music-Goals-And-Practice-Tracker-30-Day-Practice-Logs-Reflection-Gr-5-8-18560800",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+10.5s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next",
+    "+16.0s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+16.0s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+16.0s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+16.0s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+16.0s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+16.0s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+16.0s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+16.0s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+16.0s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+16.0s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+16.1s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+16.1s POST https://www.teacherspayteachers.com/graph/graphql"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.2s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+10.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+15.2s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Music-Goals-and-Practice-Tracker-30-Day-Practice-Logs-Reflection-Gr-5-8-18560800",
+    "+16.1s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+16.1s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+16.1s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+16.1s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+16.1s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+16.1s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+16.1s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+16.1s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+16.3s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+16.3s <- POST 200 https://www.teacherspayteachers.com/graph/graphql"
+  ]
+}
