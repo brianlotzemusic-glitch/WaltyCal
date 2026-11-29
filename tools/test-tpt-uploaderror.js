@@ -80,6 +80,42 @@ box("ItemDigitalPreview", "prevcard", "prevkey"); box("ItemDigitalThumb4", "t4ca
   await p.close();
   console.log("ok an error on another slot's card is left alone");
 
+  // (4) 28 Nov 2026 (093, 094): the card freezes at 90% with NO error text. After stallMs: Cancel, one re-attach; a second freeze gives up
+  const stallPage = (freezes) => `<form><input type="file" id="ItemDigitalThumb4" style="display:none"><input type="hidden" id="t4key" value=""><div id="t4card"></div></form>
+<script>window.attaches = 0; window.cancels = 0;
+document.getElementById("ItemDigitalThumb4").addEventListener("change", (e) => {
+  const n = ++window.attaches, f = e.target.files[0].name, c = document.getElementById("t4card");
+  c.innerHTML = '<span>' + f + '</span><a href="#" class="cancel">Cancel</a><div role="progressbar" aria-valuenow="90" style="width:90px;height:4px"></div><b>90%</b>';
+  c.querySelector(".cancel").onclick = (ev) => { ev.preventDefault(); window.cancels++; c.innerHTML = ""; e.target.value = ""; };
+  if (n > ${freezes}) setTimeout(() => { c.innerHTML = '<span>' + f + '</span> 99 kB'; document.getElementById("t4key").value = "key-" + n; }, 300);
+});</script>`;
+  const openStall = async (freezes) => {
+    const q = await browser.newPage();
+    await q.route("**/*", (r) => { if (/teacherspayteachers\.com/.test(r.request().url())) { real.push(r.request().url()); return r.abort(); } return r.fulfill({ contentType: "text/html", body: stallPage(freezes) }); });
+    await q.goto("https://tpt.test/My-Products/New/Digital-Next");
+    return q;
+  };
+  const mkStall = (q) => uploadWaiter({ page: q, keySel: "#t4key", inputSel: "#ItemDigitalThumb4", fp, fileName: "may-PREVIEW.pdf", pollMs: 200, stallMs: 1500, log });
+  p = await openStall(1);
+  W = mkStall(p);
+  await p.locator("#ItemDigitalThumb4").setInputFiles(fp);
+  assert.strictEqual(await W.wait(30000), true, quiet.join(" | "));
+  assert.deepStrictEqual(await p.evaluate(() => [window.attaches, window.cancels]), [2, 1]);
+  assert(/^stalled/.test(W.st.errors[0]));
+  await p.close();
+  console.log("ok a card frozen at 90% with no error text: Cancel, one re-attach, the key fills");
+
+  p = await openStall(9);
+  W = mkStall(p);
+  await p.locator("#ItemDigitalThumb4").setInputFiles(fp);
+  const t1 = Date.now();
+  assert.strictEqual(await W.wait(120000), false);
+  assert(Date.now() - t1 < 20000, "gave up after two stalls, not after the step limit");
+  assert.deepStrictEqual(await p.evaluate(() => [window.attaches, window.cancels]), [2, 1]);
+  assert(W.st.gaveUp && W.st.stalled && W.st.errors.length === 2);
+  await p.close();
+  console.log("ok a second stall: no third attach, st.stalled set so publish() reloads a fresh form once");
+
   await browser.close();
   fs.rmSync(tmp, { recursive: true, force: true });
   assert.deepStrictEqual(real, [], "no request reached TpT");

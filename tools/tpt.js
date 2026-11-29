@@ -731,8 +731,8 @@ async function chipsOf(input) {
 const UPLOAD_ERROR_RE = /error during file upload|upload failed|please try again/i;
 // In the page: the smallest visible block that names the file (or holds the input) AND shows the error. Marks its Cancel control with
 // data-tpt-cancel="1". Returns { error, cancel } or null. Hidden error templates (TpT keeps some in the page) never count.
-async function uploadErrorCard(page, fileName, inputSel) {
-  return page.evaluate(({ name, sel, src }) => {
+async function uploadErrorCard(page, fileName, inputSel, anyCard = false) {
+  return page.evaluate(({ name, sel, src, any }) => {
     const re = new RegExp(src, "i");
     const vis = (e) => !!(e && (e.offsetParent || e.getClientRects().length)) && getComputedStyle(e).visibility !== "hidden";
     document.querySelectorAll("[data-tpt-cancel]").forEach((e) => e.removeAttribute("data-tpt-cancel"));
@@ -742,27 +742,44 @@ async function uploadErrorCard(page, fileName, inputSel) {
       let card = st;
       for (let up = 0; up < 8 && card && card !== document.body; up++, card = card.parentElement) {
         if (card.querySelectorAll('input[type="file"]').length > 1) break; // past this file's box: another slot's card
-        const errEl = [...card.querySelectorAll("*")].find((e) => e.children.length === 0 && vis(e) && re.test(e.textContent || ""));
+        const errEl = any ? [...card.querySelectorAll('[role="progressbar"], progress')].find(vis) : [...card.querySelectorAll("*")].find((e) => e.children.length === 0 && vis(e) && re.test(e.textContent || ""));
         if (!errEl) continue;
         const cancel = [...card.querySelectorAll('button, a, [role="button"], span, div')].find((e) => vis(e) && (/^\s*(cancel|remove|try again)\s*$/i.test(e.textContent || "") || /^(cancel|remove)/i.test(e.getAttribute("aria-label") || "")));
         if (cancel) cancel.setAttribute("data-tpt-cancel", "1");
-        return { error: (errEl.textContent || "").replace(/\s+/g, " ").trim().slice(0, 200), cancel: !!cancel };
+        return { error: any ? "progress bar not moving" : (errEl.textContent || "").replace(/\s+/g, " ").trim().slice(0, 200), cancel: !!cancel };
       }
     }
     return null;
-  }, { name: fileName, sel: inputSel || null, src: UPLOAD_ERROR_RE.source }).catch(() => null);
+  }, { name: fileName, sel: inputSel || null, src: UPLOAD_ERROR_RE.source, any: !!anyCard }).catch(() => null);
 }
 // A wait for one file's key that also watches for TpT's upload error. wait(ms) -> true (key set) | false (time up, or a second error).
 // st.errors lists what TpT said; st.retried is true once the one re-attach happened.
-function uploadWaiter({ page, keySel, inputSel, fp, fileName, pollMs = 5000, log = console.log }) {
-  const st = { retried: false, errors: [], gaveUp: false };
+// 28 Nov 2026 (093 thumbnail 4, 094 product): the card sat at "90%" with NO error text and no key for 6 and 30 min (086 did the same on
+// 27 Nov); nothing in the console failed. A progress bar that has not moved for stallMs counts like TpT's error: Cancel + one re-attach,
+// then a second stall gives up (st.stalled) and publish() reloads a fresh form once.
+const progressSig = (page) => page.evaluate(() => {
+  const vis = (e) => !!(e.offsetParent || e.getClientRects().length);
+  return [...document.querySelectorAll('[role="progressbar"], progress')].filter(vis)
+    .map((e) => e.getAttribute("aria-valuenow") || e.value || e.style.width || (e.firstElementChild && e.firstElementChild.style.width) || "?").join("|");
+}).catch(() => "");
+function uploadWaiter({ page, keySel, inputSel, fp, fileName, pollMs = 5000, stallMs = 150000, log = console.log }) {
+  const st = { retried: false, errors: [], gaveUp: false, stalled: false, sig: "", sigAt: Date.now() };
   const keyNow = (ms) => page.waitForFunction((s) => { const el = document.querySelector(s); return el && el.value; }, keySel, { timeout: Math.max(1, ms) }).then(() => true, () => false);
   const wait = async (ms) => {
     if (st.gaveUp) return false;
     let end = Date.now() + ms;
     for (;;) {
       if (await keyNow(Math.min(pollMs, end - Date.now()))) return true;
-      const err = await uploadErrorCard(page, fileName, inputSel);
+      let err = await uploadErrorCard(page, fileName, inputSel);
+      if (!err) {
+        const sig = await progressSig(page);
+        if (sig !== st.sig) { st.sig = sig; st.sigAt = Date.now(); }
+        else if (sig && Date.now() - st.sigAt >= stallMs) {
+          err = await uploadErrorCard(page, fileName, inputSel, true) || { error: "progress bar not moving", cancel: false };
+          err.error = `stalled: ${fileName} shows ${sig} with no key for ${Math.round(stallMs / 1000)} s`;
+          st.stalled = true;
+        }
+      }
       if (err) {
         st.errors.push(err.error);
         if (st.retried || !err.cancel) { st.gaveUp = true; log(`${fileName}: TpT says "${err.error}"${st.retried ? " again after the re-attach" : " and the card has no Cancel"}; giving up on this file`); return false; }
@@ -773,6 +790,7 @@ function uploadWaiter({ page, keySel, inputSel, fp, fileName, pollMs = 5000, log
           await page.waitForTimeout(1500);
           await page.locator(inputSel).setInputFiles(fp, { timeout: 30000 });
         } catch (e) { st.gaveUp = true; log(`${fileName}: the re-attach failed (${e.message.split("\n")[0]})`); return false; }
+        st.sig = ""; st.sigAt = Date.now(); st.stalled = false;
         end = Date.now() + ms; // a fresh full wait for the second try
         continue;
       }
@@ -886,6 +904,7 @@ async function publish(item, dryRun) {
       const tpTError = async () => {
         if (!W.st.gaveUp) return false;
         await snap(page, shots, `${slug}-${slot}-upload-error`).catch(() => {});
+        if (W.st.stalled) deadPicker = slot; // a stalled card twice: one fresh form reload (fillWithFreshRetry), still never a second Submit
         fail(`upload of ${file} (${slot}): TpT said "${W.st.errors[W.st.errors.length - 1]}"${W.st.retried ? " again after Cancel and one re-attach" : ""} (screenshot tpt/_publish/${slug}-${slot}-upload-error.png)`);
         return true;
       };
