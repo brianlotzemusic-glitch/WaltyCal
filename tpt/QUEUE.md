@@ -92,7 +92,7 @@ Format: `- [ ] title (grades; what's in it; price; season)`. Tick when released.
 - [x] Gift Wrap Foley Beat: a found-sound beat from wrapping paper, tape, boxes and bells ($8; winter)
 - [x] Silent Night Ambient: slow ambient rework with pads, reverb and sidechain; melody 1818 ($8; winter)
 - [x] Holiday House Remix: a 128 BPM four-on-the-floor version of a public-domain carol with sidechain ($8; winter)
-- [ ] Write a Holiday Song: an original 32-bar AABA tune; form, chords and melody ($9; winter)
+- [x] Write a Holiday Song: an original 32-bar AABA tune; form, chords and melody ($9; winter)
 - [ ] Kwanzaa Celebration Groove: layered hand-drum polyrhythms in Step Sequencer; cultural notes sourced in QA.md ($8; late December)
 - [ ] New Year, New Sound: design 3 synth patches from an initialised preset ($8; January)
 - [ ] Voices of Change: spoken word over a music bed, using the student's own words or a public-domain text (not Dr. King's speeches, which are copyrighted) ($8; MLK Day, list early January)

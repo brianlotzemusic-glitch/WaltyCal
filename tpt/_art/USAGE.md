@@ -43,3 +43,4 @@
 2026-11-28 | 094 | hero.png (new-year-music-goals-and-practice-tracker)
 2026-11-29 | 095 | hero.png (silent-night-ambient)
 2026-11-29 | 097 | hero.png (no-tech-music-sub-plan-how-a-song-gets-made)
+2026-11-29 | 098 | hero.png (write-a-holiday-song)
