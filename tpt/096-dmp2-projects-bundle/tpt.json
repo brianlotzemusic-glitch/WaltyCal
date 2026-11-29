@@ -1,0 +1,77 @@
+{
+  "price": "88.50",
+  "license_price": "88.50",
+  "tax_code": "Other Digital Goods - No Physical Media",
+  "grades": [
+    "9th-grade",
+    "10th-grade",
+    "11th-grade",
+    "12th-grade"
+  ],
+  "subjects": [
+    "Music",
+    "Computer Science - Technology",
+    "Music Composition"
+  ],
+  "tags": [
+    "Project-based Learning",
+    "Projects",
+    "Unit Plans",
+    "Career and Technical Education"
+  ],
+  "formats": [
+    "PDF"
+  ],
+  "pages": 550,
+  "answer_key": "Included",
+  "zip_contents": [
+    "00 START HERE - Bundle Guide.pdf",
+    "01-Billboard-Top-10/billboard-top-10.pdf",
+    "01-Billboard-Top-10/billboard-top-10-intro-deck.pptx",
+    "01-Billboard-Top-10/billboard-top-10-intro-deck.pdf",
+    "02-Sample-Flipping/sample-flipping.pdf",
+    "02-Sample-Flipping/sample-flipping-intro-deck.pptx",
+    "02-Sample-Flipping/sample-flipping-intro-deck.pdf",
+    "03-FX-Deep-Dive/fx-deep-dive.pdf",
+    "03-FX-Deep-Dive/fx-deep-dive-intro-deck.pptx",
+    "03-FX-Deep-Dive/fx-deep-dive-intro-deck.pdf",
+    "04-Music-for-Visual-Media/music-for-visual-media.pdf",
+    "04-Music-for-Visual-Media/music-for-visual-media-intro-deck.pptx",
+    "04-Music-for-Visual-Media/music-for-visual-media-intro-deck.pdf",
+    "05-Alchemy-Architect/alchemy-architect.pdf",
+    "05-Alchemy-Architect/alchemy-architect-intro-deck.pptx",
+    "05-Alchemy-Architect/alchemy-architect-intro-deck.pdf",
+    "06-Anti-Music-Manifesto/anti-music-manifesto.pdf",
+    "06-Anti-Music-Manifesto/anti-music-manifesto-intro-deck.pptx",
+    "06-Anti-Music-Manifesto/anti-music-manifesto-intro-deck.pdf",
+    "07-Found-Sound/found-sound.pdf",
+    "07-Found-Sound/found-sound-intro-deck.pptx",
+    "07-Found-Sound/found-sound-intro-deck.pdf",
+    "08-Free-Play/free-play.pdf",
+    "08-Free-Play/free-play-intro-deck.pptx",
+    "08-Free-Play/free-play-intro-deck.pdf",
+    "09-Genre-Exploration/genre-exploration.pdf",
+    "09-Genre-Exploration/genre-exploration-intro-deck.pptx",
+    "09-Genre-Exploration/genre-exploration-intro-deck.pdf",
+    "10-Infinite-Horizon/infinite-horizon.pdf",
+    "10-Infinite-Horizon/infinite-horizon-intro-deck.pptx",
+    "10-Infinite-Horizon/infinite-horizon-intro-deck.pdf",
+    "11-Pattern-Prodigy/pattern-prodigy.pdf",
+    "11-Pattern-Prodigy/pattern-prodigy-intro-deck.pptx",
+    "11-Pattern-Prodigy/pattern-prodigy-intro-deck.pdf",
+    "12-Royalty-Free/royalty-free.pdf",
+    "12-Royalty-Free/royalty-free-intro-deck.pptx",
+    "12-Royalty-Free/royalty-free-intro-deck.pdf",
+    "13-Session-Players-Studio/session-players-studio.pdf",
+    "13-Session-Players-Studio/session-players-studio-intro-deck.pptx",
+    "13-Session-Players-Studio/session-players-studio-intro-deck.pdf"
+  ],
+  "files": {
+    "product": "dmp2-projects-bundle.zip",
+    "preview": "dmp2-projects-bundle-PREVIEW.pdf",
+    "thumb1": "cover.png",
+    "thumb2": "preview-1.png",
+    "thumb3": "preview-2.png",
+    "thumb4": "preview-3.png"
+  }
+}
