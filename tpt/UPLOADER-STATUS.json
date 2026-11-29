@@ -1,24 +1,30 @@
 {
-  "ran_at": "2026-11-28T17:16:43.375Z",
+  "ran_at": "2026-11-29T14:43:43.378Z",
   "published": [],
   "failed": [
     {
-      "item": "093-color-by-note-growing-bundle",
-      "error": "publish stopped at step \"upload thumb4 (preview-3.png)\" (nothing was submitted): not submitted: upload of preview-3.png (thumb4) shown by TpT but its key never filled within 6 min (screenshot tpt/_publish/093-color-by-note-growing-bundle-thumb4-timeout.png) Screenshot: tpt/_publish/093-color-by-note-growing-bundle-failed.png File inputs on the page: #ItemDigitalProduct name=- (hidden), #ItemDigita"
+      "item": "095-ambient-rework-logic",
+      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.teacherspayteachers.com/My-Products Call log:   - navigating to \"https://www.teacherspayteachers.com/My-Products\", waiting until \"domcontentloaded\""
     },
     {
-      "item": "094-music-goals-practice-tracker",
-      "error": "publish stopped at step \"upload product (music-goals-practice-tracker.pdf)\" (nothing was submitted): not submitted: upload of music-goals-practice-tracker.pdf (product) shown by TpT but its key never filled within 30 min (screenshot tpt/_publish/094-music-goals-practice-tracker-product-timeout.png) Screenshot: tpt/_publish/094-music-goals-practice-tracker-failed.png File inputs on the page: #ItemD"
+      "item": "096-dmp2-projects-bundle",
+      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.teacherspayteachers.com/My-Products Call log:   - navigating to \"https://www.teacherspayteachers.com/My-Products\", waiting until \"domcontentloaded\""
+    },
+    {
+      "item": "097-no-tech-sub-plan-how-a-song-gets-made",
+      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.teacherspayteachers.com/My-Products Call log:   - navigating to \"https://www.teacherspayteachers.com/My-Products\", waiting until \"domcontentloaded\""
     }
   ],
   "needs_login": false,
   "paused": false,
   "pending_before": [
     "093-color-by-note-growing-bundle",
-    "094-music-goals-practice-tracker"
+    "095-ambient-rework-logic",
+    "096-dmp2-projects-bundle",
+    "097-no-tech-sub-plan-how-a-song-gets-made"
   ],
   "reupload": {
-    "ran_at": "2026-11-28T19:10:07.803Z",
+    "ran_at": "2026-11-29T16:14:55.262Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -34,5 +40,16 @@
     ],
     "unverified": []
   },
+  "held": [
+    "094-music-goals-practice-tracker"
+  ],
+  "publish_unverified": [
+    {
+      "item": "093-color-by-note-growing-bundle",
+      "state": "no answer",
+      "note": "Submit clicked at 2026-11-29T15:02:24.761Z, no answer from TpT within 25 min; NOT submitting again: publish-unverified written, looked for at 70 min and 3 h on My Products and the store page Screenshot: tpt/_publish/093-color-by-note-growing-bundle-submit-unverified.png"
+    }
+  ],
+  "duplicate_check": "could not read My Products: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.teacherspayteachers.com/My-Products",
   "ok": false
 }

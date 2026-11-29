@@ -1,0 +1,6 @@
+{
+  "at": "2026-11-29T16:13:58.747Z",
+  "release_sha256": "f1f2d9b6131a469520ce3513730ea7350e0c4ef85c887b9f1a335c87bc3ee3e3",
+  "count": 1,
+  "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.teacherspayteachers.com/My-Products Call log:   - navigating to \"https://www.teacherspayteachers.com/My-Products\", waiting until \"domcontentloaded\""
+}
