@@ -66,7 +66,7 @@ Format: `- [ ] title (grades; what's in it; price; season)`. Tick when released.
 - [x] Listening Journal and Listening Glyphs: 10 reusable response pages, 4 glyphs, vocabulary bank (grades 2–8; $3.50; evergreen)
 - [ ] Black History Month Musician Biographies: 8 one-page readings with questions and keys (Joplin, Ellington, Price, Still, Fitzgerald, Armstrong, Anderson, Coltrane); facts sourced in QA.md; typographic layouts, no portraits (grades 4–8; $5; February, list in January)
 - [ ] Valentine's Day Color by Note: rhythm, treble and bass clef, 3 levels, answer keys (grades 2–6; $4; February, list in January)
-- [ ] No-Tech Music Sub Plan, How a Song Gets Made: reading plus worksheets on production and audio careers (grades 6–8; $5; evergreen)
+- [x] No-Tech Music Sub Plan, How a Song Gets Made: reading plus worksheets on production and audio careers (grades 6–8; $5; evergreen)
 - [ ] Valentine's Rhythm Bingo: 30 boards, calling cards, 2 levels (grades 2–5; $4; February)
 - [ ] Instrument Families Posters and Orchestra Lineup Colouring, original line art (grades 2–6; $5; evergreen)
 - [ ] Lunar New Year Pentatonic Composing: compose on the black-key pentatonic scale, 3 levels, sharing rubric (grades 3–6; $4; late January)
