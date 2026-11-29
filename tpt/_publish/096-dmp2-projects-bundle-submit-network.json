@@ -1,0 +1,43 @@
+{
+  "at": "2026-11-29T20:32:04.058Z",
+  "outcome": "created",
+  "id": "18559312",
+  "ids": [
+    "18559312"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Logic-Pro-Projects-Bundle-13-Music-Production-Projects-High-School-18559312",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+24.5s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next",
+    "+61.9s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+61.9s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+61.9s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+61.9s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+61.9s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+61.9s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+61.9s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+61.9s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+61.9s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+61.9s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+62.0s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+62.0s POST https://www.teacherspayteachers.com/graph/graphql"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.2s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+23.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+24.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+61.1s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Logic-Pro-Projects-Bundle-13-Music-Production-Projects-High-School-18559312",
+    "+62.0s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+62.0s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+62.0s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+62.0s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+62.0s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+62.0s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+62.0s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+62.0s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+62.0s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+62.0s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql"
+  ]
+}

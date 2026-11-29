@@ -11,11 +11,18 @@
       "at": "2026-11-29T17:15:39.248Z",
       "my_products": "absent",
       "store": "absent"
+    },
+    {
+      "at": "2026-11-29T20:15:03.884Z",
+      "my_products": "absent",
+      "store": "absent"
     }
   ],
   "why": "no answer from TpT within 25 min",
   "saves": [],
   "blocked": [],
   "network": [],
-  "messages": []
+  "messages": [],
+  "final": true,
+  "final_at": "2026-11-29T20:15:03.884Z"
 }

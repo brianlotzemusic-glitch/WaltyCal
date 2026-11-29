@@ -1,0 +1,29 @@
+{
+  "at": "2026-11-29T20:36:04.665Z",
+  "outcome": "created",
+  "id": "18559367",
+  "ids": [
+    "18559367"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Logic-Pro-Songwriting-Project-Aaba-Form-Chords-Melody-High-School-18559367",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+12.9s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.1s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+7.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+8.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+12.9s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+17.9s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Logic-Pro-Songwriting-Project-AABA-Form-Chords-Melody-High-School-18559367"
+  ]
+}

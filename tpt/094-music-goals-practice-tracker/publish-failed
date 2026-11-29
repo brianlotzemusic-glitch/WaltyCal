@@ -1,0 +1,6 @@
+{
+  "at": "2026-11-29T20:29:10.151Z",
+  "release_sha256": "a4ef97351ecb5b0c63ae14fa446561f9e99dd34c0ce87152015141adb302f469",
+  "count": 1,
+  "error": "publish stopped at step \"answer_key\" (nothing was submitted): locator.click: Timeout 30000ms exceeded. Screenshot: tpt/_publish/094-music-goals-practice-tracker-failed.png File inputs on the page: #ItemDigitalProduct name=- (hidden), #ItemDigitalPreview name=- (hidden), #UploadVideopreview name=- (hidden), #ItemDigitalThumb1 name=- (hidden), #ItemDigitalThumb2 name=- (hidden), #ItemDigitalThumb3 n"
+}

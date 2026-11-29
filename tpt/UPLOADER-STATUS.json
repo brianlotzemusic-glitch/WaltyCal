@@ -1,29 +1,35 @@
 {
-  "ran_at": "2026-11-29T17:15:39.237Z",
-  "published": [],
-  "failed": [
-    {
-      "item": "095-ambient-rework-logic",
-      "error": "publish stopped at step \"upload thumb1 (cover.png)\" (nothing was submitted): not submitted: upload of cover.png (thumb1) shown by TpT but its key never filled within 6 min (screenshot tpt/_publish/095-ambient-rework-logic-thumb1-timeout.png) Screenshot: tpt/_publish/095-ambient-rework-logic-failed.png File inputs on the page: #ItemDigitalProduct name=- (hidden), #ItemDigitalPreview name=- (hidden)"
-    },
+  "ran_at": "2026-11-29T20:15:03.880Z",
+  "published": [
     {
       "item": "096-dmp2-projects-bundle",
-      "error": "not submitted: duplicate guard could not read My Products (page.goto: Timeout 90000ms exceeded.); nothing is submitted while it is unknown"
+      "url": "https://www.teacherspayteachers.com/Product/Logic-Pro-Projects-Bundle-13-Music-Production-Projects-High-School-18559312"
     },
     {
       "item": "097-no-tech-sub-plan-how-a-song-gets-made",
-      "error": "not submitted: duplicate guard could not read My Products (page.goto: Timeout 90000ms exceeded.); nothing is submitted while it is unknown"
+      "url": "https://www.teacherspayteachers.com/Product/No-Tech-Music-Sub-Plan-Grades-6-8-How-A-Song-Gets-Made-Audio-Careers-18559347"
+    },
+    {
+      "item": "098-write-a-holiday-song-logic",
+      "url": "https://www.teacherspayteachers.com/Product/Logic-Pro-Songwriting-Project-Aaba-Form-Chords-Melody-High-School-18559367"
+    }
+  ],
+  "failed": [
+    {
+      "item": "094-music-goals-practice-tracker",
+      "error": "publish stopped at step \"answer_key\" (nothing was submitted): locator.click: Timeout 30000ms exceeded. Screenshot: tpt/_publish/094-music-goals-practice-tracker-failed.png File inputs on the page: #ItemDigitalProduct name=- (hidden), #ItemDigitalPreview name=- (hidden), #UploadVideopreview name=- (hidden), #ItemDigitalThumb1 name=- (hidden), #ItemDigitalThumb2 name=- (hidden), #ItemDigitalThumb3 n"
     }
   ],
   "needs_login": false,
   "paused": false,
   "pending_before": [
-    "095-ambient-rework-logic",
+    "094-music-goals-practice-tracker",
     "096-dmp2-projects-bundle",
-    "097-no-tech-sub-plan-how-a-song-gets-made"
+    "097-no-tech-sub-plan-how-a-song-gets-made",
+    "098-write-a-holiday-song-logic"
   ],
   "reupload": {
-    "ran_at": "2026-11-29T19:20:29.759Z",
+    "ran_at": "2026-11-29T20:36:27.669Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -43,14 +49,20 @@
     {
       "item": "093-color-by-note-growing-bundle",
       "submitted_at": "2026-11-29T15:02:24.761Z",
-      "state": "absent",
-      "looks": 1
+      "state": "final-absent",
+      "looks": 2
+    }
+  ],
+  "needs_owner": [
+    {
+      "item": "093-color-by-note-growing-bundle",
+      "why": "Submit at 2026-11-29T15:02:24.761Z got no answer and the title is on neither My Products nor the store page 3 h later. Owner: check My Products by hand; the cloud rewrites `release` only after that, which allows ONE new Submit."
     }
   ],
   "held": [
-    "094-music-goals-practice-tracker"
+    "095-ambient-rework-logic"
   ],
-  "duplicate_check": "194 product links read, 1 duplicate title(s)",
+  "duplicate_check": "200 product links read, 1 duplicate title(s)",
   "duplicates": [
     {
       "slug": "music-listening-response-readings-around-the-world-music-edition-gr-3-6",
