@@ -1,0 +1,35 @@
+{
+  "price": "5.00",
+  "license_price": "5.00",
+  "tax_code": "Other Digital Goods - No Physical Media",
+  "grades": [
+    "3rd-grade",
+    "4th-grade",
+    "5th-grade",
+    "6th-grade"
+  ],
+  "subjects": [
+    "Music",
+    "Instrumental Music"
+  ],
+  "tags": [
+    "Posters",
+    "Printables",
+    "Activities",
+    "Worksheets",
+    "Assessment",
+    "Bulletin Board Ideas"
+  ],
+  "formats": [
+    "PDF"
+  ],
+  "pages": 19,
+  "files": {
+    "product": "instrument-families-posters-and-orchestra-lineup-coloring.pdf",
+    "preview": "instrument-families-posters-and-orchestra-lineup-coloring-PREVIEW.pdf",
+    "thumb1": "cover.png",
+    "thumb2": "preview-1.png",
+    "thumb3": "preview-2.png",
+    "thumb4": "preview-3.png"
+  }
+}
