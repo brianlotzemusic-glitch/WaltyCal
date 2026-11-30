@@ -1,0 +1,2 @@
+Concept (Logic kit): seven-candle kinara, hand drum, laptop with a blank pad grid, headphones (objects only, no people; cultural notes come from QA.md, art carries no symbols beyond the kinara).
+Credits: 3 images. Picked variant 2 (margins 57px+, no burst lines). Rejected: variant 1 (burst lines fine but crowded, kept as backup), variant 3 (black fill inside the headphone cup, kinara stem fused with the laptop).
