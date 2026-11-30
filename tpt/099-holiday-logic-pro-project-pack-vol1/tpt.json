@@ -1,0 +1,62 @@
+{
+  "price": "44.00",
+  "license_price": "44.00",
+  "tax_code": "Other Digital Goods - No Physical Media",
+  "grades": [
+    "9th-grade",
+    "10th-grade",
+    "11th-grade",
+    "12th-grade"
+  ],
+  "subjects": [
+    "Music",
+    "Computer Science - Technology",
+    "Music Composition"
+  ],
+  "tags": [
+    "Winter",
+    "Christmas-Chanukah-Kwanzaa",
+    "Project-based Learning",
+    "Projects",
+    "Activities"
+  ],
+  "formats": [
+    "PDF"
+  ],
+  "pages": 334,
+  "zip_contents": [
+    "00 START HERE - Bundle Guide.pdf",
+    "01-Carol-Flip/carol-flip.pdf",
+    "01-Carol-Flip/carol-flip-intro-deck.pptx",
+    "01-Carol-Flip/carol-flip-intro-deck.pdf",
+    "02-Lo-Fi-Holiday-Beat/lofi-holiday-beat.pdf",
+    "02-Lo-Fi-Holiday-Beat/lofi-holiday-beat-intro-deck.pptx",
+    "02-Lo-Fi-Holiday-Beat/lofi-holiday-beat-intro-deck.pdf",
+    "03-Trap-Nutcracker/trap-nutcracker.pdf",
+    "03-Trap-Nutcracker/trap-nutcracker-intro-deck.pptx",
+    "03-Trap-Nutcracker/trap-nutcracker-intro-deck.pdf",
+    "04-Winter-Soundscape/winter-soundscape.pdf",
+    "04-Winter-Soundscape/winter-soundscape-intro-deck.pptx",
+    "04-Winter-Soundscape/winter-soundscape-intro-deck.pdf",
+    "05-Commercial-Jingle/commercial-jingle.pdf",
+    "05-Commercial-Jingle/commercial-jingle-intro-deck.pptx",
+    "05-Commercial-Jingle/commercial-jingle-intro-deck.pdf",
+    "06-8-Bit-Holiday/8-bit-holiday.pdf",
+    "06-8-Bit-Holiday/8-bit-holiday-intro-deck.pptx",
+    "06-8-Bit-Holiday/8-bit-holiday-intro-deck.pdf",
+    "07-Sleigh-Bell-Groove/sleigh-bell-groove.pdf",
+    "07-Sleigh-Bell-Groove/sleigh-bell-groove-intro-deck.pptx",
+    "07-Sleigh-Bell-Groove/sleigh-bell-groove-intro-deck.pdf",
+    "08-Snow-Day-Film-Score/snow-day-film-score.pdf",
+    "08-Snow-Day-Film-Score/snow-day-film-score-intro-deck.pptx",
+    "08-Snow-Day-Film-Score/snow-day-film-score-intro-deck.pdf"
+  ],
+  "files": {
+    "product": "holiday-logic-pro-project-pack-vol1.zip",
+    "preview": "holiday-logic-pro-project-pack-vol1-PREVIEW.pdf",
+    "thumb1": "cover.png",
+    "thumb2": "preview-1.png",
+    "thumb3": "preview-2.png",
+    "thumb4": "preview-3.png"
+  }
+}
