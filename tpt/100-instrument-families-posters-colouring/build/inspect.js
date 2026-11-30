@@ -66,15 +66,23 @@ const url = require('url');
       // leaders: segments, dots, and any other labelled part a leader passes through
       d.scenes = A('svg.scene', sv => {
         const dots = A('circle[data-dot]', c => ({ label: c.dataset.dot, target: c.dataset.target, x: +c.getAttribute('cx'), y: +c.getAttribute('cy') }), sv);
-        const tg = new Set(dots.map(x => x.target));
+        const allParts = new Set(); sv.querySelectorAll('svg[data-inst]').forEach(z => z.querySelectorAll('[data-part]').forEach(g => { if (g.dataset.part !== 'body') allParts.add(z.dataset.inst + ':' + g.dataset.part); }));
         const leaders = A('path[data-leader]', (p, i) => {
           const m = p.getAttribute('d').match(/-?[0-9.]+/g).map(Number);
           const own = dots[i].target;
           const ctm = p.getScreenCTM(), L = p.getTotalLength(), through = new Set();
+          // a part that holds the leader's own dot (the neck under the strings, the shell under the lugs) is the part being named: not unrelated
+          const dsp = new DOMPoint(dots[i].x, dots[i].y).matrixTransform(ctm), holds = new Set();
+          sv.querySelectorAll('svg[data-inst] [data-part]').forEach(g => {
+            [g, ...g.querySelectorAll('path,rect,circle,ellipse,line,polygon')].filter(e => e.isPointInStroke).forEach(e => {
+              const lp = dsp.matrixTransform(e.getScreenCTM().inverse());
+              if (e.isPointInStroke(lp) || (e.getAttribute('fill') !== 'none' && e.isPointInFill(lp))) holds.add(g.closest('svg[data-inst]').dataset.inst + ':' + g.dataset.part);
+            });
+          });
           for (let t = 0; t <= L - 4; t += 2) {
             const q = p.getPointAtLength(t), sp = new DOMPoint(q.x, q.y).matrixTransform(ctm);
-            for (const tt of tg) {
-              if (tt === own) continue;
+            for (const tt of allParts) {
+              if (tt === own || holds.has(tt)) continue;
               const [kind, part] = tt.split(':');
               const ins = [...sv.querySelectorAll('svg[data-inst]')].find(z => z.dataset.inst === kind); if (!ins) continue;
               ins.querySelectorAll('[data-part="' + part + '"]').forEach(g => {

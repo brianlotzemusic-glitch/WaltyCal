@@ -12,3 +12,10 @@
 1. Page 10: the cello's BOW label was clipped under the instruction line. Moved the cello down 40 px in gen.py (SCENES strings), rebuilt last, re-viewed: clean.
 
 **Verdict: APPROVED**
+
+## Re-check after rescue round (fresh QA)
+- Pages 8, 9, 10, 18 viewed at 80 dpi. Page 9 drawing (view from audience): first violins left front, second violins and violas centre, cellos right front, double basses right behind violas/cellos, woodwinds left behind the violins, brass then percussion in outer rings across the back. Page 8 and page 18 sentences match. Orchestral seating (Wikipedia "Orchestra": layout varies; concertmaster at conductor's left; strings firsts, seconds, violas, cellos) is consistent; the position of the basses behind the cellos is common.
+- Page 8 wording tightened to "Woodwinds sit at the left, with brass and percussion behind them." (brass and percussion are drawn behind, not at the side). Hedge "Orchestras and conductors place their sections in different ways" stays on pages 8 and 9 footers; "Layouts vary." does not fit page 18 (check fails), so page 18 keeps "one common arrangement".
+- Rebuilt last: gen.py --check OK, tpt-validate OK, outputs newer than gen.py.
+
+**Verdict: APPROVED**

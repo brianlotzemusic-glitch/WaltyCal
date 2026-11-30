@@ -143,6 +143,10 @@ SECTIONS = [  # key, label lines, family, ring (0 = strings row, 1..3 = rows beh
     dict(key="percussion", lines=["PERCUSSION"], sub=["timpani · snare drum", "xylophone · cymbals"], family="percussion", ring=3, a0=180, a1=0, ln=(302.0, 73.6), tc=(359.0, 59.6)),
 ]
 NSEC = len(SECTIONS)
+# where the double basses sit, in words: page 8 (lineup), answer key and the drawing (sector angles above) must agree
+LINEUP_ROWS = ("Strings sit in front, with the double basses at the right behind the violas and cellos. "
+               "Woodwinds sit at the left, with brass and percussion behind them.")
+KEY_ROWS = "double basses behind the violas and cellos, woodwinds behind the violins."
 SEC_COUNT = {f["key"]: sum(1 for s in SECTIONS if s["family"] == f["key"]) for f in FAMILIES}
 
 # ------------------------------------------------------------------ page map
@@ -250,7 +254,7 @@ def bowed(kind, F, sw):
     xs_ = lambda k, y: cx + (k - 1.5) * (bw * 0.055 + (bw * 0.06) * (y - ntop) / (tp_t - ntop))
     anchors = {"scroll": (cx - sr * 0.8, y0 + sr), "scroll@R": (cx + sr * 0.8, y0 + sr),
                "strings": (xs_(0, bt + bh * 0.2), bt + bh * 0.2), "strings@R": (xs_(3, bt + bh * 0.2), bt + bh * 0.2),
-               "bridge": (cx - bw * 0.22, by + 2), "bridge@R": (cx + bw * 0.22, by + 2),
+               "bridge": (cx - bw * 0.22, by + 2), "bridge@R": (cx + bw * 0.22, by + 2), "bridge@E": (cx + bw * 0.25, by + 4),
                "f-holes": (cx - bw * 0.40 - 1, bt + bh * 0.70), "f-holes@R": (cx + bw * 0.40 + 1, bt + bh * 0.70),
                "tailpiece": (cx - bw * 0.1, tp_t + 20), "tailpiece@R": (cx + bw * 0.1, tp_t + 20)}
     if cello:
@@ -403,7 +407,7 @@ def xylophone(F, sw):
     out.append(P("bars", "".join(bars)))
     mal = [f'<path d="M{xa} 366 L{xa + 190} 344" fill="none" stroke-width="{f1(sw * 2.2)}"/><circle cx="{xa - 6}" cy="366.5" r="9" fill="{F}"/>' for xa in (130, 380)]
     out.append(P("mallets", "".join(mal)))
-    anchors = {"bars": (x0 + 5 * (bwid + gap) + bwid / 2, 150), "mallets": (474, 355), "mallets@R": (500, 352), "frame": (x0 + 200, 103), "long bars": (x0 + 20, 120), "short bars": (x0 + 12.5 * (bwid + gap) + 20, 150)}
+    anchors = {"bars": (x0 + 5 * (bwid + gap) + bwid / 2, 150), "mallets": (474, 355), "mallets@R": (500, 352), "bars@L": (x0 + bwid / 2, 195), "frame": (x0 + 200, 103), "long bars": (x0 + 20, 120), "short bars": (x0 + 12.5 * (bwid + gap) + 20, 150)}
     return Inst("".join(out), W, H, anchors, {"bar": n, "mallet": 2})
 
 
@@ -711,7 +715,8 @@ def wedge(r1, r2, a0, a1):
 
 
 def lineup_svg(mode):
-    out = [f'<svg class="lineup" data-mode="{mode}" viewBox="0 0 720 686" width="720" height="686" xmlns="http://www.w3.org/2000/svg">'
+    k = 0.94 if mode == "colour" else 1  # the colour page carries a longer instruction, so its drawing is a little smaller
+    out = [f'<svg class="lineup" data-mode="{mode}" viewBox="0 0 720 686" width="{720 * k:.0f}" height="{686 * k:.0f}" xmlns="http://www.w3.org/2000/svg">'
            f'<g fill="none" stroke="#000" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">']
     for s in SECTIONS:
         r1, r2 = RINGS[s["ring"]]
@@ -782,6 +787,11 @@ def scene(W, H, items, labels, fs=17):
         last = ty
         lab.append((text, mx, ty, ax, ay, est_w(text, fs), f"{items[idx][0]}:{key}"))
     for l in labels:
+        if l[3] == "X":  # label above and beside the instrument, in a clear gap; the leader runs down the lane between f-hole and neck to the bridge
+            text, idx, key, sd, dx, dy = l[:6]
+            ax, ay = anc[idx][key]
+            lab.append((text, ax + dx, ay + dy + fs * 0.32, ax, ay, est_w(text, fs), f"{items[idx][0]}:{key}"))
+    for l in labels:
         if l[3] in ("T", "B"):
             text, idx, key, sd = l[:4]
             dx = l[4] if len(l) > 4 else 0
@@ -810,9 +820,9 @@ def scene(W, H, items, labels, fs=17):
 
 SCENES = {  # family -> (H, items, labels); items: (kind, x, y, width px, rotation)
     "strings": (630, [("violin", 70, 222, 250, 0), ("cello", 385, 54, 290, 0)],
-                [("scroll", 0, "scroll", "L"), ("strings", 0, "strings", "L"), ("f-holes", 0, "f-holes", "L"), ("bridge", 0, "bridge", "B", 0, 48),
+                [("scroll", 0, "scroll", "L"), ("strings", 0, "strings", "L"), ("f-holes", 0, "f-holes", "L"), ("bridge", 0, "bridge@E", "X", 36, -181),
                  ("bow", 0, "bow@T", "T"),
-                 ("scroll", 1, "scroll", "M", 338), ("strings", 1, "strings", "M", 338), ("bridge", 1, "bridge", "M", 338), ("endpin", 1, "endpin", "M", 338),
+                 ("scroll", 1, "scroll", "M", 338), ("strings", 1, "strings", "M", 338), ("bridge", 1, "bridge@E", "X", 38, -192), ("endpin", 1, "endpin", "M", 338),
                  ("bow", 1, "bow@T", "T", 0, 10)]),
     "woodwinds": (630, [("flute", 30, 50, 660, -11), ("clarinet", 30, 330, 660, -11)],
                   [("embouchure hole", 0, "embouchure hole", "T"), ("keys", 0, "keys", "B"),
@@ -821,7 +831,7 @@ SCENES = {  # family -> (H, items, labels); items: (kind, x, y, width px, rotati
               [("mouthpiece", 0, "mouthpiece", "T"), ("valves", 0, "valves", "T"), ("bell", 0, "bell", "T"),
                ("mouthpiece", 1, "mouthpiece", "T"), ("slide", 1, "slide", "B"), ("bell", 1, "bell", "T")]),
     "percussion": (630, [("xylophone", 110, 10, 500, 0), ("snare drum", 170, 320, 370, 0)],
-                   [("bars", 0, "bars", "T", 0, -30), ("mallets", 0, "mallets@R", "R"),
+                   [("bars", 0, "bars@L", "L"), ("mallets", 0, "mallets@R", "R"),
                     ("drumhead", 1, "drumhead", "L"), ("snares", 1, "snares", "L"), ("lugs", 1, "lugs", "L"), ("drumsticks", 1, "drumsticks", "R")]),
 }
 
@@ -886,7 +896,7 @@ def lineup_page(wm=False):
     ck = "".join(f'<div class="ck2 blk" data-colkey="{f["key"]}"><i class="sw"></i><span><b>{f["letter"]}</b> {f["name"]}: {f["colour"]}</span></div>' for f in FAMILIES)
     inner = (top(TITLE, "Orchestra lineup", "COLOR", "Stage plan") + NAMELINE +
              f'<div class="ins blk">This is a view of the stage from the audience. The conductor stands at the front. '
-             f'Color each family with its color. Strings sit in the front, then woodwinds, brass and percussion behind them.</div>'
+             f'Color each family with its color. {LINEUP_ROWS}</div>'
              f'<div class="blk" style="text-align:center">{lineup_svg("colour")}</div>'
              f'<div class="ckey">{ck}</div>'
              f'<div class="small blk" style="margin-top:4pt">This is one common arrangement. Orchestras and conductors place their sections in different ways.</div>')
@@ -975,7 +985,7 @@ def key_page(wm=False):
              f'</div><div>'
              f'<h2>Which family? ({R("quiz")})</h2><table class="kt blk"><tr><th>#</th><th>Letter</th><th>Answer and reason</th></tr>{qrows}</table>'
              f'<h2>Orchestra lineup ({R("lineup2")})</h2><table class="kt blk"><tr><th>Letter</th><th>Family</th><th>Sections: {NSEC} in all</th></tr>{lrows}</table>'
-             f'<p class="small">The lineup shows one common arrangement, as the audience sees the stage. The first violins sit at the audience\'s left and the cellos at the right. Layouts vary.</p>'
+             f'<p class="small">The lineup shows one common arrangement, as the audience sees it: first violins at the left, cellos at the right, {KEY_ROWS}</p>'
              f'<p class="small blk">Number of answers: {cnt}. Total {NQUIZ}.</p>'
              f'</div></div></div><div class="fill"></div>')
     return page("key", inner, wm, "doc", right=f"Page {PAGEOF['key']}")
@@ -1384,15 +1394,23 @@ const url = require('url');
       // leaders: segments, dots, and any other labelled part a leader passes through
       d.scenes = A('svg.scene', sv => {
         const dots = A('circle[data-dot]', c => ({ label: c.dataset.dot, target: c.dataset.target, x: +c.getAttribute('cx'), y: +c.getAttribute('cy') }), sv);
-        const tg = new Set(dots.map(x => x.target));
+        const allParts = new Set(); sv.querySelectorAll('svg[data-inst]').forEach(z => z.querySelectorAll('[data-part]').forEach(g => { if (g.dataset.part !== 'body') allParts.add(z.dataset.inst + ':' + g.dataset.part); }));
         const leaders = A('path[data-leader]', (p, i) => {
           const m = p.getAttribute('d').match(/-?[0-9.]+/g).map(Number);
           const own = dots[i].target;
           const ctm = p.getScreenCTM(), L = p.getTotalLength(), through = new Set();
+          // a part that holds the leader's own dot (the neck under the strings, the shell under the lugs) is the part being named: not unrelated
+          const dsp = new DOMPoint(dots[i].x, dots[i].y).matrixTransform(ctm), holds = new Set();
+          sv.querySelectorAll('svg[data-inst] [data-part]').forEach(g => {
+            [g, ...g.querySelectorAll('path,rect,circle,ellipse,line,polygon')].filter(e => e.isPointInStroke).forEach(e => {
+              const lp = dsp.matrixTransform(e.getScreenCTM().inverse());
+              if (e.isPointInStroke(lp) || (e.getAttribute('fill') !== 'none' && e.isPointInFill(lp))) holds.add(g.closest('svg[data-inst]').dataset.inst + ':' + g.dataset.part);
+            });
+          });
           for (let t = 0; t <= L - 4; t += 2) {
             const q = p.getPointAtLength(t), sp = new DOMPoint(q.x, q.y).matrixTransform(ctm);
-            for (const tt of tg) {
-              if (tt === own) continue;
+            for (const tt of allParts) {
+              if (tt === own || holds.has(tt)) continue;
               const [kind, part] = tt.split(':');
               const ins = [...sv.querySelectorAll('svg[data-inst]')].find(z => z.dataset.inst === kind); if (!ins) continue;
               ins.querySelectorAll('[data-part="' + part + '"]').forEach(g => {
@@ -1792,6 +1810,16 @@ def verify_content(d):
             errs.append(f"page {i}: internal QA wording")
     if "saxophone" not in d["pagetext"][n_of["poster2"] - 1].lower() or "woodwind" not in d["pagetext"][n_of["teacher"] - 1].lower():
         errs.append("saxophone convention missing")
+    # double basses: wording on the lineup page and the key agrees with the drawn sectors (basses 90-0 deg right half, woodwinds 180-90 deg left half, same row)
+    sec = {q["key"]: q for q in SECTIONS}
+    if not (sec["basses"]["a0"] == 90 and sec["basses"]["a1"] == 0 and sec["woodwinds"]["a0"] == 180 and sec["woodwinds"]["a1"] == 90
+            and sec["basses"]["ring"] == sec["woodwinds"]["ring"] == 1 and sec["violas"]["ring"] == sec["cellos"]["ring"] == sec["violins1"]["ring"] == 0
+            and sec["brass"]["ring"] == 2 and sec["percussion"]["ring"] == 3):
+        errs.append("lineup geometry changed: the wording about the double basses must be updated")
+    if LINEUP_ROWS not in d["pagetext"][n_of["lineup"] - 1]:
+        errs.append("lineup page: wording about where the double basses sit is missing")
+    if KEY_ROWS not in d["pagetext"][n_of["key"] - 1]:
+        errs.append("answer key: wording about where the double basses sit is missing")
     if "common arrangement" not in d["pagetext"][n_of["lineup"] - 1] or "common arrangement" not in d["pagetext"][n_of["lineup2"] - 1]:
         errs.append("lineup pages must say it is a common arrangement")
     return errs
@@ -2001,7 +2029,7 @@ def check():
         sys.exit(1)
     print(f"CHECK OK: {NFAM} family posters, {NINST} drawn instruments (every claimed part counted in the SVG), {NSEC} lineup sections, {NCARDS} cards "
           f"({NPIC_CARDS} picture + {NWORD_CARDS} word), {NMATCH} match items and {NQUIZ} quiz questions agree with the key; page references read back; "
-          f"write-in lines inside their sector (5 px padding, >= 1.2 in), no leader crossing another leader, dot or labelled part; padding >= line width, footer gap >= 8px, no text on lines, no blank band > 10%; PDF {TOTAL_PAGES} Letter pages, preview 4 (one watermark each), "
+          f"write-in lines inside their sector (5 px padding, >= 1.2 in), no leader crossing another leader, dot or unrelated part outline; double basses wording matches the drawn sectors; padding >= line width, footer gap >= 8px, no text on lines, no blank band > 10%; PDF {TOTAL_PAGES} Letter pages, preview 4 (one watermark each), "
           f"fonts embedded; cover and previews 2000x2000; UPLOAD.md and tpt.json agree.")
 
 if __name__ == "__main__":
