@@ -1,25 +1,19 @@
 {
-  "ran_at": "2026-11-30T12:20:38.387Z",
-  "published": [
-    {
-      "item": "099-holiday-logic-pro-project-pack-vol1",
-      "url": "https://www.teacherspayteachers.com/Product/Logic-Pro-Project-Pack-Volume-1-8-Music-Production-Projects-High-School-18568638"
-    }
-  ],
+  "ran_at": "2026-11-30T14:45:02.846Z",
+  "published": [],
   "failed": [
     {
       "item": "095-ambient-rework-logic",
-      "error": "publish stopped at step \"upload product (silent-night-ambient.zip)\" (nothing was submitted): not submitted: upload of silent-night-ambient.zip (product) shown by TpT but its key never filled within 30 min (screenshot tpt/_publish/095-ambient-rework-logic-product-timeout.png) Screenshot: tpt/_publish/095-ambient-rework-logic-failed.png File inputs on the page: #ItemDigitalProduct name=- (hidden), #"
+      "error": "publish stopped at step \"open the listing form\" (nothing was submitted): page.goto: Timeout 90000ms exceeded. Screenshot: tpt/_publish/095-ambient-rework-logic-failed.png File inputs on the page: (none)"
     }
   ],
   "needs_login": false,
   "paused": false,
   "pending_before": [
-    "095-ambient-rework-logic",
-    "099-holiday-logic-pro-project-pack-vol1"
+    "095-ambient-rework-logic"
   ],
   "reupload": {
-    "ran_at": "2026-11-30T13:30:47.722Z",
+    "ran_at": "2026-11-30T15:43:30.576Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -49,15 +43,6 @@
       "why": "Submit at 2026-11-29T15:02:24.761Z got no answer and the title is on neither My Products nor the store page 3 h later. Owner: check My Products by hand; the cloud rewrites `release` only after that, which allows ONE new Submit."
     }
   ],
-  "duplicate_check": "200 product links read, 1 duplicate title(s)",
-  "duplicates": [
-    {
-      "slug": "music-listening-response-readings-around-the-world-music-edition-gr-3-6",
-      "ids": [
-        "18445741",
-        "18445822"
-      ]
-    }
-  ],
+  "duplicate_check": "200 product links read, 0 duplicate title(s)",
   "ok": false
 }

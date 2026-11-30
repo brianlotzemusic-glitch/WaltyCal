@@ -1,6 +1,6 @@
 {
-  "at": "2026-11-30T13:09:47.268Z",
+  "at": "2026-11-30T15:39:37.202Z",
   "release_sha256": "0c7d4da89cbea04381c8e16d4fb9e0dc893e12f586f33d2d1ba7aac418f07c0a",
-  "count": 1,
-  "error": "publish stopped at step \"upload product (silent-night-ambient.zip)\" (nothing was submitted): not submitted: upload of silent-night-ambient.zip (product) shown by TpT but its key never filled within 30 min (screenshot tpt/_publish/095-ambient-rework-logic-product-timeout.png) Screenshot: tpt/_publish/095-ambient-rework-logic-failed.png File inputs on the page: #ItemDigitalProduct name=- (hidden), #"
+  "count": 2,
+  "error": "publish stopped at step \"open the listing form\" (nothing was submitted): page.goto: Timeout 90000ms exceeded. Screenshot: tpt/_publish/095-ambient-rework-logic-failed.png File inputs on the page: (none)"
 }
