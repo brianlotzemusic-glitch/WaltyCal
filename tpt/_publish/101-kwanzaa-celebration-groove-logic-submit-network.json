@@ -1,0 +1,47 @@
+{
+  "at": "2026-11-30T22:51:23.545Z",
+  "outcome": "created",
+  "id": "18575650",
+  "ids": [
+    "18575650"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Logic-Pro-Layered-Drum-Groove-Polyrhythm-Step-Sequencer-High-School-18575650",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+99.1s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next",
+    "+127.6s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+127.6s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+127.6s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+127.6s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+127.6s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+127.6s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+127.6s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+127.6s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+127.6s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+127.7s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+127.7s POST https://www.teacherspayteachers.com/graph/graphql"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.1s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+98.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+99.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+126.5s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Logic-Pro-Layered-Drum-Groove-Polyrhythm-Step-Sequencer-High-School-18575650",
+    "+127.7s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+127.7s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+127.7s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+127.7s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+127.7s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+127.7s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+127.7s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+127.8s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+127.8s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+127.8s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+127.9s <- POST 200 https://www.teacherspayteachers.com/graph/graphql"
+  ]
+}

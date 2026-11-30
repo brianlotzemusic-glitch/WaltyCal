@@ -1,6 +1,0 @@
-{
-  "at": "2026-11-30T21:39:17.880Z",
-  "release_sha256": "ccb09e3df387ea410f4ff0f363f0350d8247facf49b214db4bcc7314337dd63c",
-  "count": 1,
-  "error": "publish stopped at step \"tags: Bulletin Board Ideas\" (nothing was submitted): locator.click: Timeout 30000ms exceeded. Screenshot: tpt/_publish/100-instrument-families-posters-colouring-failed.png File inputs on the page: #ItemDigitalProduct name=- (hidden), #ItemDigitalPreview name=- (hidden), #UploadVideopreview name=- (hidden), #ItemDigitalThumb1 name=- (hidden), #ItemDigitalThumb2 name=- (hidd"
-}
