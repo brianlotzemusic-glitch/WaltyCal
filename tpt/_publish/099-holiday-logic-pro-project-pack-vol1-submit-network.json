@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-30T13:27:28.548Z",
+  "outcome": "created",
+  "id": "18568638",
+  "ids": [
+    "18568638"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Logic-Pro-Project-Pack-Volume-1-8-Music-Production-Projects-High-School-18568638",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+31.2s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.1s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+31.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+37.8s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Logic-Pro-Project-Pack-Volume-1-8-Music-Production-Projects-High-School-18568638"
+  ]
+}
