@@ -1,0 +1,6 @@
+{
+  "at": "2026-12-01T12:30:10.952Z",
+  "release_sha256": "665c31c7dcd49396c0904cb1eb62c39f4790ead0fd177a064aa2c254e7c6cd34",
+  "count": 1,
+  "error": "publish stopped at step \"open the listing form\" (nothing was submitted): page.goto: net::ERR_TIMED_OUT at https://www.teacherspayteachers.com/My-Products/New/Digital-Next Screenshot: tpt/_publish/102-holiday-logic-pro-project-mega-pack-failed.png File inputs on the page: (none)"
+}
