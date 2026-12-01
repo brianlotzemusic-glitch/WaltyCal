@@ -79,7 +79,7 @@ Format: `- [ ] title (grades; what's in it; price; season)`. Tick when released.
 - [ ] Food Color by Note: rhythm, treble and bass clef, 3 levels, pizza, ice cream and fruit pictures, answer keys (grades 2–6; $4.50; evergreen)
 - [ ] Transportation Color by Note: rhythm, treble and bass clef, 3 levels, trains, planes, boats and cars, answer keys (grades 2–6; $4.50; evergreen)
 - [ ] Dinosaur Color by Note: rhythm, treble and bass clef, 3 levels, dinosaur pictures, answer keys (grades K–4; $4.50; evergreen)
-- [ ] Music Note Bingo, Treble and Bass Clef: 30 boards, calling cards, 2 levels, whole-class game (grades 3–6; $5.25; evergreen)
+- [x] Music Note Bingo, Treble and Bass Clef: 30 boards, calling cards, 2 levels, whole-class game (grades 3–6; $5.25; evergreen)
 - [ ] Music Symbols and Terms Bingo: 30 boards, calling cards with definitions, dynamics, tempo and repeat signs (grades 2–6; $5.25; evergreen)
 - [ ] Instrument Families Bingo: 30 pictorial boards drawn in code, calling cards, strings, woodwinds, brass, percussion (grades 1–5; $5; evergreen)
 - [ ] Rhythm Bingo, Quarter, Eighth and Half Notes: 30 boards, calling cards, clap-and-say key (grades K–3; $4.50; evergreen)
