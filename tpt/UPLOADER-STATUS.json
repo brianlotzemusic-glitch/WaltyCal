@@ -1,12 +1,12 @@
 {
-  "ran_at": "2026-12-01T17:15:42.089Z",
+  "ran_at": "2026-12-01T20:15:05.740Z",
   "published": [],
   "failed": [],
   "needs_login": false,
   "paused": false,
   "pending_before": [],
   "reupload": {
-    "ran_at": "2026-12-01T17:15:55.669Z",
+    "ran_at": "2026-12-01T20:15:17.236Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -41,15 +41,6 @@
     "102-holiday-logic-pro-project-mega-pack"
   ],
   "warning": "SANITY: 0 pending but release files without `uploaded` exist (093-color-by-note-growing-bundle); check the repo is current and tools/tpt.js is up to date on this machine",
-  "duplicate_check": "200 product links read, 1 duplicate title(s)",
-  "duplicates": [
-    {
-      "slug": "music-note-bingo-game-treble-bass-clef-whole-class-grades-3-6",
-      "ids": [
-        "18585804",
-        "18585834"
-      ]
-    }
-  ],
+  "duplicate_check": "200 product links read, 0 duplicate title(s)",
   "ok": false
 }
