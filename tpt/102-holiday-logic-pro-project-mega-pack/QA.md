@@ -1,0 +1,17 @@
+# QA: 102 Logic Pro Project Mega Pack (1 Dec 2026)
+
+Independent checks (own scripts, not gen.py), then `gen.py --check` and `tools/tpt-validate.py`.
+
+- **Members:** 20 kits are ticked [x] in QUEUE.md "Holiday Logic kits"; 19 have `uploaded` (031 036 040 045 048 053 057 061 063 067 070 076 080 083 087 090 092 098 101). 095 Silent Night Ambient is ticked but has no `uploaded` (it has `publish-failed`): correctly out. 099 and 030 are bundles: correctly out. No kit wrongly in or out.
+- **Price:** member tpt.json prices sum to $156.00 (9+8+9+8+8+8+7+9+8+8+8+9+8+8+8+8+8+9+8). $101.50 saves $54.50 = 34.936% (chip 34% = rounded down; text 34.9%). Within 30-35%; $101.00 would be 35.26% (over), so $101.50 is right; ends .50.
+- **ZIP:** unzipped into a fresh directory: 58 files, one root folder. Every file sha256-equal to its member folder source and to the member's own ZIP contents (19 x 3 files); folders 01-08 identical to 099's ZIP. Guide equals bundle-guide.pdf. tpt.json zip_contents matches the ZIP.
+- **Counts:** per-member PDF pages and deck slides (pptx slide parts and deck-PDF pages agree) match the guide, the description and UPLOAD.md; totals 498 + 301 + 5 = 804; class periods 63.
+- **Titles in the guide** equal each member's UPLOAD.md title exactly (all 19).
+- **Requirements** checked against each member's UPLOAD.md and teacher PDF text: required 048, 090; recommended 080, 083; optional 045, 067 (mic), 061 (phone), 101 (own sounds); 087 no mic; the guide and description say this. Note (not a defect): 057's teacher PDF mentions optionally recording own sounds into a pad, and 101 says students may record sounds; the guide covers 101, and 057 is a library-kit alternative, so "nothing else" is acceptable.
+- **Volume 1 overlap** disclosed on guide p1, the preview, the description and UPLOAD.md.
+- **Listing:** title 72 chars, "Logic Pro" at position 0, no seasonal word. Subjects (Music, Computer Science - Technology, Music Composition) and tags (Winter, Christmas-Chanukah-Kwanzaa, New Year, Project-based Learning, Projects, Activities) are exact non-heading entries; 3 subjects, 4 grades. Tags honest: Winter on 16 members, Christmas-Chanukah-Kwanzaa on 6 (036 040 053 063 076 101), New Year on 2 (067 070). STYLE.md disclosure line present in UPLOAD.md description and guide p5.
+- **Visuals:** viewed all 5 guide pages, all 4 preview-PDF pages (watermarked), cover.png full size and at 350 px (19 tiles recognizable, titles readable, no clipping, no notation drawn by the bundle itself), preview-1..3.png. All clean; tile names come from the members' own covers.
+- **TpT file-size limit (fixed in gen.py/UPLOAD.md):** read two current TpT Help Center pages through a text proxy (direct fetch is 403): "Content Guidelines" (360042626931) and "What if my product file is larger than the maximum file size limit?" (360044221611), both say **4 GB**. The old checklist PDF (re-fetched; undated) says 200 Mb product / 5 Mb preview. Best-supported: 4 GB; ZIP is 51.5 MB, fine under either. The old UPLOAD note called 4 GB an unread search snippet and told the owner the sources conflict; I rewrote it (heading now "under every TpT limit found") and updated the gen.py needle. Preview 0.14 MB is under the old 5 Mb.
+- Defects fixed: only the file-size note above. Rebuilt last; ZIP, PDFs, PNGs, tpt.json, UPLOAD.md are newer than gen.py; ZIP hashes re-verified after the rebuild. `gen.py --check` CHECK OK; `tpt-validate.py` OK. Not committed; no member folders or tools/ touched.
+
+**Verdict: APPROVED**
