@@ -100,6 +100,14 @@ Push notifications to the owner: only the three cases under "The Mac uploader", 
 > its box with padding at least as wide as its stroke, so nothing is clipped by a viewBox or an image edge; check the four edges
 > of `cover.png` and each preview for art touching them. In grids and crosswords put clue numbers small in the top-left corner and
 > the letter centred, never on top of each other. A numbered list of steps must match the steps on the project sheet.
+> NO AI-SLOP LOOK (owner, 1 Dec 2026: the instrument pictures in 100 were "terrible and not correct"; he deleted that listing and wants
+> "nothing that screams AI slop"). Do NOT draw real-world objects (instruments above all, also animals, people, vehicles, tools)
+> unless the drawing is accurate and well made: compare it with a real reference (a fetched public-domain or CC0 image you look
+> at, never memory) and say which. A violin is not a cello, a recorder is not a flute, a trumpet is not a megaphone. If you cannot
+> make it accurate, do not draw it: use the instrument's name, a label, a simple geometric symbol, or no picture, and design the
+> page so it still looks finished. Never ship garbled letters in a picture, uneven line weights, odd proportions, or art that
+> looks generic. Real instrument pictures are only allowed if the owner approves that product's pictures first (put "needs owner
+> look: pictures" in your reply and HOLD the product).
 > Run `gen.py` and `gen.py --check` until clean, then look once at low-resolution renders (60–100 dpi) of every page.
 > Don't commit. Don't touch other folders, except that a Logic kit may extend `tpt/_dmp2_common/dmp2.py`.
 > Reply in at most 8 lines: what you made, page count, price, open questions.
@@ -140,7 +148,7 @@ Push notifications to the owner: only the three cases under "The Mac uploader", 
 > 4. Sort what you find. **BLOCKING** = wrong music or content; misleading or contradictory text (a step, page or count that
 >    disagrees with the rest); art or text CLIPPED or CUT OFF by an image edge or by its own box (a die, hill, beam, banner or label
 >    with a flat cut edge); text printed over or touching other text or art so that it can be misread (a clue number over a letter,
->    a label on a note); anything unreadable; an artefact a buyer would notice at thumbnail size on a cover or preview image.
+>    a label on a note); anything unreadable; an artefact a buyer would notice at thumbnail size on a cover or preview image. A drawing of a real-world object (an instrument, an animal, a person) that is wrong, crude, mislabelled or generic-looking (the "AI slop" look the owner rejected on 1 Dec 2026) is BLOCKING.
 >    **NOTES** = everything else, and NOTES never block a release, a replacement or a rescue, and are never put in a "to fix" list:
 >    spacing that is tight but not touching (about 6 px or more of gap at 2000 px), art off-centre by less than about 30 px,
 >    blank bands or a half-empty page, alignment, a word hyphenated across a line, a redundant title, style preferences, anything
