@@ -1,6 +1,0 @@
-{
-  "at": "2026-12-01T13:20:50.592Z",
-  "release_sha256": "665c31c7dcd49396c0904cb1eb62c39f4790ead0fd177a064aa2c254e7c6cd34",
-  "count": 1,
-  "error": "publish stopped at step \"upload preview (music-note-bingo-treble-bass-clef-PREVIEW.pdf)\" (nothing was submitted): not submitted: upload of music-note-bingo-treble-bass-clef-PREVIEW.pdf (preview) shown by TpT but its key never filled within 10 min (screenshot tpt/_publish/103-music-note-bingo-treble-bass-clef-preview-timeout.png) Screenshot: tpt/_publish/103-music-note-bingo-treble-bass-clef-failed"
-}

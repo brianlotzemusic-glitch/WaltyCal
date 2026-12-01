@@ -1,14 +1,15 @@
 {
-  "ran_at": "2026-12-01T12:16:15.632Z",
-  "published": [],
+  "ran_at": "2026-12-01T14:45:03.900Z",
+  "published": [
+    {
+      "item": "103-music-note-bingo-treble-bass-clef",
+      "url": "https://www.teacherspayteachers.com/Product/Music-Note-Bingo-Game-Treble-Bass-Clef-Whole-Class-Grades-3-6-18585834"
+    }
+  ],
   "failed": [
     {
       "item": "102-holiday-logic-pro-project-mega-pack",
-      "error": "publish stopped at step \"open the listing form\" (nothing was submitted): page.goto: net::ERR_TIMED_OUT at https://www.teacherspayteachers.com/My-Products/New/Digital-Next Screenshot: tpt/_publish/102-holiday-logic-pro-project-mega-pack-failed.png File inputs on the page: (none)"
-    },
-    {
-      "item": "103-music-note-bingo-treble-bass-clef",
-      "error": "publish stopped at step \"upload preview (music-note-bingo-treble-bass-clef-PREVIEW.pdf)\" (nothing was submitted): not submitted: upload of music-note-bingo-treble-bass-clef-PREVIEW.pdf (preview) shown by TpT but its key never filled within 10 min (screenshot tpt/_publish/103-music-note-bingo-treble-bass-clef-preview-timeout.png) Screenshot: tpt/_publish/103-music-note-bingo-treble-bass-clef-failed"
+      "error": "publish stopped at step \"upload product (holiday-logic-pro-project-mega-pack.zip)\" (nothing was submitted): not submitted: upload of holiday-logic-pro-project-mega-pack.zip (product) shown by TpT but its key never filled within 30 min (screenshot tpt/_publish/102-holiday-logic-pro-project-mega-pack-product-timeout.png) Screenshot: tpt/_publish/102-holiday-logic-pro-project-mega-pack-failed.png Fil"
     }
   ],
   "needs_login": false,
@@ -18,7 +19,7 @@
     "103-music-note-bingo-treble-bass-clef"
   ],
   "reupload": {
-    "ran_at": "2026-12-01T13:23:19.926Z",
+    "ran_at": "2026-12-01T16:02:50.138Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -51,6 +52,15 @@
   "held": [
     "095-ambient-rework-logic"
   ],
-  "duplicate_check": "200 product links read, 0 duplicate title(s)",
+  "duplicate_check": "200 product links read, 1 duplicate title(s)",
+  "duplicates": [
+    {
+      "slug": "music-note-bingo-game-treble-bass-clef-whole-class-grades-3-6",
+      "ids": [
+        "18585804",
+        "18585834"
+      ]
+    }
+  ],
   "ok": false
 }

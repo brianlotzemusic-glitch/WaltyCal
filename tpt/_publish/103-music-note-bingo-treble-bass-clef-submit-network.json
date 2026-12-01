@@ -1,0 +1,52 @@
+{
+  "at": "2026-12-01T16:02:34.155Z",
+  "outcome": "created",
+  "id": "18585834",
+  "ids": [
+    "18585834"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Music-Note-Bingo-Game-Treble-Bass-Clef-Whole-Class-Grades-3-6-18585834",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+9.8s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next",
+    "+166.7s POST https://www.teacherspayteachers.com/cdn-cgi/challenge-platform/h/g/jsd/oneshot/b9d4778be3d9/0.7246731363559431:1796139325:Ous2eEKsFkGECGtxG16iW-BNZsJXXMeduLdAedKo-Kg/a63351181b8e5541",
+    "+166.8s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+166.8s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+166.8s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+166.8s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+166.8s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+166.8s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+166.8s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+166.8s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+166.8s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+167.1s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+167.1s POST https://www.teacherspayteachers.com/graph/graphql"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.2s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+7.8s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+8.7s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+9.8s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+165.5s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Music-Note-Bingo-Game-Treble-Bass-Clef-Whole-Class-Grades-3-6-18585834",
+    "+166.6s <- GET 302 https://www.teacherspayteachers.com/cdn-cgi/challenge-platform/scripts/jsd/main.js -> /cdn-cgi/challenge-platform/h/g/scripts/jsd/b9d4778be3d9/main.js?ray=a63351181b8e5541",
+    "+166.8s <- POST 200 https://www.teacherspayteachers.com/cdn-cgi/challenge-platform/h/g/jsd/oneshot/b9d4778be3d9/0.7246731363559431:179613932",
+    "+166.9s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+166.9s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+167.1s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+167.1s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+167.1s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+167.1s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+167.1s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+167.1s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+167.2s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+167.2s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+167.4s <- POST 200 https://www.teacherspayteachers.com/graph/graphql"
+  ]
+}
