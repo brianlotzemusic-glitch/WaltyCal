@@ -1,0 +1,2 @@
+Concept (Logic kit): synthesizer keyboard with knobs and sliders, laptop with a rising abstract waveform, monitors, headphones and a firework burst of stars (new year, new sound, synth patch design; no text).
+Credits: 3 images. All three had the top star within 20-26px of the image edge, so the picked one (variant 1: cleanest, headphones above the laptop) was trimmed and re-centred at 90% of the canvas (no redraw). Rejected: variant 2 (blank ribbon banner invites text, headphones overlap the keys), variant 3 (art 24px from the left edge, headphones fused with the keyboard).
