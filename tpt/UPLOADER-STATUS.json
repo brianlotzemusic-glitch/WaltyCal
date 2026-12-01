@@ -1,25 +1,12 @@
 {
-  "ran_at": "2026-12-01T14:45:03.900Z",
-  "published": [
-    {
-      "item": "103-music-note-bingo-treble-bass-clef",
-      "url": "https://www.teacherspayteachers.com/Product/Music-Note-Bingo-Game-Treble-Bass-Clef-Whole-Class-Grades-3-6-18585834"
-    }
-  ],
-  "failed": [
-    {
-      "item": "102-holiday-logic-pro-project-mega-pack",
-      "error": "publish stopped at step \"upload product (holiday-logic-pro-project-mega-pack.zip)\" (nothing was submitted): not submitted: upload of holiday-logic-pro-project-mega-pack.zip (product) shown by TpT but its key never filled within 30 min (screenshot tpt/_publish/102-holiday-logic-pro-project-mega-pack-product-timeout.png) Screenshot: tpt/_publish/102-holiday-logic-pro-project-mega-pack-failed.png Fil"
-    }
-  ],
+  "ran_at": "2026-12-01T17:15:42.089Z",
+  "published": [],
+  "failed": [],
   "needs_login": false,
   "paused": false,
-  "pending_before": [
-    "102-holiday-logic-pro-project-mega-pack",
-    "103-music-note-bingo-treble-bass-clef"
-  ],
+  "pending_before": [],
   "reupload": {
-    "ran_at": "2026-12-01T16:02:50.138Z",
+    "ran_at": "2026-12-01T17:15:55.669Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -50,8 +37,10 @@
     }
   ],
   "held": [
-    "095-ambient-rework-logic"
+    "095-ambient-rework-logic",
+    "102-holiday-logic-pro-project-mega-pack"
   ],
+  "warning": "SANITY: 0 pending but release files without `uploaded` exist (093-color-by-note-growing-bundle); check the repo is current and tools/tpt.js is up to date on this machine",
   "duplicate_check": "200 product links read, 1 duplicate title(s)",
   "duplicates": [
     {
