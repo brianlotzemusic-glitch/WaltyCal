@@ -20,6 +20,7 @@ Music Symbols and Terms Bingo | Dynamics, Tempo, Repeat Signs | Gr 2-6
 Students can say "forte" but cannot say what the sign on the page means? This music bingo has them listen to a definition, find the matching symbol or term on their board, and cover it, so every call is a quick vocabulary check on dynamics, tempo words, repeat signs, articulation and notation symbols. 30 different boards, 38 calling cards with the definition on each, and nothing to prep except printing.
 
 WHAT'S INCLUDED (45 pages, PDF, US Letter)
+• Cover page (1 page)
 • Teacher notes (1 page) and How to Play with ways to call, variations and a tie rule (1 page)
 • Calling list and reference: all 38 terms with symbol, name, definition and tick box (2 pages)
 • Answer verification: every term and how many boards it appears on (1 page)

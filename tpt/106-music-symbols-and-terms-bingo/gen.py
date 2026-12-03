@@ -958,7 +958,7 @@ def teacher_page(page_no):
 
 def howto_page(page_no):
     rg = ranges()
-    tempo = ", ".join(it["name"] for it in ITEMS if it["cat"] == 1)
+    tempo = ", ".join(TEMPO_ORDER)
     return (f'<section class="page doc t m"><div class="rule"><h1>How to Play</h1>'
             f'<div class="l" style="font-size:13pt">Hear the definition, find the term, cover it</div></div>'
             f'<div class="cols"><div>'
@@ -983,7 +983,7 @@ def howto_page(page_no):
             f'<h2>Variations</h2><ul>'
             f'<li><b>Four corners</b>, <b>X</b> (both diagonals), <b>frame</b> (every square on the edge), two lines, or <b>blackout</b>.</li>'
             f'<li><b>Make your own</b>: students fill a blank board (pages {rg["blank"]}) and swap with a partner.</li>'
-            f'<li><b>Tempo ladder</b> (Level 2): put the tempo words in order from slowest to fastest: {tempo}.</li></ul>'
+            f'<li><b>Tempo ladder</b> (Level 2): put the tempo words in order from slowest to fastest: {tempo}. Then add ritardando (slowing down) and accelerando (speeding up) as arrows.</li></ul>'
             f'<h2>Tip</h2><p>Play Level 1 first. When students can match every symbol to its meaning, move to Level 2, where the names stand alone.</p>'
             f'</div></div><div style="flex:1"></div>{foot(f"Page {page_no}")}</section>')
 
@@ -1277,6 +1277,7 @@ def upload_md():
     desc = f"""Students can say "forte" but cannot say what the sign on the page means? This music bingo has them listen to a definition, find the matching symbol or term on their board, and cover it, so every call is a quick vocabulary check on dynamics, tempo words, repeat signs, articulation and notation symbols. {N_BOARDS} different boards, {N_ITEMS} calling cards with the definition on each, and nothing to prep except printing.
 
 WHAT'S INCLUDED ({n} pages, PDF, US Letter)
+• Cover page (1 page)
 • Teacher notes (1 page) and How to Play with ways to call, variations and a tie rule (1 page)
 • Calling list and reference: all {N_ITEMS} terms with symbol, name, definition and tick box ({N_LIST_PAGES} pages)
 • Answer verification: every term and how many boards it appears on (1 page)
