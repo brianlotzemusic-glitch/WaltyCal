@@ -64,7 +64,7 @@ Format: `- [ ] title (grades; what's in it; price; season)`. Tick when released.
 - [x] New Year Music Goals and Practice Tracker: reflection pages, goal setting, 30-day logs, instrument-neutral (grades 5–8; $3.50; January)
 - [x] Music Production Vocabulary Posters and Word Wall: DAW-neutral terms (EQ, compression, loop, MIDI, BPM…), quiz with key (grades 9–12; $5; evergreen)
 - [x] Listening Journal and Listening Glyphs: 10 reusable response pages, 4 glyphs, vocabulary bank (grades 2–8; $3.50; evergreen)
-- [ ] Black History Month Musician Biographies: 8 one-page readings with questions and keys (Joplin, Ellington, Price, Still, Fitzgerald, Armstrong, Anderson, Coltrane); facts sourced in QA.md; typographic layouts, no portraits (grades 4–8; $5; February, list in January)
+- [x] Black History Month Musician Biographies: 8 one-page readings with questions and keys (Joplin, Ellington, Price, Still, Fitzgerald, Armstrong, Anderson, Coltrane); facts sourced in QA.md; typographic layouts, no portraits (grades 4–8; $5; February, list in January)
 - [ ] Valentine's Day Color by Note: rhythm, treble and bass clef, 3 levels, answer keys (grades 2–6; $4; February, list in January)
 - [x] No-Tech Music Sub Plan, How a Song Gets Made: reading plus worksheets on production and audio careers (grades 6–8; $5; evergreen)
 - [ ] Valentine's Rhythm Bingo: 30 boards, calling cards, 2 levels (grades 2–5; $4; February)
