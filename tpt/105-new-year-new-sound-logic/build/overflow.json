@@ -1,0 +1,209 @@
+[
+ {
+  "page": 1,
+  "key": "cover",
+  "main_over": 0,
+  "cells": [],
+  "clipped": []
+ },
+ {
+  "page": 2,
+  "key": "howto",
+  "main_over": 0,
+  "cells": [],
+  "clipped": [],
+  "free": 37
+ },
+ {
+  "page": 3,
+  "key": "overview",
+  "main_over": 0,
+  "cells": [],
+  "clipped": [],
+  "free": 86
+ },
+ {
+  "page": 4,
+  "key": "setup",
+  "main_over": 0,
+  "cells": [],
+  "clipped": [],
+  "free": 181
+ },
+ {
+  "page": 5,
+  "key": "pacing",
+  "main_over": 0,
+  "cells": [],
+  "clipped": [],
+  "free": 95
+ },
+ {
+  "page": 6,
+  "key": "tn1",
+  "main_over": 0,
+  "cells": [],
+  "clipped": [],
+  "free": 56
+ },
+ {
+  "page": 7,
+  "key": "tn2",
+  "main_over": 0,
+  "cells": [],
+  "clipped": [],
+  "free": 0
+ },
+ {
+  "page": 8,
+  "key": "logicref",
+  "main_over": 0,
+  "cells": [],
+  "clipped": [],
+  "free": 140
+ },
+ {
+  "page": 9,
+  "key": "example",
+  "main_over": 0,
+  "cells": [],
+  "clipped": [],
+  "free": 84
+ },
+ {
+  "page": 10,
+  "key": "example2",
+  "main_over": 0,
+  "cells": [],
+  "clipped": [],
+  "free": 174
+ },
+ {
+  "page": 11,
+  "key": "timing",
+  "main_over": 0,
+  "cells": [],
+  "clipped": [],
+  "free": 148
+ },
+ {
+  "page": 12,
+  "key": "osc",
+  "main_over": 0,
+  "cells": [],
+  "clipped": [],
+  "free": 21
+ },
+ {
+  "page": 13,
+  "key": "filter",
+  "main_over": 0,
+  "cells": [],
+  "clipped": [],
+  "free": 113
+ },
+ {
+  "page": 14,
+  "key": "env",
+  "main_over": 0,
+  "cells": [],
+  "clipped": [],
+  "free": 61
+ },
+ {
+  "page": 15,
+  "key": "lfo",
+  "main_over": 0,
+  "cells": [],
+  "clipped": [],
+  "free": 64
+ },
+ {
+  "page": 16,
+  "key": "patch",
+  "main_over": 0,
+  "cells": [],
+  "clipped": [],
+  "free": 16
+ },
+ {
+  "page": 17,
+  "key": "arrange",
+  "main_over": 0,
+  "cells": [],
+  "clipped": [],
+  "free": 41
+ },
+ {
+  "page": 18,
+  "key": "auto",
+  "main_over": 0,
+  "cells": [],
+  "clipped": [],
+  "free": 10
+ },
+ {
+  "page": 19,
+  "key": "proj1",
+  "main_over": 0,
+  "cells": [],
+  "clipped": [],
+  "free": 50
+ },
+ {
+  "page": 20,
+  "key": "proj2",
+  "main_over": 0,
+  "cells": [],
+  "clipped": [],
+  "free": 18
+ },
+ {
+  "page": 21,
+  "key": "proj3",
+  "main_over": 0,
+  "cells": [],
+  "clipped": [],
+  "free": 0
+ },
+ {
+  "page": 22,
+  "key": "rubric",
+  "main_over": 0,
+  "cells": [],
+  "clipped": [],
+  "free": 15
+ },
+ {
+  "page": 23,
+  "key": "vocab",
+  "main_over": 0,
+  "cells": [],
+  "clipped": [],
+  "free": 172
+ },
+ {
+  "page": 24,
+  "key": "present",
+  "main_over": 0,
+  "cells": [],
+  "clipped": [],
+  "free": 26
+ },
+ {
+  "page": 25,
+  "key": "reflect",
+  "main_over": 0,
+  "cells": [],
+  "clipped": [],
+  "free": 0
+ },
+ {
+  "page": 26,
+  "key": "terms",
+  "main_over": 0,
+  "cells": [],
+  "clipped": [],
+  "free": 10
+ }
+]

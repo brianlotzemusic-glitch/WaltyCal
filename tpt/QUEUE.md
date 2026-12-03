@@ -124,7 +124,7 @@ Format: `- [ ] title (grades; what's in it; price; season)`. Tick when released.
 - [x] Holiday House Remix: a 128 BPM four-on-the-floor version of a public-domain carol with sidechain ($8; winter)
 - [x] Write a Holiday Song: an original 32-bar AABA tune; form, chords and melody ($9; winter)
 - [x] Kwanzaa Celebration Groove: layered hand-drum polyrhythms in Step Sequencer; cultural notes sourced in QA.md ($8; late December)
-- [ ] New Year, New Sound: design 3 synth patches from an initialised preset ($8; January)
+- [x] New Year, New Sound: design 3 synth patches from an initialised preset ($8; January)
 - [ ] Voices of Change: spoken word over a music bed, using the student's own words or a public-domain text (not Dr. King's speeches, which are copyrighted) ($8; MLK Day, list early January)
 - [ ] 12-Bar Blues in Logic Pro: a Black History Month genre study; form, shuffle feel, call and response ($9; February, list in January)
 - [ ] Valentine's Lo-Fi Love Song: seventh chords and a ii–V–I, with a short written dedication ($8; February, list in January)
