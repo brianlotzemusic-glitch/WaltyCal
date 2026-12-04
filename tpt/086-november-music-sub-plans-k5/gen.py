@@ -349,7 +349,7 @@ DAYS = [
      "materials": "Pencils, crayons and the worksheets. The four sound words are printed on the worksheets and on PG:facts.",
      "steps": [
          ("5", "Four ways to make sound", f"Say: {SAY('An instrument is a tool for making sound. You can tap it, shake it, blow into it or pluck it.')} "
-                                          "Point to the four pictures on the sheet and say each sound word with the class. Clap the syllables of each word. Many Native nations have traditional drums, rattles and flutes, "
+                                          "Point to the four pictures and labels on the sheet and say each sound word with the class. Clap the syllables of each word. Many Native nations have traditional drums, rattles and flutes, "
                                           "and the traditions differ from nation to nation; the 3–5 sheet says so, and nobody needs to say more."),
          ("5", "Sound hands", f"Say: {SAY('Let’s show each way with our hands, with no noise at all.')} "
                               "Students tap one knee for tap, shake both hands for shake, hold a pretend flute near their mouth for blow, and pinch the air with one finger for pluck."),
@@ -707,18 +707,13 @@ def pic(name, size=70, accent=ACCENT_LIGHT):
         o.append('<path d="M24 11 L44 36 M76 11 L56 36" fill="none" stroke="#000" stroke-width="3.6" stroke-linecap="round"/>')
         o.append('<circle cx="24" cy="11" r="4.6" fill="#fff" stroke="#000" stroke-width="2.4"/><circle cx="76" cy="11" r="4.6" fill="#fff" stroke="#000" stroke-width="2.4"/>')
     elif name == "rattle":
-        # a plain rattle: a round hollow head with a few small beads showing inside, on a straight handle with a knob
-        o.append('<path d="M50 60 L50 84" fill="none" stroke="#000" stroke-width="7" stroke-linecap="round"/>')
-        o.append('<path d="M50 60 L50 84" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>')
-        o.append(f'<circle cx="50" cy="38" r="28" fill="{accent}" {S}/>')
-        for cx, cy in ((40, 30), (56, 26), (47, 42), (61, 40), (38, 46)):
-            o.append(f'<circle cx="{cx}" cy="{cy}" r="3.2" fill="#fff" stroke="#000" stroke-width="1.6"/>')
-        o.append('<circle cx="50" cy="90" r="5" fill="#fff" stroke="#000" stroke-width="2.4"/>')
+        # label picture: a code-drawn rattle read as a cookie or lollipop, so this shows the instrument's name in a clean label box (same style as FLUTE)
+        o.append(f'<rect x="7" y="28" width="86" height="44" rx="9" fill="{accent}" {S}/>')
+        o.append(text(50, 58.5, "RATTLE", 24, 700, fill="#000", extra='textLength="58" lengthAdjust="spacingAndGlyphs"'))
     elif name == "flute":
-        # a plain flute: a long straight tube set at an angle with a mouthpiece end and four finger holes
-        o.append(f'<g transform="rotate(-30 50 50)"><rect x="9" y="42" width="82" height="16" rx="6" fill="{accent}" {S}/>'
-                 '<rect x="9" y="42" width="14" height="16" rx="6" fill="#fff" stroke="#000" stroke-width="3" stroke-linejoin="round"/>'
-                 + "".join(f'<circle cx="{x}" cy="50" r="3.2" fill="#fff" stroke="#000" stroke-width="1.8"/>' for x in (44, 56, 68, 80)) + '</g>')
+        # label picture: a code-drawn flute was not accurate enough (it read as a recorder), so this shows the instrument's name in a clean label box
+        o.append(f'<rect x="7" y="28" width="86" height="44" rx="9" fill="{accent}" {S}/>')
+        o.append(text(50, 58.5, "FLUTE", 24, 700, fill="#000", extra='textLength="58" lengthAdjust="spacingAndGlyphs"'))
     elif name == "guitar":
         # a guitar: a two-curved body with a round sound hole and a bridge, a long neck with a head, and three strings
         o.append('<rect x="45" y="6" width="10" height="40" rx="2" fill="#fff" ' + S + '/>')
@@ -895,7 +890,7 @@ FACTS_ROWS = [
      "Native nations are living communities today. Say “many” or “some” nations, and never guess a student’s background."),
     ("Native instruments", "Days 1 and 3",
      "Many Native nations have traditional drums, rattles and flutes, and the traditions differ from nation to nation. At many powwows, a group of singers sits around a large drum and drums together, "
-     "and a powwow drum is treated with great respect. The drawn drum, rattle and flute are plain, not sacred or ceremonial objects."),
+     "and a powwow drum is treated with great respect. The drawn drum is plain, not a sacred or ceremonial object, and the flute and rattle are name labels."),
     ("Thanksgiving", "Fourth Thursday of November (November 25 in 2027)",
      "A US federal holiday on the fourth Thursday in November. This bundle keeps to gratitude and the fall harvest and does not retell the story of the first Thanksgiving. "
      "Some families have complicated feelings about it, so it is optional: each Day 1 sheet has a Gratitude choice line."),
@@ -1133,7 +1128,7 @@ PIC_INNER = {nm: re.sub(r'^<svg[^>]*><g>|</g></svg>$', "", pic(nm, 100)) for nm 
 
 def d5_k2(n, watermark=False, key=False):
     tr = "".join(f'<div class="box" style="padding:4pt 8pt">{svg(118, 46, dotted(w, 40, 118))}</div>' for w in TRACE)
-    inner = (f'<div class="part">A · Match<small>Draw a line from each word to its picture.</small></div>{match_svg(key)}'
+    inner = (f'<div class="part">A · Match<small>Draw a line from each word to its picture or label.</small></div>{match_svg(key)}'
              f'<div class="part" style="margin-top:10pt">B · Trace the words</div>'
              f'<div style="display:grid;grid-template-columns:1fr 1fr;gap:8pt 14pt">{tr}</div>'
              f'<div class="part" style="margin-top:12pt">C · Draw a fall day</div>'
@@ -1869,7 +1864,7 @@ FACTS = [  # (fact, source)
      "General statements with no dates, names or numbers; no external source needed."),
     ("Four ways to make sound (drum: tap, rattle: shake, flute: air moves through it, guitar: pluck its strings), with 'Drums come in many sizes': everyday facts about instruments used for a drawing task; the Native-nation sentences are the sourced ones above",
      "Everyday knowledge, no external source needed for the tap, shake, air and pluck statements."),
-    ("Drawings: the acorn, oak-style leaf, pear, grapes, basket, wheat, drum, rattle, flute, guitar, heart and star are simple drawings made in code, labeled by name, and drawn to match every sentence that mentions them (acorn: a nut under a rounded cap, matching 'the nut of an oak tree' and 'crouch small like an acorn'; basket: a handle over a woven body, matching 'a container with a handle that you can use to carry fruit'; drum: a round drum with two sticks above it, matching 'a drum makes sound when you tap it' and 'an instrument that you tap with a hand or a stick'; rattle: a round head with beads showing inside on a handle, matching 'shake'; flute: a plain tube with finger holes and a mouthpiece end, matching 'air moves through it'; guitar: a body with a round sound hole, a neck and strings, matching 'pluck its strings'). None is a sacred or ceremonial object, a costume or a symbol of a nation; the flute, rattle and drum are plain classroom-style drawings",
+    ("Pictures: the acorn, oak-style leaf, pear, grapes, basket, wheat, drum, guitar, heart and star are simple drawings made in code, labeled by name, and drawn to match every sentence that mentions them (acorn: a nut under a rounded cap, matching 'the nut of an oak tree' and 'crouch small like an acorn'; basket: a handle over a woven body, matching 'a container with a handle that you can use to carry fruit'; drum: a round drum with two sticks above it, matching 'a drum makes sound when you tap it' and 'an instrument that you tap with a hand or a stick'; guitar: a body with a round sound hole, a neck and strings, matching 'pluck its strings'). None is a sacred or ceremonial object, a costume or a symbol of a nation; the drum is a plain classroom-style drawing, and the flute and rattle are name label boxes",
      "Checked at 250 dpi for recognizability by looking at each drawing alone, and against the text of every page that uses it."),
     ("Basic vocabulary used in the bingo clues: drum, beat, leaf, harvest, cheer, honor, gratitude, together, heritage (the history, culture and traditions that a group shares), veteran (a person who served in the military), musician; beat = steady pulse; syllable = one part of a word; chant = words said in rhythm",
      "Basic music-class and school vocabulary, no external source needed (veteran matches the govinfo and army.mil pages above)."),
@@ -1887,7 +1882,7 @@ def sources_md():
 Every date, name and fact printed in the product, with where it was checked (WebFetch or WebSearch, 26 Nov 2026, unless a line says otherwise). Pages {IX['d1_plan']}-{IX['d1_35']} are Day 1 (the reading), pages {IX['d3_plan']}-{IX['d3_35']} are Day 3 (the instruments),
 pages {IX['d6_plan']}-{IX['d6_35']} are Day 6 (jobs), page {IX['facts']} is the November facts page, page {IX['d8_quiz']} is the bingo clue list. Wording is kept to the basics the sources agree on, in our own words.
 No lyrics, recordings, speeches or sheet music are used and none is needed: the sub never performs or sings anything. No piece of music, album, band or recording is named. No poem by another author is quoted (the four-line poem is original). No copyrighted characters.
-Objects are shown as simple drawings made in code (acorn, leaf, pear, grapes, basket, wheat, drum, rattle, flute, guitar, heart, star) and are labeled by name.
+Objects are shown as simple drawings made in code (acorn, leaf, pear, grapes, basket, wheat, drum, guitar, heart, star) and are labeled by name; the flute and rattle are shown as name label boxes.
 
 Pages that could NOT be fetched (so nothing printed rests only on them): va.gov/opa/vetsday/vetsday_history.asp (404); department.va.gov/veterans-day (title only); the UNT web-archive copy of the old VA history page (no text); loc.gov/item/prn-24-077 (403);
 federalregister.gov notice of 8 Jan 2025 (redirected to a block page); govinfo STATUTE-104 Pg391 (image-only PDF, no readable text); metmuseum.org Great Plains instruments essay (429); Smithsonian Magazine NMAI blog 'Five ideas to teach Thanksgiving' (403); NPR 'What educators need to know about teaching Thanksgiving' (503);
