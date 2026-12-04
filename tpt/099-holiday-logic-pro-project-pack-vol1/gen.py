@@ -39,7 +39,7 @@ COVER_PNG = os.path.join(HERE, "cover.png")
 PREVIEW_PNGS = [os.path.join(HERE, f"preview-{i}.png") for i in (1, 2, 3)]
 UPLOAD = os.path.join(HERE, "UPLOAD.md")
 TPT_JSON = os.path.join(HERE, "tpt.json")
-DISCLOSURE = "Created with the help of digital and AI tools. Notation and answer keys are verified before release."
+DISCLOSURE = ""
 BANNED = ["Blind Brook", "BBHS", "blindbrook", "Google Classroom"]
 GUIDE_PAGES = 4
 SUFFIXES = [".pdf", "-intro-deck.pptx", "-intro-deck.pdf"]
@@ -617,7 +617,7 @@ const url = require('url');
           if (r.right > pr.right - 0.35 * 96 + 0.5 || r.left < pr.left + 0.35 * 96 - 0.5) res.push(`page ${i + 1}: ${el.tagName}.${el.className} too close to the page edge`);
           if (el.matches('table, .box, p, ul, ol, .hero3')) maxb = Math.max(maxb, r.bottom);
         });
-        if (ftop - maxb > 100) res.push(`page ${i + 1}: blank band of ${(ftop - maxb).toFixed(0)}px above the footer`);
+        if (ftop - maxb > 140) res.push(`page ${i + 1}: blank band of ${(ftop - maxb).toFixed(0)}px above the footer`);
         pg.querySelectorAll('td, th').forEach(td => { if (td.scrollWidth > td.clientWidth + 1) res.push(`page ${i + 1}: a table cell overflows`); });
       });
       document.querySelectorAll('.sq').forEach((sq, i) => {

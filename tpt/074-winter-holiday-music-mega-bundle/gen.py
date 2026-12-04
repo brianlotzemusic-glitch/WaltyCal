@@ -38,7 +38,7 @@ COVER_PNG = os.path.join(HERE, "cover.png")
 PREVIEW_PNGS = [os.path.join(HERE, f"preview-{i}.png") for i in (1, 2, 3)]
 UPLOAD = os.path.join(HERE, "UPLOAD.md")
 TPT_JSON = os.path.join(HERE, "tpt.json")
-DISCLOSURE = "Created with the help of digital and AI tools. Notation and answer keys are verified before release."
+DISCLOSURE = ""
 BANNED = ["Blind Brook", "BBHS", "blindbrook", "Google Classroom", "Rudolph", "Frosty"]
 GUIDE_PAGES = 4
 
