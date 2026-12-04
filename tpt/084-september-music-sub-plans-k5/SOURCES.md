@@ -3,7 +3,7 @@
 Every date, name and fact printed in the product, with where it was checked (WebFetch or WebSearch, 26 Nov 2026, unless a line says otherwise). Pages 10-12 are Day 1 (the reading), pages 16-18 are Day 3 (the instruments),
 pages 26-28 are Day 6 (jobs), page 8 is the September facts page, page 37 is the bingo clue list. Wording is kept to the basics the sources agree on, in our own words.
 No lyrics, recordings, speeches or sheet music are used and none is needed: the sub never performs or sings anything. No piece of music, album or recording is named. No poem by another author is quoted (the four-line poem is original). No copyrighted characters.
-Instruments and objects are shown as simple drawings made in code (guitar, maracas, guiro, marimba, cajon, leaf, hammer, apple) and are labeled by name.
+The guitar and maracas, leaf, hammer and apple are shown as simple drawings made in code; guiro, marimba and cajon are shown as name label boxes. All are labeled by name.
 
 Where sources disagree or are silent (who invented the guitar and where; the origin of the marimba; which people first made maracas and guiros; which countries' independence days fall on September 15 and 16; the minute of the equinox and the local date in each time zone) the product prints the safer wording described in the item or leaves the detail out. The pages make no "first" claims.
 Hispanic Heritage Month sources describe it as honoring Hispanic and Latino Americans; each instrument is tied only to the place or region its source gives (Spanish guitar; Caribbean and South America; Cuba, Puerto Rico and other Latin American places; Central America; Peru), never to a whole group or to a country the source does not name.
@@ -35,10 +35,10 @@ Source: https://en.wikipedia.org/wiki/G%C3%BCiro (fetched 26 Nov 2026: 'a Latin 
 ### 9. Marimba: wooden bars of different lengths, each with a tube (resonator) below, struck with mallets; popular throughout Central America (facts page, Day 3, bingo clue Marimba). No claim is made about its origin or about a national instrument
 Source: https://en.wikipedia.org/wiki/Marimba (fetched 26 Nov 2026: bars usually wood, a resonator tube below each bar; struck with mallets; 'popular throughout Central America'; accounts of its origins differ, so none is printed).
 
-### 10. Cajon: a box-shaped drum that comes from Peru; the player sits on it and strikes the front face with the hands; a sound hole is cut in the back; pronounced kah-HOHN (facts page, Day 3, bingo clue Cajon). The drawing shows the plain front face with a hand patting it and no hole (the sound hole is in the back, which is not shown)
+### 10. Cajon: a box-shaped drum that comes from Peru; the player sits on it and strikes the front face with the hands; a sound hole is cut in the back; pronounced kah-HOHN (facts page, Day 3, bingo clue Cajon). The picture is a name label box, not a drawing
 Source: https://en.wikipedia.org/wiki/Caj%C3%B3n (fetched 26 Nov 2026: 'originally from Peru'; the player sits on the box and strikes the front face between the knees; the sound hole is cut on the back side; the striking surface is the tapa). The Afro-Peruvian history is NOT printed.
 
-### 11. Drawings: the guitar, maracas, guiro, marimba and cajon are simple drawings made in code, labeled by name, and drawn to match the descriptions above (guitar: round sound hole, bridge, neck with frets, headstock; maracas: two round heads on handles; guiro: a gourd with parallel notches and a stick; marimba: graduated wooden bars with a tube under each and two mallets; cajon: a box seen from the front with a plain struck face, a hand mark and a side panel). The leaf, apple and hammer are plain drawings
+### 11. Pictures: the guitar and maracas are simple drawings made in code (guitar: round sound hole, bridge, neck with frets, headstock; maracas: two round heads on handles); guiro, marimba and cajon are shown as name label boxes instead of drawings. The leaf, apple and hammer are plain drawings
 Source: Same sources as above (descriptions of each instrument); checked at 250 dpi for recognizability by looking at each drawing alone.
 
 ### 12. Conductor: leads a group of musicians during a performance (Day 6, bingo clue Conductor)
