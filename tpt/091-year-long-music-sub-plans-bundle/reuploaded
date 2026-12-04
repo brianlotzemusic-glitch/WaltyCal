@@ -1,0 +1,91 @@
+{
+  "at": "2026-12-04T23:53:27.526Z",
+  "tool": "tools/tpt.js reupload",
+  "url": "https://www.teacherspayteachers.com/Product/Year-Long-Music-Sub-Plans-K-5-Bundle-12-Months-96-Days-No-Prep-No-Tech-18533603",
+  "marker_sha256": "2c410ac10f0f0b85875e604b72e0649e5c28717590cffa5e925968240b3900fa",
+  "files": [
+    {
+      "slot": "product",
+      "file": "year-long-music-sub-plans-bundle.zip",
+      "bytes": 22087778,
+      "sha256": "d53a58c0416c6a2ef5262e0531611e4f1dca04cc5ea0104f6d57e7239edab85d"
+    },
+    {
+      "slot": "preview",
+      "file": "year-long-music-sub-plans-bundle-PREVIEW.pdf",
+      "bytes": 160578,
+      "sha256": "1e91a0c13e5a14cc7593760cfe80ee1009ce672f34030e4ece3a572e234a2255"
+    },
+    {
+      "slot": "thumb1",
+      "file": "cover.png",
+      "bytes": 1154900,
+      "sha256": "6e614d954b22cee40d049caad9f9fd1d07f7ab87d14dbb7308455b30c2b4c6eb"
+    },
+    {
+      "slot": "thumb2",
+      "file": "preview-1.png",
+      "bytes": 301111,
+      "sha256": "7b61e992abe0076e8c8f38f390f7919c06e3f6fa20aab24deee4ffd83c0f3ab5"
+    },
+    {
+      "slot": "thumb3",
+      "file": "preview-2.png",
+      "bytes": 496598,
+      "sha256": "0e49022a0f9173eecd4ab964644543e966e2e13c5a0dbff1ecde324bd0c6f732"
+    },
+    {
+      "slot": "thumb4",
+      "file": "preview-3.png",
+      "bytes": 401597,
+      "sha256": "cf80a50ca3ee0b10e2f6a93fba43b5c78ffa52746378a8a4e4aeab40ddd1d3be"
+    }
+  ],
+  "fix": [],
+  "verified_by": "file cards on the edit page",
+  "verdicts": [
+    {
+      "slot": "product",
+      "file": "year-long-music-sub-plans-bundle.zip",
+      "verdict": "match",
+      "before": "YearLongMusicSubPlansK5Bundle12Months96DaysNoPrepNoTech.zip Last updated: Nov 27, 2026 at 5:22 PM EST See Revision History 21.11 MB",
+      "after": "yearlongmusicsubplansbundle.zip Last updated: Dec 4, 2026 at 6:53 PM EST See Revision History 21.06 MB"
+    },
+    {
+      "slot": "preview",
+      "file": "year-long-music-sub-plans-bundle-PREVIEW.pdf",
+      "verdict": "match",
+      "before": "Preview demoYearLongMusicSubPlansK5Bundle12Months96DaysNoPrepNoTech18533603.pdf (156.83 kB) Last updated: Nov 27, 2026 at 5:22 PM EST See Revision History",
+      "after": "Preview yearlongmusicsubplansbundlePREVIEW.pdf (156.81 kB) Last updated: Dec 4, 2026 at 6:53 PM EST See Revision History"
+    },
+    {
+      "slot": "thumb1",
+      "file": "cover.png",
+      "verdict": "match",
+      "before": "Main Cover cover.png (61.44 kB) Last updated: Nov 27, 2026 at 6:22 PM EST",
+      "after": "Cancel Main Cover cover.png (61.44 kB) Last updated: Dec 4, 2026 at 7:53 PM EST"
+    },
+    {
+      "slot": "thumb2",
+      "file": "preview-1.png",
+      "verdict": "match",
+      "before": "Thumbnail (Optional) preview1.png (36.24 kB) Last updated: Nov 27, 2026 at 6:22 PM EST",
+      "after": "Cancel Thumbnail (Optional) preview1.png (36.24 kB) Last updated: Dec 4, 2026 at 7:53 PM EST"
+    },
+    {
+      "slot": "thumb3",
+      "file": "preview-2.png",
+      "verdict": "match",
+      "before": "Thumbnail (Optional) preview2.png (34.69 kB) Last updated: Nov 27, 2026 at 6:22 PM EST",
+      "after": "Cancel Thumbnail (Optional) preview2.png (34.69 kB) Last updated: Dec 4, 2026 at 7:53 PM EST"
+    },
+    {
+      "slot": "thumb4",
+      "file": "preview-3.png",
+      "verdict": "match",
+      "before": "Thumbnail (Optional) preview3.png (37.64 kB) Last updated: Nov 27, 2026 at 6:22 PM EST",
+      "after": "Cancel Thumbnail (Optional) preview3.png (37.64 kB) Last updated: Dec 4, 2026 at 7:53 PM EST"
+    }
+  ],
+  "save": "TpT answered the save (POST 302 https://www.teacherspayteachers.com/itemsDigital/editNext/18533603)"
+}

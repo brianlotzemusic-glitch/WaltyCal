@@ -1,0 +1,91 @@
+{
+  "at": "2026-12-04T23:50:12.054Z",
+  "tool": "tools/tpt.js reupload",
+  "url": "https://www.teacherspayteachers.com/Product/August-Music-Sub-Plans-K-5-Back-To-School-Instruments-No-Prep-No-Tech-18533537",
+  "marker_sha256": "3595c0eef3eb247702f53c0167b348ce73d30dd79ca1e5f6ed8ed2c28d3a00bc",
+  "files": [
+    {
+      "slot": "product",
+      "file": "august-music-sub-plans-k5.pdf",
+      "bytes": 1861479,
+      "sha256": "a25d6db51ec4d2631204e3043131308edb2133b3c02fd79bcf911ba1f2a183c1"
+    },
+    {
+      "slot": "preview",
+      "file": "august-music-sub-plans-k5-PREVIEW.pdf",
+      "bytes": 101244,
+      "sha256": "ebad86ae2ea11d00a7c7c2dd12f3df433995814e76b431f83b2a9f627895e5ff"
+    },
+    {
+      "slot": "thumb1",
+      "file": "cover.png",
+      "bytes": 1133044,
+      "sha256": "d176cbf5d0bd57bee46e2bc3ec2103be396f017e687513af384d694b3dda8a35"
+    },
+    {
+      "slot": "thumb2",
+      "file": "preview-1.png",
+      "bytes": 553795,
+      "sha256": "877cdc2c00f720e947bd74521513833541c9541058f636172ab9a0b3d8c74a7d"
+    },
+    {
+      "slot": "thumb3",
+      "file": "preview-2.png",
+      "bytes": 488021,
+      "sha256": "169539dcd9380b589c1446f37eb636bb55df5a3668a30fe633d8487a7810aa0b"
+    },
+    {
+      "slot": "thumb4",
+      "file": "preview-3.png",
+      "bytes": 679014,
+      "sha256": "f6a712edb7313f1bba59ce757f83c0382e28ba14787336f38660d2734c0e0c99"
+    }
+  ],
+  "fix": [],
+  "verified_by": "file cards on the edit page",
+  "verdicts": [
+    {
+      "slot": "product",
+      "file": "august-music-sub-plans-k5.pdf",
+      "verdict": "match",
+      "before": "AugustMusicSubPlansK5BacktoSchoolInstrumentsNoPrepNoTech.pdf Last updated: Nov 27, 2026 at 5:16 PM EST See Revision History 1.78 MB",
+      "after": "augustmusicsubplansk5.pdf Last updated: Nov 27, 2026 at 5:16 PM EST See Revision History 1.78 MB"
+    },
+    {
+      "slot": "preview",
+      "file": "august-music-sub-plans-k5-PREVIEW.pdf",
+      "verdict": "match",
+      "before": "Preview demoAugustMusicSubPlansK5BacktoSchoolInstrumentsNoPrepNoTech18533537.pdf (98.88 kB) Last updated: Nov 27, 2026 at 5:16 PM EST See Revision History",
+      "after": "Preview augustmusicsubplansk5PREVIEW.pdf (98.87 kB) Last updated: Dec 4, 2026 at 6:50 PM EST See Revision History"
+    },
+    {
+      "slot": "thumb1",
+      "file": "cover.png",
+      "verdict": "match",
+      "before": "Main Cover cover.png (43.02 kB) Last updated: Nov 27, 2026 at 6:16 PM EST",
+      "after": "Cancel Main Cover cover.png (43.02 kB) Last updated: Dec 4, 2026 at 7:49 PM EST"
+    },
+    {
+      "slot": "thumb2",
+      "file": "preview-1.png",
+      "verdict": "match",
+      "before": "Thumbnail (Optional) preview1.png (36.48 kB) Last updated: Nov 27, 2026 at 6:16 PM EST",
+      "after": "Cancel Thumbnail (Optional) preview1.png (36.48 kB) Last updated: Dec 4, 2026 at 7:50 PM EST"
+    },
+    {
+      "slot": "thumb3",
+      "file": "preview-2.png",
+      "verdict": "match",
+      "before": "Thumbnail (Optional) preview2.png (37.58 kB) Last updated: Nov 27, 2026 at 6:16 PM EST",
+      "after": "Cancel Thumbnail (Optional) preview2.png (37.58 kB) Last updated: Dec 4, 2026 at 7:50 PM EST"
+    },
+    {
+      "slot": "thumb4",
+      "file": "preview-3.png",
+      "verdict": "match",
+      "before": "Thumbnail (Optional) preview3.png (38.94 kB) Last updated: Nov 27, 2026 at 6:16 PM EST",
+      "after": "Cancel Thumbnail (Optional) preview3.png (38.97 kB) Last updated: Dec 4, 2026 at 7:50 PM EST"
+    }
+  ],
+  "save": "TpT answered the save (POST 302 https://www.teacherspayteachers.com/itemsDigital/editNext/18533537)"
+}

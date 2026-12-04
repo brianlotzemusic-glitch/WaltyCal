@@ -1,34 +1,31 @@
 {
-  "ran_at": "2026-12-04T22:45:03.464Z",
+  "ran_at": "2026-12-04T23:47:51.776Z",
   "published": [],
   "failed": [],
   "needs_login": false,
   "paused": false,
   "pending_before": [],
   "reupload": {
-    "ran_at": "2026-12-04T22:45:03.611Z",
+    "ran_at": "2026-12-04T23:47:51.922Z",
     "replaced": [
       {
-        "item": "074-winter-holiday-music-mega-bundle",
-        "url": "https://www.teacherspayteachers.com/Product/Music-Mega-Bundle-23-Resources-Rhythm-Color-by-Note-Games-Gr-K-6-18475132",
+        "item": "088-august-music-sub-plans-k5",
+        "url": "https://www.teacherspayteachers.com/Product/August-Music-Sub-Plans-K-5-Back-To-School-Instruments-No-Prep-No-Tech-18533537",
         "files": 6
       },
       {
-        "item": "084-september-music-sub-plans-k5",
-        "url": "https://www.teacherspayteachers.com/Product/September-Music-Sub-Plans-K-5-Hispanic-Heritage-Labor-Day-No-Prep-No-Tech-18533508",
+        "item": "091-year-long-music-sub-plans-bundle",
+        "url": "https://www.teacherspayteachers.com/Product/Year-Long-Music-Sub-Plans-K-5-Bundle-12-Months-96-Days-No-Prep-No-Tech-18533603",
         "files": 6
       },
       {
-        "item": "086-november-music-sub-plans-k5",
-        "url": "https://www.teacherspayteachers.com/Product/November-Music-Sub-Plans-K-5-Gratitude-Veterans-Day-Fall-No-Prep-No-Tech-18530952",
+        "item": "093-color-by-note-growing-bundle",
+        "url": "https://www.teacherspayteachers.com/Product/Color-By-Note-Growing-Bundle-6-Music-Coloring-Sets-Rhythm-Notes-Gr-1-6-18628333",
         "files": 6
       }
     ],
     "failed": [],
     "waiting": [
-      "088-august-music-sub-plans-k5",
-      "091-year-long-music-sub-plans-bundle",
-      "093-color-by-note-growing-bundle",
       "096-dmp2-projects-bundle",
       "099-holiday-logic-pro-project-pack-vol1"
     ],

@@ -1,0 +1,91 @@
+{
+  "at": "2026-12-04T23:56:29.693Z",
+  "tool": "tools/tpt.js reupload",
+  "url": "https://www.teacherspayteachers.com/Product/Color-By-Note-Growing-Bundle-6-Music-Coloring-Sets-Rhythm-Notes-Gr-1-6-18628333",
+  "marker_sha256": "b50df1e237655e344b15bfa9e5fa345914ea53b32f280f4ade9f51c9d23aa550",
+  "files": [
+    {
+      "slot": "product",
+      "file": "color-by-note-growing-bundle.zip",
+      "bytes": 9552234,
+      "sha256": "a33b7ee686abc593c39f0d3c45f5ab54fc871f3b69418351717a899361091bac"
+    },
+    {
+      "slot": "preview",
+      "file": "color-by-note-growing-bundle-PREVIEW.pdf",
+      "bytes": 160446,
+      "sha256": "3aea641cd2fd9cf03ae82b7d8d734fcfa326254b3ca13e9f7908c24fbe795378"
+    },
+    {
+      "slot": "thumb1",
+      "file": "cover.png",
+      "bytes": 325544,
+      "sha256": "5c33b086d7ef9f7ddfb30fc668627e2c9e707fe21c2de98c62ed7c4226a90c96"
+    },
+    {
+      "slot": "thumb2",
+      "file": "preview-1.png",
+      "bytes": 200192,
+      "sha256": "e3b35c7ed10f7ea9b18882cd59745a2a75a46b6c2a4eb936affc93a2100d8a3f"
+    },
+    {
+      "slot": "thumb3",
+      "file": "preview-2.png",
+      "bytes": 435097,
+      "sha256": "9096fafd054081ad64562fd9f2e8fdbf71eb5198b1bcaaeb16da330e1a206258"
+    },
+    {
+      "slot": "thumb4",
+      "file": "preview-3.png",
+      "bytes": 404633,
+      "sha256": "39edd42cdfcf866f13ff0c157a43a71ffd3621e048ae022aaae8994c0d732e9a"
+    }
+  ],
+  "fix": [],
+  "verified_by": "file cards on the edit page",
+  "verdicts": [
+    {
+      "slot": "product",
+      "file": "color-by-note-growing-bundle.zip",
+      "verdict": "match",
+      "before": "ColorbyNoteGrowingBundle6MusicColoringSetsRhythmNotesGr16.zip Last updated: Dec 4, 2026 at 10:01 AM EST See Revision History 9.11 MB",
+      "after": "colorbynotegrowingbundle.zip Last updated: Dec 4, 2026 at 6:56 PM EST See Revision History 9.11 MB"
+    },
+    {
+      "slot": "preview",
+      "file": "color-by-note-growing-bundle-PREVIEW.pdf",
+      "verdict": "match",
+      "before": "Preview demoColorbyNoteGrowingBundle6MusicColoringSetsRhythmNotesGr1618628333.pdf (156.7 kB) Last updated: Dec 4, 2026 at 10:01 AM EST See Revision History",
+      "after": "Preview colorbynotegrowingbundlePREVIEW.pdf (156.69 kB) Last updated: Dec 4, 2026 at 6:56 PM EST See Revision History"
+    },
+    {
+      "slot": "thumb1",
+      "file": "cover.png",
+      "verdict": "match",
+      "before": "Main Cover cover.png (52.07 kB) Last updated: Dec 4, 2026 at 11:01 AM EST",
+      "after": "Cancel Main Cover cover.png (52.07 kB) Last updated: Dec 4, 2026 at 7:56 PM EST"
+    },
+    {
+      "slot": "thumb2",
+      "file": "preview-1.png",
+      "verdict": "match",
+      "before": "Thumbnail (Optional) preview1.png (34.71 kB) Last updated: Dec 4, 2026 at 11:01 AM EST",
+      "after": "Cancel Thumbnail (Optional) preview1.png (34.71 kB) Last updated: Dec 4, 2026 at 7:56 PM EST"
+    },
+    {
+      "slot": "thumb3",
+      "file": "preview-2.png",
+      "verdict": "match",
+      "before": "Thumbnail (Optional) preview2.png (34.68 kB) Last updated: Dec 4, 2026 at 11:01 AM EST",
+      "after": "Cancel Thumbnail (Optional) preview2.png (34.68 kB) Last updated: Dec 4, 2026 at 7:56 PM EST"
+    },
+    {
+      "slot": "thumb4",
+      "file": "preview-3.png",
+      "verdict": "match",
+      "before": "Thumbnail (Optional) preview3.png (42.16 kB) Last updated: Dec 4, 2026 at 11:01 AM EST",
+      "after": "Cancel Thumbnail (Optional) preview3.png (42.16 kB) Last updated: Dec 4, 2026 at 7:56 PM EST"
+    }
+  ],
+  "save": "TpT answered the save (POST 302 https://www.teacherspayteachers.com/itemsDigital/editNext/18628333)"
+}
