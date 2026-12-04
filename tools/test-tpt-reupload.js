@@ -103,7 +103,7 @@ assert.strictEqual(typeof T.pickListbox, "function"); assert.strictEqual(typeof 
 // screenshot push list: only failure shots, <= 1.5 MB, force-added
 {
   const sh = fs.readFileSync(path.join(ROOT, "tools", "tpt-add-shots.sh"), "utf8");
-  for (const g of ["*-failed*.png", "*-free*.png", "*-dropdown*.png", "*-fix-subject*.png", "*-fix-untick*.png", "git add -f", "1572864"]) assert(sh.includes(g), g);
+  for (const g of ["*-failed*.png", "*-free*.png", "*-dropdown*.png", "*-fix-subject*.png", "*-fix-untick*.png", "*-fix-description.png", "git add -f", "1572864"]) assert(sh.includes(g), g);
   assert(!/-filled|-submitted/.test(sh.replace(/#.*$/gm, "")));
   for (const n of ["tpt-nightly.sh", "tpt-collect-diagnostics.sh"]) assert(fs.readFileSync(path.join(ROOT, "tools", n), "utf8").includes("tpt_add_shots"), n);
   console.log("ok screenshot push list");

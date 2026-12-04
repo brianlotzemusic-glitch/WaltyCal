@@ -108,3 +108,25 @@ fs.writeFileSync(path.join(dir, "027-thanksgiving-color-by-note.html"), "<html><
 assert.strictEqual(py("027", "--offline", dir).status, 1);
 fs.rmSync(dir, { recursive: true });
 console.log("ok tools/tpt-verify-live.py exit codes");
+
+// 7. `fix: description` helpers (4 Dec 2026): the removed AI line is gone from the public page and the new text is shown
+{
+  const desc = ["May Music Sub Plans K-5: eight days of no-prep lessons.", "• Day 1, Koto Day: it's “pluck & freeze”.", "Follow the Hudson Beat store for new resources every week."].join("\n");
+  const AI = "Created with the help of digital and AI tools. Notation and answer keys are verified before release.";
+  // text and HTML both count; HTML entities, JSON \uXXXX escapes, curly quotes, tags and case are normalised
+  const pageOld = `<div class="d"><p>${desc.split("\n").join("</p><p>")}</p><p>${AI}</p></div>`;
+  const pageNew = `<div class="d"><p>May Music Sub Plans K-5: eight days of no-prep lessons.</p><p>&bull;</p></div><script>x={"blurb":"\\u2022 Day 1, Koto Day: it\\u0027s \\u201cpluck &amp; freeze\\u201d.\\nFollow the Hudson Beat store for new resources every week."}</script>`;
+  assert(L.FORBIDDEN_DESCRIPTION.test(AI) && !L.FORBIDDEN_DESCRIPTION.test(desc));
+  assert(L.descriptionProblems(desc, pageOld, "").some((m) => /still says "AI tools"/.test(m)), "the old page is flagged");
+  assert.deepStrictEqual(L.descriptionProblems(desc, pageNew, ""), [], "escaped JSON + entities still count as the new text");
+  assert.deepStrictEqual(L.descriptionProblems(desc, "<html></html>", desc.replace("•", "")), [], "visible text alone is enough");
+  assert(L.descriptionProblems(desc, "<html><p>Other text entirely about a different product</p></html>", "").some((m) => /does not show the new text/.test(m)), "a page without the text fails");
+  assert(L.descriptionProblems("", pageNew, "").length === 1);
+  assert(L.descriptionProblems(desc, pageNew, "We use AI tools here").some((m) => /AI tools/.test(m)), "AI line in the visible text fails even if the HTML is clean");
+  assert.strictEqual(L.descriptionAnchors(desc).length, 3); assert(L.descriptionAnchors(desc).every((a) => a.length <= 70));
+  assert.deepStrictEqual(L.descriptionAnchors("Short"), ["short"], "a description with no long line still has an anchor");
+  // what the edit form's editor holds after typing: list markers, quotes and spacing are ignored, words are not
+  assert(L.editorMatches(desc, desc.split("\n").join("\n\n")) && L.editorMatches(desc, "May Music Sub Plans K-5: eight days of no-prep lessons.\n\nDay 1, Koto Day: its pluck freeze.\nFollow the Hudson Beat store for new resources every week."));
+  assert(!L.editorMatches(desc, desc + "\n" + AI) && !L.editorMatches(desc, desc.replace("Koto", "Taiko")));
+  console.log("ok description helpers: the AI line fails the public page, escaped/entity text counts, editor read-back is exact");
+}

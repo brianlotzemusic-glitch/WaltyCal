@@ -49,4 +49,40 @@ function pageWarning(expected, live) {
   return expected.pages && live.pageCount !== null && Number(expected.pages) !== live.pageCount ? `pages: live ${live.pageCount}, tpt.json ${expected.pages}` : null;
 }
 
-module.exports = { parseLive, compareLive, pageWarning };
+// ---- description checks for `fix: description` (4 Dec 2026: the owner removes the AI-disclosure line from live descriptions) ----------
+// No real public page with a description has been recorded, so nothing here depends on TpT's markup: the page's HTML and its visible
+// text are both normalised (entities, JSON \uXXXX escapes, tags, quotes, case, whitespace) and searched.
+const FORBIDDEN_DESCRIPTION = /\bAI tools\b/i; // the removed sentence: "Designed with the help of digital and AI tools, and checked by hand."
+function normText(s) {
+  return String(s == null ? "" : s)
+    .replace(/\\u([0-9a-fA-F]{4})/g, (m, h) => String.fromCharCode(parseInt(h, 16)))   // JSON escapes inside embedded app data
+    .replace(/\\[nrt]/g, " ").replace(/\\(["'\/])/g, "$1")
+    .replace(/<[^>]*>/g, " ")
+    .replace(/&nbsp;|&#160;|&#xa0;/gi, " ").replace(/&amp;/gi, "&").replace(/&lt;/gi, "<").replace(/&gt;/gi, ">").replace(/&quot;/gi, '"').replace(/&#0?39;|&#x27;|&apos;/gi, "'")
+    .replace(/[‘’‛]/g, "'").replace(/[“”]/g, '"').replace(/[–—]/g, "-").replace(/ /g, " ")
+    .replace(/\s+/g, " ").trim().toLowerCase();
+}
+// Letters and digits only: what the edit form's editor shows after typing must equal the text typed, ignoring list markers, quotes and spacing.
+function alnum(s) { return normText(s).replace(/[^a-z0-9]+/g, ""); }
+// Up to three anchor lines of a description (first, middle, last of the lines long enough to be distinctive), each cut to 70 characters.
+function descriptionAnchors(desc) {
+  // leading symbols (bullets, dashes, numbers like "1.") are dropped: a page may render a list marker differently from the typed text
+  const all = String(desc || "").split("\n").map((l) => normText(l).replace(/^[^a-z0-9]+/, "")).filter(Boolean);
+  const lines = all.filter((l) => l.length >= 25);
+  const pool = lines.length ? lines : [...all].sort((a, b) => b.length - a.length).slice(0, 1);
+  const pick = [...new Set([pool[0], pool[Math.floor((pool.length - 1) / 2)], pool[pool.length - 1]].filter(Boolean))];
+  return pick.map((l) => l.slice(0, 70));
+}
+// Problems with a PUBLIC product page after the description fix ([] = fine): the removed line is gone and the new text is shown.
+function descriptionProblems(desc, html, text) {
+  const hay = normText(text) + " | " + normText(html), p = [];
+  if (!String(desc || "").trim()) return ["description: the item's UPLOAD.md description is empty"];
+  if (FORBIDDEN_DESCRIPTION.test(hay)) p.push('description: the public page still says "AI tools"');
+  const missing = descriptionAnchors(desc).filter((a) => !hay.includes(a));
+  if (missing.length) p.push(`description: the public page does not show the new text (missing: ${missing.map((m) => JSON.stringify(m.slice(0, 40))).join(", ")})`);
+  return p;
+}
+// The edit form's editor read back after the save must hold exactly the text typed (letters and digits compared).
+function editorMatches(desc, editorText) { return alnum(desc) === alnum(editorText); }
+
+module.exports = { parseLive, compareLive, pageWarning, FORBIDDEN_DESCRIPTION, normText, alnum, descriptionAnchors, descriptionProblems, editorMatches };

@@ -78,6 +78,25 @@ async function t027(page) {
   assert.deepStrictEqual(await chipsOf(page.locator("#subject-areas")), ["music"]);
   const all = await dumpMenu(page, page.locator("#subject-areas"));
   assert.deepStrictEqual(all, ["Art", "Art History", "College", "Music"]);
+  // typeDescription(): the code publish() types a description with (empty editor) and `fix: description` (clear first) shares
+  const { typeDescription } = require("./tpt.js");
+  const SEL = '[data-testid="description-editor-frame"] [contenteditable="true"]';
+  const editor = (html, stubborn) => page.setContent(`<div data-testid="description-editor-frame"><div contenteditable="true">${html}</div></div>
+    ${stubborn ? `<script>document.querySelector("[contenteditable]").addEventListener("keydown", (e) => { if (e.key === "Backspace") e.preventDefault(); });</script>` : ""}`);
+  const text = ["First line of the new description.", "• Bullet line.", "", "Last line."].join("\n");
+  await editor("");
+  assert.strictEqual(await typeDescription(page, SEL, text), true);
+  assert.strictEqual((await page.locator(SEL).innerText()).replace(/\s+/g, " ").trim(), "First line of the new description. • Bullet line. Last line.");
+  assert.strictEqual(await page.locator(`${SEL} >> text=Bullet`).count(), 1);
+  await editor("<p>Old text.</p><p>Designed with the help of digital and AI tools.</p>");
+  assert.strictEqual(await typeDescription(page, SEL, text, { clear: true }), true);
+  const now = await page.locator(SEL).innerText();
+  assert(!/Old text|AI tools/.test(now) && /First line of the new description\./.test(now) && /Last line\./.test(now), now);
+  await editor("<p>Old text.</p>", true);
+  assert.strictEqual(await typeDescription(page, SEL, text, { clear: true }), false, "an editor that cannot be cleared is reported, nothing is typed over the old text");
+  assert.strictEqual((await page.locator(SEL).innerText()).trim(), "Old text.");
+  console.log("ok typeDescription: types into an empty editor, clears old text first on the edit form, reports an editor it cannot clear");
+
   await b.close();
   console.log("ok chips read and full option list dumped");
 })().catch((e) => { console.error(e); process.exit(1); });

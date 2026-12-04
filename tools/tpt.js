@@ -70,7 +70,7 @@
 // When a publish step fails or an upload times out, a screenshot goes to tpt/_publish/ (gitignored)
 // along with the list of file inputs on the page.
 const fs = require("fs"), path = require("path");
-const { parseLive, compareLive } = require("./tpt-live.js");
+const { parseLive, compareLive, FORBIDDEN_DESCRIPTION, descriptionProblems, editorMatches } = require("./tpt-live.js");
 let chromium;
 try { ({ chromium } = require("playwright")); }
 catch (e) {
@@ -800,6 +800,28 @@ function uploadWaiter({ page, keySel, inputSel, fp, fileName, pollMs = 5000, sta
   return { wait, st };
 }
 
+// Types a description into TpT's Lexical editor, line by line (Enter makes a new paragraph). The SAME code publish() has always used;
+// `clear: true` (the edit form, `fix: description`) first selects all and deletes what is there, and returns false if the editor is not
+// empty afterwards (nothing is typed over old text). Returns true when the typed text shows in the editor.
+async function typeDescription(page, selector, text, opts = {}) {
+  const ed = page.locator(selector);
+  await ed.click();
+  if (opts.clear) {
+    for (let tries = 0; tries < 2; tries++) {
+      await page.keyboard.press(process.platform === "darwin" ? "Meta+A" : "Control+A");
+      await page.keyboard.press("Backspace");
+      if (!(await ed.innerText().catch(() => "x")).trim()) break;
+    }
+    if ((await ed.innerText().catch(() => "x")).trim()) return false;
+  }
+  const lines = String(text || "").split("\n");
+  for (let i = 0; i < lines.length; i++) {
+    if (lines[i]) await page.keyboard.insertText(lines[i]);
+    if (i < lines.length - 1) await page.keyboard.press("Enter");
+  }
+  return (await ed.innerText()).includes(String(text || "").split("\n")[0].slice(0, 40)); // first line only: paragraphs read back with blank lines between
+}
+
 // Runs the form fill; if it failed because a file box was dead (dead() names the slot), loads a blank page and runs the WHOLE fill once
 // more on a fresh form. Any other failure, a dry run, or a second dead box: the error goes up (nothing was submitted). Pre-Submit only.
 async function fillWithFreshRetry({ page, fill, dead, reset, dryRun, onRetry = async () => {} }) {
@@ -986,14 +1008,7 @@ async function publish(item, dryRun) {
 
     // Lexical editor: type line by line; Enter makes a new paragraph.
     step = "description";
-    const ed = page.locator(F.description);
-    await ed.click();
-    const lines = (it.description || "").split("\n");
-    for (let i = 0; i < lines.length; i++) {
-      if (lines[i]) await page.keyboard.insertText(lines[i]);
-      if (i < lines.length - 1) await page.keyboard.press("Enter");
-    }
-    if (!(await ed.innerText()).includes((it.description || "").slice(0, 40))) fail("description did not appear in the editor");
+    if (!(await typeDescription(page, F.description, it.description))) fail("description did not appear in the editor");
 
     if (it.free === true) await tickFree(); // idempotent re-check: still ticked after the uploads and the description
     else {
@@ -1431,7 +1446,10 @@ function reuploadState(item) {
 //   fix: price, preview   OWNER-APPROVED CORRECTIVE CASE (23 Oct 2026, "fix 027"): also set the product's
 //                         price + license price to tpt.json's values and un-tick Free (`price`), and attach the
 //                         preview PDF (`preview`), then verify the public page. Nothing else may be fixed.
-const FIX_TOKENS = ["price", "preview"];
+//   fix: description      (owner, 4 Dec 2026, "totally remove the AI line"): replace the live description with the text built from the
+//                         item's UPLOAD.md (the same text publish() types: clear the editor, type it), read the editor back, then check the
+//                         PUBLIC page: no "AI tools", the new text shown. Works with `files: none`. Refuses while UPLOAD.md still has the line.
+const FIX_TOKENS = ["price", "preview", "description"];
 function parseMarker(text) {
   const out = { files: true, fix: [], problems: [] };
   for (const line of String(text || "").split("\n")) {
@@ -1464,6 +1482,12 @@ function prepareReupload(item, F, editFields) {
     if (!cfg.tax_code) problems.push("fix price: tpt.json tax_code is not set");
   }
   if (fix.includes("preview") && !listed.preview) problems.push("fix preview: tpt.json files.preview is not set");
+  if (fix.includes("description")) {
+    let d = ""; try { d = loadItem(item).description || ""; } catch (e) { problems.push("fix description: UPLOAD.md unreadable: " + e.message.split("\n")[0]); }
+    if (!d.trim()) problems.push("fix description: UPLOAD.md has no description code block under '## 2.'");
+    else if (FORBIDDEN_DESCRIPTION.test(d)) problems.push(`fix description: UPLOAD.md still contains "${d.match(FORBIDDEN_DESCRIPTION)[0]}"; remove the AI line from UPLOAD.md first (this fix would only save the same text again)`);
+    if (!F.description) problems.push("fix description: tpt/FORM.json has no description selector");
+  }
   for (const slot of FILE_SLOTS) {
     if (!listed[slot]) continue;
     if (!dir.files && !(fix.includes("preview") && slot === "preview")) continue; // files: none -> only what a fix needs
@@ -1800,6 +1824,8 @@ async function uploadEditSlot(page, opts) {
   return { ok: true, key: got.value, diag };
 }
 
+// How often and how long the PUBLIC page is looked at after a fix (TpT may take a moment to show it); the environment overrides are for tests only.
+const LIVE_VERIFY_TRIES = Number(process.env.TPT_LIVE_VERIFY_TRIES) || 6, LIVE_VERIFY_WAIT_MS = Number(process.env.TPT_LIVE_VERIFY_WAIT_MS) || 20000;
 async function reupload(item, dryRun) {
   if (!item) throw new Error("usage: node tools/tpt.js reupload tpt/NNN-slug [--dry-run]");
   item = path.resolve(item);
@@ -1809,7 +1835,8 @@ async function reupload(item, dryRun) {
   const plan = prepareReupload(item, F, dryRun ? undefined : editFields);
   if (plan.problems.length) throw new Error(`not replacing files for ${slug}:\n- ` + plan.problems.join("\n- "));
   const { files, state, fix, cfg } = plan;
-  const fixPrice = fix.includes("price");
+  const fixPrice = fix.includes("price"), fixDesc = fix.includes("description");
+  const wantDesc = fixDesc ? loadItem(item).description : null;
   if (dryRun) {
     console.log(`DRY RUN (offline, TpT not opened): would replace ONLY these files on ${state.url}`);
     for (const f of files) console.log(`  ${f.slot.padEnd(8)} ${f.file}  ${f.bytes} bytes  sha256 ${f.sha256}`);
@@ -1817,9 +1844,10 @@ async function reupload(item, dryRun) {
       console.log(`Marker asks for the corrective fix: ${fix.join(", ")}`);
       if (fixPrice) console.log(`  price: would set price ${cfg.price}, license price ${cfg.license_price}, tax code ${cfg.tax_code} (tpt.json), un-tick "Free Resource" if ticked`);
       if (fix.includes("preview")) console.log(`  preview: would attach ${cfg.files.preview}`);
-      console.log("  afterwards: public page must show price == tpt.json, isFree false, previewUrl present, title unchanged (description checked on the edit form); any mismatch -> reupload-failed + screenshot, no retry");
+      if (fixDesc) console.log(`  description: would clear the editor and type the ${wantDesc.split("\n").length}-line description from UPLOAD.md (${wantDesc.length} characters), read the editor back, then require the public page to show it without "AI tools"`);
+      console.log(`  afterwards: public page must show ${[fixPrice && "price == tpt.json, isFree false", fix.includes("preview") && "previewUrl present", fixDesc && "the new description and no \"AI tools\""].filter(Boolean).join(", ")}, title unchanged${fixDesc ? "" : " (description checked on the edit form)"}; any mismatch -> reupload-failed + screenshot, no retry`);
     }
-    console.log(`Would NOT change: title, ${fixPrice ? "" : "price, "}description, tags, subjects, grades, listing status.`);
+    console.log(`Would NOT change: title, ${fixPrice ? "" : "price, "}${fixDesc ? "" : "description, "}tags, subjects, grades, listing status.`);
     console.log(`Would write ${path.relative(ROOT, item)}/reuploaded on success. tpt/EDIT-FIELDS.json: ${editFields ? "present" : "MISSING (a real run would stop; the nightly records it first)"}.`);
     return;
   }
@@ -1954,6 +1982,17 @@ async function reupload(item, dryRun) {
       if (await freeIsOn(page, F.free)) await fail(page, step, '"Free Resource" got ticked again after setting the price');
     }
     if (fix.includes("preview") && !keys.preview && !skipped.some((f) => f.slot === "preview")) await fail(page, "fix preview", "the preview file was not uploaded (no key)");
+    if (fixDesc) {
+      // Nothing is saved until Submit. The existing text is cleared and the item's UPLOAD.md description typed with the same code publish() uses.
+      step = "fix description: type the new description";
+      if (!(await page.locator(F.description).count())) await fail(page, step, `no description editor ${F.description} on the edit page`);
+      const ok = await typeDescription(page, F.description, wantDesc, { clear: true });
+      await snap(page, shots, `${slug}-fix-description`).catch(() => {});
+      if (!ok) await fail(page, step, "the description editor could not be cleared and filled (nothing was saved)");
+      const typed = await page.locator(F.description).first().innerText().catch(() => "");
+      if (FORBIDDEN_DESCRIPTION.test(typed)) await fail(page, step, `the editor still contains "${typed.match(FORBIDDEN_DESCRIPTION)[0]}" after typing (nothing was saved)`);
+      if (!editorMatches(wantDesc, typed)) await fail(page, step, "the editor does not hold the UPLOAD.md description after typing (nothing was saved)");
+    }
 
     step = "save";
     let submit = page.locator((F.edit && F.edit.submit) || F.submit);
@@ -1972,7 +2011,14 @@ async function reupload(item, dryRun) {
     if (!r2 || r2.status() >= 400) await fail(page, step, `product page answered ${r2 ? r2.status() : "nothing"} after saving`, saveDiag);
     await page.goto(editUrl, { waitUntil: "domcontentloaded" }); await page.waitForTimeout(3000);
     const after = await readGuard();
-    for (const k of Object.keys(before)) if (!(fixPrice && (k === "price" || k === "license_price")) && before[k] !== after[k]) await fail(page, step, `field "${k}" changed during the save (before ${JSON.stringify(before[k])}, after ${JSON.stringify(after[k])})`, saveDiag);
+    for (const k of Object.keys(before)) if (!(fixPrice && (k === "price" || k === "license_price")) && !(fixDesc && k === "description") && before[k] !== after[k]) await fail(page, step, `field "${k}" changed during the save (before ${JSON.stringify(before[k])}, after ${JSON.stringify(after[k])})`, saveDiag);
+    if (fixDesc) { // the freshly loaded edit form shows what TpT stored
+      step = "verify the description on the edit form";
+      const stored = await page.locator(F.description).first().innerText().catch(() => "");
+      if (FORBIDDEN_DESCRIPTION.test(stored)) await fail(page, step, `after saving, the stored description still contains "${stored.match(FORBIDDEN_DESCRIPTION)[0]}" (Submit WAS clicked: check the product on TpT)`, saveDiag);
+      if (!editorMatches(wantDesc, stored)) await fail(page, step, "after saving, the stored description is not the UPLOAD.md text (Submit WAS clicked: check the product on TpT)", saveDiag);
+      console.log("description: the edit form shows the new text and no AI line");
+    }
     // Verify by the FILE CARDS, not the hidden key (empty for stored files on a fresh page).
     const newCards = await readCards(page, F, files.map((f) => f.slot));
     const verdicts = files.map((f) => ({ slot: f.slot, file: f.file, verdict: cardVerdict(oldCards[f.slot], newCards[f.slot], { ...f, savedAt, free: cfg.free === true }, f.slot), before: oldCards[f.slot].slice(0, 160), after: newCards[f.slot].slice(0, 160) }));
@@ -1996,22 +2042,24 @@ async function reupload(item, dryRun) {
     if (fix.length) { // the PUBLIC page is the judge (TpT may take a moment to show the change)
       step = "verify the public page";
       let problems = [], live;
-      for (let attempt = 0; attempt < 6; attempt++) {
+      for (let attempt = 0; attempt < LIVE_VERIFY_TRIES; attempt++) {
         await page.goto(state.url, { waitUntil: "domcontentloaded" }); await page.waitForTimeout(3000);
-        live = parseLive(await page.content(), state.productId);
+        const liveHtml = await page.content();
+        live = parseLive(liveHtml, state.productId);
         problems = compareLive({ ...cfg, free: false, pages: undefined }, live).filter((m) => !(fix.every((x) => x !== "preview") && /^previewUrl/.test(m)));
         if (!fix.includes("price")) problems = problems.filter((m) => !/^(price|isFree)/.test(m));
+        if (fixDesc) problems.push(...descriptionProblems(wantDesc, liveHtml, await page.evaluate(() => (document.body ? document.body.innerText : "")).catch(() => "")));
         if (liveBefore.title && live.title && liveBefore.title !== live.title) problems.push(`title changed: before ${JSON.stringify(liveBefore.title)}, now ${JSON.stringify(live.title)}`);
         if (!problems.length) break;
-        await page.waitForTimeout(20000);
+        await page.waitForTimeout(LIVE_VERIFY_WAIT_MS);
       }
-      if (problems.length) await fail(page, step, "public page does not match tpt.json after the fix: " + problems.join("; "));
+      if (problems.length) await fail(page, step, "public page does not match tpt.json after the fix" + (fixDesc ? " (the description WAS saved: check the product on TpT)" : "") + ": " + problems.join("; "));
     }
 
     fs.writeFileSync(path.join(item, "reuploaded"), JSON.stringify({
       at: new Date().toISOString(), tool: "tools/tpt.js reupload", url: state.url, marker_sha256: state.markerHash,
       files: files.map((f) => ({ slot: f.slot, file: f.file, bytes: f.bytes, sha256: f.sha256, ...(skipped.includes(f) ? { not_uploaded: "TpT already had a file of exactly this size" } : {}) })),
-      fix, fix_verified: fix.length ? { price: cfg.price, license_price: cfg.license_price, preview: cfg.files.preview, verified_on_public_page: true } : undefined,
+      fix, fix_verified: fix.length ? { ...(fixPrice ? { price: cfg.price, license_price: cfg.license_price } : {}), ...(fix.includes("preview") ? { preview: cfg.files.preview } : {}), ...(fixDesc ? { description_chars: wantDesc.length, description_sha256: crypto.createHash("sha256").update(wantDesc).digest("hex") } : {}), verified_on_public_page: true } : undefined,
       verified_by: "file cards on the edit page", verdicts, save: saveDiag.save.how,
     }, null, 2) + "\n");
     console.log(`Replaced ${files.length} files on ${state.url}; wrote ${path.relative(ROOT, item)}/reuploaded`);
@@ -2245,7 +2293,7 @@ async function discoverEdit(arg) {
   console.log(`Recorded the edit form (${out.fields.length} fields, file boxes: ${out.file_input_ids.join(", ") || "none"}) in tpt/EDIT-FIELDS.json. Nothing was changed on TpT.`);
 }
 
-module.exports = { fillWithFreshRetry, gotoRetry, uploadErrorCard, uploadWaiter, takeLock, readUnverified, writeUnverified, clearUnverified, unverifiedBlocks, publishLookDue, checkPublishUnverified, lookForUnverified, productIdFrom, productUrlFor, submitNewItem, duplicateTitles, duplicateCheck, readMyProductsLinks, findOnMyProducts, matchMyProducts, liveUrlForTitle, fetchStoreHtml, sameFileOnTpt, parseCard, cardVerdict, readCards, submitAndWait, unverifiedDue, checkUnverified, reuploadPending, uploadEditSlot, classifyWidget, redact, parsePause, pauseAllows, widgetState, resetWidget, startCapture, removeExistingFile, dumpMenu, closeMenu, chipsOf, pickListbox, freeIsOn, typeaheadPrefixes, matchOption, publishSteps, parseMarker, pendingItems, releasedButSkipped, releasedOverQA, checkItem, loadItem, isApproved, reuploadState, prepareReupload, sha256File, idOf };
+module.exports = { reupload, typeDescription, fillWithFreshRetry, gotoRetry, uploadErrorCard, uploadWaiter, takeLock, readUnverified, writeUnverified, clearUnverified, unverifiedBlocks, publishLookDue, checkPublishUnverified, lookForUnverified, productIdFrom, productUrlFor, submitNewItem, duplicateTitles, duplicateCheck, readMyProductsLinks, findOnMyProducts, matchMyProducts, liveUrlForTitle, fetchStoreHtml, sameFileOnTpt, parseCard, cardVerdict, readCards, submitAndWait, unverifiedDue, checkUnverified, reuploadPending, uploadEditSlot, classifyWidget, redact, parsePause, pauseAllows, widgetState, resetWidget, startCapture, removeExistingFile, dumpMenu, closeMenu, chipsOf, pickListbox, freeIsOn, typeaheadPrefixes, matchOption, publishSteps, parseMarker, pendingItems, releasedButSkipped, releasedOverQA, checkItem, loadItem, isApproved, reuploadState, prepareReupload, sha256File, idOf };
 const [cmd, arg] = process.argv.slice(2);
 const dryRun = process.argv.includes("--dry-run");
 // Every command that opens the TpT browser profile takes the uploader lock (only offline dry-run reupload does not).
