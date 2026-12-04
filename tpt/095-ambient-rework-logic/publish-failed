@@ -1,6 +1,0 @@
-{
-  "at": "2026-11-30T15:39:37.202Z",
-  "release_sha256": "0c7d4da89cbea04381c8e16d4fb9e0dc893e12f586f33d2d1ba7aac418f07c0a",
-  "count": 2,
-  "error": "publish stopped at step \"open the listing form\" (nothing was submitted): page.goto: Timeout 90000ms exceeded. Screenshot: tpt/_publish/095-ambient-rework-logic-failed.png File inputs on the page: (none)"
-}
