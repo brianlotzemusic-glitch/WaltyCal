@@ -1,0 +1,28 @@
+{
+  "at": "2026-12-04T15:04:01.904Z",
+  "outcome": "created",
+  "id": "18628361",
+  "ids": [
+    "18628361"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Logic-Pro-Ambient-Rework-Pads-Reverb-Sidechain-Slow-Tempo-High-School-18628361",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+7.9s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.2s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.0s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+7.0s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+7.9s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+21.0s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Logic-Pro-Ambient-Rework-Pads-Reverb-Sidechain-Slow-Tempo-High-School-18628361"
+  ]
+}
