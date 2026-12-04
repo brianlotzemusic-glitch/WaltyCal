@@ -594,12 +594,14 @@ def syllable_labels(pid, tx, s, line_y, cell, size=15, cls="syl"):
         x0 = f.n0 + b * BEAT
         if t == "e":
             xc = x0 + (BEAT / 2 + HEAD_W) / 2
-        elif t in "qh":
+        elif t == "q":
             xc = x0 + HEAD_W / 2
+        elif t == "h":
+            xc = x0 + HEAD_W / 2 + 0.9       # a two-beat note: label sits a little toward the held beat, clear of a ti-ti before it
         elif t == "r":
             xc = x0 + gbox(CP["qrest"])[4] / 2
         else:
-            xc = x0 + gbox(CP["hrest"])[4] / 2
+            xc = x0 + gbox(CP["hrest"])[4] / 2 + 0.9
         out.append(ftext(tx + s * xc, line_y, TOKENS[t]["say"], size, OSW7, 700, "Oswald", "middle", cell=cell, cls=cls, ident=pid,
                          extra=f'data-onset="{b:.3f}"'))
         b += float(TOKENS[t]["beats"])
@@ -641,7 +643,7 @@ def calls_page(k, page_no, watermark=False):
 
 
 # ---------------------------------------------------------------- calling list
-LIST_ROW_H = 26.0
+LIST_ROW_H = 23.5
 
 
 def list_page(page_no, watermark=False):
@@ -656,9 +658,9 @@ def list_page(page_no, watermark=False):
         o.append(text(28, y + LIST_ROW_H / 2 + 3.6, f"#{pid}", 10.5, 700, anchor="start"))
         g, _, _, _ = place(FIGS[pid], pid, 62, y + 1, 168, LIST_ROW_H - 2, 0.62, 2.5, "pattern lst")
         o.append(g)
-        o.append(ftext(246, y + 11.4, pat_says(PATTERNS[pid - 1]), 11.5, OSW7, 700, "Oswald", "start", cell=cell, cls="lsay", ident=pid))
-        o.append(ftext(246, y + 21.2, pat_words(PATTERNS[pid - 1]), 8.2, SS4, 400, "Source Sans 3", "start", fill="#444", cell=cell, cls="lwd", ident=pid))
-        o.append(ftext(W - 10, y + 16.4, pat_count(PATTERNS[pid - 1]), 10, SS6, 600, "Source Sans 3", "end", cell=cell, cls="lct", ident=pid))
+        o.append(ftext(246, y + 11.2, pat_says(PATTERNS[pid - 1]), 11.5, OSW7, 700, "Oswald", "start", cell=cell, cls="lsay", ident=pid))
+        o.append(ftext(246, y + 20.0, pat_words(PATTERNS[pid - 1]), 7.8, SS4, 400, "Source Sans 3", "start", fill="#444", cell=cell, cls="lwd", ident=pid))
+        o.append(ftext(W - 10, y + 15.2, pat_count(PATTERNS[pid - 1]), 10, SS6, 600, "Source Sans 3", "end", cell=cell, cls="lct", ident=pid))
     body = svg(W, LIST_ROW_H * N_PAT + 2, "".join(o))
     return (f'<section class="page doc" data-list="1">{wm(watermark)}{top(f"Calling list: the {N_PAT} patterns, what to say, how to count", "CALLER", "Tick as you call")}'
             f'<div class="how" style="margin-top:8pt">Tick each pattern as you call it, and use the list to check a winner’s covered squares. '
@@ -673,8 +675,8 @@ def verify_page(page_no, watermark=False):
     rows = []
     for pid in IDS:
         p = PATTERNS[pid - 1]
-        g, _, _, _ = place(FIGS[pid], pid, 0, 0, 120, 21, 0.8, 1.5, "pattern ver")
-        rows.append(f'<tr><td>{pid}</td><td style="padding:0.5pt 4pt">{svg(120, 21, g, "display:block")}</td><td><b>{escape(pat_says(p))}</b></td>'
+        g, _, _, _ = place(FIGS[pid], pid, 0, 0, 120, 19, 0.8, 1.2, "pattern ver")
+        rows.append(f'<tr><td>{pid}</td><td style="padding:0.5pt 4pt">{svg(120, 19, g, "display:block")}</td><td><b>{escape(pat_says(p))}</b></td>'
                     f'<td style="text-align:center">{int(pat_beats(p))}</td><td style="text-align:center">{tot[pid]}</td>'
                     f'<td style="text-align:center">{min(cc[pid])}–{max(cc[pid])}</td></tr>')
     head = f"<tr><th>#</th><th>Pattern</th><th>Say</th><th>Beats</th><th>On boards (of {N_BOARDS})</th><th>Per square</th></tr>"
@@ -682,7 +684,7 @@ def verify_page(page_no, watermark=False):
     cnt = f"{mn_all}" if mn_all == mx_all else f"{mn_all} to {mx_all}"
     return (f'<section class="page doc" data-verify="1">{wm(watermark)}<div class="rule"><h1>Answer Verification</h1>'
             f'<div class="l" style="font-size:12.5pt">Every pattern, its beats, and how often it appears, counted from the {N_BOARDS} boards in this file</div></div>'
-            f'<style>table.v td, table.v th {{ font-size: 8.8pt !important; padding: 1.2pt 4pt !important; }} table.v {{ width: 100%; }}</style>'
+            f'<style>table.v td, table.v th {{ font-size: 8.6pt !important; padding: 0.8pt 4pt !important; }} table.v {{ width: 100%; }}</style>'
             f'<table class="v">{head}{"".join(rows)}</table>'
             f'<p class="small" style="margin-top:4pt">Every pattern adds up to exactly 4 beats (quarter note and quarter rest = 1, two beamed eighths = 1, half note and half rest = 2). '
             f'Each board holds {BOARD_SIZE} of the {N_PAT} patterns, a different set on every board, and each pattern is on {cnt} of the {N_BOARDS} boards. '
