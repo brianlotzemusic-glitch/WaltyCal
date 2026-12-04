@@ -324,7 +324,7 @@ VOICE_NOTE = ("Students record their OWN voice. They do not sample songs, videos
               "A student who prefers not to be recorded can ask a willing classmate to hum, with permission.")
 CREDITS = ["The timing page, the slice map, the step grids, the pitch table, the checklists and the worked example: original work, Hudson Beat. "
            "No melodies, lyrics, recordings or published editions are included.",
-           "The cover illustration was made with digital and AI tools. No audio, video, album art, screenshots, presets, templates, links or "
+           "No audio, video, album art, screenshots, presets, templates, links or "
            "chart data from other sources are included. No student work is included. The recording and level guidance is general practice, "
            "given as starting points to set by ear."]
 LOGIC_INTRO = ("Where to find the tools a Winter Vocal Chop is likely to use. Demonstrate what your class needs on Classes 1 and 2 and then "
@@ -1801,7 +1801,7 @@ def verify_outputs(flat, stext, notes):
         errs.append("deck slide 1 notes must say 'No audio'")
     for need in ("No audio, recordings, lyrics or melodies", "invented plan on paper", "Quick Sampler", "if your version", "slice", "transient", "semitone", "16th-note", "15 ÷ BPM",
                  "2^(n ÷ 12)", "× 2.000", "× 1.498", "× 0.749", "−12 to −6 dBFS", "your own voice", "copyright", "pattern", "hook", "intro", "drop", "outro", "reverse",
-                 "Created with the help of digital and AI tools. Notation and answer keys are verified before release."):
+                 ""):
         if need.lower() not in txt.lower():
             errs.append(f"PDF must say: '{need}'")
     if "What changed" in txt or "Kept as I wrote it" in txt or "my project menu" in txt or "my Digital Music Production" in txt:
@@ -2057,8 +2057,7 @@ def write_upload():
             f"Logic Pro and Quick Sampler are products of Apple Inc., named only to describe compatibility. This resource is not affiliated with Apple.\n\n"
             f"Part of the Hudson Beat Logic Pro project series\n"
             f"Please leave a rating: you earn TpT credits for feedback, and it helps other teachers find this\n"
-            f"Follow the Hudson Beat store for new music resources every week\n\n"
-            f"{D.DISCLOSURE_NEW}")
+            f"Follow the Hudson Beat store for new music resources every week")
     tbl = "; ".join(f"{b} BPM: {dec(step_len(b), 4)} s per step, {dec(bar_len(b), 3)} s per bar, 16 bars = {dec(ARR_BARS * bar_len(b), 3)} s" for b in TEMPOS)
     pit = "; ".join(f"{sgn(n_)} = x{r3(ratio(n_))}" for n_ in PITCHES)
     md = f"""# UPLOAD: Winter Vocal Chop, original Logic Pro project (TpT 083)

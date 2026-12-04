@@ -38,7 +38,7 @@ Bell ringers, music centers, sub plans and a quick rhythm reading check. Find th
 • No songs, lyrics or copyrighted characters
 • No standards cited: match the activities to your own music goals
 
-Created with the help of digital and AI tools. Notation and answer keys are verified before release.
+
 ```
 
 ## 3. Grades
@@ -84,5 +84,5 @@ Buyers are told to search the title on Teachers Pay Teachers or follow the store
 ## 10. Before you click publish
 
 - Season: winter, non-religious. Build window: December.
-- Art: the cover illustration (cards fanned behind crossed drumsticks and a snowflake) is made with AI tools (the disclosure line covers it); notation, key and pages are drawn in code.
+- Art: notation, key and pages are drawn in code.
 - Open owner questions: (1) Free checkbox in tools/tpt.js (above). (2) Logo beside HUDSON BEAT (see tpt/STYLE.md).

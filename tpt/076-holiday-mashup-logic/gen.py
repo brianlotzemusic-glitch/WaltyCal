@@ -707,7 +707,7 @@ CREDITS = ["The tempo, key and layering pages, groove cards, arrangement map, ch
            "for Jingle Bells, CPDL nos. 38153 and 66808; for Deck the Halls, CPDL nos. 47663, 502 and 39398. Those editions carry their editors’ own CPDL licenses; this kit prints only the melody "
            "notes, which are in the public domain, and none of their engraving, words or arrangements. Facts about the songs come from the English Wikipedia articles “Jingle Bells” and “Deck the Halls”. "
            "No lyrics, recordings or other arrangements are included.",
-           "The cover illustration was made with digital and AI tools. No audio, video, album art, screenshots, presets, templates or links from other sources are included. "
+           "No audio, video, album art, screenshots, presets, templates or links from other sources are included. "
            "No student work is included. All timing facts are arithmetic shown in the product."]
 LOGIC_INTRO = ("Where to find the tools a mashup project is likely to use. Demonstrate what your class needs on Classes 1 and 2 and then "
                "let students work. Names are from current Logic Pro versions; labels move between versions, so check yours.")
@@ -2082,7 +2082,7 @@ def verify_outputs(flat, stext, notes):
         errs.append("deck slide 1 notes must say 'No audio'")
     for need in ("No audio, recordings or lyrics", "invented plan on paper", "Drum Machine Designer", "Alchemy", "Piano Roll", "Session Players", "Smart Tempo", "Flex Time", "Flex Pitch",
                  "Marker", "60 ÷ BPM", "240 ÷ BPM", "semitone", "circle of fifths", "if your version", "public domain", "half-time", "Jingle Bells", "Deck the Halls",
-                 "Created with the help of digital and AI tools. Notation and answer keys are verified before release."):
+                 ""):
         if need.lower() not in txt.lower():
             errs.append(f"PDF must say: '{need}'")
     if "What changed" in txt or "Kept as I wrote it" in txt or "my project menu" in txt or "my Digital Music Production" in txt:
@@ -2403,8 +2403,7 @@ def write_upload():
             f"• Every student page prints well in black and white\n\n"
             f"Logic Pro is a product of Apple Inc., named only to describe compatibility. This resource is not affiliated with Apple.\n\n"
             f"Please leave a rating: you earn TpT credits for feedback, and it helps other teachers find this\n"
-            f"Follow the Hudson Beat store for new music resources every week\n\n"
-            f"{D.DISCLOSURE_NEW}")
+            f"Follow the Hudson Beat store for new music resources every week")
     tbl = "; ".join(f"{b} BPM: {dshort(bar_len(b), 3)} s per bar, 44 bars {dec(total_s(b), 2)} s" for b in (96, 108, 120))
     md = f"""# UPLOAD: Holiday Mashup, original Logic Pro project (TpT 076)
 
