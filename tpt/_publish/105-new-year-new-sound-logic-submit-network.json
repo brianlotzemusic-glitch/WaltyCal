@@ -1,0 +1,30 @@
+{
+  "at": "2026-12-04T14:43:04.612Z",
+  "outcome": "created",
+  "id": "18628082",
+  "ids": [
+    "18628082"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Logic-Pro-Synth-Patch-Design-Project-Alchemy-Sound-Design-Gr-9-12-18628082",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+10.0s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.2s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+7.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+8.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+9.0s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+9.9s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+14.9s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Logic-Pro-Synth-Patch-Design-Project-Alchemy-Sound-Design-Gr-9-12-18628082"
+  ]
+}

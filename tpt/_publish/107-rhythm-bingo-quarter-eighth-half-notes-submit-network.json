@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-04T14:47:49.692Z",
+  "outcome": "created",
+  "id": "18628139",
+  "ids": [
+    "18628139"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Rhythm-Bingo-Game-Quarter-Eighth-And-Half-Notes-Music-Centers-Gr-K-3-18628139",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+9.5s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.2s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.7s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.7s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+7.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+8.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+9.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+31.6s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Rhythm-Bingo-Game-Quarter-Eighth-and-Half-Notes-Music-Centers-Gr-K-3-18628139"
+  ]
+}
