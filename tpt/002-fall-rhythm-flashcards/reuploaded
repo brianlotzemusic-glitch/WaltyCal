@@ -1,20 +1,21 @@
 {
-  "at": "2026-11-17T20:47:57.022Z",
+  "at": "2026-12-04T20:23:58.664Z",
   "tool": "tools/tpt.js reupload",
   "url": "https://www.teacherspayteachers.com/Product/Fall-Rhythm-Flashcards-Tracing-Worksheets-Ta-Ti-Ti-Rest-Half-Note-K-2-17886781",
-  "marker_sha256": "dd1287bcd9e4a81949ad28fdcd4e269eff7a615bfff34511708991c13186f795",
+  "marker_sha256": "e7e731d3ad3ee8b1712282ddf8a51a147050d2c23d52a0072d4ae15c55370aa6",
   "files": [
     {
       "slot": "product",
       "file": "fall-rhythm-flashcards.pdf",
-      "bytes": 968605,
-      "sha256": "e9a4a57d6dbcbd8ff8112f6bdf7f5867253e095f62fe3279ad2881e1f6c9f9c1"
+      "bytes": 968317,
+      "sha256": "1c7d0d0295977baf8f6db276478d68d796c263b1be1e2675407b35a147b2ec88"
     },
     {
       "slot": "preview",
       "file": "fall-rhythm-flashcards-PREVIEW.pdf",
-      "bytes": 301765,
-      "sha256": "ddd103e6e9129863536ba398cd03e0a244004412290779801dd2d0314369405f"
+      "bytes": 301762,
+      "sha256": "a6ff3b4e1133c199ea79832ee4f67181694ad8e2d9a8d698f5a94336f6fd0de0",
+      "not_uploaded": "TpT already had a file of exactly this size"
     },
     {
       "slot": "thumb1",
@@ -41,50 +42,57 @@
       "sha256": "ab65e4eb3f3bbfaffb15fef7a6564695479f1f5665f3606c359025b371878005"
     }
   ],
-  "fix": [],
+  "fix": [
+    "description"
+  ],
+  "fix_verified": {
+    "description_chars": 1832,
+    "description_sha256": "6dd35ca0f8afff86c32c36c89be58c6ee2c2059f89a0295419d74bb0f0306bb7",
+    "verified_on_public_page": true
+  },
   "verified_by": "file cards on the edit page",
   "verdicts": [
     {
       "slot": "product",
       "file": "fall-rhythm-flashcards.pdf",
       "verdict": "match",
-      "before": "FallRhythmFlashcardsTracingWorksheetsTaTiTiRestHalfNoteK2.pdf Last updated: Oct 8, 2026 at 3:41 PM EST See Revision History 936.67 kB",
-      "after": "fallrhythmflashcards.pdf Last updated: Oct 8, 2026 at 3:41 PM EST See Revision History 945.9 kB"
+      "before": "FallRhythmFlashcardsTracingWorksheetsTaTiTiRestHalfNoteK2.pdf Last updated: Nov 17, 2026 at 3:47 PM EST See Revision History 945.9 kB",
+      "after": "fallrhythmflashcards.pdf Last updated: Nov 17, 2026 at 3:47 PM EST See Revision History 945.62 kB"
     },
     {
       "slot": "preview",
       "file": "fall-rhythm-flashcards-PREVIEW.pdf",
       "verdict": "match",
-      "before": "Preview demoFallRhythmFlashcardsTracingWorksheetsTaTiTiRestHalfNoteK217886781.pdf (300.45 kB) Last updated: Oct 8, 2026 at 3:41 PM EST See Revision History",
-      "after": "Preview fallrhythmflashcardsPREVIEW.pdf (294.69 kB) Last updated: Nov 17, 2026 at 3:47 PM EST See Revision History"
+      "before": "Preview demoFallRhythmFlashcardsTracingWorksheetsTaTiTiRestHalfNoteK217886781.pdf (294.69 kB) Last updated: Nov 17, 2026 at 3:47 PM EST See Revision History",
+      "after": "Preview demoFallRhythmFlashcardsTracingWorksheetsTaTiTiRestHalfNoteK217886781.pdf (294.69 kB) Last updated: Nov 17, 2026 at 3:47 PM EST See Revision History"
     },
     {
       "slot": "thumb1",
       "file": "cover.png",
       "verdict": "match",
-      "before": "Main Cover cover.png (28.54 kB) Last updated: Oct 8, 2026 at 3:41 PM EST",
-      "after": "Cancel Main Cover cover.png (27.98 kB) Last updated: Nov 17, 2026 at 4:47 PM EST"
+      "before": "Main Cover cover.png (27.98 kB) Last updated: Nov 17, 2026 at 4:47 PM EST",
+      "after": "Cancel Main Cover cover.png (27.98 kB) Last updated: Dec 4, 2026 at 4:23 PM EST"
     },
     {
       "slot": "thumb2",
       "file": "preview-1.png",
       "verdict": "match",
-      "before": "Thumbnail (Optional) preview1.png (33.33 kB) Last updated: Oct 8, 2026 at 3:41 PM EST",
-      "after": "Cancel Thumbnail (Optional) preview1.png (32.34 kB) Last updated: Nov 17, 2026 at 4:47 PM EST"
+      "before": "Thumbnail (Optional) preview1.png (32.34 kB) Last updated: Nov 17, 2026 at 4:47 PM EST",
+      "after": "Cancel Thumbnail (Optional) preview1.png (32.34 kB) Last updated: Dec 4, 2026 at 4:23 PM EST"
     },
     {
       "slot": "thumb3",
       "file": "preview-2.png",
       "verdict": "match",
-      "before": "Thumbnail (Optional) preview2.png (32.47 kB) Last updated: Oct 8, 2026 at 3:41 PM EST",
-      "after": "Cancel Thumbnail (Optional) preview2.png (31.84 kB) Last updated: Nov 17, 2026 at 4:47 PM EST"
+      "before": "Thumbnail (Optional) preview2.png (31.84 kB) Last updated: Nov 17, 2026 at 4:47 PM EST",
+      "after": "Cancel Thumbnail (Optional) preview2.png (31.84 kB) Last updated: Dec 4, 2026 at 4:23 PM EST"
     },
     {
       "slot": "thumb4",
       "file": "preview-3.png",
       "verdict": "match",
-      "before": "Thumbnail (Optional) preview3.png (30.52 kB) Last updated: Oct 8, 2026 at 3:41 PM EST",
-      "after": "Cancel Thumbnail (Optional) preview3.png (30.17 kB) Last updated: Nov 17, 2026 at 4:47 PM EST"
+      "before": "Thumbnail (Optional) preview3.png (30.17 kB) Last updated: Nov 17, 2026 at 4:47 PM EST",
+      "after": "Cancel Thumbnail (Optional) preview3.png (30.17 kB) Last updated: Dec 4, 2026 at 4:23 PM EST"
     }
   ],
   "save": "TpT answered the save (POST 302 https://www.teacherspayteachers.com/itemsDigital/editNext/17886781)"

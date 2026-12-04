@@ -1,20 +1,20 @@
 {
-  "at": "2026-11-17T02:22:14.349Z",
+  "at": "2026-12-04T20:27:08.571Z",
   "tool": "tools/tpt.js reupload",
   "url": "https://www.teacherspayteachers.com/Product/Winter-Rhythm-Bingo-30-Unique-Cards-Sixteenths-Dotted-Rhythms-Grades-3-6-17886793",
-  "marker_sha256": "a54a9a38b2e4491cc7caaf03c7b8aad919aca3853ad37f7d5802b7fa89e59d95",
+  "marker_sha256": "c73b2c3b984dd554f7321afacc9f3b47190b2f8f2301d112e220f0198fb9aeb8",
   "files": [
     {
       "slot": "product",
       "file": "winter-rhythm-bingo.pdf",
-      "bytes": 745748,
-      "sha256": "c328686b2da31d7e00fa03d07579c7c870380640ec5b696808b650f7db92aed1"
+      "bytes": 745463,
+      "sha256": "10d8389a58a42c88386bc8a14be96b5f2dd121194c59dc4d65970a844b974231"
     },
     {
       "slot": "preview",
       "file": "winter-rhythm-bingo-PREVIEW.pdf",
-      "bytes": 111544,
-      "sha256": "0b2c94b1ce0ab8bb5b37ae01da7d17cfcaf9f5522bac273a11692b2b9233ce7b"
+      "bytes": 111536,
+      "sha256": "7dafc361556a20d4136d983732c69c20889c2ac0774ecf8aa2879b6b91ac7371"
     },
     {
       "slot": "thumb1",
@@ -41,51 +41,58 @@
       "sha256": "b411ad213af3eaad5513d7d3cfeafe6183df95b5715a3d6191d71fb2aee586cf"
     }
   ],
-  "fix": [],
+  "fix": [
+    "description"
+  ],
+  "fix_verified": {
+    "description_chars": 2123,
+    "description_sha256": "befc6f5a73f19e804513cc0e8155ffec17cef4ed2670eab3516268b0d104c784",
+    "verified_on_public_page": true
+  },
   "verified_by": "file cards on the edit page",
   "verdicts": [
     {
       "slot": "product",
       "file": "winter-rhythm-bingo.pdf",
       "verdict": "match",
-      "before": "WinterRhythmBingo30UniqueCardsSixteenthsDottedRhythmsGrades36.pdf Last updated: Oct 8, 2026 at 3:42 PM EST See Revision History 727.91 kB",
-      "after": "winterrhythmbingo.pdf Last updated: Oct 8, 2026 at 3:42 PM EST See Revision History 728.27 kB"
+      "before": "WinterRhythmBingo30UniqueCardsSixteenthsDottedRhythmsGrades36.pdf Last updated: Nov 16, 2026 at 9:22 PM EST See Revision History 728.27 kB",
+      "after": "winterrhythmbingo.pdf Last updated: Nov 16, 2026 at 9:22 PM EST See Revision History 727.99 kB"
     },
     {
       "slot": "preview",
       "file": "winter-rhythm-bingo-PREVIEW.pdf",
       "verdict": "match",
-      "before": "Preview demoWinterRhythmBingo30UniqueCardsSixteenthsDottedRhythmsGrades3617886793.pdf (118.96 kB) Last updated: Oct 8, 2026 at 3:42 PM EST See Revision History",
-      "after": "Preview winterrhythmbingoPREVIEW.pdf (108.93 kB) Last updated: Nov 16, 2026 at 9:22 PM EST See Revision History"
+      "before": "Preview demoWinterRhythmBingo30UniqueCardsSixteenthsDottedRhythmsGrades3617886793.pdf (108.93 kB) Last updated: Nov 16, 2026 at 9:22 PM EST See Revision History",
+      "after": "Preview winterrhythmbingoPREVIEW.pdf (108.92 kB) Last updated: Dec 4, 2026 at 3:26 PM EST See Revision History"
     },
     {
       "slot": "thumb1",
       "file": "cover.png",
       "verdict": "match",
-      "before": "Main Cover cover.png (34.59 kB) Last updated: Oct 8, 2026 at 3:42 PM EST",
-      "after": "Cancel Main Cover cover.png (34.07 kB) Last updated: Nov 16, 2026 at 10:22 PM EST"
+      "before": "Main Cover cover.png (34.07 kB) Last updated: Nov 16, 2026 at 10:22 PM EST",
+      "after": "Cancel Main Cover cover.png (34.07 kB) Last updated: Dec 4, 2026 at 4:26 PM EST"
     },
     {
       "slot": "thumb2",
       "file": "preview-1.png",
       "verdict": "match",
-      "before": "Thumbnail (Optional) preview1.png (30.88 kB) Last updated: Oct 8, 2026 at 3:42 PM EST",
-      "after": "Cancel Thumbnail (Optional) preview1.png (30.11 kB) Last updated: Nov 16, 2026 at 10:22 PM EST"
+      "before": "Thumbnail (Optional) preview1.png (30.11 kB) Last updated: Nov 16, 2026 at 10:22 PM EST",
+      "after": "Cancel Thumbnail (Optional) preview1.png (30.11 kB) Last updated: Dec 4, 2026 at 4:26 PM EST"
     },
     {
       "slot": "thumb3",
       "file": "preview-2.png",
       "verdict": "match",
-      "before": "Thumbnail (Optional) preview2.png (35.67 kB) Last updated: Oct 8, 2026 at 3:42 PM EST",
-      "after": "Cancel Thumbnail (Optional) preview2.png (35.23 kB) Last updated: Nov 16, 2026 at 10:22 PM EST"
+      "before": "Thumbnail (Optional) preview2.png (35.23 kB) Last updated: Nov 16, 2026 at 10:22 PM EST",
+      "after": "Cancel Thumbnail (Optional) preview2.png (35.23 kB) Last updated: Dec 4, 2026 at 4:26 PM EST"
     },
     {
       "slot": "thumb4",
       "file": "preview-3.png",
       "verdict": "match",
-      "before": "Thumbnail (Optional) preview3.png (42.25 kB) Last updated: Oct 8, 2026 at 3:42 PM EST",
-      "after": "Cancel Thumbnail (Optional) preview3.png (41.63 kB) Last updated: Nov 16, 2026 at 10:22 PM EST"
+      "before": "Thumbnail (Optional) preview3.png (41.63 kB) Last updated: Nov 16, 2026 at 10:22 PM EST",
+      "after": "Cancel Thumbnail (Optional) preview3.png (41.63 kB) Last updated: Dec 4, 2026 at 4:26 PM EST"
     }
   ],
-  "save": "TpT answered the save (POST 302)"
+  "save": "TpT answered the save (POST 302 https://www.teacherspayteachers.com/itemsDigital/editNext/17886793)"
 }
