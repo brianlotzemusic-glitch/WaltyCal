@@ -53,7 +53,6 @@ GOOD TO KNOW
 
 Billboard and Hot 100 are trademarks of their owner, named only to describe the chart students listen to; this resource is not affiliated with Billboard. Logic Pro is a trademark of Apple Inc., named only to describe compatibility. This resource is not affiliated with Apple.
 
-Designed with the help of digital and AI tools, and checked by hand.
 ```
 
 ## 3. Grades

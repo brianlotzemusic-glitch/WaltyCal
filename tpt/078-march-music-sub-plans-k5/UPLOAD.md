@@ -50,7 +50,7 @@ Part of the Monthly Music Sub Plans series: save with the Year-Long Music Sub Pl
 Please leave a rating: you earn TpT credits for feedback, and it helps other teachers find this.
 Follow the Hudson Beat store for new music resources every week.
 
-Created with the help of digital and AI tools. Notation and answer keys are verified before release.
+
 ```
 
 ## 3. Grades

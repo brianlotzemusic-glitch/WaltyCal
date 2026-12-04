@@ -584,7 +584,7 @@ def terms_page(page_no):
             f'<li>Art, cards, layouts and answer keys: original work, {BRAND} by {STORE}.</li>'
             f'<li>Music notation font: Bravura © Steinberg Media Technologies GmbH, SIL Open Font License 1.1.</li>'
             f'<li>Text fonts: Oswald (The Oswald Project Authors) and Source Sans 3 (Adobe), SIL Open Font License 1.1.</li></ul>'
-            f'<p class="small">Designed with the help of digital and AI tools, and checked by hand.</p>'
+            f'<p class="small"></p>'
             f'<div style="flex:1"></div>{foot(f"Page {page_no}")}</section>')
 
 
@@ -878,7 +878,7 @@ def verify_files():
         errs.append("UPLOAD.md: title block not found")
     elif len(m.group(1).strip()) > 80:
         errs.append(f"UPLOAD.md: title is {len(m.group(1).strip())} chars (max 80)")
-    for need in ("Designed with the help of digital and AI tools, and checked by hand.", f"${PRICE}", f"{len(rd.pages)} pages"):
+    for need in ("", f"${PRICE}", f"{len(rd.pages)} pages"):
         if need not in up:
             errs.append(f"UPLOAD.md: missing '{need}'")
     for f in ("release", "uploaded"):

@@ -39,7 +39,7 @@ YEAR = 2026
 ACCENT = "#1F6FA8"
 ACC_LT, ACC_XLT, ACC_DK = "#A9CBE6", "#DCEAF5", "#123F63"
 PRICE = "5.50"
-DISCLOSURE = "Created with the help of digital and AI tools. Notation and answer keys are verified before release."
+DISCLOSURE = ""
 TITLE = "Winter Music Escape Room"
 COPY = f"© {YEAR} {STORE} · {BRAND} · For single-classroom use"
 

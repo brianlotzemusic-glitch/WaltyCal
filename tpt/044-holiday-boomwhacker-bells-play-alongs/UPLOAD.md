@@ -51,7 +51,7 @@ Match the color of each note or block to your tube, bell or bar. The standard co
 
 Boomwhackers® is a registered trademark of Whacky Music, Inc. This resource is not affiliated with, sponsored or endorsed by Whacky Music, Inc.
 
-Created with the help of digital and AI tools. Notation and answer keys are verified before release.
+
 ```
 
 ## 3. Grades

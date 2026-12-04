@@ -3,7 +3,7 @@
 Fields follow the order of TpT's "Add a resource" form. This is a **ZIP bundle** sold as an ordinary Digital Download (template: tpt/030-dmp1-units-1-6-bundle, tpt/093-color-by-note-growing-bundle). The 13 member listings (tpt/014 to tpt/026) are not touched, re-uploaded or changed. A native TpT Bundle is a later upgrade (TPT-FACTORY.md "Bundles"). No hero art: the collage of the 13 member covers is the art (nothing logged in tpt/_art/USAGE.md).
 
 **Files to attach**
-- Resource (digital download): `dmp2-projects-bundle.zip` (12.0 MB, 40 files, folder "DMP2 Projects Bundle - Hudson Beat"): `00 START HERE - Bundle Guide.pdf` (4 pages, built here) plus one numbered folder per project (01 to 13) holding that kit's PDF, intro deck (.pptx) and deck PDF, the same three files each kit's own ZIP ships, copied unchanged from tpt/014, tpt/015, tpt/016, tpt/017, tpt/018, tpt/019, tpt/020, tpt/021, tpt/022, tpt/023, tpt/024, tpt/025, tpt/026 (`gen.py --check` proves each byte-identical by SHA-256). Previews, gen.py, QA.md and work files are not included.
+- Resource (digital download): `dmp2-projects-bundle.zip` (13.3 MB, 40 files, folder "DMP2 Projects Bundle - Hudson Beat"): `00 START HERE - Bundle Guide.pdf` (4 pages, built here) plus one numbered folder per project (01 to 13) holding that kit's PDF, intro deck (.pptx) and deck PDF, the same three files each kit's own ZIP ships, copied unchanged from tpt/014, tpt/015, tpt/016, tpt/017, tpt/018, tpt/019, tpt/020, tpt/021, tpt/022, tpt/023, tpt/024, tpt/025, tpt/026 (`gen.py --check` proves each byte-identical by SHA-256). Previews, gen.py, QA.md and work files are not included.
 - Thumbnails, in order: `cover.png`, `preview-1.png`, `preview-2.png`, `preview-3.png` (all 2000 x 2000).
 - Preview file: `dmp2-projects-bundle-PREVIEW.pdf`, 4 watermarked pages (guide start page, project list, two real member pages: FX Deep Dive and Royalty Free).
 
@@ -56,7 +56,7 @@ Logic Pro and Apple Loops are products of Apple Inc., and Billboard is a tradema
 Please leave a rating: you earn TpT credits for feedback, and it helps other teachers find this bundle.
 Follow the Hudson Beat store for new music resources every week.
 
-Created with the help of digital and AI tools. Notation and answer keys are verified before release.
+
 ```
 
 ## 3. Grades

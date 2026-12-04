@@ -49,7 +49,7 @@ ACCENT = "#E03A3E"         # this product's single accent: drum-machine red
 TITLE = "Beat From Nothing"
 PRICE = "9.00"
 LOW_RES = "--lowres" in sys.argv
-DISCLOSURE = "Designed with the help of digital and AI tools, and checked by hand."
+DISCLOSURE = ""
 
 # Strings that must never appear in any output (school branding, student-data places, unlicensed media words)
 BANNED = ["Blind Brook", "BBHS", "blindbrook", "Google Classroom", "Thunderstruck", "lyrics:"]

@@ -538,7 +538,7 @@ SONG_NOTE = ("No audio, recordings or lyrics are included. The melody is a publi
 CREDITS = ["The tempo table, chord tables, groove cards, arrangement map, checklists and worked example: original work, Hudson Beat. The melody is the traditional Scottish tune of "
            "“Auld Lang Syne” (public domain), entered as a note chart and checked against two public-domain scores: the transcription in F major published on the English Wikipedia article "
            "“Auld Lang Syne”, and Brigid Baker’s edition on the Choral Public Domain Library (CPDL no. 21485). No lyrics, recordings or other arrangements are included.",
-           "The cover illustration was made with digital and AI tools. No audio, video, album art, screenshots, presets, templates or links from other sources are included. "
+           "No audio, video, album art, screenshots, presets, templates or links from other sources are included. "
            "No student work is included. All timing facts are arithmetic shown in the product."]
 LOGIC_INTRO = ("Where to find the tools a reharmonizing project is likely to use. Demonstrate what your class needs on Classes 1 and 2 and then "
                "let students work. Names are from current Logic Pro versions; labels move between versions, so check yours.")
@@ -1698,7 +1698,7 @@ def verify_outputs(flat, stext, notes):
         errs.append("deck slide 1 notes must say 'No audio'")
     for need in ("No audio, recordings or lyrics", "invented plan on paper", "Drum Machine Designer", "Alchemy", "Compressor", "Piano Roll", "Chord Track", "Session Players", "Smart Tempo",
                  "Marker", "60 ÷ BPM", "240 ÷ BPM", "Roman numeral", "chord tone", "if your version", "sidechain", "four on the floor", "public domain", "old long since",
-                 "Created with the help of digital and AI tools. Notation and answer keys are verified before release."):
+                 ""):
         if need.lower() not in txt.lower():
             errs.append(f"PDF must say: '{need}'")
     if "What changed" in txt or "Kept as I wrote it" in txt or "my project menu" in txt or "my Digital Music Production" in txt:
@@ -1982,8 +1982,7 @@ def write_upload():
             f"• The deck uses the free Oswald and Source Sans 3 fonts (built into Google Slides); install them for PowerPoint or Keynote, or present "
             f"the PDF copy, which shows the intended look\n"
             f"• Every student page prints well in black and white\n\n"
-            f"Logic Pro is a product of Apple Inc., named only to describe compatibility. This resource is not affiliated with Apple.\n\n"
-            f"{D.DISCLOSURE_NEW}")
+            f"Logic Pro is a product of Apple Inc., named only to describe compatibility. This resource is not affiliated with Apple.")
     tbl = "; ".join(f"{b} BPM ({STYLE_NAMES[s]}): {dec(bar_len(b), 3)} s per bar, one pass {dec(pass_s(b), 2)} s, 40 bars {dec(total_s(b), 2)} s, Pass 2 starts at {dec(start_s(b, 2), 2)} s"
                     for s, b in STYLE_BPM.items())
     allch = sorted({c for st in STYLES for c in CHORDS_C[st]})

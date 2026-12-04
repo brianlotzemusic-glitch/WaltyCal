@@ -38,7 +38,7 @@ PREVIEW_PNGS = [os.path.join(HERE, f"preview-{i}.png") for i in (1, 2, 3)]
 UPLOAD = os.path.join(HERE, "UPLOAD.md")
 TPT_JSON = os.path.join(HERE, "tpt.json")
 HERO = os.path.join(HERE, "art", "hero.png")
-DISCLOSURE = "Created with the help of digital and AI tools. Notation and answer keys are verified before release."
+DISCLOSURE = ""
 BANNED = ["Blind Brook", "BBHS", "blindbrook", "Google Classroom"]
 GUIDE_PAGES = 4
 

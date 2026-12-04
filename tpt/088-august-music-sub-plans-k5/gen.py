@@ -43,7 +43,7 @@ ACCENT = "#9A6500"        # August pencil gold-brown (the hero art's blue fills 
 ACCENT_LIGHT = "#F2C94C"       # pencil yellow, used for drawing fills
 TITLE = "August Music Sub Plans"
 PRICE = "15.00"
-DISCLOSURE = "Created with the help of digital and AI tools. Notation and answer keys are verified before release."
+DISCLOSURE = ""
 LISTING_TITLE = "August Music Sub Plans K-5 | Back to School, Instruments | No Prep, No Tech"
 FALLBACK_TITLE = "August Music Sub Plans K-5 | Word Rhythms, Games, Jobs | No Prep, No Tech"
 TAGS = ["Back to School", "Worksheets", "Printables", "Activities"]
@@ -665,23 +665,16 @@ def pic(name, size=70, accent=ACCENT_LIGHT):
         o.append('<path d="M24 11 L44 36 M76 11 L56 36" fill="none" stroke="#000" stroke-width="3.6" stroke-linecap="round"/>')
         o.append('<circle cx="24" cy="11" r="4.6" fill="#fff" stroke="#000" stroke-width="2.4"/><circle cx="76" cy="11" r="4.6" fill="#fff" stroke="#000" stroke-width="2.4"/>')
     elif name == "guitar":
-        # a guitar: a two-curved body with a round sound hole and a bridge, a long neck with a head, and three strings
-        o.append('<rect x="45" y="6" width="10" height="40" rx="2" fill="#fff" ' + S + '/>')
-        o.append('<rect x="42" y="5" width="16" height="12" rx="3" fill="#fff" ' + S + '/>')
-        o.append(f'<path d="M50 34 C62 34 66 44 62 52 C74 56 78 70 74 82 C70 95 30 95 26 82 C22 70 26 56 38 52 C34 44 38 34 50 34 Z" fill="{accent}" {S}/>')
-        o.append('<circle cx="50" cy="66" r="7" fill="#fff" stroke="#000" stroke-width="2.4"/>')
-        o.append('<path d="M42 84 L58 84" fill="none" stroke="#000" stroke-width="3" stroke-linecap="round"/>')
-        o.append('<path d="M48 17 L48 84 M50 17 L50 84 M52 17 L52 84" fill="none" stroke="#000" stroke-width="0.9"/>')
+        # label picture: a code-drawn guitar read as a ukulele, so this shows the instrument's name in a clean label box
+        o.append(f'<rect x="7" y="28" width="86" height="44" rx="9" fill="{accent}" {S}/>')
+        o.append(text(50, 58.5, "GUITAR", 24, 700, fill="#000", extra='textLength="58" lengthAdjust="spacingAndGlyphs"'))
     elif name == "heart":
         o.append(f'<path d="M50 88 C 14 62 10 34 26 22 C 38 14 48 22 50 32 C 52 22 62 14 74 22 C 90 34 86 62 50 88 Z" fill="{accent}" {S}/>')
         o.append(f'<path d="M26 40 C 28 34 32 31 37 31" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>')
     elif name == "recorder":
-        # a recorder: a tapered beak mouthpiece at the top with a small window, a long tube with a row of finger holes, and a flared foot; tilted
-        body = (f'<path d="M45 9 L55 9 L57 24 L57 78 L61 90 L39 90 L43 78 L43 24 Z" fill="{accent}" {S}/>'
-                '<rect x="45" y="25" width="10" height="6" rx="1.5" fill="#fff" stroke="#000" stroke-width="2.2"/>'
-                '<path d="M43 36 L57 36" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round"/>'
-                + "".join(f'<circle cx="50" cy="{y}" r="2.9" fill="#fff" stroke="#000" stroke-width="2"/>' for y in (44, 53, 62, 71)))
-        o.append(f'<g transform="rotate(25 50 50)">{body}</g>')
+        # label picture: a code-drawn recorder read as a clarinet, so this shows the instrument's name in a clean label box
+        o.append(f'<rect x="7" y="28" width="86" height="44" rx="9" fill="{accent}" {S}/>')
+        o.append(text(50, 58.5, "RECORDER", 20, 700, fill="#000", extra='textLength="74" lengthAdjust="spacingAndGlyphs"'))
     elif name == "trumpet":
         # a trumpet from the side: a mouthpiece on the left, a straight tube with three valves on top, a loop of tubing underneath, and a flared bell on the right
         o.append('<path d="M26 55 L26 70 C26 84 66 84 66 70 L66 55" fill="none" stroke="#000" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>')
@@ -1124,7 +1117,7 @@ PIC_INNER = {nm: re.sub(r'^<svg[^>]*><g>|</g></svg>$', "", pic(nm, 100)) for nm 
 
 def d5_k2(n, watermark=False, key=False):
     tr = "".join(f'<div class="box" style="padding:4pt 8pt">{svg(118, 46, dotted(w, 40, 118))}</div>' for w in TRACE)
-    inner = (f'<div class="part">A · Match<small>Draw a line from each word to its picture.</small></div>{match_svg(key)}'
+    inner = (f'<div class="part">A · Match<small>Draw a line from each word to its picture or label.</small></div>{match_svg(key)}'
              f'<div class="part" style="margin-top:10pt">B · Trace the words</div>'
              f'<div style="display:grid;grid-template-columns:1fr 1fr;gap:8pt 14pt">{tr}</div>'
              f'<div class="part" style="margin-top:12pt">C · Draw your favorite instrument</div>'
@@ -1864,8 +1857,8 @@ FACTS = [  # (fact, source)
      "https://www.bls.gov/ooh/media-and-communication/announcers.htm (fetched 27 Nov 2026: radio announcers and talk show hosts put guests on the air, take calls from listeners and 'discuss issues with listeners'; the pages do not mention singing or songs)."),
     ("Music teacher helps students learn about music; most music jobs need listening and teamwork; the three music class habits (listen, take turns, take care of instruments) are original suggestions for a class, not facts about any school; a bell rings when struck or shaken; a pencil taps; shoes step; book pages flip; every name has a syllable rhythm",
      "General statements and original teaching suggestions with no dates, names or numbers; no external source needed."),
-    ("Drawings: the guitar, recorder, trumpet, drum, bell, pencil, book, ruler, shoe, clock, heart and star are simple drawings made in code, labeled by name, and drawn to match every sentence that mentions them (guitar: a body with a round sound hole, neck and strings, matching 'a string instrument that a player plucks or strums'; "
-     "recorder: a tilted tube with a beak mouthpiece, a window and finger holes, matching 'a woodwind you blow into, with a row of finger holes' and agreeing with the recorder in the cover art; trumpet: a mouthpiece, three valves on top, a loop of tubing and a flared bell, matching 'a brass instrument with a bell, valves and a mouthpiece'; "
+    ("Pictures: the trumpet, drum, bell, pencil, book, ruler, shoe, clock, heart and star are simple drawings made in code, labeled by name, and drawn to match every sentence that mentions them (the guitar and recorder are name label boxes on the Day 5 match page, because code-drawn versions were not accurate enough; the recorder in the cover art is pre-made art); "
+     "trumpet: a mouthpiece, three valves on top, a loop of tubing and a flared bell, matching 'a brass instrument with a bell, valves and a mouthpiece'; "
      "drum: a round drum with two sticks above it, matching 'an instrument that you tap with a hand or a stick'; ruler: ticks with no numbers, like the ruler in the cover art; bell: a handbell with a handle and a clapper, matching 'rings when it is struck or shaken')",
      "Checked at 250 dpi for recognizability by looking at each drawing alone, and against the text of every page that uses it."),
     ("Basic vocabulary used in the bingo clues: drum, beat, bell, listen, music, friends, share, welcome, August; beat = steady pulse; syllable = one part of a word; chant = words said in rhythm",
@@ -1884,7 +1877,7 @@ def sources_md():
 Every date, name and fact printed in the product, with where it was checked (WebFetch or WebSearch, 27 Nov 2026, unless a line says otherwise). Pages {IX['d1_plan']}-{IX['d1_35']} are Day 1 (the reading), pages {IX['d3_plan']}-{IX['d3_35']} are Day 3 (sounds of a school),
 pages {IX['d6_plan']}-{IX['d6_35']} are Day 6 (jobs), page {IX['facts']} is the August facts page, page {IX['d8_quiz']} is the bingo clue list. Wording is kept to the basics the sources agree on, in our own words.
 No lyrics, recordings, speeches or sheet music are used and none is needed: the sub never performs or sings anything. No piece of music, album, band or recording is named. No poem by another author is quoted (the four-line poem is original). No copyrighted characters.
-Objects are shown as simple drawings made in code (guitar, recorder, trumpet, drum, bell, pencil, book, ruler, shoe, clock, heart, star) and are labeled by name. The hero art on the cover (backpack, books, apple, recorder, ruler, pencil) is the pre-made art in art/hero.png (its blue fills are recolored to the gold-brown accent at build time); its recorder agrees with the sentence that a recorder is a woodwind.
+Objects are shown as simple drawings made in code (trumpet, drum, bell, pencil, book, ruler, shoe, clock, heart, star) and are labeled by name; the guitar and recorder are shown as name label boxes. The hero art on the cover (backpack, books, apple, recorder, ruler, pencil) is the pre-made art in art/hero.png (its blue fills are recolored to the gold-brown accent at build time); its recorder agrees with the sentence that a recorder is a woodwind.
 
 Pages that could NOT be fetched (so nothing printed rests only on them): dsokids.com/the-instruments (404); britannica.com recorder and kennedy-center.org instrument guide (403; a Britannica search snippet calls the recorder a wind instrument of the fipple flute class); mayoclinic.org relaxation techniques (403); noaa.gov meteorological-seasons education page (404; the ncei.noaa.gov page was fetched instead); the Met Office seasons page (404 after redirect); nces.ed.gov SASS page (fetched, but no start-date information).
 Where sources are silent (the Southern Hemisphere months on the NOAA/NCEI page: timeanddate.com states them), the product prints the safer wording. The pages make no "first" claims and print no years at all. No percentage of schools or students is printed.

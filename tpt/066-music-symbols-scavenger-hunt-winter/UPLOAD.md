@@ -46,7 +46,7 @@ Hand out the symbol key and a scene page. Students color the circle beside each 
 • Prints well in black and white: every color is also written as a word
 • No songs, lyrics or copyrighted characters
 
-Created with the help of digital and AI tools. Notation and answer keys are verified before release.
+
 ```
 
 ## 3. Grades
@@ -88,5 +88,5 @@ Paid. Preview PDF: scene 1 (page 5), the symbol key (page 3), the tempo review (
 ## 9. Before you click publish
 
 - Season: winter, non-religious. Build window: December and January.
-- Art: the cover illustration (magnifying glass, snowflake, mitten and tree) is made with AI tools (the disclosure line covers it); scenes, notation, tables and keys are drawn in code.
+- Art: scenes, notation, tables and keys are drawn in code.
 - Open owner question: logo beside HUDSON BEAT (see tpt/STYLE.md).

@@ -56,7 +56,7 @@ ACCENT = "#E8731A"         # this product's single accent: Halloween orange (tpt
 TITLE = "Spooky Tunes"
 PRICE = "12.00"
 LOW_RES = "--lowres" in sys.argv
-DISCLOSURE = "Designed with the help of digital and AI tools, and checked by hand."
+DISCLOSURE = ""
 
 # Strings that must never appear in any output or in any file in this folder (school branding, LMS, the owner's
 # third-party classroom video). Split so that this file itself never contains them.

@@ -51,7 +51,6 @@ Every rhythm is engraved with a professional music font and was checked by compu
 • Prints well in black and white
 • All lessons, chants, games, words and art are original. No songs, lyrics or copyrighted characters
 
-Designed with the help of digital and AI tools, and checked by hand.
 ```
 
 ## 3. Grades

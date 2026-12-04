@@ -337,7 +337,7 @@ SONG_NOTE = ("No audio, recordings, lyrics or notation are included, and no exis
 VOICE_NOTE = ("Students make their OWN groove. They do not sample recordings, videos or games, and they do not copy anyone else’s patterns. The sounds are the ones that come with Logic Pro or ones the students record themselves.")
 CREDITS = ["The timing page, the ratio and LCM pages, the loop grids, the cycle map, the layer table, the layer map, the checklists and the worked example: original work, Hudson Beat. "
            "The five patterns are original; no recording, notation or published pattern is included. The cultural and rhythm notes are summarized from the sources listed on page " + str(pg("culture")) + ".",
-           "The cover illustration was made with digital and AI tools. No audio, video, album art, screenshots, presets, templates or "
+           "No audio, video, album art, screenshots, presets, templates or "
            "chart data from other sources are included. No student work is included. The mixing guidance is general practice, "
            "given as starting points to set by ear."]
 LOGIC_INTRO = ("Where to find the tools a Layered Drum Groove is likely to use. Demonstrate what your class needs on Classes 1 and 2 and then "
@@ -1819,7 +1819,7 @@ def verify_outputs(flat, stext, notes):
     for need in ("No audio, recordings, lyrics or notation", "invented plan on paper", "polyrhythm", "cross-rhythm", "call and response", "least common multiple", "Step Sequencer", "Drum Machine Designer",
                  "loop", "cycle", "layer", "bell", "shaker", "pan", "166.67", "720 ÷ BPM", "15 ÷ BPM", "60 ÷ BPM", "48 steps", "90 BPM", "8 seconds", "16th-note",
                  "if your version", "0 dBFS", "step grid", "listening descriptions" if False else "starting idea", "Kwanzaa", "secular", "African American", "Nguzo Saba", "another theme",
-                 "Created with the help of digital and AI tools. Notation and answer keys are verified before release."):
+                 ""):
         if need.lower() not in txt.lower().replace("- ", "-"):
             errs.append(f"PDF must say: '{need}'")
     if "What changed" in txt or "Kept as I wrote it" in txt or "my project menu" in txt or "my Digital Music Production" in txt:
@@ -2185,8 +2185,7 @@ def write_upload():
             f"Logic Pro is a product of Apple Inc., named only to describe compatibility. This resource is not affiliated with Apple.\n\n"
             f"Part of the Hudson Beat Logic Pro project series\n"
             f"Please leave a rating: you earn TpT credits for feedback, and it helps other teachers find this\n"
-            f"Follow the Hudson Beat store for new music resources every week\n\n"
-            f"{D.DISCLOSURE_NEW}")
+            f"Follow the Hudson Beat store for new music resources every week")
     sources = sources_text("## 9. SOURCES (every cultural and rhythm claim and its URL)")
     md = f"""# UPLOAD: Layered Drum Groove, original Logic Pro project (TpT 101)
 

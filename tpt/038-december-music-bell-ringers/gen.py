@@ -44,7 +44,7 @@ STORE = "Brian Lotze"
 BRAND = "Hudson Beat"
 YEAR = 2026
 ACCENT = "#2B7FB8"   # icy blue: the one accent of this product
-DISCLOSURE = "Created with the help of digital and AI tools. Notation and answer keys are verified before release."
+DISCLOSURE = ""
 TITLE = "December Music Bell-Ringers"
 PRICE = "4.50"
 

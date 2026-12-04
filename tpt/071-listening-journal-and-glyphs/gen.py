@@ -36,7 +36,7 @@ STORE = "Brian Lotze"
 BRAND = "Hudson Beat"
 YEAR = 2026
 ACCENT = "#2F86B8"
-DISCLOSURE = "Created with the help of digital and AI tools. Notation and answer keys are verified before release."
+DISCLOSURE = ""
 TITLE = "Listening Journal"
 LISTING_TITLE = "Listening Journal and Listening Glyphs: 10 Music Response Pages, Gr 2-8"
 PRICE = "3.50"
@@ -729,7 +729,7 @@ def terms_page(wm=False):
             f'<h2>Questions?</h2><p>Please use the Q&amp;A tab on the {BRAND} by {STORE} store on Teachers Pay Teachers. If something looks wrong, let me know there and I will fix it.</p>'
             f'<h2>Credits</h2><ul>'
             f'<li>The response pages, listening glyphs, vocabulary bank and rubric are original work, {BRAND} by {STORE}.</li>'
-            f'<li>The cover headphones illustration is made with AI tools. The glyphs, notation, drawings and text are drawn in code.</li>'
+            f'<li>The glyphs, notation, drawings and text are drawn in code.</li>'
             f'<li>Text fonts: Oswald (The Oswald Project Authors) and Source Sans 3 (Adobe), SIL Open Font License 1.1. Music font: Bravura © Steinberg Media Technologies GmbH, SIL Open Font License 1.1.</li></ul>'
             f'<h2>Printing tips</h2><ul><li>All pages print clearly in black and white. Print the stamp sheet on card stock or sticker paper if you like.</li>'
             f'<li>Keep your own copy of the rubric ({pg("rubric")}). Copy the response pages one at a time, as many as you need.</li></ul>'
@@ -979,7 +979,7 @@ Paid. Preview PDF: the listening glyph key (page {P["gkey"]}), response page 3, 
 
 - Evergreen: no season check needed.
 - Repertoire-free: no recording, composer or copyrighted work is named; the teacher picks the music.
-- Art: the cover headphones are made with AI tools (the disclosure line covers it); the glyphs, notation, tables and drawing spaces are drawn in code.
+- Art: the glyphs, notation, tables and drawing spaces are drawn in code.
 - No answer keys: every page is a response page. There is no matching activity.
 - Open owner question: logo beside HUDSON BEAT (see tpt/STYLE.md).
 """

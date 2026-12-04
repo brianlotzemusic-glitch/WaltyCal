@@ -1963,7 +1963,7 @@ def verify_outputs(flat, stext, notes):
         errs.append("deck slide 1 notes must say 'No audio'")
     for need in ("No audio, recordings, lyrics, notation, presets", "invented plan on paper", "Alchemy", "Retro Synth", "init patch", "oscillator", "envelope", "LFO", "cutoff", "automation",
                  "macro", "120 BPM", "440 × 2", "60 ÷ BPM", "240 ÷ BPM", "3840 ÷ BPM", "midnight", "countdown", "32 seconds", "ADSR", "if your version", "0 dBFS", "starting idea", "any occasion",
-                 "Created with the help of digital and AI tools. Notation and answer keys are verified before release."):
+                 ""):
         if need.lower() not in txt.lower().replace("- ", "-"):
             errs.append(f"PDF must say: '{need}'")
     if "What changed" in txt or "Kept as I wrote it" in txt or "my project menu" in txt or "my Digital Music Production" in txt:
@@ -2219,8 +2219,7 @@ def write_upload():
             f"Logic Pro, Alchemy and Retro Synth are products of Apple Inc., named only to describe compatibility. This resource is not affiliated with Apple.\n\n"
             f"Part of the Hudson Beat Logic Pro project series\n"
             f"Please leave a rating: you earn TpT credits for feedback, and it helps other teachers find this\n"
-            f"Follow the Hudson Beat store for new music resources every week\n\n"
-            f"{D.DISCLOSURE_NEW}")
+            f"Follow the Hudson Beat store for new music resources every week")
     md = f"""# UPLOAD: New Year, New Sound, original Logic Pro project (TpT 105)
 
 These fields follow the order of TpT's "Add a resource" form. `tools/tpt.js publish` reads the title and description from the code blocks under 1 and 2, and everything else from `tpt.json`. This file is written by `gen.py`; edit the text there.

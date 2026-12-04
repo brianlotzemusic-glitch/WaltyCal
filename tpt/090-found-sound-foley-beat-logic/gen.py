@@ -327,7 +327,7 @@ VOICE_NOTE = ("Students record their OWN found sounds. They do not sample songs,
               "paper, tape, cardboard and small bells. No glass, no knives, no blades, and the volume stays low.")
 CREDITS = ["The timing page, the role table, the step grids, the swing drawing, the checklists and the worked example: original work, Hudson Beat. "
            "No melodies, lyrics, recordings or published editions are included.",
-           "The cover illustration was made with digital and AI tools. No audio, video, album art, screenshots, presets, templates, links or "
+           "No audio, video, album art, screenshots, presets, templates, links or "
            "chart data from other sources are included. No student work is included. The recording and mixing guidance is general practice, "
            "given as starting points to set by ear."]
 LOGIC_INTRO = ("Where to find the tools a Gift Wrap Foley Beat is likely to use. Demonstrate what your class needs on Classes 1 and 2 and then "
@@ -1761,7 +1761,7 @@ def verify_outputs(flat, stext, notes):
                  "high-pass", "headroom", "Step Sequencer", "Drum Machine Designer", "if your version", "any paper and boxes", "permission", "No glass", "adult", "16th-note", "15 ÷ BPM", "240 ÷ BPM",
                  "kick", "snare", "hat", "percussion", "role table", "step grid", "arrangement", "intro", "build", "groove", "outro", "0 dBFS", "start with a small move", "listening descriptions",
                  "Not every family wraps gifts",
-                 "Created with the help of digital and AI tools. Notation and answer keys are verified before release."):
+                 ""):
         if need.lower() not in txt.lower().replace("- ", "-").replace("postproduction", "post-production"):
             errs.append(f"PDF must say: '{need}'")
     if "What changed" in txt or "Kept as I wrote it" in txt or "my project menu" in txt or "my Digital Music Production" in txt:
@@ -2022,8 +2022,7 @@ def write_upload():
             f"Logic Pro is a product of Apple Inc., named only to describe compatibility. This resource is not affiliated with Apple.\n\n"
             f"Part of the Hudson Beat Logic Pro project series\n"
             f"Please leave a rating: you earn TpT credits for feedback, and it helps other teachers find this\n"
-            f"Follow the Hudson Beat store for new music resources every week\n\n"
-            f"{D.DISCLOSURE_NEW}")
+            f"Follow the Hudson Beat store for new music resources every week")
     md = f"""# UPLOAD: Gift Wrap Foley Beat, original Logic Pro project (TpT 090)
 
 These fields follow the order of TpT's "Add a resource" form. `tools/tpt.js publish` reads the title and description from the code blocks under 1 and 2, and everything else from `tpt.json`. This file is written by `gen.py`; edit the text there.

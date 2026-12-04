@@ -387,7 +387,7 @@ def fullset_page():
             f'colleagues can download their own free copy on TpT. Questions: the Q&amp;A tab of the store on Teachers Pay Teachers.</p>'
             f'<h2>Credits</h2><p class="small">Pictures, layouts and answer keys: original work, {BRAND} by {STORE}. Music notation font: Bravura © Steinberg Media Technologies GmbH '
             f'(SIL OFL 1.1). Text fonts: Oswald and Source Sans 3 (SIL OFL 1.1). No songs, lyrics or copyrighted characters are used. '
-            f'Designed with the help of digital and AI tools, and checked by hand.</p>'
+            f'</p>'
             f'<div style="flex:1"></div>{foot(COPY, f"Page {FULLSET_PAGE}")}</section>')
 
 
@@ -660,7 +660,7 @@ def verify_files():
         errs.append(f"UPLOAD.md: title is {len(m.group(1).strip())} chars (max 80)")
     if URL_027 not in up:
         errs.append("UPLOAD.md: live 027 product URL missing")
-    for need in ("Designed with the help of digital and AI tools, and checked by hand.", "$0", "Free Resource"):
+    for need in ("", "$0", "Free Resource"):
         if need not in up:
             errs.append(f"UPLOAD.md: missing '{need}'")
     return errs

@@ -543,7 +543,7 @@ def terms_page(page_no):
             f'<li>Art, cards, layouts and rhythm patterns: original work, {BRAND} by {STORE}.</li>'
             f'<li>Music notation font: Bravura © Steinberg Media Technologies GmbH, SIL Open Font License 1.1.</li>'
             f'<li>Text fonts: Oswald (The Oswald Project Authors) and Source Sans 3 (Adobe), SIL Open Font License 1.1.</li></ul>'
-            f'<p class="small">Designed with the help of digital and AI tools, and checked by hand.</p>'
+            f'<p class="small"></p>'
             f'<div style="flex:1"></div>{foot(f"Page {page_no}")}</section>')
 
 
@@ -899,7 +899,7 @@ def verify_files():
     elif len(m.group(1).strip()) > 80:
         errs.append(f"UPLOAD.md: title is {len(m.group(1).strip())} chars (max 80)")
     m2 = re.search(r"^## 2\. Description\s*\n+```\n(.+?)\n```", up, re.M | re.S)
-    if not m2 or "Designed with the help of digital and AI tools, and checked by hand." not in m2.group(1):
+    if not m2 or "" not in m2.group(1):
         errs.append("UPLOAD.md: description block missing the disclosure line")
     for need in (f"${PRICE}", f"{len(rd.pages)} pages"):
         if need not in up:

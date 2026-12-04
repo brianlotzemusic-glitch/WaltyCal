@@ -35,7 +35,7 @@ THE EIGHT DAYS
 • Day 2, Say It and Clap It: clap the syllables of September words and a short original four-line poem; K–2 color a circle for each clap, 3–5 sort words by syllables and build a four-beat chant
 • Day 3, Instrument Sketchbook: meet the guitar, maracas, güiro, marimba and cajón, then draw one or invent your own and label it (paper only); K–2 draw, circle how its sound is made and label two parts, 3–5 label three parts and write two sentences
 • Day 4, Strum, Shake and Freeze: move and freeze to a tapped beat, try call and response, with 8 picture cards (guitar, maracas, güiro, marimba, cajón, leaf, hammer, apple); K–2 circle how they moved, 3–5 reflect and design a freeze game
-• Day 5, September Puzzle Pack: instrument, Heritage Month and fall word puzzles; K–2 match words to pictures and trace, 3–5 word search plus a decode-the-message puzzle
+• Day 5, September Puzzle Pack: instrument, Heritage Month and fall word puzzles; K–2 match words to pictures or labels and trace, 3–5 word search plus a decode-the-message puzzle
 • Day 6, Music at Work: Labor Day and music at work: five music jobs, from conductor to radio host; K–2 draw a job, 3–5 match jobs and write a job ad or interview questions
 • Day 7, My Fall Chant Book: build four-beat chants from September word cards, mark the syllables, share with a partner, and keep a chant book page
 • Day 8, Fall Roundup Bingo: bingo (12 squares for K–2, 16 for 3–5), a read-aloud quiz and Pass the Pencil, with a look back at the month
@@ -50,7 +50,7 @@ Part of the Monthly Music Sub Plans series: save with the Year-Long Music Sub Pl
 Please leave a rating: you earn TpT credits for feedback, and it helps other teachers find this.
 Follow the Hudson Beat store for new music resources every week.
 
-Created with the help of digital and AI tools. Notation and answer keys are verified before release.
+
 ```
 
 ## 3. Grades

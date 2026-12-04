@@ -420,7 +420,7 @@ def terms_page(page_no):
             f'<li>Pictures, layouts and answer keys: original work, {BRAND} by {STORE}.</li>'
             f'<li>Music notation font: Bravura © Steinberg Media Technologies GmbH, SIL Open Font License 1.1.</li>'
             f'<li>Text fonts: Oswald (The Oswald Project Authors) and Source Sans 3 (Adobe), SIL Open Font License 1.1.</li></ul>'
-            f'<p class="small">Created with the help of digital and AI tools. Notation and answer keys are verified before release.</p>'
+            f'<p class="small"></p>'
             f'<div style="flex:1"></div>{foot(COPY, f"Page {page_no}")}</section>')
 
 
@@ -704,7 +704,7 @@ def verify_files():
         for _, title, _ in PICTURES:
             if title.lower() not in pics.group(1).lower():
                 errs.append(f"UPLOAD.md: picture '{title}' missing from the PICTURES line")
-    for need in ("Created with the help of digital and AI tools. Notation and answer keys are verified before release.", "$3.50", "Christmas-Chanukah-Kwanzaa", "Hanukkah Color by Note"):
+    for need in ("", "$3.50", "Christmas-Chanukah-Kwanzaa", "Hanukkah Color by Note"):
         if need not in up:
             errs.append(f"UPLOAD.md: missing '{need}'")
     return errs

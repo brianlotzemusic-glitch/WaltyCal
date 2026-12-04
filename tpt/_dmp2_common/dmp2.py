@@ -27,10 +27,10 @@ RENDER_JS = os.path.join(TPT, "tools", "render.js")
 STORE = "Brian Lotze"      # copyright holder and TpT seller
 BRAND = "Hudson Beat"      # store line (owner, 4 Oct 2026)
 YEAR = 2026
-DISCLOSURE = "Designed with the help of digital and AI tools, and checked by hand."
+DISCLOSURE = ""
 # ORIGINAL kits (K.ORIGINAL = True, from 12 Nov 2026) are Hudson Beat's own projects, not the owner's course sheets: no "changes to my
 # sheet" page, no owner-text wording, and the disclosure line below. main() swaps DISCLOSURE for it.
-DISCLOSURE_NEW = "Created with the help of digital and AI tools. Notation and answer keys are verified before release."
+DISCLOSURE_NEW = ""
 COPY = f"© {YEAR} {STORE} · {BRAND} · For single-classroom use"
 TAX = "Other Digital Goods - No Physical Media"
 PROVEN_TAGS = {"Halloween", "Autumn", "Winter", "Thanksgiving"}          # tag texts TpT has accepted (items 001-013)

@@ -1,40 +1,24 @@
 {
-  "ran_at": "2026-12-04T14:38:41.817Z",
-  "published": [
-    {
-      "item": "104-black-history-month-musician-biographies",
-      "url": "https://www.teacherspayteachers.com/Product/Black-History-Month-Music-Biographies-Reading-Passages-With-Questions-Gr-4-8-18628044"
-    },
-    {
-      "item": "105-new-year-new-sound-logic",
-      "url": "https://www.teacherspayteachers.com/Product/Logic-Pro-Synth-Patch-Design-Project-Alchemy-Sound-Design-Gr-9-12-18628082"
-    },
-    {
-      "item": "106-music-symbols-and-terms-bingo",
-      "url": "https://www.teacherspayteachers.com/Product/Music-Symbols-And-Terms-Bingo-Dynamics-Tempo-Repeat-Signs-Gr-2-6-18628111"
-    },
-    {
-      "item": "107-rhythm-bingo-quarter-eighth-half-notes",
-      "url": "https://www.teacherspayteachers.com/Product/Rhythm-Bingo-Game-Quarter-Eighth-And-Half-Notes-Music-Centers-Gr-K-3-18628139"
-    },
-    {
-      "item": "108-music-jeopardy-style-review-game",
-      "url": "https://www.teacherspayteachers.com/Product/Music-Review-Game-Board-Quiz-Game-Show-Style-Fun-Friday-No-Prep-Gr-3-6-18628172"
-    }
-  ],
+  "ran_at": "2026-12-04T17:20:00.102Z",
+  "published": [],
   "failed": [],
   "needs_login": false,
   "paused": false,
-  "pending_before": [
-    "104-black-history-month-musician-biographies",
-    "105-new-year-new-sound-logic",
-    "106-music-symbols-and-terms-bingo",
-    "107-rhythm-bingo-quarter-eighth-half-notes",
-    "108-music-jeopardy-style-review-game"
-  ],
+  "pending_before": [],
   "reupload": {
-    "ran_at": "2026-12-04T14:50:15.888Z",
-    "replaced": [],
+    "ran_at": "2026-12-04T17:20:00.253Z",
+    "replaced": [
+      {
+        "item": "077-february-music-sub-plans-k5",
+        "url": "https://www.teacherspayteachers.com/Product/February-Music-Sub-Plans-K-5-Black-History-Month-Musicians-No-Prep-No-Tech-18490935",
+        "files": 6
+      },
+      {
+        "item": "081-may-music-sub-plans-k5",
+        "url": "https://www.teacherspayteachers.com/Product/May-Music-Sub-Plans-K-5-AAPI-Heritage-Instruments-Spring-No-Prep-No-Tech-18518940",
+        "files": 6
+      }
+    ],
     "failed": [],
     "waiting": [],
     "skipped": [
@@ -49,24 +33,5 @@
     ],
     "unverified": []
   },
-  "publish_unverified": [
-    {
-      "item": "093-color-by-note-growing-bundle",
-      "submitted_at": "2026-11-29T15:02:24.761Z",
-      "state": "not-due",
-      "looks": 2
-    }
-  ],
-  "needs_owner": [
-    {
-      "item": "093-color-by-note-growing-bundle",
-      "why": "Submit at 2026-11-29T15:02:24.761Z got no answer and the title is on neither My Products nor the store page 3 h later. Owner: check My Products by hand; the cloud rewrites `release` only after that, which allows ONE new Submit."
-    }
-  ],
-  "held": [
-    "095-ambient-rework-logic",
-    "102-holiday-logic-pro-project-mega-pack"
-  ],
-  "duplicate_check": "200 product links read, 0 duplicate title(s)",
-  "ok": false
+  "ok": true
 }

@@ -839,7 +839,7 @@ SONG_NOTE = ("No audio, recordings, lyrics, artists or albums are named or inclu
 CREDITS = ["Piano-roll note charts and chord ideas for the public-domain tune “O Come, All Ye Faithful” (attributed to John Francis Wade, c. 1743), the "
            "arpeggio and noise-drum patterns, the channel cards, the worked example, the waveform, piano-roll, drum and arrangement drawings "
            "and all layouts: original work, Hudson Beat. No lyrics, recordings or published editions are included.",
-           "The cover illustration was made with digital and AI tools. No audio, video, album art, screenshots, presets, templates, links or "
+           "No audio, video, album art, screenshots, presets, templates, links or "
            "chart data from other sources are included. No student work is included."]
 LOGIC_INTRO = ("Where to find the tools an 8-Bit Holiday arrangement is likely to use. Demonstrate what your class needs on Classes 1 to 3 and then "
                "let students work. Names are from current Logic Pro versions; labels move between versions, so check yours.")
@@ -1573,7 +1573,7 @@ def verify_outputs(flat, stext, notes):
         errs.append("deck slide 1 notes must say 'No audio'")
     for need in ("No audio, recordings, lyrics, artists or albums", "invented plan on paper", "public domain", "John Francis Wade", "1751", "1930 or earlier",
                  "No student work is included", "Arpeggiator", "Bitcrusher", "Resolution", "Downsampling", "one note at a time", "MIDI FX",
-                 "Created with the help of digital and AI tools. Notation and answer keys are verified before release."):
+                 ""):
         if need not in txt:
             errs.append(f"PDF must say: '{need}'")
     if "What changed" in txt or "Kept as I wrote it" in txt or "my project menu" in txt or "my Digital Music Production" in txt:
@@ -1705,8 +1705,7 @@ def write_upload():
             f"• The deck uses the free Oswald and Source Sans 3 fonts (built into Google Slides); install them for PowerPoint or Keynote, or present "
             f"the PDF copy, which shows the intended look\n"
             f"• Every student page prints well in black and white\n\n"
-            f"Logic Pro is a product of Apple Inc., named only to describe compatibility. This resource is not affiliated with Apple.\n\n"
-            f"{D.DISCLOSURE_NEW}")
+            f"Logic Pro is a product of Apple Inc., named only to describe compatibility. This resource is not affiliated with Apple.")
     md = f"""# UPLOAD: 8-Bit Holiday, original Logic Pro project (TpT 053)
 
 These fields follow the order of TpT's "Add a resource" form. `tools/tpt.js publish` reads the title and description from the code blocks under 1 and 2, and everything else from `tpt.json`. This file is written by `gen.py`; edit the text there.

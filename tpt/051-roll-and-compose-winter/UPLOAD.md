@@ -40,7 +40,7 @@ Students roll a die and write each number in a box. In Level A one roll fills on
 • Prints well in black and white
 • Pacing and performance ideas included
 
-Created with the help of digital and AI tools. Notation and answer keys are verified before release.
+
 ```
 
 ## 3. Grades

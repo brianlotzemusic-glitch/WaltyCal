@@ -41,7 +41,6 @@ Students check the time signature, then write the count in the box under each no
 • Print in black and white; the answer keys use one accent color
 • No ties and no sixteenth notes; no songs, lyrics or copyrighted characters
 
-Created with the help of digital and AI tools. Notation and answer keys are verified before release.
 ```
 
 ## 3. Grades

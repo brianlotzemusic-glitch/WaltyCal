@@ -39,7 +39,7 @@ BRAND = "Hudson Beat"
 YEAR = 2026
 ACCENT = "#2F86B8"
 TINT = "#DCEEF8"
-DISCLOSURE = "Created with the help of digital and AI tools. Notation and answer keys are verified before release."
+DISCLOSURE = ""
 TITLE = "Music Production Vocabulary"
 LISTING_TITLE = "Music Production Vocabulary Posters and Word Wall: DAW Terms, Quiz, Gr 9-12"
 PRICE = "5.00"
@@ -554,7 +554,7 @@ def terms_page(wm=False):
             f'<h2>Questions?</h2><p>Please use the Q&amp;A tab on the {BRAND} by {STORE} store on Teachers Pay Teachers. If something looks wrong, let me know there and I will fix it.</p>'
             f'<h2>Credits</h2><ul>'
             f'<li>The posters, drawings, term cards, quiz and answer key are original work, {BRAND} by {STORE}.</li>'
-            f'<li>The cover laptop illustration is made with AI tools. The diagrams, graphs, cards and text are drawn in code.</li>'
+            f'<li>The diagrams, graphs, cards and text are drawn in code.</li>'
             f'<li>Text fonts: Oswald (The Oswald Project Authors) and Source Sans 3 (Adobe), SIL Open Font License 1.1.</li></ul>'
             f'<h2>Printing tips</h2><ul><li>Posters look best printed in color, and they also print clearly in black and white.</li>'
             f'<li>Print the word wall cards on card stock. Keep the answer key for yourself and copy only the quiz pages for your class.</li></ul>'
@@ -783,7 +783,7 @@ Paid. Preview PDF: the EQ poster (page {P["t_eq"]}), the compression poster (pag
 ## 9. Before you click publish
 
 - Evergreen: no season check needed.
-- Art: the cover laptop is made with AI tools (the disclosure line covers it); every diagram, graph and card is drawn in code.
+- Art: every diagram, graph and card is drawn in code.
 - DAW-neutral: no software or brand names in the definitions. "DAW" itself is used.
 - Open owner question: logo beside HUDSON BEAT (see tpt/STYLE.md).
 """

@@ -56,7 +56,7 @@ Choose any music, set one listening focus, play it one to three times and have s
 • Works with any music: no answer keys are needed
 • Prints well in black and white
 
-Created with the help of digital and AI tools. Notation and answer keys are verified before release.
+
 ```
 
 ## 3. Grades
@@ -97,6 +97,6 @@ Paid. Preview PDF: the listening glyph key (page 4), response page 3, tempo and 
 
 - Evergreen: no season check needed.
 - Repertoire-free: no recording, composer or copyrighted work is named; the teacher picks the music.
-- Art: the cover headphones are made with AI tools (the disclosure line covers it); the glyphs, notation, tables and drawing spaces are drawn in code.
+- Art: the glyphs, notation, tables and drawing spaces are drawn in code.
 - No answer keys: every page is a response page. There is no matching activity.
 - Open owner question: logo beside HUDSON BEAT (see tpt/STYLE.md).

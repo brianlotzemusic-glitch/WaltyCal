@@ -40,7 +40,7 @@ STORE = "Brian Lotze"
 BRAND = "Hudson Beat"
 YEAR = 2026
 ACCENT = "#0E7C86"   # deep teal: the one accent of this product
-DISCLOSURE = "Created with the help of digital and AI tools. Notation and answer keys are verified before release."
+DISCLOSURE = ""
 TITLE = "Band Rhythm Counting Worksheets"
 
 S = 7.0              # staff space in pt on worksheets

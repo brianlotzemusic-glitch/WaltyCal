@@ -48,7 +48,6 @@ Partner match, memory, find your partner, pocket chart and around-the-room hunts
 • Prints well in black and white
 • All phrases, rhythms and art are original. No songs, lyrics or copyrighted characters
 
-Designed with the help of digital and AI tools, and checked by hand.
 ```
 
 ## 3. Grades

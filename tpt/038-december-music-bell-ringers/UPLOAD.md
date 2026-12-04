@@ -41,7 +41,6 @@ Hand out a page as students arrive or project it as a bell-ringer, warm-up or su
 • Print in black and white; the answer keys use one accent color
 • No songs, lyrics or copyrighted characters
 
-Created with the help of digital and AI tools. Notation and answer keys are verified before release.
 ```
 
 ## 3. Grades

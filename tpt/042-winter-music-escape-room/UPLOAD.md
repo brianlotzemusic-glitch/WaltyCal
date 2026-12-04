@@ -48,7 +48,7 @@ TEACHER-FRIENDLY
 • Works for a sub, a music center or a class party day; print in black and white
 • No songs, lyrics or copyrighted characters
 
-Created with the help of digital and AI tools. Notation and answer keys are verified before release.
+
 ```
 
 ## 3. Grades

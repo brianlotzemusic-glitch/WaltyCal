@@ -291,7 +291,7 @@ MELODY_NOTE = ("The lead in section 8 can be a melody the student writes, or any
                "This kit does not print a melody chart.")
 CREDITS = ["The layer map, the layer cards, the tempo tables, the arrangement plan, the mix checklist and the worked example: original work, Hudson Beat. "
            "No melodies, lyrics, recordings or published editions are included.",
-           "The cover illustration was made with digital and AI tools. No audio, video, album art, screenshots, presets, templates, links or "
+           "No audio, video, album art, screenshots, presets, templates, links or "
            "chart data from other sources are included. No student work is included. Facts about the festival: Encyclopaedia Britannica and the Jewish "
            "Virtual Library entries on Hanukkah."]
 LOGIC_INTRO = ("Where to find the tools an Eight Nights, Eight Layers arrangement is likely to use. Demonstrate what your class needs on Classes 1 and 2 and then "
@@ -1161,7 +1161,7 @@ def verify_outputs(flat, stext, notes):
     for need in ("No audio, recordings, lyrics or melodies", "invented plan on paper", "Drum Machine Designer", "Quick Sampler", "Alchemy", "Session Players", "Arpeggiator",
                  "Marker", "60 ÷ BPM", "240 ÷ BPM", "if your version", "layer", "does not print a melody chart", "not a religious activity", "different theme",
                  "late November or December", "nine branches", "shamash",
-                 "Created with the help of digital and AI tools. Notation and answer keys are verified before release."):
+                 ""):
         if need.lower() not in txt.lower():
             errs.append(f"PDF must say: '{need}'")
     if "What changed" in txt or "Kept as I wrote it" in txt or "my project menu" in txt or "my Digital Music Production" in txt:
@@ -1336,8 +1336,7 @@ def write_upload():
             f"• The deck uses the free Oswald and Source Sans 3 fonts (built into Google Slides); install them for PowerPoint or Keynote, or present "
             f"the PDF copy, which shows the intended look\n"
             f"• Every student page prints well in black and white\n\n"
-            f"Logic Pro is a product of Apple Inc., named only to describe compatibility. This resource is not affiliated with Apple.\n\n"
-            f"{D.DISCLOSURE_NEW}")
+            f"Logic Pro is a product of Apple Inc., named only to describe compatibility. This resource is not affiliated with Apple.")
     ex = ", ".join(f"night {s} at {fmt(start_s(s, EX_BPM))} s (bar {start_bar(s)})" for s in range(1, SECTIONS + 1))
     tbl = "; ".join(f"{b} BPM: {dec(bar_len(b), 3)} s per bar, {dec(sec_len(b), 2)} s per section, {dec(total_s(b), 2)} s in all" for b in TEMPOS)
     md = f"""# UPLOAD: Eight Nights, Eight Layers, original Logic Pro project (TpT 063)

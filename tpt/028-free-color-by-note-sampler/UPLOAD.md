@@ -32,7 +32,6 @@ The full sets have 9 pictures at every level (27 worksheets and 27 full-color an
 
 • No songs, lyrics or copyrighted characters
 
-Designed with the help of digital and AI tools, and checked by hand.
 ```
 
 ## 3. Grades

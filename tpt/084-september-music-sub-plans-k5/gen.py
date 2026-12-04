@@ -42,7 +42,7 @@ ACCENT = "#3A4DA0"        # September indigo (a blue-violet, deeper than the her
 ACCENT_LIGHT = "#4FA3D9"       # the hero art's blue, used for drawing fills
 TITLE = "September Music Sub Plans"
 PRICE = "15.00"
-DISCLOSURE = "Created with the help of digital and AI tools. Notation and answer keys are verified before release."
+DISCLOSURE = ""
 LISTING_TITLE = "September Music Sub Plans K-5 | Hispanic Heritage, Labor Day | No Prep, No Tech"
 FALLBACK_TITLE = "September Music Sub Plans K-5 | Rhythm, Music Jobs, Games | No Prep, No Tech"
 TAGS = ["Hispanic Heritage Month", "Labor Day", "Autumn", "Back to School"]
@@ -330,7 +330,7 @@ DAYS = [
      "materials": "Pencils, crayons and the worksheets. The instrument facts are printed on the worksheets and on PG:facts.",
      "steps": [
          ("5", "Meet the instruments", f"Say: {SAY('This month we meet five instruments from Spanish-speaking regions of the world: the guitar, maracas, güiro, marimba and cajón.')} "
-                                       "Point to the pictures on the sheet and say each name with the class, using the sounds printed beside it. Clap the syllables of each name."),
+                                       "Point to the pictures and labels on the sheet and say each name with the class, using the sounds printed beside it. Clap the syllables of each name."),
          ("5", "How does it sound?", f"Say: {SAY('Each instrument makes its sound in a different way: strum, shake, scrape, strike or pat.')} "
                                      "Let students show each way with their hands in the air, silently."),
          ("20", "Sketchbook page", "Hand out the worksheet: <b>K–2</b> PG:d3_k2, <b>3–5</b> PG:d3_35. Say: "
@@ -656,39 +656,17 @@ def pic(name, size=70, accent=ACCENT_LIGHT):
             o.append(f'<path d="M{cx - 16} 30 L{cx - 10} 24 L{cx - 5} 36 L{cx} 24 L{cx + 5} 36 L{cx + 10} 24 L{cx + 16} 30" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>')
             o.append('</g>')
     elif name == "guiro":
-        # a gourd guiro: a long hollow gourd lying on its side with a row of parallel notches cut in the top, and a thin stick scraped across them
-        o.append(f'<path d="M8 60 C 8 46 24 40 46 40 C 70 40 92 46 92 58 C 92 72 72 80 46 80 C 24 80 8 74 8 60 Z" fill="{accent}" {S}/>')
-        for i in range(8):
-            x = 24 + i * 7.2
-            o.append(f'<path d="M{x:.1f} 46 L{x - 2:.1f} 66" fill="none" stroke="#000" stroke-width="2.6" stroke-linecap="round"/>')
-        o.append('<path d="M22 18 L70 52" fill="none" stroke="#000" stroke-width="7" stroke-linecap="round"/>')
-        o.append('<path d="M22 18 L70 52" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>')
+        # label picture: a code-drawn instrument was not accurate enough, so this shows the instrument's name in a clean label box
+        o.append(f'<rect x="7" y="28" width="86" height="44" rx="9" fill="{accent}" {S}/>')
+        o.append(text(50, 58.5, "GÜIRO", 24, 700, fill="#000", extra='textLength="60" lengthAdjust="spacingAndGlyphs"'))
     elif name == "marimba":
-        # a marimba: a row of wooden bars that get shorter from left to right on a frame, a tube hanging under each bar, and two mallets above
-        ys = [(50, 14), (50, 12), (50, 10)]
-        o.append('<path d="M9 36 L91 36 M9 58 L91 58" fill="none" stroke="#000" stroke-width="3" stroke-linecap="round"/>')
-        for i in range(7):
-            x = 8 + i * 12.2
-            h = 38 - i * 3.4
-            o.append(f'<rect x="{x:.1f}" y="{47 - h / 2:.1f}" width="10.4" height="{h:.1f}" rx="2" fill="{accent}" {S.replace("3", "2.4", 1)}/>')
-            th = 30 - i * 3.5
-            o.append(f'<rect x="{x + 1.6:.1f}" y="66" width="7.2" height="{th:.1f}" rx="2" fill="#fff" stroke="#000" stroke-width="2.2"/>')
-        o.append('<path d="M20 12 L50 34 M80 12 L50 34" fill="none" stroke="#000" stroke-width="3.4" stroke-linecap="round"/>')
-        o.append('<circle cx="20" cy="12" r="4.6" fill="#fff" stroke="#000" stroke-width="2.4"/><circle cx="80" cy="12" r="4.6" fill="#fff" stroke="#000" stroke-width="2.4"/>')
+        # label picture: a code-drawn instrument was not accurate enough, so this shows the instrument's name in a clean label box
+        o.append(f'<rect x="7" y="28" width="86" height="44" rx="9" fill="{accent}" {S}/>')
+        o.append(text(50, 58.5, "MARIMBA", 21, 700, fill="#000", extra='textLength="70" lengthAdjust="spacingAndGlyphs"'))
     elif name == "cajon":
-        # a cajon seen from the front, three-quarter view: a plain struck front face (the tapa) with NO hole, a thin tapa edge line and screw dots, a depth side panel, a lighter top to sit on, and a hand mark patting the front
-        o.append(f'<path d="M14 30 L70 30 L88 16 L32 16 Z" fill="#fff" {S}/>')
-        o.append(f'<path d="M70 30 L88 16 L88 70 L70 86 Z" fill="{accent}" {S}/>')
-        o.append(f'<rect x="14" y="30" width="56" height="56" fill="#fff" {S}/>')
-        o.append('<path d="M14 37 L70 37" fill="none" stroke="#000" stroke-width="1.6"/>')
-        for cx_, cy_ in ((19, 33.5), (65, 33.5)):
-            o.append(f'<circle cx="{cx_}" cy="{cy_}" r="1.3" fill="#000"/>')
-        o.append('<g transform="translate(42 66)">')
-        for fx, fy, fh in ((-9, -14, 11), (-4, -17, 13), (1, -17, 13), (6, -14, 11)):
-            o.append(f'<rect x="{fx - 2}" y="{fy}" width="4.4" height="{fh}" rx="2.2" fill="{accent}" {S.replace("3", "1.8", 1)}/>')
-        o.append(f'<rect x="-11" y="-6" width="22" height="16" rx="5" fill="{accent}" {S.replace("3", "1.8", 1)}/>')
-        o.append(f'<path d="M-11 2 C -17 0 -18 -4 -15 -6 C -12 -6 -11 -3 -9 -2" fill="{accent}" {S.replace("3", "1.8", 1)}/>')
-        o.append('</g>')
+        # label picture: a code-drawn instrument was not accurate enough, so this shows the instrument's name in a clean label box
+        o.append(f'<rect x="7" y="28" width="86" height="44" rx="9" fill="{accent}" {S}/>')
+        o.append(text(50, 58.5, "CAJÓN", 24, 700, fill="#000", extra='textLength="62" lengthAdjust="spacingAndGlyphs"'))
     elif name == "leaf":
         # a maple-style leaf with five points, a stem and veins
         o.append(f'<path d="M50 6 L58 24 L74 16 L70 38 L92 34 L78 52 L90 64 L66 66 L68 82 L52 74 L50 92 L48 74 L32 82 L34 66 L10 64 L22 52 L8 34 L30 38 L26 16 L42 24 Z" fill="{accent}" {S}/>')
@@ -1103,7 +1081,7 @@ PIC_INNER = {nm: re.sub(r'^<svg[^>]*><g>|</g></svg>$', "", pic(nm, 100)) for nm 
 
 def d5_k2(n, watermark=False, key=False):
     tr = "".join(f'<div class="box" style="padding:4pt 8pt">{svg(118, 46, dotted(w, 40, 118))}</div>' for w in TRACE)
-    inner = (f'<div class="part">A · Match<small>Draw a line from each word to its picture.</small></div>{match_svg(key)}'
+    inner = (f'<div class="part">A · Match<small>Draw a line from each word to its picture or label.</small></div>{match_svg(key)}'
              f'<div class="part" style="margin-top:10pt">B · Trace the words</div>'
              f'<div style="display:grid;grid-template-columns:1fr 1fr;gap:8pt 14pt">{tr}</div>'
              f'<div class="part" style="margin-top:12pt">C · Draw a fall day at school</div>'
@@ -1719,7 +1697,7 @@ def upload_md():
         "clap the syllables of September words and a short original four-line poem; K–2 color a circle for each clap, 3–5 sort words by syllables and build a four-beat chant",
         "meet the guitar, maracas, güiro, marimba and cajón, then draw one or invent your own and label it (paper only); K–2 draw, circle how its sound is made and label two parts, 3–5 label three parts and write two sentences",
         "move and freeze to a tapped beat, try call and response, with 8 picture cards (guitar, maracas, güiro, marimba, cajón, leaf, hammer, apple); K–2 circle how they moved, 3–5 reflect and design a freeze game",
-        "instrument, Heritage Month and fall word puzzles; K–2 match words to pictures and trace, 3–5 word search plus a decode-the-message puzzle",
+        "instrument, Heritage Month and fall word puzzles; K–2 match words to pictures or labels and trace, 3–5 word search plus a decode-the-message puzzle",
         "Labor Day and music at work: five music jobs, from conductor to radio host; K–2 draw a job, 3–5 match jobs and write a job ad or interview questions",
         "build four-beat chants from September word cards, mark the syllables, share with a partner, and keep a chant book page",
         "bingo (12 squares for K–2, 16 for 3–5), a read-aloud quiz and Pass the Pencil, with a look back at the month"]))
@@ -1821,9 +1799,9 @@ FACTS = [  # (fact, source)
      "https://en.wikipedia.org/wiki/G%C3%BCiro (fetched 26 Nov 2026: 'a Latin American percussion instrument ... an open-ended, hollow gourd with parallel notches cut in one side'; a stick is rubbed across the notches; appears in Cuban, Puerto Rican and other Latin American music; Spanish pronunciation [gwiro]). Origin credits are not printed."),
     ("Marimba: wooden bars of different lengths, each with a tube (resonator) below, struck with mallets; popular throughout Central America (facts page, Day 3, bingo clue Marimba). No claim is made about its origin or about a national instrument",
      "https://en.wikipedia.org/wiki/Marimba (fetched 26 Nov 2026: bars usually wood, a resonator tube below each bar; struck with mallets; 'popular throughout Central America'; accounts of its origins differ, so none is printed)."),
-    ("Cajon: a box-shaped drum that comes from Peru; the player sits on it and strikes the front face with the hands; a sound hole is cut in the back; pronounced kah-HOHN (facts page, Day 3, bingo clue Cajon). The drawing shows the plain front face with a hand patting it and no hole (the sound hole is in the back, which is not shown)",
+    ("Cajon: a box-shaped drum that comes from Peru; the player sits on it and strikes the front face with the hands; a sound hole is cut in the back; pronounced kah-HOHN (facts page, Day 3, bingo clue Cajon). The picture is a name label box, not a drawing",
      "https://en.wikipedia.org/wiki/Caj%C3%B3n (fetched 26 Nov 2026: 'originally from Peru'; the player sits on the box and strikes the front face between the knees; the sound hole is cut on the back side; the striking surface is the tapa). The Afro-Peruvian history is NOT printed."),
-    ("Drawings: the guitar, maracas, guiro, marimba and cajon are simple drawings made in code, labeled by name, and drawn to match the descriptions above (guitar: round sound hole, bridge, neck with frets, headstock; maracas: two round heads on handles; guiro: a gourd with parallel notches and a stick; marimba: graduated wooden bars with a tube under each and two mallets; cajon: a box seen from the front with a plain struck face, a hand mark and a side panel). The leaf, apple and hammer are plain drawings",
+    ("Pictures: the guitar and maracas are simple drawings made in code (guitar: round sound hole, bridge, neck with frets, headstock; maracas: two round heads on handles); guiro, marimba and cajon are shown as name label boxes instead of drawings. The leaf, apple and hammer are plain drawings",
      "Same sources as above (descriptions of each instrument); checked at 250 dpi for recognizability by looking at each drawing alone."),
     ("Conductor: leads a group of musicians during a performance (Day 6, bingo clue Conductor)",
      "https://www.bls.gov/ooh/entertainment-and-sports/music-directors-and-composers.htm (fetched 26 Nov 2026: 'Music directors lead musical groups during performances and recording sessions'; music directors are also called conductors)."),
@@ -1851,7 +1829,7 @@ def sources_md():
 Every date, name and fact printed in the product, with where it was checked (WebFetch or WebSearch, 26 Nov 2026, unless a line says otherwise). Pages {IX['d1_plan']}-{IX['d1_35']} are Day 1 (the reading), pages {IX['d3_plan']}-{IX['d3_35']} are Day 3 (the instruments),
 pages {IX['d6_plan']}-{IX['d6_35']} are Day 6 (jobs), page {IX['facts']} is the September facts page, page {IX['d8_quiz']} is the bingo clue list. Wording is kept to the basics the sources agree on, in our own words.
 No lyrics, recordings, speeches or sheet music are used and none is needed: the sub never performs or sings anything. No piece of music, album or recording is named. No poem by another author is quoted (the four-line poem is original). No copyrighted characters.
-Instruments and objects are shown as simple drawings made in code (guitar, maracas, guiro, marimba, cajon, leaf, hammer, apple) and are labeled by name.
+The guitar and maracas, leaf, hammer and apple are shown as simple drawings made in code; guiro, marimba and cajon are shown as name label boxes. All are labeled by name.
 
 Where sources disagree or are silent (who invented the guitar and where; the origin of the marimba; which people first made maracas and guiros; which countries' independence days fall on September 15 and 16; the minute of the equinox and the local date in each time zone) the product prints the safer wording described in the item or leaves the detail out. The pages make no "first" claims.
 Hispanic Heritage Month sources describe it as honoring Hispanic and Latino Americans; each instrument is tied only to the place or region its source gives (Spanish guitar; Caribbean and South America; Cuba, Puerto Rico and other Latin American places; Central America; Peru), never to a whole group or to a country the source does not name.

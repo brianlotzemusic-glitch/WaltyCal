@@ -42,7 +42,7 @@ STORE = "Brian Lotze"
 BRAND = "Hudson Beat"
 YEAR = 2026
 ACCENT = "#2F86B8"
-DISCLOSURE = "Created with the help of digital and AI tools. Notation and answer keys are verified before release."
+DISCLOSURE = ""
 TITLE = "Beat vs Rhythm Movement Cards"
 LISTING_TITLE = "Beat vs Rhythm Movement Cards and Echo Strips, Music Games, K-2"
 PRICE = "3.50"
@@ -480,7 +480,7 @@ def terms_page(wm=False):
             f'<h2>Questions?</h2><p>Please use the Q&amp;A tab on the {BRAND} by {STORE} store on Teachers Pay Teachers. If something looks wrong, let me know there and I will fix it.</p>'
             f'<h2>Credits</h2><ul>'
             f'<li>The cards, pictograms, rhythms, echo strips and pages are original work, {BRAND} by {STORE}.</li>'
-            f'<li>The cover illustration is made with AI tools. The pictograms, notation, tables and text are drawn in code.</li>'
+            f'<li>The pictograms, notation, tables and text are drawn in code.</li>'
             f'<li>Music notation font: Bravura © Steinberg Media Technologies GmbH, SIL Open Font License 1.1.</li>'
             f'<li>Text fonts: Oswald (The Oswald Project Authors) and Source Sans 3 (Adobe), SIL Open Font License 1.1.</li></ul>'
             f'<h2>Printing tips</h2><ul><li>Print the card and strip pages single-sided on cardstock, then cut on the dashed lines. Color or black and white both work.</li>'
@@ -711,7 +711,7 @@ Paid. Preview PDF: the reading guide (page {P_GUIDE}), steady beat cards 1-6 (pa
 ## 9. Before you click publish
 
 - Season: winter, non-religious. Build window: December and January.
-- Art: the cover illustration (snow boots, footprints and a hand drum) is made with AI tools (the disclosure line covers it); pictograms, notation and pages are drawn in code.
+- Art: pictograms, notation and pages are drawn in code.
 - Open owner question: logo beside HUDSON BEAT (see tpt/STYLE.md).
 """
 

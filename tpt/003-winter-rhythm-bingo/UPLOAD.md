@@ -45,7 +45,6 @@ Draw a calling card and perform it: clap it, play it on a drum or one pitch, or 
 • Prints well in black and white
 • No songs, lyrics or copyrighted characters
 
-Designed with the help of digital and AI tools, and checked by hand.
 ```
 
 ## 3. Grades

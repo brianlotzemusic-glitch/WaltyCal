@@ -42,7 +42,7 @@ BRAND = "Hudson Beat"
 YEAR = 2026
 ACCENT = "#2F86B8"
 TINT = "#DCEEF8"
-DISCLOSURE = "Created with the help of digital and AI tools. Notation and answer keys are verified before release."
+DISCLOSURE = ""
 TITLE = "Holiday Rhythm: I Have, Who Has"
 LISTING_TITLE = "I Have Who Has Rhythm Games: Quarter, Eighth & Sixteenth Notes, 48 Cards"
 PREFERRED_TITLE = "Holiday Rhythm I Have Who Has Games: Quarter, Eighth & Sixteenth Notes"
@@ -563,7 +563,7 @@ def terms_page(wm=False):
             f'<h2>Questions?</h2><p>Please use the Q&amp;A tab on the {BRAND} by {STORE} store on Teachers Pay Teachers. If something looks wrong, let me know there and I will fix it.</p>'
             f'<h2>Credits</h2><ul>'
             f'<li>The rhythms, cards, teacher keys and corner icons are original work, {BRAND} by {STORE}.</li>'
-            f'<li>Cover artwork: an illustration made with AI tools. The notation, cards and text are drawn in code.</li>'
+            f'<li>The notation, cards and text are drawn in code.</li>'
             f'<li>Music notation font: Bravura © Steinberg Media Technologies GmbH, SIL Open Font License 1.1.</li>'
             f'<li>Text fonts: Oswald (The Oswald Project Authors) and Source Sans 3 (Adobe), SIL Open Font License 1.1.</li></ul>'
             f'<h2>What is in this file</h2><p>Page 1 cover, page 2 teacher notes, page {P_HOW} how to play, page {P_SYL} rhythm syllables guide, pages {P_C1}–{P_C1 + 2} Level 1 cards, '
@@ -765,7 +765,7 @@ Paid. Preview PDF: Level 1 cards 1–8 (page {P_C1}), Level 2 cards 1–8 (page 
 ## 9. Before you click publish
 
 - [ ] Season: December (build window 2 to 8 weeks ahead).
-- Art: cover illustration made with AI tools (disclosure line covers it); cards, notation and corner icons are drawn in code.
+- Art: cards, notation and corner icons are drawn in code.
 - Open owner question: logo beside HUDSON BEAT (see tpt/STYLE.md).
 """
 

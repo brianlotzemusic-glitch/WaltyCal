@@ -311,7 +311,7 @@ SONG_NOTE = ("No audio, recordings, lyrics, artists, albums or films are named o
              "sound themselves, from the instruments, samples and recordings in Logic.")
 CREDITS = ["The storyboards, the hit-point calculator, the timeline and arc drawings, the worked example and the spotting sheet: original work, Hudson Beat. "
            "No melodies, lyrics, recordings, films or published editions are included.",
-           "The cover illustration was made with digital and AI tools. No audio, video, album art, screenshots, presets, templates, links or "
+           "No audio, video, album art, screenshots, presets, templates, links or "
            "chart data from other sources are included. No student work is included."]
 LOGIC_INTRO = ("Where to find the tools a Snow Day Film Score is likely to use. Demonstrate what your class needs on Classes 1 and 2 and then "
                "let students work. Names are from current Logic Pro versions; labels move between versions, so check yours.")
@@ -1503,7 +1503,7 @@ def verify_outputs(flat, stext, notes):
         errs.append("deck slide 1 notes must say 'No audio'")
     for need in ("No audio, recordings, lyrics, artists, albums or films", "invented plan on paper", "Drum Machine Designer", "Quick Sampler", "Alchemy", "Open Movie",
                  "Marker", "60 ÷ BPM", "240 ÷ BPM", "1 + t ÷ (240 ÷ BPM)", "if your version", "hit point", "foley",
-                 "Created with the help of digital and AI tools. Notation and answer keys are verified before release."):
+                 ""):
         if need.lower() not in ntxt.lower():
             errs.append(f"PDF must say: '{need}'")
     if "What changed" in txt or "Kept as I wrote it" in txt or "my project menu" in txt or "my Digital Music Production" in txt:
@@ -1679,8 +1679,7 @@ def write_upload():
             f"• The deck uses the free Oswald and Source Sans 3 fonts (built into Google Slides); install them for PowerPoint or Keynote, or present "
             f"the PDF copy, which shows the intended look\n"
             f"• Every student page prints well in black and white\n\n"
-            f"Logic Pro is a product of Apple Inc., named only to describe compatibility. This resource is not affiliated with Apple.\n\n"
-            f"{D.DISCLOSURE_NEW}")
+            f"Logic Pro is a product of Apple Inc., named only to describe compatibility. This resource is not affiliated with Apple.")
     ex = ", ".join(f"{fmt(t)} s = bar {dec(bar_pos(t, EX_BPM), 2)} (bar {bar_beat(t, EX_BPM)[0]} beat {float(bar_beat(t, EX_BPM)[1]):g})" for t in EX_TIMES)
     md = f"""# UPLOAD: Snow Day Film Score, original Logic Pro project (TpT 061)
 

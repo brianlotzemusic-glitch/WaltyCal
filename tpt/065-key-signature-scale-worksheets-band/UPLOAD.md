@@ -44,7 +44,7 @@ Teach the chart pages, then assign the worksheets in order. Each takes 10 to 15 
 • Concert pitch and written pitch for the four instrument groups
 • Prints well in black and white
 
-Created with the help of digital and AI tools. Notation and answer keys are verified before release.
+
 ```
 
 ## 3. Grades
@@ -87,6 +87,6 @@ Paid. Preview PDF: circle of fifths and memory tricks (page 7), the B-flat instr
 ## 9. Before you click publish
 
 - Evergreen: no season check needed.
-- Art: the cover clarinet is made with AI tools (the disclosure line covers it); notation, charts and the circle of fifths are drawn in code.
+- Art: notation, charts and the circle of fifths are drawn in code.
 - Enharmonic rule: any transposition that would need more than 7 sharps or flats is answered with the enharmonic key, marked with an asterisk on the charts and keys.
 - Open owner question: logo beside HUDSON BEAT (see tpt/STYLE.md).

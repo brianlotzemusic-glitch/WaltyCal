@@ -45,7 +45,6 @@ EASY TO USE
 
 All layouts, wording and art are original. No songs, lyrics or copyrighted characters.
 
-Designed with the help of digital and AI tools, and checked by hand.
 ```
 
 ## 3. Grades

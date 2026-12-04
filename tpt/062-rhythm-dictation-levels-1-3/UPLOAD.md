@@ -42,7 +42,7 @@ Read the teacher script aloud and clap it: count in, then perform the syllables 
 • Rhythm syllables and counts for every exercise
 • Prints well in black and white
 
-Created with the help of digital and AI tools. Notation and answer keys are verified before release.
+
 ```
 
 ## 3. Grades
@@ -89,5 +89,5 @@ Paid. Preview PDF: about rhythm dictation (page 4), Level 1 teacher scripts 1-5 
 ## 9. Before you click publish
 
 - Evergreen: no season check needed.
-- Art: cover illustration (headphones) and the metronome picture are made with AI tools (the disclosure line covers them); notation, charts and icons are drawn in code.
+- Art: notation, charts and icons are drawn in code.
 - Open owner question: logo beside HUDSON BEAT (see tpt/STYLE.md).

@@ -55,7 +55,6 @@ GOOD TO KNOW
 
 Logic Pro is a product of Apple Inc., named only to describe compatibility. This resource is not affiliated with Apple.
 
-Designed with the help of digital and AI tools, and checked by hand.
 ```
 
 ## 3. Grades

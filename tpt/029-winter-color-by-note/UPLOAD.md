@@ -35,7 +35,6 @@ Students read the note or rest in each space, find it in the color key, and colo
 • Print in black and white: every color in the key is also written as a word
 • No songs, lyrics or copyrighted characters
 
-Designed with the help of digital and AI tools, and checked by hand.
 ```
 
 ## 3. Grades

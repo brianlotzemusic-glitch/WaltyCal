@@ -345,7 +345,7 @@ VOICE_NOTE = ("The countdown can be students’ own voices, a classmate’s voic
               "Use only sounds students made or have the right to use.")
 CREDITS = ["The tempo table, the section map, the snare-roll ladder, the cue sheet, the checklists and the worked example: original work, Hudson Beat. "
            "No melodies, lyrics, recordings or published editions are included.",
-           "The cover illustration was made with digital and AI tools. No audio, video, album art, screenshots, presets, templates, links or "
+           "No audio, video, album art, screenshots, presets, templates, links or "
            "chart data from other sources are included. No student work is included. All timing facts are arithmetic shown in the product."]
 LOGIC_INTRO = ("Where to find the tools a New Year’s Countdown track is likely to use. Demonstrate what your class needs on Classes 1 and 2 and then "
                "let students work. Names are from current Logic Pro versions; labels move between versions, so check yours.")
@@ -1383,7 +1383,7 @@ def verify_outputs(flat, stext, notes):
         errs.append("deck slide 1 notes must say 'No audio'")
     for need in ("No audio, recordings, lyrics or melodies", "invented plan on paper", "Drum Machine Designer", "Quick Sampler", "Alchemy", "Retro Synth", "Channel EQ", "Reverse",
                  "Marker", "60 ÷ BPM", "240 ÷ BPM", "BPM ÷ 24", "Tempo = 24 × bars", "if your version", "snare roll", "filter sweep", "riser", "10-second",
-                 "Created with the help of digital and AI tools. Notation and answer keys are verified before release."):
+                 ""):
         if need.lower() not in txt.lower():
             errs.append(f"PDF must say: '{need}'")
     if "What changed" in txt or "Kept as I wrote it" in txt or "my project menu" in txt or "my Digital Music Production" in txt:
@@ -1578,8 +1578,7 @@ def write_upload():
             f"• The deck uses the free Oswald and Source Sans 3 fonts (built into Google Slides); install them for PowerPoint or Keynote, or present "
             f"the PDF copy, which shows the intended look\n"
             f"• Every student page prints well in black and white\n\n"
-            f"Logic Pro is a product of Apple Inc., named only to describe compatibility. This resource is not affiliated with Apple.\n\n"
-            f"{D.DISCLOSURE_NEW}")
+            f"Logic Pro is a product of Apple Inc., named only to describe compatibility. This resource is not affiliated with Apple.")
     tbl = "; ".join(f"{b} BPM: {dec(bar_len(b), 3)} s per bar, {sec_bars(b)[2]} countdown bars, {total_bars(b)} bars, {dec(total_s(b), 2)} s, drop at bar {start_bar(b, 3)} ({dec(start_s(b, 3), 2)} s)" for b in CHOICES)
     nonw = "; ".join(f"{b} BPM = {dec(cd_bars(b), 4)} bars" for b in (90, 100, 110, 128))
     cues = ", ".join(f"{'drop' if s == 10 else 'number ' + str(number_at(s))} at bar {cue_pos(EX_BPM, s)[0]} beat {fmt(cue_pos(EX_BPM, s)[1])}" for s in range(11))

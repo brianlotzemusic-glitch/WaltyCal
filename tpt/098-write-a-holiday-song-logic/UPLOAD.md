@@ -54,8 +54,6 @@ Logic Pro is a product of Apple Inc., named only to describe compatibility. This
 Part of the Hudson Beat Logic Pro project series
 Please leave a rating: you earn TpT credits for feedback, and it helps other teachers find this
 Follow the Hudson Beat store for new music resources every week
-
-Created with the help of digital and AI tools. Notation and answer keys are verified before release.
 ```
 
 ## 3. Grades

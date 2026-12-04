@@ -40,7 +40,7 @@ Teach the mini-lesson a week or so before a concert, post the 6 posters, and han
 • Prints well in black and white; one accent color
 • No songs, lyrics or copyrighted characters
 
-Created with the help of digital and AI tools. Notation and answer keys are verified before release.
+
 ```
 
 ## 3. Grades

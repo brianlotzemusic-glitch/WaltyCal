@@ -38,7 +38,7 @@ GUIDE = os.path.join(HERE, "bundle-guide.pdf")
 PREVIEW_PDF = os.path.join(HERE, f"{SLUG}-PREVIEW.pdf")
 COVER_PNG = os.path.join(HERE, "cover.png")
 PREVIEW_PNGS = [os.path.join(HERE, f"preview-{i}.png") for i in (1, 2, 3)]
-DISCLOSURE = "Designed with the help of digital and AI tools, and checked by hand."
+DISCLOSURE = ""
 BANNED = ["Blind Brook", "BBHS", "blindbrook", "Google Classroom", "Thunderstruck"]
 
 # (unit, kit folder, file stem, unit title, price, days, pdf pages, slides, what students make)

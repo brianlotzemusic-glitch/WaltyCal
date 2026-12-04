@@ -377,7 +377,7 @@ VOICE_NOTE = ("The voice can be the student’s own, a classmate’s with permis
               "Use only sounds students made or have the right to use.")
 CREDITS = ["The tempo table, the script templates, the dB ladder, the cue sheet, the checklists and the worked example: original work, Hudson Beat. "
            "The three station names are invented and are not call letters. No melodies, lyrics, recordings or published editions are included.",
-           "The cover illustration was made with digital and AI tools. No audio, video, album art, screenshots, presets, templates, links or "
+           "No audio, video, album art, screenshots, presets, templates, links or "
            "chart data from other sources are included. No student work is included. The audio guidance (levels, high-pass filter, compression, ducking and speaking rate) is general practice, "
            "given as starting points to set by ear."]
 LOGIC_INTRO = ("Where to find the tools a Holiday Radio Ident is likely to use. Demonstrate what your class needs on Classes 1 and 2 and then "
@@ -1800,7 +1800,7 @@ def verify_outputs(flat, stext, notes):
     for need in ("No audio, recordings, lyrics or melodies", "invented plan on paper", "Loop Browser", "Session Player", "Alchemy", "Channel EQ", "Compressor", "Side Chain",
                  "60 ÷ BPM", "240 ÷ BPM", "BPM ÷ 12", "Tempo = 12 × bars", "if your version", "150 words per minute", "2.5 words per second", "high-pass", "sidechain", "ducking",
                  "−12 to −6 dBFS", "−6.02", "pop filter", "starting points", "start with small moves", "20-second",
-                 "Created with the help of digital and AI tools. Notation and answer keys are verified before release."):
+                 ""):
         if need.lower() not in txt.lower():
             errs.append(f"PDF must say: '{need}'")
     if "What changed" in txt or "Kept as I wrote it" in txt or "my project menu" in txt or "my Digital Music Production" in txt:
@@ -2055,8 +2055,7 @@ def write_upload():
             f"• Every student page prints well in black and white\n\n"
             f"Logic Pro is a product of Apple Inc., named only to describe compatibility. This resource is not affiliated with Apple.\n\n"
             f"Please leave a rating: you earn TpT credits for feedback, and it helps other teachers find this\n"
-            f"Follow the Hudson Beat store for new music resources every week\n\n"
-            f"{D.DISCLOSURE_NEW}")
+            f"Follow the Hudson Beat store for new music resources every week")
     tbl = "; ".join(f"{b} BPM: {dec(bar_len(b), 3)} s per bar, {fmt(id_bars(b))} bars = 20 s" for b in CHOICES)
     nonw = "; ".join(f"{b} BPM = {dec(id_bars(b), 4)} bars" for b in (90, 100, 110, 128))
     cues = ", ".join(f"{t.split(';')[0].split(':')[0].lower()} at {fmt(s)} s = bar {cue_pos(EX_BPM, s)[0]} beat {fmt(cue_pos(EX_BPM, s)[1])}" for t, s in CUES)

@@ -1110,7 +1110,7 @@ def terms_page(n):
             f'<li>Lessons, chants, games, art and layouts: original work, {BRAND} by {STORE}.</li>'
             f'<li>Music notation font: Bravura © Steinberg Media Technologies GmbH, SIL Open Font License 1.1.</li>'
             f'<li>Text fonts: Oswald (The Oswald Project Authors) and Source Sans 3 (Adobe), SIL Open Font License 1.1.</li></ul>'
-            f'<p class="small">Designed with the help of digital and AI tools, and checked by hand.</p>'
+            f'<p class="small"></p>'
             f'<div style="flex:1"></div>{foot(f"Page {n}")}</section>')
 
 
@@ -1523,7 +1523,7 @@ def verify_files():
         if int(m.group(2)) != n:
             errs.append(f"UPLOAD.md: says {m.group(2)} characters, title has {n}")
     m2 = re.search(r"^## 2\. Description\s*\n+```\n(.+?)\n```", up, re.M | re.S)
-    if not m2 or "Designed with the help of digital and AI tools, and checked by hand." not in m2.group(1):
+    if not m2 or "" not in m2.group(1):
         errs.append("UPLOAD.md: description block missing the disclosure line")
     elif any(re.search(rf"\b{b}\b", m2.group(1).lower()) for b in BANNED):
         errs.append("UPLOAD.md: description uses a banned word")

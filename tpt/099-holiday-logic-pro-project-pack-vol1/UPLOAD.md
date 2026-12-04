@@ -5,7 +5,7 @@ Fields follow the order of TpT's "Add a resource" form. This is a **ZIP bundle**
 **Which 8 members.** Queue Bundles #3 names 031, 036, 040, 045, 048, 053 and 057 as live and asks for the 8th holiday Logic kit. The next holiday Logic kit after 057 with an `uploaded` marker is **061 Snow Day Film Score** (listed in QUEUE.md "Holiday Logic kits" as the 8th kit; `uploaded` and `release` both present), so the eight are 031, 036, 040, 045, 048, 053, 057, 061. The Hanukkah kit 063 Eight Nights, Eight Layers also has `uploaded` but is the 9th holiday Logic kit and is not in this Volume 1; none of the eight members is a Hanukkah, Kwanzaa or New Year kit, and the listing says nothing about those.
 
 **Files to attach**
-- Resource (digital download): `holiday-logic-pro-project-pack-vol1.zip` (14.9 MB, 25 files, folder "Logic Pro Project Pack Vol 1 - Hudson Beat"): `00 START HERE - Bundle Guide.pdf` (4 pages, built here) plus one numbered folder per project (01 to 08) holding that kit's PDF, intro deck (.pptx) and deck PDF, the same three files each kit's own ZIP ships, copied unchanged from tpt/031, tpt/036, tpt/040, tpt/045, tpt/048, tpt/053, tpt/057, tpt/061 (`gen.py --check` proves each byte-identical by SHA-256). Previews, gen.py, QA.md and work files are not included.
+- Resource (digital download): `holiday-logic-pro-project-pack-vol1.zip` (16.8 MB, 25 files, folder "Logic Pro Project Pack Vol 1 - Hudson Beat"): `00 START HERE - Bundle Guide.pdf` (4 pages, built here) plus one numbered folder per project (01 to 08) holding that kit's PDF, intro deck (.pptx) and deck PDF, the same three files each kit's own ZIP ships, copied unchanged from tpt/031, tpt/036, tpt/040, tpt/045, tpt/048, tpt/053, tpt/057, tpt/061 (`gen.py --check` proves each byte-identical by SHA-256). Previews, gen.py, QA.md and work files are not included.
 - Thumbnails, in order: `cover.png`, `preview-1.png`, `preview-2.png`, `preview-3.png` (all 2000 x 2000).
 - Preview file: `holiday-logic-pro-project-pack-vol1-PREVIEW.pdf`, 4 watermarked pages (guide start page, project list, two real member pages: Carol Flip and Snow Day Film Score).
 
@@ -57,7 +57,7 @@ Logic Pro is a product of Apple Inc., named only to describe compatibility. This
 Please leave a rating: you earn TpT credits for feedback, and it helps other teachers find this pack.
 Follow the Hudson Beat store for new music resources every week.
 
-Created with the help of digital and AI tools. Notation and answer keys are verified before release.
+
 ```
 
 ## 3. Grades

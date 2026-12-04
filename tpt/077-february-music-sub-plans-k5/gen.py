@@ -43,7 +43,7 @@ ACCENT = "#A8244B"        # February raspberry (Valentine's red-pink; white text
 ACCENT_LIGHT = "#59A5DB"       # the hero art's blue, used for drawing fills
 TITLE = "February Music Sub Plans"
 PRICE = "15.00"
-DISCLOSURE = "Created with the help of digital and AI tools. Notation and answer keys are verified before release."
+DISCLOSURE = ""
 LISTING_TITLE = "February Music Sub Plans K-5 | Black History Month Musicians | No Prep, No Tech"
 TAGS = ["Black History Month", "Valentine's Day", "Lunar New Year", "Groundhog Day", "Presidents' Day"]
 GRADES = ["kindergarten", "2nd-grade", "3rd-grade", "5th-grade"]
@@ -627,12 +627,9 @@ def pic(name, size=70, accent=ACCENT_LIGHT):
         o.append(f'<ellipse cx="50" cy="42" rx="32" ry="10" fill="{accent}" {S}/>')
         o.append(f'<line x1="28" y1="10" x2="46" y2="34" {S}/><line x1="72" y1="10" x2="54" y2="34" {S}/>')
     elif name == "trumpet":
-        o.append(f'<path d="M58 41 C70 41 80 34 90 22 L90 74 C80 62 70 55 58 55 Z" fill="{accent}" {S}/>')
-        o.append(f'<path d="M26 55 L26 69 Q26 76 33 76 L58 76 Q65 76 65 69 L65 55" fill="none" {S}/>')
-        o.append(f'<rect x="8" y="44" width="9" height="8" rx="2" fill="#fff" {S}/>')
-        o.append(f'<path d="M17 41 L58 41 M17 55 L58 55 M17 41 L17 55" fill="none" {S}/>')
-        for xx in (32, 41, 50):
-            o.append(f'<rect x="{xx - 3}" y="30" width="6" height="11" fill="#fff" {S}/><line x1="{xx}" y1="30" x2="{xx}" y2="24" {S}/><rect x="{xx - 4}" y="19" width="8" height="5" rx="1.5" fill="#000"/>')
+        # label picture: a code-drawn trumpet was not accurate enough, so this shows the instrument's name in a clean label box
+        o.append(f'<rect x="7" y="28" width="86" height="44" rx="9" fill="{accent}" {S}/>')
+        o.append(text(50, 59, "TRUMPET", 20.5, 700, fill="#000", extra='textLength="68" lengthAdjust="spacingAndGlyphs"'))
     elif name == "piano":
         o.append(f'<rect x="10" y="30" width="80" height="44" rx="4" fill="#fff" {S}/>')
         o.append(f'<rect x="10" y="18" width="80" height="12" rx="3" fill="{accent}" {S}/>')
@@ -1027,7 +1024,7 @@ PIC_INNER = {nm: re.sub(r'^<svg[^>]*><g>|</g></svg>$', "", pic(nm, 100)) for nm 
 
 def d5_k2(n, watermark=False, key=False):
     tr = "".join(f'<div class="box" style="padding:4pt 8pt">{svg(118, 46, dotted(w, 40, 118))}</div>' for w in TRACE)
-    inner = (f'<div class="part">A · Match<small>Draw a line from each word to its picture.</small></div>{match_svg(key)}'
+    inner = (f'<div class="part">A · Match<small>Draw a line from each word to its picture or label.</small></div>{match_svg(key)}'
              f'<div class="part" style="margin-top:10pt">B · Trace the February words</div>'
              f'<div style="display:grid;grid-template-columns:1fr 1fr;gap:8pt 14pt">{tr}</div>'
              f'<div class="part" style="margin-top:12pt">C · Draw a lantern night</div>'
