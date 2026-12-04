@@ -158,10 +158,7 @@ Push notifications to the owner: only the three cases under "The Mac uploader", 
 
 ## Product rules
 - **Brand and look:** `tpt/STYLE.md`. Footer and terms page as written there.
-- **Disclosure line**, in the description and on the terms page: "Created with the help of digital and AI tools. Notation and
-  answer keys are verified before release." Never say handmade, hand-checked or classroom-tested about a new product.
-  The templates and `dmp2.py` still carry the old line ("…and checked by hand"): replace it in every new product, and make
-  `dmp2.py` use the new line when `ORIGINAL` is set. Don't edit or rebuild live products for this.
+- **No AI-disclosure line** (owner, 4 Dec 2026: "Totally remove the AI line"): new descriptions, PDFs, terms pages and covers do NOT carry "Created with the help of digital and AI tools..." or any other mention of AI tools. Never say handmade, hand-checked or classroom-tested about a new product. Replace the old line in every template and `dmp2.py`; leave out of every new build.
 - **Music must be right.** Note values add up to the time signature; stems, beams, clefs and staff positions are correct;
   rhythm syllables match; every answer key is computed in code and verified by `--check`.
 - **Tunes: public domain only.** In 2026 that means first published in the US in 1930 or earlier (1931 from 1 Jan 2027).
@@ -171,7 +168,7 @@ Push notifications to the owner: only the three cases under "The Mac uploader", 
 - **Public schools buy these.** Winter and secular options alongside Christmas, Hanukkah and Kwanzaa ones; describe religious
   and cultural holidays accurately and respectfully, and keep facts checkable.
 - **AI art (owner, 17 Nov 2026):** the Higgsfield library `tpt/_art/library/` is the hero art for new products (rules: `tpt/_art/README.md`).
-  No AI art for notation, text, grids, answer-key pictures or colour-by-note regions. The listing's disclosure line already covers it.
+  No AI art for notation, text, grids, answer-key pictures or colour-by-note regions. 
 - **Never copy another seller's product.** Take the format and subject only.
 - **Titles** ≤ 80 characters, plain search words first (holiday, format, clefs or grades). **Headings are not choices.** TpT's Subject and Tag menus mix category headings in with the real entries, and picking a heading wipes the field and stops the upload (13 Nov 2026: subject "Performing Arts", tags "Holiday" and "Student Practice"). Safe subjects: Music, Instrumental Music, Music Composition, Computer Science - Technology. Safe tags that have published: Winter, Autumn, Thanksgiving, Halloween, Christmas-Chanukah-Kwanzaa, Worksheets, Printables, Activities, Unit Plans, Project-based Learning, Projects, Career and Technical Education. `tools/tpt-validate.py` rejects headings. **Tags** 1–6 exact entries from `tpt/TAG-OPTIONS.json` (the uploader rejects anything else; the old guide's "High School" and "Technology" are not tags),
   **Title formula (market research):** the thing and its format first ("Christmas Music Bingo Game"), then the use-case words buyers type
@@ -187,7 +184,7 @@ Open with the teacher's problem and the payoff in the first two lines ("Short on
 how it works, then **Standard closing lines** on every new listing and in `UPLOAD.md`: (1) "Part of the <series> Bundle: save 30% when you
 buy the set" when a bundle exists or is queued; (2) "Please leave a rating: you earn TpT credits for feedback, and it helps other teachers
 find this"; (3) "Follow the Hudson Beat store for new music resources every week". Every new PDF ends with a one-page "Thank you and please
-rate this resource" page (terms-of-use page can carry it). Keep the disclosure line. No claims of sales, awards or bestseller status.
+rate this resource" page (terms-of-use page can carry it). No AI-disclosure line (owner decision, 4 Dec 2026). No claims of sales, awards or bestseller status.
 
 ### Holiday Logic kits
 - Same format as the owner's DMP2 kits (`tpt/014`–`026`): project sheet, rubric, vocabulary, teacher notes with pacing,
@@ -225,7 +222,7 @@ set's share each time one is added; say so in the description). Never change or 
    note-width away from their heads: QA had looked at it only at thumbnail size and never checked its notes.)
 4. Tunes are public domain, with year and source noted. No brands, characters or copied material.
 5. Age and grade fit. Instructions a substitute could follow.
-6. Listing: title ≤ 80, description matches the product exactly (page count, what's included), disclosure line present, price
+6. Listing: title ≤ 80, description matches the product exactly (page count, what's included), no AI-disclosure line, price
    set, `tpt.json` valid: files exist, grades 1–4, every subject is in `tpt/SUBJECT-OPTIONS.json` and every tag is in `tpt/TAG-OPTIONS.json`, spelled exactly.
 7. Logic kits: steps are real Logic Pro features, pacing adds up, the rubric total is right.
 8. Monthly sub plan bundles: also the "QA additions" in `tpt/SUB-PLAN-BUNDLES.md` (no device, recording, singing, playing or reading notation by the sub; facts sourced).
