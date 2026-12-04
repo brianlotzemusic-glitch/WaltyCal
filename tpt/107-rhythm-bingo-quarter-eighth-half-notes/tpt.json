@@ -1,0 +1,32 @@
+{
+  "price": "4.50",
+  "license_price": "4.50",
+  "tax_code": "Other Digital Goods - No Physical Media",
+  "grades": [
+    "kindergarten",
+    "1st-grade",
+    "2nd-grade",
+    "3rd-grade"
+  ],
+  "subjects": [
+    "Music"
+  ],
+  "tags": [
+    "Games",
+    "Activities",
+    "Centers",
+    "Printables"
+  ],
+  "formats": [
+    "PDF"
+  ],
+  "pages": 41,
+  "files": {
+    "product": "rhythm-bingo-quarter-eighth-half-notes.pdf",
+    "preview": "rhythm-bingo-quarter-eighth-half-notes-PREVIEW.pdf",
+    "thumb1": "cover.png",
+    "thumb2": "preview-1.png",
+    "thumb3": "preview-2.png",
+    "thumb4": "preview-3.png"
+  }
+}
