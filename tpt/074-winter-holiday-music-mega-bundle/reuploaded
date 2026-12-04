@@ -1,0 +1,91 @@
+{
+  "at": "2026-12-04T22:47:17.425Z",
+  "tool": "tools/tpt.js reupload",
+  "url": "https://www.teacherspayteachers.com/Product/Music-Mega-Bundle-23-Resources-Rhythm-Color-by-Note-Games-Gr-K-6-18475132",
+  "marker_sha256": "b50df1e237655e344b15bfa9e5fa345914ea53b32f280f4ade9f51c9d23aa550",
+  "files": [
+    {
+      "slot": "product",
+      "file": "winter-music-mega-bundle.zip",
+      "bytes": 18981371,
+      "sha256": "29d0adb3a29da5fea49abb79435a3bcdea8dccd5f797d99437bf22d2586b1dca"
+    },
+    {
+      "slot": "preview",
+      "file": "winter-music-mega-bundle-PREVIEW.pdf",
+      "bytes": 172400,
+      "sha256": "8fa90d7136d30e377af9726e20c98efe3b1b543ec18c520ea3caec3517da8f29"
+    },
+    {
+      "slot": "thumb1",
+      "file": "cover.png",
+      "bytes": 700760,
+      "sha256": "1bcfe106c0c6979efd5674c9aee78a8884df92cddaefc7478065e71cfe8c2305"
+    },
+    {
+      "slot": "thumb2",
+      "file": "preview-1.png",
+      "bytes": 300484,
+      "sha256": "6857987e31d339afe81617358ef0881b92e5c6af5f6b0f1684c54848058a835f"
+    },
+    {
+      "slot": "thumb3",
+      "file": "preview-2.png",
+      "bytes": 415096,
+      "sha256": "8f5dcf6ec55e348051e2ad83ba9f9d25648731ae264a62c8d5784e3c76fb096d"
+    },
+    {
+      "slot": "thumb4",
+      "file": "preview-3.png",
+      "bytes": 550141,
+      "sha256": "c11ed656a12750ea0b1e02fd59533fb9a02dc58d0fbf8eb3a4206ca64594a7e5"
+    }
+  ],
+  "fix": [],
+  "verified_by": "file cards on the edit page",
+  "verdicts": [
+    {
+      "slot": "product",
+      "file": "winter-music-mega-bundle.zip",
+      "verdict": "match",
+      "before": "MusicMegaBundle23ResourcesRhythmColorbyNoteGamesGrK6.zip Last updated: Nov 23, 2026 at 7:53 AM EST See Revision History 18.13 MB",
+      "after": "wintermusicmegabundle.zip Last updated: Dec 4, 2026 at 5:47 PM EST See Revision History 18.1 MB"
+    },
+    {
+      "slot": "preview",
+      "file": "winter-music-mega-bundle-PREVIEW.pdf",
+      "verdict": "match",
+      "before": "Preview demoMusicMegaBundle23ResourcesRhythmColorbyNoteGamesGrK618475132.pdf (168.38 kB) Last updated: Nov 23, 2026 at 7:53 AM EST See Revision History",
+      "after": "Preview wintermusicmegabundlePREVIEW.pdf (168.36 kB) Last updated: Dec 4, 2026 at 5:47 PM EST See Revision History"
+    },
+    {
+      "slot": "thumb1",
+      "file": "cover.png",
+      "verdict": "match",
+      "before": "Main Cover cover.png (62.6 kB) Last updated: Nov 23, 2026 at 8:53 AM EST",
+      "after": "Cancel Main Cover cover.png (62.6 kB) Last updated: Dec 4, 2026 at 6:47 PM EST"
+    },
+    {
+      "slot": "thumb2",
+      "file": "preview-1.png",
+      "verdict": "match",
+      "before": "Thumbnail (Optional) preview1.png (50.61 kB) Last updated: Nov 23, 2026 at 8:53 AM EST",
+      "after": "Cancel Thumbnail (Optional) preview1.png (50.61 kB) Last updated: Dec 4, 2026 at 6:47 PM EST"
+    },
+    {
+      "slot": "thumb3",
+      "file": "preview-2.png",
+      "verdict": "match",
+      "before": "Thumbnail (Optional) preview2.png (33.88 kB) Last updated: Nov 23, 2026 at 8:53 AM EST",
+      "after": "Cancel Thumbnail (Optional) preview2.png (33.88 kB) Last updated: Dec 4, 2026 at 6:47 PM EST"
+    },
+    {
+      "slot": "thumb4",
+      "file": "preview-3.png",
+      "verdict": "match",
+      "before": "Thumbnail (Optional) preview3.png (43.61 kB) Last updated: Nov 23, 2026 at 8:53 AM EST",
+      "after": "Cancel Thumbnail (Optional) preview3.png (43.61 kB) Last updated: Dec 4, 2026 at 6:47 PM EST"
+    }
+  ],
+  "save": "TpT answered the save (POST 302 https://www.teacherspayteachers.com/itemsDigital/editNext/18475132)"
+}

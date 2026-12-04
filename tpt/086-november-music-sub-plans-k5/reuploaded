@@ -1,0 +1,92 @@
+{
+  "at": "2026-12-04T22:53:28.451Z",
+  "tool": "tools/tpt.js reupload",
+  "url": "https://www.teacherspayteachers.com/Product/November-Music-Sub-Plans-K-5-Gratitude-Veterans-Day-Fall-No-Prep-No-Tech-18530952",
+  "marker_sha256": "604d5b4996dce3ff24b644034c37164839e64966e5905dbef76aba1162c6faf2",
+  "files": [
+    {
+      "slot": "product",
+      "file": "november-music-sub-plans-k5.pdf",
+      "bytes": 2137398,
+      "sha256": "ae90e9fca57b41836edab5720aced1d5268f19914be23eafeb1b78c047244396"
+    },
+    {
+      "slot": "preview",
+      "file": "november-music-sub-plans-k5-PREVIEW.pdf",
+      "bytes": 100869,
+      "sha256": "3ce6b06cb202e1db7bee8451d7eaddb6ec73a0b8dac4bd23b29af1b79af73221",
+      "not_uploaded": "TpT already had a file of exactly this size"
+    },
+    {
+      "slot": "thumb1",
+      "file": "cover.png",
+      "bytes": 1291392,
+      "sha256": "ea51f33321ffd3530dd1cde9a6fbe99ed34bfa4834782fbb7be716612c0a52cd"
+    },
+    {
+      "slot": "thumb2",
+      "file": "preview-1.png",
+      "bytes": 528272,
+      "sha256": "6833ceffa28ad651723881101f1675a881b695d35c38d1754d0d4b7d6ec833ed"
+    },
+    {
+      "slot": "thumb3",
+      "file": "preview-2.png",
+      "bytes": 503597,
+      "sha256": "08e7df626359dff42604839158a740d30095c79db140f3e86da99c143aa74098"
+    },
+    {
+      "slot": "thumb4",
+      "file": "preview-3.png",
+      "bytes": 668930,
+      "sha256": "918438de81030a52cf5e5503d42ff60de0ef61cf313744550376b4009d314bde"
+    }
+  ],
+  "fix": [],
+  "verified_by": "file cards on the edit page",
+  "verdicts": [
+    {
+      "slot": "product",
+      "file": "november-music-sub-plans-k5.pdf",
+      "verdict": "match",
+      "before": "NovemberMusicSubPlansK5GratitudeVeteransDayFallNoPrepNoTech.pdf Last updated: Nov 27, 2026 at 1:08 PM EST See Revision History 2.05 MB",
+      "after": "novembermusicsubplansk5.pdf Last updated: Nov 27, 2026 at 1:08 PM EST See Revision History 2.04 MB"
+    },
+    {
+      "slot": "preview",
+      "file": "november-music-sub-plans-k5-PREVIEW.pdf",
+      "verdict": "match",
+      "before": "Preview demoNovemberMusicSubPlansK5GratitudeVeteransDayFallNoPrepNoTech18530952.pdf (98.51 kB) Last updated: Nov 27, 2026 at 1:08 PM EST See Revision History",
+      "after": "Preview demoNovemberMusicSubPlansK5GratitudeVeteransDayFallNoPrepNoTech18530952.pdf (98.51 kB) Last updated: Nov 27, 2026 at 1:08 PM EST See Revision History"
+    },
+    {
+      "slot": "thumb1",
+      "file": "cover.png",
+      "verdict": "match",
+      "before": "Main Cover cover.png (47.16 kB) Last updated: Nov 27, 2026 at 2:08 PM EST",
+      "after": "Cancel Main Cover cover.png (47.16 kB) Last updated: Dec 4, 2026 at 6:53 PM EST"
+    },
+    {
+      "slot": "thumb2",
+      "file": "preview-1.png",
+      "verdict": "match",
+      "before": "Thumbnail (Optional) preview1.png (35.68 kB) Last updated: Nov 27, 2026 at 2:08 PM EST",
+      "after": "Cancel Thumbnail (Optional) preview1.png (35.68 kB) Last updated: Dec 4, 2026 at 6:53 PM EST"
+    },
+    {
+      "slot": "thumb3",
+      "file": "preview-2.png",
+      "verdict": "match",
+      "before": "Thumbnail (Optional) preview2.png (37.01 kB) Last updated: Nov 27, 2026 at 2:08 PM EST",
+      "after": "Cancel Thumbnail (Optional) preview2.png (37.01 kB) Last updated: Dec 4, 2026 at 6:53 PM EST"
+    },
+    {
+      "slot": "thumb4",
+      "file": "preview-3.png",
+      "verdict": "match",
+      "before": "Thumbnail (Optional) preview3.png (38.3 kB) Last updated: Nov 27, 2026 at 2:08 PM EST",
+      "after": "Cancel Thumbnail (Optional) preview3.png (38.3 kB) Last updated: Dec 4, 2026 at 6:53 PM EST"
+    }
+  ],
+  "save": "TpT answered the save (POST 302 https://www.teacherspayteachers.com/itemsDigital/editNext/18530952)"
+}

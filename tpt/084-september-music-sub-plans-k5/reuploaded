@@ -1,0 +1,91 @@
+{
+  "at": "2026-12-04T22:50:23.961Z",
+  "tool": "tools/tpt.js reupload",
+  "url": "https://www.teacherspayteachers.com/Product/September-Music-Sub-Plans-K-5-Hispanic-Heritage-Labor-Day-No-Prep-No-Tech-18533508",
+  "marker_sha256": "d499304dc4beda86d661a69db1610f9dfd340fd3b1abab5c51e7b9de6ce5c912",
+  "files": [
+    {
+      "slot": "product",
+      "file": "september-music-sub-plans-k5.pdf",
+      "bytes": 1941044,
+      "sha256": "c539707ef170a99856831e7dca43c71ff7faa77e8e7e8226debe8a6414a52992"
+    },
+    {
+      "slot": "preview",
+      "file": "september-music-sub-plans-k5-PREVIEW.pdf",
+      "bytes": 100493,
+      "sha256": "e1c415548e7e66302a09d4fb770ee2f9c124c4d641e285346df8b15ecccb81d3"
+    },
+    {
+      "slot": "thumb1",
+      "file": "cover.png",
+      "bytes": 1159558,
+      "sha256": "db55b727f95f8b60635c1d530a5e7e9e7d1d8cef2e38db9867f3493ff9b428ae"
+    },
+    {
+      "slot": "thumb2",
+      "file": "preview-1.png",
+      "bytes": 530434,
+      "sha256": "d902ddfbabcccba42fdeea1b7298c2ad999ccee36a329c6727b56d9c8a96f0f4"
+    },
+    {
+      "slot": "thumb3",
+      "file": "preview-2.png",
+      "bytes": 481870,
+      "sha256": "d468c27f25ea28570f5144edd1f430ae8186deee9355e47cf4c8beeca295f78d"
+    },
+    {
+      "slot": "thumb4",
+      "file": "preview-3.png",
+      "bytes": 665206,
+      "sha256": "a1bf730e6be10de421193c86508a1eb7b43dfa576933936bdaab29233135b938"
+    }
+  ],
+  "fix": [],
+  "verified_by": "file cards on the edit page",
+  "verdicts": [
+    {
+      "slot": "product",
+      "file": "september-music-sub-plans-k5.pdf",
+      "verdict": "match",
+      "before": "SeptemberMusicSubPlansK5HispanicHeritageLaborDayNoPrepNoTech.pdf Last updated: Nov 27, 2026 at 5:14 PM EST See Revision History 1.88 MB",
+      "after": "septembermusicsubplansk5.pdf Last updated: Nov 27, 2026 at 5:14 PM EST See Revision History 1.85 MB"
+    },
+    {
+      "slot": "preview",
+      "file": "september-music-sub-plans-k5-PREVIEW.pdf",
+      "verdict": "match",
+      "before": "Preview demoSeptemberMusicSubPlansK5HispanicHeritageLaborDayNoPrepNoTech18533508.pdf (98.15 kB) Last updated: Nov 27, 2026 at 5:14 PM EST See Revision History",
+      "after": "Preview septembermusicsubplansk5PREVIEW.pdf (98.14 kB) Last updated: Dec 4, 2026 at 5:50 PM EST See Revision History"
+    },
+    {
+      "slot": "thumb1",
+      "file": "cover.png",
+      "verdict": "match",
+      "before": "Main Cover cover.png (45.65 kB) Last updated: Nov 27, 2026 at 6:13 PM EST",
+      "after": "Cancel Main Cover cover.png (45.65 kB) Last updated: Dec 4, 2026 at 6:50 PM EST"
+    },
+    {
+      "slot": "thumb2",
+      "file": "preview-1.png",
+      "verdict": "match",
+      "before": "Thumbnail (Optional) preview1.png (36 kB) Last updated: Nov 27, 2026 at 6:13 PM EST",
+      "after": "Cancel Thumbnail (Optional) preview1.png (36 kB) Last updated: Dec 4, 2026 at 6:50 PM EST"
+    },
+    {
+      "slot": "thumb3",
+      "file": "preview-2.png",
+      "verdict": "match",
+      "before": "Thumbnail (Optional) preview2.png (36.75 kB) Last updated: Nov 27, 2026 at 6:13 PM EST",
+      "after": "Cancel Thumbnail (Optional) preview2.png (36.75 kB) Last updated: Dec 4, 2026 at 6:50 PM EST"
+    },
+    {
+      "slot": "thumb4",
+      "file": "preview-3.png",
+      "verdict": "match",
+      "before": "Thumbnail (Optional) preview3.png (38.52 kB) Last updated: Nov 27, 2026 at 6:14 PM EST",
+      "after": "Cancel Thumbnail (Optional) preview3.png (38.57 kB) Last updated: Dec 4, 2026 at 6:50 PM EST"
+    }
+  ],
+  "save": "TpT answered the save (POST 302 https://www.teacherspayteachers.com/itemsDigital/editNext/18533508)"
+}
