@@ -856,12 +856,12 @@ def marks(cells_xy, w, h, r):
 
 def hero_svg(width_css):
     """Two big calling cards (drawn from the real card code), notation and type only."""
-    k = 1.45
+    k = 1.3
     def cardg(pid, x, y, rot):
         return (f'<g transform="translate({x} {y}) rotate({rot} {CALL_W * k / 2} {CALL_H * k / 2}) scale({k})">'
                 f'<rect x="-2" y="-2" width="{CALL_W + 4}" height="{CALL_H + 4}" rx="14" fill="#fff"/>{calling_card(pid, 0, 0)}</g>')
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 410" width="{width_css}" style="display:block">'
-            f'{cardg(7, 6, 6, -2)}{cardg(11, 246, 188, 2)}</svg>')
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="-18 -22 688 457" width="{width_css}" style="display:block;overflow:visible">'
+            f'{cardg(7, 0, 0, -2)}{cardg(11, 290, 214, 2)}</svg>')
 
 
 def cover_page():
@@ -946,7 +946,7 @@ def cover_square():
     rg = ranges()
     return sq_doc(
         f'<div class="sq"><div class="store">{BRAND}</div>'
-        f'<div class="panel2" style="margin-top:12px;height:540px"><div style="width:830px;margin-top:6px">{hero_svg("100%")}</div>'
+        f'<div class="panel2" style="margin-top:12px;height:540px"><div style="width:750px;margin-top:0px">{hero_svg("100%")}</div>'
         f'<div class="rib" style="left:22px;bottom:70px;font-size:30px;padding:7px 14px 8px;transform:rotate(-4deg)">{N_BOARDS} boards</div>'
         f'<div class="rib" style="left:22px;bottom:20px;font-size:30px;padding:7px 14px 8px;transform:rotate(-4deg)">Clap-and-say key</div></div>'
         f'<div class="hd" style="font-size:50px;margin-top:34px">Quarter · Eighth · Half Notes</div>'
