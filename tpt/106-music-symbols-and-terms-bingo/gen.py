@@ -166,6 +166,8 @@ SW = 0.16          # staff line, barline and hairpin weight (spaces)
 STEM_W = 0.13
 STEM_LEN = 3.5
 HEAD_W = gbox(CP["head"])[4]
+TS_SIZE = 3.6                       # time-signature digit size (font-size); Bravura digits are centred on the baseline, 0.5 space tall per size unit -> 1.8 spaces
+TS_Y = (1.0, 3.0)                   # baselines = digit centres: 3 centred in the upper half (top line y=0 to middle line y=2), 4 in the lower half; gap 0.2 at the middle line
 
 
 class Fig:
@@ -193,9 +195,10 @@ class Fig:
             self.p.append(f'<circle class="rd" cx="{x:.3f}" cy="{y}" r="0.2" fill="#000"/>')
             self.ext(x - 0.2, y - 0.2, x + 0.2, y + 0.2)
 
-    def glyph(self, cp, x, y, cls="gl", extra=""):
-        x0, y0, x1, y1, _ = gbox(cp)
-        self.p.append(f'<text class="{cls}" data-cp="{cp:X}" x="{x:.3f}" y="{y:.3f}" font-family="Bravura" font-size="4" fill="#000" {extra}>&#x{cp:X};</text>')
+    def glyph(self, cp, x, y, cls="gl", extra="", size=4):
+        k = size / 4.0
+        x0, y0, x1, y1, _ = (v * k for v in gbox(cp))
+        self.p.append(f'<text class="{cls}" data-cp="{cp:X}" x="{x:.3f}" y="{y:.3f}" font-family="Bravura" font-size="{size}" fill="#000" {extra}>&#x{cp:X};</text>')
         self.ext(x + x0, y - y1, x + x1, y - y0)
 
     def text(self, s, x, y, size, fm, style="font-family=\"Source Sans 3\" font-weight=\"700\"", anchor="start", cls="tx", fudge=1.03):
@@ -330,8 +333,8 @@ def build_fig(key):
         f.note(3.1, 4)
     elif key == "timesig":
         f.staff(0, 6.6)
-        for cp, y in ((CP["ts3"], 1.0), (CP["ts4"], 3.0)):
-            f.glyph(cp, 3.3 - gbox(cp)[4] / 2, y, "gl", 'data-ts="1"')
+        for cp, y in ((CP["ts3"], TS_Y[0]), (CP["ts4"], TS_Y[1])):
+            f.glyph(cp, 3.3 - gbox(cp)[4] * TS_SIZE / 8, y, "gl", 'data-ts="1"', TS_SIZE)
     elif key in ("barline", "dbar"):
         f.staff(0, 10.0)
         f.note(1.4, 2)
@@ -882,7 +885,7 @@ def list_page(k, page_no, watermark=False):
             f'<div class="body">{body}</div>{foot(f"Page {page_no}")}</section>')
 
 
-CAT_RANGES_TXT = "; ".join(f"{CATS[c].lower()} {cat_range(c)}" for c in range(5)) + "."
+CAT_RANGES_TXT = "; ".join(f"{cat_range(c)} are {CATS[c].lower()}" for c in range(5)) + "."
 
 
 # ---------------------------------------------------------------- answer verification
@@ -1559,12 +1562,26 @@ def fig_errors(key):
             errs.append(f"{key}: accidental must come before the note head")
     elif key == "timesig":
         ts = [g for g in gl if g.get("data-ts")]
-        if [g["data-cp"] for g in ts] != ["E083", "E084"] or not near(ts[0]["y"], 1.0) or not near(ts[1]["y"], 3.0):
+        if [g["data-cp"] for g in ts] != ["E083", "E084"] or not near(ts[0]["y"], TS_Y[0]) or not near(ts[1]["y"], TS_Y[1]):
             errs.append("timesig: digits wrong or not stacked on the staff")
         else:
-            c = [float(g["x"]) + gbox(int(g["data-cp"], 16))[4] / 2 for g in ts]
+            c = [float(g["x"]) + gbox(int(g["data-cp"], 16))[4] * TS_SIZE / 8 for g in ts]
             if abs(c[0] - c[1]) > 0.02:
                 errs.append("timesig: digits not centred on each other")
+            k = TS_SIZE / 4.0
+            ext = []  # (top, bottom) of each digit in staff coordinates (y down, top line 0, bottom line 4)
+            for g in ts:
+                b = gbox(int(g["data-cp"], 16))
+                ext.append((float(g["y"]) - b[3] * k, float(g["y"]) - b[1] * k))
+            for (t, b_), (lo, hi) in zip(ext, ((0.0, 2.0), (2.0, 4.0))):
+                if abs((t + b_) / 2 - (lo + hi) / 2) > 0.08:
+                    errs.append("timesig: digit not vertically centred in its half of the staff")
+                if t < -0.2 or b_ > 4.2:
+                    errs.append("timesig: digit outside the staff")
+                if b_ - t < 1.6 or b_ - t > 2.05:
+                    errs.append("timesig: digit not about 2 staff spaces tall")
+            if ext[1][0] - ext[0][1] < 0.16:
+                errs.append("timesig: the 3 and 4 touch or nearly touch")
     elif key in ("barline", "dbar"):
         want_n = 1 if key == "barline" else 2
         if len(bls) != want_n or tks or dots:

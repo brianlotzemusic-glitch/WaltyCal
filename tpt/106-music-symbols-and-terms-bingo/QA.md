@@ -1,18 +1,12 @@
-# QA: 106 Music Symbols and Terms Bingo (re-review after fix)
+# QA: Music Symbols and Terms Bingo (106), re-review
 
-Independent re-review. Checked: `gen.py --check` (only failure is the harmless "QA.md exists" line; every other check passes), all 45 pages re-rendered at 60 dpi and viewed as contact sheets, pages 3, 4, 12 (Level 1 board 1), 27 (Level 2 board 16) at 110 dpi, cover.png, preview-1, preview-2 and preview-3 at full size, the 4-page PREVIEW pdf, UPLOAD.md diff.
+Independent re-review after the time-signature fix (TS_SIZE=3.6, TS_Y=(1.0, 3.0)).
 
-## Previous findings
-
-1. Page 3 Tempo ladder: FIXED. The product PDF page 3 and preview-3.png now read "put the tempo words in order from slowest to fastest: largo, adagio, andante, moderato, allegro, presto. Then add ritardando (slowing down) and accelerando (speeding up) as arrows." Only the six real tempo words are on the scale and the other two are changes, not points. The 4-page PREVIEW pdf does not include page 3 (board 1, board 16, cards, verification), so nothing to update there; it still has 4 pages and renders correctly.
-2. UPLOAD.md included list: FIXED. "Cover page (1 page)" added; the list now sums to 45.
-
-## Regression check
-
-- All 45 pages present, no layout shift, clipping or overlap versus the first review. Page 3 still fits on one page with room to spare. Page references (4-5, 7-11, 12-41, 42-43, 44, 45) unchanged and correct.
-- Level 1 board 1 (p12), Level 2 board 16 (p27) and calling card page 7 at 110 dpi are clean; symbols and names correct.
-- cover.png, preview-1 (boards), preview-2 (how it works) and preview-3 (everything you need) at 2000x2000: no clipping, watermark present on previews, "45 pages" consistent.
-- Unchanged from the first review and still fine: boards, counts, definitions, listing fields, grade boxes.
+- `gen.py --check`: passes; the only line is the harmless "QA.md exists" one.
+- Time signature at 250 dpi on p5 (row 36), p11 (card #36) and the Level 1 tiles that carry it (p13, 15, 17, 18, 20, 22, 23, 24, 26): 3 sits in the upper half of the staff, 4 in the lower half, with a visible gap between them. Both are fully inside the staff, readable, and nothing is clipped or colliding. This is correct engraving. The earlier defect is fixed. (p15 has a tile that the task list did not name; p27 has none.)
+- 60 dpi re-render of all 45 pages against the previous build: only p4/p5 (calling list image), p11 and the tile pages above differ, and only at the time signature. Nothing else changed.
+- cover.png and preview-1..3.png are 2000x2000. The cover and preview-3 were viewed at full size; their notation is unchanged and stems are attached. The preview PDF is 4 pages and watermarked.
+- UPLOAD.md counts (45 / 4) match the PDFs. The verification page text, including per-term board counts, is identical to the earlier build.
 
 **Verdict: APPROVED**
 
