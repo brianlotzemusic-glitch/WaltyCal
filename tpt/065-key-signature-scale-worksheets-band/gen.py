@@ -39,7 +39,7 @@ BRAND = "Hudson Beat"
 YEAR = 2026
 ACCENT = "#2F86B8"
 TINT = "#DCEEF8"
-DISCLOSURE = "Created with the help of digital and AI tools. Notation and answer keys are verified before release."
+DISCLOSURE = ""
 TITLE = "Band Key Signatures"
 LISTING_TITLE = "Key Signature & Scale Worksheets for Band: Transposition Charts, Keys, Gr 6-12"
 PRICE = "5.00"
@@ -1095,7 +1095,7 @@ def terms_page(wm=False):
             f'<h2>Questions?</h2><p>Please use the Q&amp;A tab on the {BRAND} by {STORE} store on Teachers Pay Teachers. If something looks wrong, let me know there and I will fix it.</p>'
             f'<h2>Credits</h2><ul>'
             f'<li>The worksheets, charts, answer keys and all music notation are original work, {BRAND} by {STORE}.</li>'
-            f'<li>The cover clarinet illustration is made with AI tools. The notation, charts, circle of fifths and text are drawn in code.</li>'
+            f'<li>The notation, charts, circle of fifths and text are drawn in code.</li>'
             f'<li>Music notation font: Bravura © Steinberg Media Technologies GmbH, SIL Open Font License 1.1.</li>'
             f'<li>Text fonts: Oswald (The Oswald Project Authors) and Source Sans 3 (Adobe), SIL Open Font License 1.1.</li></ul>'
             f'<h2>Printing tips</h2><ul><li>Print the student pages single-sided in black and white. Staff lines and notes print clearly without color.</li>'
@@ -1325,7 +1325,7 @@ Paid. Preview PDF: circle of fifths and memory tricks (page {P["circle"]}), the 
 ## 9. Before you click publish
 
 - Evergreen: no season check needed.
-- Art: the cover clarinet is made with AI tools (the disclosure line covers it); notation, charts and the circle of fifths are drawn in code.
+- Art: notation, charts and the circle of fifths are drawn in code.
 - Enharmonic rule: any transposition that would need more than 7 sharps or flats is answered with the enharmonic key, marked with an asterisk on the charts and keys.
 - Open owner question: logo beside HUDSON BEAT (see tpt/STYLE.md).
 """

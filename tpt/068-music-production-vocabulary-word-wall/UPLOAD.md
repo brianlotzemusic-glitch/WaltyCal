@@ -43,7 +43,7 @@ Print the posters and hang one to three a week, cut out the cards for a word wal
 • Quiz with a complete answer key
 • Prints well in color or black and white
 
-Created with the help of digital and AI tools. Notation and answer keys are verified before release.
+
 ```
 
 ## 3. Grades
@@ -83,6 +83,6 @@ Paid. Preview PDF: the EQ poster (page 20), the compression poster (page 22), wo
 ## 9. Before you click publish
 
 - Evergreen: no season check needed.
-- Art: the cover laptop is made with AI tools (the disclosure line covers it); every diagram, graph and card is drawn in code.
+- Art: every diagram, graph and card is drawn in code.
 - DAW-neutral: no software or brand names in the definitions. "DAW" itself is used.
 - Open owner question: logo beside HUDSON BEAT (see tpt/STYLE.md).

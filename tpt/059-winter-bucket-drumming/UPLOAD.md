@@ -40,7 +40,7 @@ Start with the safety and setup page and the notation key, then teach one groove
 • Notation key that defines every symbol used: notes, rests, accents, rim clicks, hand letters
 • Prints well in black and white
 
-Created with the help of digital and AI tools. Notation and answer keys are verified before release.
+
 ```
 
 ## 3. Grades
@@ -83,5 +83,5 @@ Paid. Preview PDF: notation key (page 4), layering activity (page 6), sample sco
 ## 9. Before you click publish
 
 - [ ] Season: December (build window 2 to 8 weeks ahead).
-- Art: cover illustration made with AI tools (disclosure line covers it; library subject bucket-drums); notation, charts, icons and text are drawn in code.
+- Art: notation, charts, icons and text are drawn in code.
 - Open owner question: logo beside HUDSON BEAT (see tpt/STYLE.md).

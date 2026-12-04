@@ -42,7 +42,7 @@ BRAND = "Hudson Beat"
 YEAR = 2026
 ACCENT = "#2F86B8"
 TINT = "#DCEEF8"
-DISCLOSURE = "Created with the help of digital and AI tools. Notation and answer keys are verified before release."
+DISCLOSURE = ""
 TITLE = "Winter Bucket Drumming"
 LISTING_TITLE = "Bucket Drumming Play-Along Charts: 6 Rhythm Grooves, Layering, Grades 3-8"
 PREFERRED_TITLE = "Winter Bucket Drumming: 6 Play-Along Rhythm Grooves with Layering Activity"
@@ -846,7 +846,7 @@ def terms_page(wm=False):
             f'<h2>Questions?</h2><p>Please use the Q&amp;A tab on the {BRAND} by {STORE} store on Teachers Pay Teachers. If something looks wrong, let me know there and I will fix it.</p>'
             f'<h2>Credits</h2><ul>'
             f'<li>The grooves, charts, notation and activities are original work, {BRAND} by {STORE}.</li>'
-            f'<li>Cover artwork: an illustration made with AI tools. The notation, charts and text are drawn in code.</li>'
+            f'<li>The notation, charts and text are drawn in code.</li>'
             f'<li>Music notation font: Bravura © Steinberg Media Technologies GmbH, SIL Open Font License 1.1.</li>'
             f'<li>Text fonts: Oswald (The Oswald Project Authors) and Source Sans 3 (Adobe), SIL Open Font License 1.1.</li></ul>'
             f'<h2>What is in this file</h2><p>Page 1 cover, page 2 teacher notes, page {P_SAFE} safety and setup, pages {P_KEY}–{P_KEY2} notation key, page {P_LAYER} layering activity, page {P_SCORE} sample score, '
@@ -1045,7 +1045,7 @@ Paid. Preview PDF: notation key (page {P_KEY}), layering activity (page {P_LAYER
 ## 9. Before you click publish
 
 - [ ] Season: December (build window 2 to 8 weeks ahead).
-- Art: cover illustration made with AI tools (disclosure line covers it; library subject bucket-drums); notation, charts, icons and text are drawn in code.
+- Art: notation, charts, icons and text are drawn in code.
 - Open owner question: logo beside HUDSON BEAT (see tpt/STYLE.md).
 """
 

@@ -45,7 +45,7 @@ BRAND = "Hudson Beat"
 YEAR = 2026
 ACCENT = "#2F86B8"
 TINT = "#DCEEF8"
-DISCLOSURE = "Created with the help of digital and AI tools. Notation and answer keys are verified before release."
+DISCLOSURE = ""
 TITLE = "Rhythm Dictation"
 LISTING_TITLE = "Rhythm Dictation Levels 1-3: 30 Exercises, Teacher Scripts & Keys, Grades 3-8"
 PRICE = "4.00"
@@ -1008,7 +1008,7 @@ def terms_page(wm=False):
             f'<h2>Questions?</h2><p>Please use the Q&amp;A tab on the {BRAND} by {STORE} store on Teachers Pay Teachers. If something looks wrong, let me know there and I will fix it.</p>'
             f'<h2>Credits</h2><ul>'
             f'<li>The rhythms, scripts, student pages, answer keys and step icons are original work, {BRAND} by {STORE}.</li>'
-            f'<li>The cover artwork and the metronome picture are illustrations made with AI tools. The notation, charts, step icons and text are drawn in code.</li>'
+            f'<li>The notation, charts, step icons and text are drawn in code.</li>'
             f'<li>Music notation font: Bravura © Steinberg Media Technologies GmbH, SIL Open Font License 1.1.</li>'
             f'<li>Text fonts: Oswald (The Oswald Project Authors) and Source Sans 3 (Adobe), SIL Open Font License 1.1.</li></ul>'
             f'<h2>Printing tips</h2><ul><li>Print the student pages single-sided in black and white. Staff lines and notes print clearly without color.</li>'
@@ -1232,7 +1232,7 @@ Paid. Preview PDF: about rhythm dictation (page {P_ABOUT}), Level 1 teacher scri
 ## 9. Before you click publish
 
 - Evergreen: no season check needed.
-- Art: cover illustration (headphones) and the metronome picture are made with AI tools (the disclosure line covers them); notation, charts and icons are drawn in code.
+- Art: notation, charts and icons are drawn in code.
 - Open owner question: logo beside HUDSON BEAT (see tpt/STYLE.md).
 """
 

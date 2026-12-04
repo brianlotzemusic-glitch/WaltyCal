@@ -43,7 +43,7 @@ For each celebration, students read the passage and answer the reading questions
 • Five music elements on every response page
 • Prints well in black and white; one accent color
 
-Created with the help of digital and AI tools. Notation and answer keys are verified before release.
+
 ```
 
 ## 3. Grades

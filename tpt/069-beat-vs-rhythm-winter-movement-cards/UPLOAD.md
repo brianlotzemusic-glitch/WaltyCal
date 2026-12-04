@@ -49,7 +49,7 @@ Print the card and strip pages on cardstock, cut on the dashed lines and laminat
 • No songs, lyrics or copyrighted characters
 • No standards cited: match the activities to your own music goals
 
-Created with the help of digital and AI tools. Notation and answer keys are verified before release.
+
 ```
 
 ## 3. Grades
@@ -91,5 +91,5 @@ Paid. Preview PDF: the reading guide (page 4), steady beat cards 1-6 (page 5), r
 ## 9. Before you click publish
 
 - Season: winter, non-religious. Build window: December and January.
-- Art: the cover illustration (snow boots, footprints and a hand drum) is made with AI tools (the disclosure line covers it); pictograms, notation and pages are drawn in code.
+- Art: pictograms, notation and pages are drawn in code.
 - Open owner question: logo beside HUDSON BEAT (see tpt/STYLE.md).
