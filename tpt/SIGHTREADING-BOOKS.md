@@ -1,0 +1,64 @@
+# Band Sight-Reading Books (owner order, 4 Dec 2026)
+
+Owner: "full band sightreading books ... progress in difficulty as the year goes on, 100 examples in each book ... 4 books ...
+bring the band eventually through all 12 keys, tons of key signatures and genuinely challenge them. Each example should be about
+32 measures long and have different sections." Later: "the 4 books would be for the 4 years that students are in the program".
+
+## Decisions (owner answers, 4 Dec 2026)
+- **Four books = four years** (Year 1 to Year 4, about grades 9 to 12). 100 examples per book, 400 in all. Inside each book the
+  examples also get harder from #1 to #100 (ten steps of ten examples).
+- **Difficulty** (band grade scale): Year 1 about 2 to 2.5, Year 2 about 2.5 to 3, Year 3 about 3 to 3.5, Year 4 about 3.5 to 4 and
+  genuinely hard for strong seniors.
+- **Keys**: gradual, all 12 major and minor keys by Year 4. Year 1: concert Bb, Eb, F, Ab, C and their relative minors (up to 4
+  flats and 1 sharp). Year 2 adds G, D, Db and more minors. Year 3 adds A, E, B/Cb and Gb/F#. Year 4 uses all 12 freely, with
+  modulations inside examples.
+- **Sections**: BOTH meanings. Every example has contrasting musical sections (for example A, B, A' or A, B, C, coda; a change of
+  key, meter, tempo or style inside the piece) AND each band section plays a different role (melody, harmony, counter-line, bass
+  line, rhythm and groove); roles rotate between examples so every player gets melody and support parts.
+- **Format of a book**: a ZIP with (a) the conductor FULL SCORE PDF (8 measures per page, so 4 pages per example, 400 pages) and
+  (b) one PART BOOK PDF per instrument (100 pages, one example per page: 32 measures as 4 systems of 8 measures, with rehearsal
+  marks and bar numbers). Audio and MusicXML are NOT included (owner left audio out of scope; default is none).
+- **License**: one director's whole band (copies for every player in their own ensemble or ensembles; not for other directors).
+- **Review**: PILOT FIRST. Six examples are built and shown to the owner, a band director, before any more are made: Year 1 #1, #25,
+  #50, #75, #100 and Year 4 #100 (full score plus all parts). The owner approves the pilot before the 400 are generated.
+- **Pricing and listing**: decided after the pilot. Plan: four single-year listings plus a Four-Year Bundle. No AI-disclosure line
+  (owner decision, 4 Dec 2026). Titles <= 80 characters, Hudson Beat cover (STYLE.md 3b), no drawn instruments on covers.
+
+## Parts (concert band, ONE part per instrument so every student reads on their own)
+Flute, Oboe, Bassoon, Clarinet in Bb, Bass Clarinet, Alto Sax, Tenor Sax, Bari Sax, Trumpet in Bb, Horn in F, Trombone,
+Euphonium BC (concert), Euphonium TC (Bb treble, sounds a 9th lower), Tuba, Bass (bass clef; string bass sounds an octave below
+written), Percussion: Snare Drum / Aux, Bass Drum / Cymbals, Timpani (tuned to the key where it can), Mallets (bells and xylophone).
+That is 21 parts. (Assumed: "bass" = string bass, "full percussion" = those four. The owner can change these at the pilot.)
+Transposed parts use their own key signatures; where a transposed part would need more than 7 accidentals, respell it
+enharmonically as real band parts do (for example concert B major: alto sax reads Ab, not G# major).
+
+## Musical rules (the point of the product)
+1. Original music only. No existing tunes, no quotations, no lyrics. Styles to rotate: chorale, march, folk-song style, waltz,
+   swing, Latin, rock, fanfare, lyrical ballad, fugato, hymn-like, dance. Every example has a title and reads as real music,
+   not a drill: a tune a player can shape, a bass line with a function, harmony that moves.
+2. About 32 measures (30 to 36 is fine when the form needs it). Tempo, dynamics, articulations and a few expression marks that
+   grow with the year. A rehearsal letter at each section start.
+3. Range tables per instrument and per year are drafted by the engineer and shown to the owner at the pilot (a Year 1 trumpet
+   stays in a safe written range; Year 4 reaches farther). No part ever leaves its year's range; breath marks for winds; long notes
+   are playable; rests for brass and winds where players need them.
+4. Rhythm and meter ladder: Year 1 whole to eighth notes, dotted quarter, ties, light syncopation, 4/4, 3/4, 2/4, cut time, easy
+   6/8. Year 2 sixteenths, dotted eighth + sixteenth, triplets, more syncopation, 12/8, 3/8, 2/2. Year 3 mixed subdivisions,
+   5/4, 7/8, meter changes, hemiola. Year 4 complex syncopation, cross-rhythms between sections, frequent meter and tempo changes.
+5. Pitch ladder: accidentals, chromatic lines, modulations, minor modes (natural, harmonic, melodic) and key-signature changes all
+   grow across the year and the four books. Include each key's scale and arpeggio fragments inside real music, not as a separate drill.
+6. Harmony must be correct: chord tones where the writing implies them, no accidental doubled-leading-tone clashes, sensible voice
+   leading, no part clashing at cadences. Checked by code and by the owner at the pilot.
+
+## How it is made (engineer builds this first)
+- Engrave with Verovio or LilyPond (the engineer picks and installs it with pip or apt, and justifies the choice), not hand-drawn
+  symbols. The music is composed by rule-based generators with hand-written templates per style, so every measure's rhythm adds up
+  to the time signature, every note is in range, every transposition is computed, and the score and the parts come from ONE data
+  source (the same notes everywhere).
+- Automatic checks on every example: measure sums, ranges per instrument and year, transposition tables for all 21 parts, chord
+  and voice-leading rules, key-signature spelling limits, no collisions, page layout (nothing clipped), and that the 4 systems of
+  the part page match the score.
+- QA for the pilot is shown to the owner; for the rest, the usual visual inspector looks at every 10th example at full size plus
+  all examples that failed an automatic check once. The owner spot-checks each book in batches.
+- Items land in `tpt/NNN-band-sight-reading-year-N/` like any product (gen.py or a build script, UPLOAD.md, tpt.json, QA.md). Files
+  are large (about 2,500 pages per book); TpT's file limit is far above that, but the listing needs a small PREVIEW PDF (sample
+  pages) and three preview images.
