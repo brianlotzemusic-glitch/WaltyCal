@@ -58,7 +58,7 @@ PRICE = "10.00"
 UNIT = 5                   # DMP1 Restructure numbering (the owner's Drive docs still say "Unit 4"; flagged to the owner)
 DAYS_N = 4
 LOW_RES = "--lowres" in sys.argv
-DISCLOSURE = "Designed with the help of digital and AI tools, and checked by hand."
+DISCLOSURE = ""
 LISTING_TITLE = "Song Structure in Logic Pro | Pop Song Form Unit | High School Music Technology"
 
 # Strings that must never appear in any output or in any file in this folder (school branding, LMS). Split so this file never contains them.

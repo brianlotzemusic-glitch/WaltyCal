@@ -49,7 +49,6 @@ Every note is engraved with a professional music font, with correct stems and le
 • Prints well in black and white; print the cards on card stock
 • All cards, words and art are original. No songs, lyrics or copyrighted characters
 
-Designed with the help of digital and AI tools, and checked by hand.
 ```
 
 ## 3. Grades

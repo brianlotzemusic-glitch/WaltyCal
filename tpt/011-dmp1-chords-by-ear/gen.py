@@ -68,7 +68,7 @@ UNIT = 3                   # DMP1 Restructure numbering (the Building Blocks doc
 DAYS_N = 5
 MINUTES = 53
 LOW_RES = "--lowres" in sys.argv
-DISCLOSURE = "Designed with the help of digital and AI tools, and checked by hand."
+DISCLOSURE = ""
 LISTING_TITLE = "Chord Progressions in Logic Pro | Roman Numerals | High School Music Technology"
 PROJECT_NAME = "Your Name — Building Blocks Part 3"   # owner's file-naming rule, kept as written (flagged to the owner)
 

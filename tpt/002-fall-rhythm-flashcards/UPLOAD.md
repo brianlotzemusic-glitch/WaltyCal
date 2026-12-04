@@ -39,7 +39,6 @@ Kodály syllables (ta, ti-ti, ta-a) appear only as a small, labelled option on t
 • Prints in black and white
 • No songs, lyrics or copyrighted characters
 
-Designed with the help of digital and AI tools, and checked by hand.
 ```
 
 ## 3. Grades
