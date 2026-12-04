@@ -255,6 +255,16 @@ def main():
     mark = "--mark" in args
     force = "--force" in args
     args = [a for a in args if a not in ("--mark", "--force")]
+    if args and args[0] == "--mark-only":
+        for n in args[1:]:
+            pdir = product_dir(n)
+            if not pdir or not os.path.exists(os.path.join(pdir, "uploaded")):
+                print(n, "SKIP not live (no uploaded file)")
+                continue
+            with open(os.path.join(pdir, "reupload"), "a") as f:
+                f.write("2026-12-04 reupload: AI-disclosure line removed from the terms page (owner decision 4 Dec 2026); page text otherwise identical\n")
+            print(n, "reupload marker line appended")
+        return
     if args == ["--list"]:
         out = []
         for g in sorted(glob.glob(os.path.join(TPT, "[0-9]*", "gen.py"))):
