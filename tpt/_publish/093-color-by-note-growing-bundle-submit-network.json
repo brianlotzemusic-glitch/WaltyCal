@@ -1,12 +1,49 @@
 {
-  "at": "2026-11-29T16:13:57.907Z",
-  "outcome": "unverified",
-  "id": null,
-  "ids": [],
-  "url": null,
-  "how": "no answer from TpT within 25 min",
+  "at": "2026-12-04T15:01:41.080Z",
+  "outcome": "created",
+  "id": "18628333",
+  "ids": [
+    "18628333"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Color-By-Note-Growing-Bundle-6-Music-Coloring-Sets-Rhythm-Notes-Gr-1-6-18628333",
+  "how": "TpT answered with the new product id",
   "messages": [],
-  "saves": [],
+  "saves": [
+    "+6.9s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next",
+    "+13.7s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+13.7s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.7s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+13.7s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+13.7s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.7s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.7s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.7s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+13.7s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+13.7s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.7s POST https://www.teacherspayteachers.com/graph/graphql"
+  ],
   "blocked": [],
-  "network": []
+  "network": [
+    "+0.2s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.0s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.0s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.9s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+12.1s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Color-by-Note-Growing-Bundle-6-Music-Coloring-Sets-Rhythm-Notes-Gr-1-6-18628333",
+    "+13.8s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+13.8s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+13.8s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.8s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.8s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.8s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+13.8s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.8s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+13.9s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.9s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+14.0s <- POST 200 https://www.teacherspayteachers.com/graph/graphql"
+  ]
 }
