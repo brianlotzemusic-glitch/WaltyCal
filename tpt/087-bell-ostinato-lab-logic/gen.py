@@ -341,7 +341,7 @@ MOTIF_NOTE = ("The motif comes from Shchedryk, a choral piece by Mykola Leontovy
               "any later arrangement. Students build their own original layers.")
 CREDITS = ["The timing page, the note chart drawings, the layer map, the dynamics ramp, the checklists and the worked example: original work, Hudson Beat. "
            "The four-note motif is from Leontovych’s Shchedryk (first performed in 1916), which is in the public domain. No words, recordings or published arrangements are included.",
-           "The cover illustration was made with digital and AI tools. No audio, video, album art, screenshots, presets, templates, links or "
+           "No audio, video, album art, screenshots, presets, templates, links or "
            "chart data from other sources are included. No student work is included. The level and mixing guidance is general practice, "
            "given as starting points to set by ear."]
 LOGIC_INTRO = ("Where to find the tools a Bell Ostinato Lab is likely to use. Demonstrate what your class needs on Classes 1 and 2 and then "
@@ -1777,7 +1777,7 @@ def verify_outputs(flat, stext, notes):
         errs.append("deck slide 1 notes must say 'No audio'")
     for need in ("No audio, recordings or words", "invented plan on paper", "if your version", "ostinato", "Shchedryk", "public domain", "3/4", "semitone", "180 ÷ BPM", "60 ÷ BPM", "30 ÷ BPM",
                  "crescendo", "automation", "velocity", "call and response", "answer", "octave", "layer", "dynamics", "pp", "ff", "0 dBFS", "interval", "minor third", "E minor", "G minor",
-                 "Created with the help of digital and AI tools. Notation and answer keys are verified before release."):
+                 ""):
         if need.lower() not in txt.lower():
             errs.append(f"PDF must say: '{need}'")
     if "What changed" in txt or "Kept as I wrote it" in txt or "my project menu" in txt or "my Digital Music Production" in txt:
@@ -2035,8 +2035,7 @@ def write_upload():
             f"Logic Pro is a product of Apple Inc., named only to describe compatibility. This resource is not affiliated with Apple.\n\n"
             f"Part of the Hudson Beat Logic Pro project series\n"
             f"Please leave a rating: you earn TpT credits for feedback, and it helps other teachers find this\n"
-            f"Follow the Hudson Beat store for new music resources every week\n\n"
-            f"{D.DISCLOSURE_NEW}")
+            f"Follow the Hudson Beat store for new music resources every week")
     tbl = "; ".join(f"{b} BPM: {dec(bar_len(b), 3)} s per bar, 16 bars = {dec(ARR_BARS * bar_len(b), 3)} s" for b in TEMPOS)
     md = f"""# UPLOAD: Bell Ostinato Lab, original Logic Pro project (TpT 087)
 

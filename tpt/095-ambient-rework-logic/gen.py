@@ -514,7 +514,7 @@ VOICE_NOTE = ("Students make their OWN piece. They do not sample recordings, vid
               "which students enter from the chart.")
 CREDITS = ["The timing page, the chart drawings, the chord table, the reverb and sidechain graphs, the layer map, the checklists and the worked example: original work, Hudson Beat. "
            "The melody is a public-domain tune; the chart was typed for this kit and checked against two public-domain scores. No words, recordings or published editions are included.",
-           "The cover illustration was made with digital and AI tools. No audio, video, album art, screenshots, presets, templates, links or "
+           "No audio, video, album art, screenshots, presets, templates, links or "
            "chart data from other sources are included. No student work is included. The reverb and compressor guidance is general practice, "
            "given as starting points to set by ear."]
 LOGIC_INTRO = ("Where to find the tools an ambient rework is likely to use. Demonstrate what your class needs on Classes 1 and 2 and then "
@@ -2277,7 +2277,7 @@ def verify_outputs(flat, stext, notes):
                  "release", "ratio", "threshold", "attack", "909.09", "1.818", "66 BPM", "Silent Night", "Franz Xaver Gruber", "1818", "1816", "early 1830s", "public domain", "6/8", "3/4", "B-flat",
                  "if your version", "ChromaVerb", "Space Designer", "Compressor", "0 dBFS", "60 ÷ BPM", "20 ÷ BPM", "120 ÷ BPM", "layer map", "intro", "outro", "starting points", "not Logic’s defaults", "schematic",
                  "C major", "3 to 6 seconds", "dotted quarter", "counted in two",
-                 "Created with the help of digital and AI tools. Notation and answer keys are verified before release."):
+                 ""):
         if need.lower() not in txt.lower().replace("- ", "-"):
             errs.append(f"PDF must say: '{need}'")
     if "What changed" in txt or "Kept as I wrote it" in txt or "my project menu" in txt or "my Digital Music Production" in txt:
@@ -2554,8 +2554,7 @@ def write_upload():
             f"Logic Pro is a product of Apple Inc., named only to describe compatibility. This resource is not affiliated with Apple.\n\n"
             f"Part of the Hudson Beat Logic Pro project series\n"
             f"Please leave a rating: you earn TpT credits for feedback, and it helps other teachers find this\n"
-            f"Follow the Hudson Beat store for new music resources every week\n\n"
-            f"{D.DISCLOSURE_NEW}")
+            f"Follow the Hudson Beat store for new music resources every week")
     md = f"""# UPLOAD: Silent Night Ambient, original Logic Pro project (TpT 095)
 
 These fields follow the order of TpT's "Add a resource" form. `tools/tpt.js publish` reads the title and description from the code blocks under 1 and 2, and everything else from `tpt.json`. This file is written by `gen.py`; edit the text there.

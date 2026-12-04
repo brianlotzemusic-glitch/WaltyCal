@@ -46,7 +46,7 @@ TITLE = "How a Song Gets Made"
 SUBTITLE = "No-Tech Music Sub Plan · Grades 6–8"
 LISTING_TITLE = "No-Tech Music Sub Plan Grades 6-8 | How a Song Gets Made, Audio Careers"
 PRICE = "5.00"
-DISCLOSURE = "Created with the help of digital and AI tools. Notation and answer keys are verified before release."
+DISCLOSURE = ""
 LOW_RES = "--lowres" in sys.argv
 
 BANNED = ("christmas", "xmas", "santa", "hanukkah", "chanukah", "kwanzaa", "halloween", "thanksgiving", "easter",

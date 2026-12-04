@@ -45,7 +45,7 @@ Post the posters, introduce each family with the chart, then let students color 
 Please leave a rating: you earn TpT credits for feedback, and it helps other teachers find this resource.
 Follow the Hudson Beat store for new music resources every week.
 
-Created with the help of digital and AI tools. Notation and answer keys are verified before release.
+
 ```
 
 ## 3. Grades
