@@ -83,7 +83,7 @@ Format: `- [ ] title (grades; what's in it; price; season)`. Tick when released.
 - [x] Music Symbols and Terms Bingo (106, rescued and released 4 Dec 2026)
 - [ ] Instrument Families Bingo: 30 pictorial boards drawn in code, calling cards, strings, woodwinds, brass, percussion (grades 1–5; $5; evergreen)
 - [x] Rhythm Bingo, Quarter, Eighth and Half Notes: 30 boards, calling cards, clap-and-say key (grades K–3; $4.50; evergreen)
-- [ ] Music Jeopardy-Style Review Game: printable game board, 5 categories, 25 question cards, score sheets (grades 3–6; $5; evergreen)
+- [x] Music Jeopardy-Style Review Game: printable game board, 5 categories, 25 question cards, score sheets (grades 3–6; $5; evergreen)
 - [ ] Rhythm Reading Worksheets, Level 1: quarter, eighth and half notes, clap, tap and write the counts, 20 pages, keys (grades 1–3; $4.50; evergreen)
 - [ ] Rhythm Reading Worksheets, Level 2: sixteenths, dotted notes and syncopation, count-and-write pages, 20 pages, keys (grades 3–6; $4.50; evergreen)
 - [ ] Treble Clef Note Reading Worksheets: lines and spaces, write the note names, mnemonics, 25 pages, keys (grades 2–5; $4.50; evergreen)
