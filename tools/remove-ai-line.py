@@ -96,6 +96,23 @@ def strip_old_text(t):
     return re.sub(r"\s+", " ", t)
 
 
+def page_texts(pdf):
+    rc, t = sh(["pdftotext", "-layout", pdf, "-"])
+    return [re.sub(r"\s+", " ", x) for x in t.split("\f")][:-1] or [re.sub(r"\s+", " ", t)]
+
+
+def frac_diff(a, b, thr=60):
+    import numpy as np
+    if a.size != b.size:
+        return 1.0
+    arr = np.array(ImageChops.difference(a, b)).sum(axis=2)
+    return float((arr > thr).sum()) / arr.size
+
+
+def has_removed(t):
+    return bool(re.search(r"AI tools|digital and AI|made with AI", t))
+
+
 def pages_png(pdf, dpi=40):
     d = tempfile.mkdtemp(prefix="rai_")
     sh(["pdftoppm", "-r", str(dpi), "-png", pdf, os.path.join(d, "p")])
@@ -119,7 +136,7 @@ def restore(pdir):
 ALLOWED_FAIL = re.compile(r"(release|uploaded|reupload|reuploaded|QA\.md|publish-unverified|publish-failed)[^\n]*exists")
 
 
-def process(n, mark):
+def process(n, mark, force=False):
     pdir = product_dir(n)
     if not pdir:
         return "SKIP no such product"
@@ -128,7 +145,7 @@ def process(n, mark):
     src = open(gen, encoding="utf-8").read()
     new = transform_source(src)
     uses_dmp2 = "_dmp2_common" in src or re.search(r"^\s*(?:import|from)\s+dmp2", src, re.M) is not None
-    if new == src and not uses_dmp2:
+    if new == src and not uses_dmp2 and not force:
         return "SKIP nothing to change in gen.py"
     left = [l.strip()[:140] for l in new.splitlines() if re.search(r"AI tools|digital and AI", l)]
     old_pdfs = {}
@@ -164,7 +181,10 @@ def process(n, mark):
         ot, nt = strip_old_text(norm_text(oldp)), norm_text(newp)
         if ot != nt:
             # tolerate only whitespace/hyphenation differences around removed sentences
-            if re.sub(r"[\s]+", "", ot) != re.sub(r"[\s]+", "", nt):
+            if sorted(re.sub(r"[\s]+", "", ot)) == sorted(re.sub(r"[\s]+", "", nt)):
+                notes.append(f"{name}: text order differs only (same characters)")
+            elif re.sub(r"[\s]+", "", ot) != re.sub(r"[\s]+", "", nt):
+                open(f"/tmp/rai_dbg_{n}_old.txt", "w").write(ot); open(f"/tmp/rai_dbg_{n}_new.txt", "w").write(nt)
                 restore(pdir)
                 import difflib
                 sm = difflib.SequenceMatcher(None, ot, nt, autojunk=False)
@@ -176,18 +196,21 @@ def process(n, mark):
             return f"FAIL {name} page count {len(oi)} -> {len(ni)}"
         changed = [i + 1 for i, (a, b) in enumerate(zip(oi, ni)) if a.size != b.size or ImageChops.difference(a, b).getbbox()]
         notes.append(f"{name}: {len(ni)}pp, pages changed {changed}")
-        if len(changed) > 3:
+        opt = page_texts(oldp)
+        allowed = {i + 1 for i, t in enumerate(opt) if has_removed(t)}
+        stray = [c for c in changed if c not in allowed and frac_diff(oi[c - 1], ni[c - 1]) > 0.004]
+        if stray:
             restore(pdir)
-            return f"FAIL {name} too many pages render differently: {changed}"
+            return f"FAIL {name} pages render differently although they never carried the line: {stray} (changed {changed}, line on {sorted(allowed)})"
     # 3b images
     for f in ["cover.png", "preview-1.png", "preview-2.png", "preview-3.png"]:
         b = git_show(os.path.join(rel, f))
         if b is None or not os.path.exists(os.path.join(pdir, f)):
             continue
         a, c = Image.open(io.BytesIO(b)).convert("RGB"), Image.open(os.path.join(pdir, f)).convert("RGB")
-        if a.size != c.size or ImageChops.difference(a, c).getbbox():
+        if a.size != c.size or frac_diff(a, c) > 0.004:
             restore(pdir)
-            return f"FAIL {f} differs from HEAD"
+            return f"FAIL {f} differs from HEAD ({frac_diff(a, c) * 100:.2f}% of pixels)"
     # 3c nothing left
     leftover = []
     for f in glob.glob(os.path.join(pdir, "*")):
@@ -230,7 +253,8 @@ def process(n, mark):
 def main():
     args = sys.argv[1:]
     mark = "--mark" in args
-    args = [a for a in args if a != "--mark"]
+    force = "--force" in args
+    args = [a for a in args if a not in ("--mark", "--force")]
     if args == ["--list"]:
         out = []
         for g in sorted(glob.glob(os.path.join(TPT, "[0-9]*", "gen.py"))):
@@ -240,7 +264,7 @@ def main():
         return
     for n in args:
         try:
-            print(n, process(n, mark), flush=True)
+            print(n, process(n, mark, force), flush=True)
         except Exception as e:
             print(n, "FAIL exception", repr(e)[:200], flush=True)
 

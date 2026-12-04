@@ -37,7 +37,7 @@ STORE = "Brian Lotze"
 BRAND = "Hudson Beat"
 YEAR = 2026
 ACCENT = "#4F95D0"   # the hero's blue
-DISCLOSURE = "Created with the help of digital and AI tools. Notation and answer keys are verified before release."
+DISCLOSURE = ""
 TITLE = "Music Goals Tracker"
 LISTING_TITLE = "Music Goals and Practice Tracker, 30-Day Practice Logs, Reflection, Gr 5-8"
 PRICE = "3.50"
@@ -600,7 +600,7 @@ def terms_page(wm=False):
             f'<h2>Questions?</h2><p>Please use the Q&amp;A tab on the {BRAND} by {STORE} store on Teachers Pay Teachers. If something looks wrong, let me know there and I will fix it.</p>'
             f'<h2>Credits</h2><ul>'
             f'<li>The goal pages, logs, reflections, plans, charts and certificate are original work, {BRAND} by {STORE}.</li>'
-            f'<li>The cover illustration is made with AI tools. The pages, grids, charts and text are drawn in code.</li>'
+            f'<li>The pages, grids, charts and text are drawn in code.</li>'
             f'<li>Text fonts: Oswald (The Oswald Project Authors) and Source Sans 3 (Adobe), SIL Open Font License 1.1.</li></ul>'
             f'<h2>Printing tips</h2><ul><li>All pages print clearly in black and white. Print the logs and the chart single-sided so students can see every day at once.</li>'
             f'<li>Copy the log students will use ({pg("logA")} or {pg("logB")}) and one weekly reflection for each of the 4 weeks ({pgs("w1", "w4")}).</li></ul>'
@@ -871,7 +871,7 @@ Paid. Preview PDF: big goal and small goals (page {P["goal"]}), 30-day log: minu
 
 - Title has no seasonal words; "New Year" is only a tag, and January is only in the description.
 - No answer keys: every page is a student page or a teacher page. There is no music notation.
-- Art: the cover illustration is made with AI tools (the disclosure line covers it); the grids, charts, certificate badge and text are drawn in code.
+- Art: the grids, charts, certificate badge and text are drawn in code.
 - Not repeated from the Practice Log and Practice Bingo pack (TpT 049): this pack is about goals, reflection, plans and charts, with 30-day logs in two new layouts.
 - Open owner question: logo beside HUDSON BEAT (see tpt/STYLE.md).
 """

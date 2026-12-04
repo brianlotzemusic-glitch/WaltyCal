@@ -43,7 +43,7 @@ Launch the goal pages in one class period, then students fill in a 30-day log a 
 • No prep: print and go, black and white friendly
 • No songs, lyrics or copyrighted characters
 
-Created with the help of digital and AI tools. Notation and answer keys are verified before release.
+
 
 Please leave a rating: you earn TpT credits for feedback, and it helps other teachers find this.
 Follow the Hudson Beat store for new music resources every week.
@@ -91,6 +91,6 @@ Paid. Preview PDF: big goal and small goals (page 5), 30-day log: minutes (page 
 
 - Title has no seasonal words; "New Year" is only a tag, and January is only in the description.
 - No answer keys: every page is a student page or a teacher page. There is no music notation.
-- Art: the cover illustration is made with AI tools (the disclosure line covers it); the grids, charts, certificate badge and text are drawn in code.
+- Art: the grids, charts, certificate badge and text are drawn in code.
 - Not repeated from the Practice Log and Practice Bingo pack (TpT 049): this pack is about goals, reflection, plans and charts, with 30-day logs in two new layouts.
 - Open owner question: logo beside HUDSON BEAT (see tpt/STYLE.md).
