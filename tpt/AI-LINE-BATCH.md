@@ -11,6 +11,12 @@ cover/preview PNGs pixel-identical). Nothing is committed by the tool.
 - `tools/etsy.py` and the Etsy test mention AI: not touched (a different channel).
 - The 'No AI art' / 'no AI-generated images' sentences in a few gen.py checklists and one credit line were left (they say there is NO AI art).
 
+## Live listing descriptions (engineer's `fix: description`, 4 Dec 2026)
+- CANARY queued 4 Dec 2026: `fix: description` added to the markers of 001, 002, 003 only (all have a live `reuploaded` history; UPLOAD.md has no AI line).
+  WAIT for the Mac's next run: read tpt/UPLOADER-STATUS.json (`reupload` replaced/failed) and tpt/_publish/*-fix-description.png and the items' `reuploaded` /
+  `reupload-failed` files. If any canary fails: add no more `fix: description` markers and tell the planning session. If all three pass: add the directive
+  to the next batches (never to 100, which is owner-removed), 12 per shift, and never write `reuploaded` yourself.
+
 ## Reupload queue (the Mac replaces 3 files per run; write markers in small batches; the cloud writes markers, never the Mac's files)
 - Batch 1 queued 4 Dec 2026: the 6 bundles 030 074 091 093 096 099 and the products 001 002 003 004 005 006.
 - Next batches (12 per shift, only when the previous batch shows `reuploaded`, never when `reupload-failed` is open):
