@@ -134,7 +134,7 @@ BAD_WORDS = ["SEX", "ASS", "FUK", "FUC", "DIE", "DEAD", "KILL", "POO", "PEE", "B
 BAD_WORDS = [b for b in BAD_WORDS if not any(b in w or b in w[::-1] for w in WS_WORDS)]   # hidden words inside our own list are not counted
 ALL_DIRS = [(dr, dc) for dr in (-1, 0, 1) for dc in (-1, 0, 1) if (dr, dc) != (0, 0)]
 DECODE_MSG = ["MUSIC", "BRINGS", "US", "TOGETHER"]
-KOTO_STRINGS = 13          # the drawn koto has the usual 13 strings (SOURCES.md)
+KOTO_STRINGS = 13          # the koto has the usual 13 strings (facts text; the picture is now a name label)
 
 
 def count_word(grid, w):
@@ -613,42 +613,17 @@ def pic(name, size=70, accent=ACCENT_LIGHT):
             pts.append(f"{50 + r * math.cos(a):.1f},{54 + r * math.sin(a):.1f}")
         o.append(f'<polygon points="{" ".join(pts)}" fill="{accent}" {S}/>')
     elif name == "koto":
-        # a long zither seen from the side and above: curved wooden body with a thick side, 13 strings, 13 movable bridges on a slant, end blocks, two feet
-        o.append(f'<rect x="18" y="72" width="8" height="12" rx="2" fill="{accent}" {S}/>')
-        o.append(f'<rect x="74" y="72" width="8" height="12" rx="2" fill="{accent}" {S}/>')
-        o.append(f'<path d="M5 62 Q50 70 95 62 L95 72 Q50 80 5 72 Z" fill="{accent}" {S}/>')
-        o.append(f'<path d="M5 34 Q50 26 95 34 L95 62 Q50 70 5 62 Z" fill="#fff" {S}/>')
-        o.append(f'<path d="M5 34 L16 32.5 L16 63.5 L5 62 Z" fill="{accent}" {S}/>')
-        o.append(f'<path d="M95 34 L84 32.5 L84 63.5 L95 62 Z" fill="{accent}" {S}/>')
-        for i in range(KOTO_STRINGS):
-            y = 38.5 + i * 21 / (KOTO_STRINGS - 1)
-            o.append(f'<path d="M16 {y:.1f} L84 {y:.1f}" fill="none" stroke="#000" stroke-width="0.9" stroke-linecap="round"/>')
-        for i in range(KOTO_STRINGS):
-            y = 38.5 + i * 21 / (KOTO_STRINGS - 1)
-            x = 26 + i * 4.3
-            o.append(f'<path d="M{x - 2.2:.1f} {y + 2.4:.1f} L{x:.1f} {y - 2.8:.1f} L{x + 2.2:.1f} {y + 2.4:.1f} Z" fill="{accent}" stroke="#000" stroke-width="0.9" stroke-linejoin="round"/>')
+        # label picture: a code-drawn koto was not accurate enough, so this shows the instrument's name in a clean label box
+        o.append(f'<rect x="7" y="28" width="86" height="44" rx="9" fill="{accent}" {S}/>')
+        o.append(text(50, 59, "KOTO", 25, 700, fill="#000"))
     elif name == "erhu":
-        # a thin upright neck with two tuning pegs, two strings, a six-sided sound box at the bottom and a bow between the strings
-        o.append(f'<path d="M50 10 L50 60" fill="none" stroke="#000" stroke-width="4" stroke-linecap="round"/>')
-        o.append(f'<path d="M39 17 L50 17 M50 27 L61 27" fill="none" stroke="#000" stroke-width="3" stroke-linecap="round"/>')
-        o.append(f'<path d="M47.5 14 L47.5 76 M52.5 14 L52.5 76" fill="none" stroke="#000" stroke-width="1"/>')
-        o.append(f'<path d="M50 54 L65 62 L65 80 L50 88 L35 80 L35 62 Z" fill="{accent}" {S}/>')
-        o.append(f'<path d="M42 66 L58 66 M42 71 L58 71 M42 76 L58 76" fill="none" stroke="#000" stroke-width="1.2" stroke-linecap="round"/>')
-        o.append(f'<path d="M47.5 14 L47.5 76 M52.5 14 L52.5 76" fill="none" stroke="#000" stroke-width="1"/>')
-        o.append(f'<path d="M10 52 L90 38" fill="none" stroke="#000" stroke-width="3.6" stroke-linecap="round"/>')
-        o.append(f'<path d="M10 52 L90 38" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round"/>')
+        # label picture: a code-drawn erhu was not accurate enough, so this shows the instrument's name in a clean label box
+        o.append(f'<rect x="7" y="28" width="86" height="44" rx="9" fill="{accent}" {S}/>')
+        o.append(text(50, 59, "ERHU", 25, 700, fill="#000"))
     elif name == "sitar":
-        # a long neck with frets, a large round gourd at the bottom, a small gourd and a peg box at the top, strings between
-        o.append(f'<path d="M43 12 L43 56 M57 12 L57 56" fill="none" {S}/>')
-        o.append(f'<circle cx="50" cy="73" r="21" fill="{accent}" {S}/>')
-        o.append(f'<ellipse cx="50" cy="56" rx="9" ry="3" fill="#fff" {S}/>')
-        o.append(f'<rect x="41" y="5" width="18" height="10" rx="3" fill="#fff" {S}/>')
-        o.append(f'<path d="M36 7 L41 7 M36 12 L41 12 M59 7 L64 7 M59 12 L64 12" fill="none" {S}/>')
-        for y in range(20, 54, 5):
-            o.append(f'<path d="M43 {y} L57 {y}" fill="none" stroke="#000" stroke-width="1.6"/>')
-        o.append(f'<circle cx="69" cy="26" r="9" fill="{accent}" {S}/><path d="M57 28 L61 27" fill="none" {S}/>')
-        o.append(f'<path d="M47 15 L47 76 M50 15 L50 76 M53 15 L53 76" fill="none" stroke="#000" stroke-width="1"/>')
-        o.append(f'<path d="M42 76 L58 76" fill="none" {S}/>')
+        # label picture: a code-drawn sitar was not accurate enough, so this shows the instrument's name in a clean label box
+        o.append(f'<rect x="7" y="28" width="86" height="44" rx="9" fill="{accent}" {S}/>')
+        o.append(text(50, 59, "SITAR", 25, 700, fill="#000"))
     elif name == "janggu":
         # an hourglass-shaped drum on its side: two round heads, a narrow waist, cord lacing, and a thin stick
         o.append(f'<path d="M20 22 C 38 34 62 34 80 22 L80 78 C 62 66 38 66 20 78 Z" fill="#fff" {S}/>')
@@ -1067,7 +1042,7 @@ PIC_INNER = {nm: re.sub(r'^<svg[^>]*><g>|</g></svg>$', "", pic(nm, 100)) for nm 
 
 def d5_k2(n, watermark=False, key=False):
     tr = "".join(f'<div class="box" style="padding:4pt 8pt">{svg(118, 46, dotted(w, 40, 118))}</div>' for w in TRACE)
-    inner = (f'<div class="part">A · Match<small>Draw a line from each word to its picture.</small></div>{match_svg(key)}'
+    inner = (f'<div class="part">A · Match<small>Draw a line from each word to its picture or label.</small></div>{match_svg(key)}'
              f'<div class="part" style="margin-top:10pt">B · Trace the instrument words</div>'
              f'<div style="display:grid;grid-template-columns:1fr 1fr;gap:8pt 14pt">{tr}</div>'
              f'<div class="part" style="margin-top:12pt">C · Draw a May day</div>'
@@ -1399,7 +1374,7 @@ def key_c_page(n, watermark=False):
 # ---------------------------------------------------------------- teacher notes, terms, thanks
 MONTH_NOTE = ("May brings several ideas into a music room. In the United States, May is Asian American and Pacific Islander (AAPI) Heritage Month: Congress passed a law in 1978 for a heritage week in May, "
               "a 1990 law stretched it to a month, and a 1992 law made May Asian/Pacific American Heritage Month every year. This bundle meets five instruments, each from one place (the Japanese koto, "
-              "the Chinese erhu, the Indian sitar, the Korean janggu and the ukulele, which developed in Hawaii), as simple labeled drawings and short facts. No one instrument stands for a whole region, "
+              "the Chinese erhu, the Indian sitar, the Korean janggu and the ukulele, which developed in Hawaii), as simple labeled pictures and short facts. No one instrument stands for a whole region, "
               "and nothing has to be listened to. Mother’s Day, the second Sunday in May, becomes a thank-you card for a mom or any special grown-up, so every student can take part. "
               "Memorial Day, the last Monday in May, remembers people who died serving in the US military; its content is brief and optional (one sentence in the Day 1 reading, one row on the facts page "
               "and one quiet-moment game), and you may skip all of it. The school year is nearly over, and Day 8 looks back on it. In the Northern Hemisphere May is a spring month; in the Southern Hemisphere it is autumn. "
@@ -1669,12 +1644,12 @@ def upload_md():
         "K–2 hear a short reading about Asian American and Pacific Islander Heritage Month, five instruments, a thank-you day and the end of the school year and circle answers; 3–5 read a passage of about 200 words and answer five questions",
         "clap the syllables of instrument and May words and a short original four-line poem; K–2 color a circle for each clap, 3–5 sort words by syllables and build a four-beat chant",
         "design a thank-you card for a mom, a special grown-up or anyone who helps you, with an instrument on the front and a four-beat chant inside (paper only, nothing to cut or mail); K–2 draw and circle, 3–5 label parts and write a message",
-        "move to a tapped beat, try call and response, and freeze, with 8 picture cards (koto, erhu, sitar, janggu, ukulele, flower, heart, sun); K–2 circle how they moved, 3–5 reflect and design a freeze game",
-        "instrument and place word puzzles; K–2 match words to pictures and trace, 3–5 word search plus a decode-the-message puzzle",
+        "move to a tapped beat, try call and response, and freeze, with 8 picture cards (janggu and ukulele drawings, koto, erhu and sitar name labels, flower, heart, sun); K–2 circle how they moved, 3–5 reflect and design a freeze game",
+        "instrument and place word puzzles; K–2 match words to pictures or labels and trace, 3–5 word search plus a decode-the-message puzzle",
         "five music jobs, from conductor to radio host; K–2 draw a job, 3–5 match jobs and write a job ad or interview questions",
         "build four-beat chants from instrument and thank-you word cards, mark the syllables, share with a partner, and keep a chant book page",
         "bingo (12 squares for K–2, 16 for 3–5), a read-aloud quiz and Pass the Pencil, with a look back at the year"]))
-    desc = f"""Need sub plans a substitute can teach without any music background, any technology, or any prep from you? These eight May music days are ready to print and hand over. Each day has a step-by-step plan with timed steps and words to say, plus two student sheets: one for grades K–2 and one for grades 3–5. The theme is May: Asian American and Pacific Islander (AAPI) Heritage Month (five instruments from across Asia and the Pacific, each drawn and described on paper: the Japanese koto, the Chinese erhu, the Indian sitar, the Korean janggu and the ukulele, which developed in Hawaii), a thank-you card for Mother's Day that works for any special grown-up, a short and optional Memorial Day moment, and the end of the school year.
+    desc = f"""Need sub plans a substitute can teach without any music background, any technology, or any prep from you? These eight May music days are ready to print and hand over. Each day has a step-by-step plan with timed steps and words to say, plus two student sheets: one for grades K–2 and one for grades 3–5. The theme is May: Asian American and Pacific Islander (AAPI) Heritage Month (five instruments from across Asia and the Pacific, each pictured and described on paper: the Japanese koto, the Chinese erhu, the Indian sitar, the Korean janggu and the ukulele, which developed in Hawaii), a thank-you card for Mother's Day that works for any special grown-up, a short and optional Memorial Day moment, and the end of the school year.
 
 WHAT'S INCLUDED ({TOTAL} pages, PDF, US Letter)
 • Cover and teacher notes with the May note, setup steps and a page guide (2 pages)
@@ -1758,9 +1733,9 @@ FACTS = [  # (fact, source)
      "https://www.law.cornell.edu/uscode/text/36/102 (fetched 25 Nov 2026: 'May is Asian/Pacific American Heritage Month'; Pub. L. 102-450, Oct. 23, 1992, 106 Stat. 2251); web search 25 Nov 2026 on Pub. L. 102-450 (govinfo.gov STATUTE-106 Pg2251, Bush signing statement: H.R. 5572 'designates May of each year as Asian/Pacific American Heritage Month'; Pub. L. 101-283 expanded the week to a month in May 1990; Pub. L. 102-42 covered May 1991 and 1992); https://en.wikipedia.org/wiki/Asian_Pacific_American_Heritage_Month (fetched 25 Nov 2026: Carter signed the joint resolution on October 5, 1978 as Pub. L. 95-419; 1990 Bush signed the month bill; 1992 permanent). Sources differ on the 1978 week's length (the statute set the seven days beginning May 4, 1979; the 1977 proposal said ten days), so the pages say only 'a heritage week in May'. The name 'AAPI Heritage Month' is widely used (NPR and others). QA re-check 25 Nov 2026 (web search): the Library of Congress heritage site (asianpacificheritage.gov/about) and govinfo statute pages say Pub. L. 95-419 (signed Oct. 5, 1978) set the week beginning May 4, 1979, Presidential Proclamation 6130 (May 7, 1990) made May 1990 the first month, and Pub. L. 102-450 (Oct. 23, 1992) designated May of each year."),
     ("Asia and the Pacific Islands are home to many countries, languages and traditions; each instrument is presented as coming from one place and none stands for a whole region (facts page, Day 1 reading)",
      "General statement with no dates or numbers; the guidance not to conflate regions is ours."),
-    ("Koto: a long Japanese string instrument, most often with 13 strings (17-string versions are also common), plucked with picks worn on three fingers of the right hand, with movable bridges (Day 1, facts page, Day 4 card, Day 5, bingo clues Koto, Pluck, String). The drawing shows 13 strings and 13 bridges on a slant (gen.py --check counts them)",
+    ("Koto: a long Japanese string instrument, most often with 13 strings (17-string versions are also common), plucked with picks worn on three fingers of the right hand, with movable bridges (Day 1, facts page, Day 4 card, Day 5, bingo clues Koto, Pluck, String).",
      "https://en.wikipedia.org/wiki/Koto_(instrument) (fetched 25 Nov 2026: Japan, national instrument; derives from the Chinese zheng and se; most common version 13 strings, 17 also common; plucked with three fingerpicks (tsume); movable bridges (ji); about 180 cm long). The pages do not say 'national instrument' or give the length."),
-    ("Erhu: a Chinese instrument with two strings, played with a bow whose hair passes between the strings; the small sound box is often six-sided (the drawing shows a six-sided box) (Day 1, facts page, Day 4 card, Day 5, bingo clue Erhu)",
+    ("Erhu: a Chinese instrument with two strings, played with a bow whose hair passes between the strings; the small sound box is often six-sided (Day 1, facts page, Day 4 card, Day 5, bingo clue Erhu)",
      "https://en.wikipedia.org/wiki/Erhu (fetched 25 Nov 2026: 'Chinese two-stringed bowed musical instrument'; bow hair goes between the strings; sound box hexagonal (southern), octagonal (northern) or less commonly round, covered with python skin). The pages do not mention the skin or the shapes other than 'often six-sided'."),
     ("Sitar: an instrument from India used in Hindustani classical music, with a long fretted neck and a large hollow gourd; some of its strings are plucked and others ring along on their own (Day 1, facts page, Day 4 card, Day 5, bingo clue Sitar)",
      "https://en.wikipedia.org/wiki/Sitar (fetched 25 Nov 2026: Indian subcontinent; Hindustani classical music; 18 to 21 strings, six or seven played and the rest sympathetic; curved raised movable frets; calabash gourd resonators; plucked with a metal pick). The origin story (an 18th-century courtier developing it from the setar) is not printed because historians disagree about it."),
@@ -1802,7 +1777,7 @@ def sources_md():
 Every date, name and fact printed in the product, with where it was checked (WebFetch or WebSearch, 25 Nov 2026, unless a line says otherwise). Pages {IX['d1_plan']}-{IX['d1_35']} are Day 1 (the reading), pages {IX['d6_plan']}-{IX['d6_35']} are Day 6 (jobs),
 page {IX['facts']} is the May facts page, page {IX['d8_quiz']} is the bingo clue list. Wording is kept to the basics the sources agree on, in our own words.
 No lyrics, recordings, speeches or sheet music are used and none is needed: the sub never performs or sings anything. No piece of music, album or recording is named. No poem by another author is quoted (the four-line poem is original). No copyrighted characters.
-Instruments are shown as simple drawings made in code (a koto with a curved body, 13 strings and 13 bridges on a slant, an erhu with two strings and a six-sided sound box, a sitar with a long neck and gourd, a janggu shaped like an hourglass, a ukulele with four strings) and are labeled by name and place.
+Instruments are shown as simple drawings made in code (a janggu shaped like an hourglass, a ukulele with four strings); the koto, the erhu and the sitar are shown as name labels instead of drawings. Each is labeled by name and place.
 
 Where sources disagree (the length of the first heritage week, 1978 or 1979 and seven or ten days; the origin of the sitar; the ukulele's makers, ship and exact year; the signing date of Mother's Day in 1914) the product prints the safer wording described in the item or leaves the detail out.
 

@@ -3,7 +3,7 @@
 Every date, name and fact printed in the product, with where it was checked (WebFetch or WebSearch, 25 Nov 2026, unless a line says otherwise). Pages 10-12 are Day 1 (the reading), pages 26-28 are Day 6 (jobs),
 page 8 is the May facts page, page 37 is the bingo clue list. Wording is kept to the basics the sources agree on, in our own words.
 No lyrics, recordings, speeches or sheet music are used and none is needed: the sub never performs or sings anything. No piece of music, album or recording is named. No poem by another author is quoted (the four-line poem is original). No copyrighted characters.
-Instruments are shown as simple drawings made in code (a koto with a curved body, 13 strings and 13 bridges on a slant, an erhu with two strings and a six-sided sound box, a sitar with a long neck and gourd, a janggu shaped like an hourglass, a ukulele with four strings) and are labeled by name and place.
+Instruments are shown as simple drawings made in code (a janggu shaped like an hourglass, a ukulele with four strings); the koto, the erhu and the sitar are shown as name labels instead of drawings. Each is labeled by name and place.
 
 Where sources disagree (the length of the first heritage week, 1978 or 1979 and seven or ten days; the origin of the sitar; the ukulele's makers, ship and exact year; the signing date of Mother's Day in 1914) the product prints the safer wording described in the item or leaves the detail out.
 
@@ -13,10 +13,10 @@ Source: https://www.law.cornell.edu/uscode/text/36/102 (fetched 25 Nov 2026: 'Ma
 ### 2. Asia and the Pacific Islands are home to many countries, languages and traditions; each instrument is presented as coming from one place and none stands for a whole region (facts page, Day 1 reading)
 Source: General statement with no dates or numbers; the guidance not to conflate regions is ours.
 
-### 3. Koto: a long Japanese string instrument, most often with 13 strings (17-string versions are also common), plucked with picks worn on three fingers of the right hand, with movable bridges (Day 1, facts page, Day 4 card, Day 5, bingo clues Koto, Pluck, String). The drawing shows 13 strings and 13 bridges on a slant (gen.py --check counts them)
+### 3. Koto: a long Japanese string instrument, most often with 13 strings (17-string versions are also common), plucked with picks worn on three fingers of the right hand, with movable bridges (Day 1, facts page, Day 4 card, Day 5, bingo clues Koto, Pluck, String).
 Source: https://en.wikipedia.org/wiki/Koto_(instrument) (fetched 25 Nov 2026: Japan, national instrument; derives from the Chinese zheng and se; most common version 13 strings, 17 also common; plucked with three fingerpicks (tsume); movable bridges (ji); about 180 cm long). The pages do not say 'national instrument' or give the length.
 
-### 4. Erhu: a Chinese instrument with two strings, played with a bow whose hair passes between the strings; the small sound box is often six-sided (the drawing shows a six-sided box) (Day 1, facts page, Day 4 card, Day 5, bingo clue Erhu)
+### 4. Erhu: a Chinese instrument with two strings, played with a bow whose hair passes between the strings; the small sound box is often six-sided (Day 1, facts page, Day 4 card, Day 5, bingo clue Erhu)
 Source: https://en.wikipedia.org/wiki/Erhu (fetched 25 Nov 2026: 'Chinese two-stringed bowed musical instrument'; bow hair goes between the strings; sound box hexagonal (southern), octagonal (northern) or less commonly round, covered with python skin). The pages do not mention the skin or the shapes other than 'often six-sided'.
 
 ### 5. Sitar: an instrument from India used in Hindustani classical music, with a long fretted neck and a large hollow gourd; some of its strings are plucked and others ring along on their own (Day 1, facts page, Day 4 card, Day 5, bingo clue Sitar)
