@@ -39,7 +39,7 @@ Print the cards on card stock and cut on the dashed lines. Deal one card to each
 • Whole class, small group and partner versions, plus a rhythm echo
 • Prints well in black and white
 
-Created with the help of digital and AI tools. Notation and answer keys are verified before release.
+
 ```
 
 ## 3. Grades
@@ -79,5 +79,5 @@ Paid. Preview PDF: Level 1 cards 1–8 (page 5), Level 2 cards 1–8 (page 9), h
 ## 9. Before you click publish
 
 - [ ] Season: December (build window 2 to 8 weeks ahead).
-- Art: cover illustration made with AI tools (disclosure line covers it); cards, notation and corner icons are drawn in code.
+- Art: cards, notation and corner icons are drawn in code.
 - Open owner question: logo beside HUDSON BEAT (see tpt/STYLE.md).

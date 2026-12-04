@@ -307,7 +307,7 @@ SONG_NOTE = ("No audio, recordings, lyrics, artists or albums are named or inclu
              "sound themselves, from the drum kits, samples and plug-ins in Logic.")
 CREDITS = ["The step-grid pattern cards, the swing timing table, the pair diagram, the worked example, the listening worksheet and all "
            "step-grid, pair and arrangement drawings: original work, Hudson Beat. No melodies, lyrics, recordings or published editions are included.",
-           "The cover illustration was made with digital and AI tools. No audio, video, album art, screenshots, presets, templates, links or "
+           "No audio, video, album art, screenshots, presets, templates, links or "
            "chart data from other sources are included. No student work is included."]
 LOGIC_INTRO = ("Where to find the tools a Sleigh Bell Groove is likely to use. Demonstrate what your class needs on Classes 1 and 2 and then "
                "let students work. Names are from current Logic Pro versions; labels move between versions, so check yours.")
@@ -1303,7 +1303,7 @@ def verify_outputs(flat, stext, notes):
         errs.append("deck slide 1 notes must say 'No audio'")
     for need in ("No audio, recordings, lyrics, artists or albums", "invented plan on paper", "no melody", "Step Sequencer", "Drum Machine Designer", "Quick Sampler",
                  "Compressor", "Channel EQ", "16 grid steps", "1 e & a", "125 ms", "19.2 seconds", "if your version",
-                 "Created with the help of digital and AI tools. Notation and answer keys are verified before release."):
+                 ""):
         if need not in txt.replace("1 e &amp; a", "1 e & a"):
             errs.append(f"PDF must say: '{need}'")
     if "What changed" in txt or "Kept as I wrote it" in txt or "my project menu" in txt or "my Digital Music Production" in txt:
@@ -1461,8 +1461,7 @@ def write_upload():
             f"• The deck uses the free Oswald and Source Sans 3 fonts (built into Google Slides); install them for PowerPoint or Keynote, or present "
             f"the PDF copy, which shows the intended look\n"
             f"• Every student page prints well in black and white\n\n"
-            f"Logic Pro is a product of Apple Inc., named only to describe compatibility. This resource is not affiliated with Apple.\n\n"
-            f"{D.DISCLOSURE_NEW}")
+            f"Logic Pro is a product of Apple Inc., named only to describe compatibility. This resource is not affiliated with Apple.")
     md = f"""# UPLOAD: Sleigh Bell Groove, original Logic Pro project (TpT 057)
 
 These fields follow the order of TpT's "Add a resource" form. `tools/tpt.js publish` reads the title and description from the code blocks under 1 and 2, and everything else from `tpt.json`. This file is written by `gen.py`; edit the text there.

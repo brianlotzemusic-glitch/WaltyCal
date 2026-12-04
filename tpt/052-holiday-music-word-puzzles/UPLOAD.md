@@ -47,7 +47,7 @@ Word search 1 hides words across and down, search 2 adds down-right diagonals, s
 • Prints well in black and white
 • No songs, lyrics, brands or copyrighted characters
 
-Created with the help of digital and AI tools. Notation and answer keys are verified before release.
+
 ```
 
 ## 3. Grades

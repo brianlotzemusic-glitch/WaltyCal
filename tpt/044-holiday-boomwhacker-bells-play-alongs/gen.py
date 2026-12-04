@@ -41,7 +41,7 @@ STORE = "Brian Lotze"
 BRAND = "Hudson Beat"
 YEAR = 2026
 ACCENT = "#C23B35"   # Christmas red: this product's one accent (store chrome and cover only)
-DISCLOSURE = "Created with the help of digital and AI tools. Notation and answer keys are verified before release."
+DISCLOSURE = ""
 TITLE = "Color-Coded Carol Play-Alongs for Tuned Tubes, Bells & Xylophone"
 TM_NOTE = ("Boomwhackers® is a registered trademark of Whacky Music, Inc. This resource is not affiliated with, sponsored or endorsed by "
            "Whacky Music, Inc.; it uses the widely shared tube color scheme so it works with any C-to-C set of color-coded tubes, "

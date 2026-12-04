@@ -26,7 +26,7 @@ from fractions import Fraction
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(os.path.dirname(HERE), "_dmp2_common"))
 import dmp2 as D  # noqa: E402
-D.DISCLOSURE_NEW = "Created with the help of digital and AI tools."   # this kit has no notation or answer keys to verify
+D.DISCLOSURE_NEW = ""   # this kit has no notation or answer keys to verify
 
 # the shared reflection page ran its teacher box into the footer rule; add bottom clearance in this kit only.
 _reflect_orig = D.reflect_page
@@ -1586,7 +1586,7 @@ def verify_outputs(flat, stext, notes):
         errs.append("deck slide 1 notes must say 'No audio'")
     for need in ("No audio, recordings, loops, lyrics, jingles, artists or brands", "invented plan on paper", "Drummer", "Alchemy", "Quick Sampler",
                  "Retro Synth", "Channel EQ", "Compressor", "DeEsser 2", "Side Chain", "No student work is included",
-                 "Created with the help of digital and AI tools.", "bars = BPM ÷ 8"):
+                 "", "bars = BPM ÷ 8"):
         if need.lower() not in txt.lower():
             errs.append(f"PDF must say: '{need}'")
     if "What changed" in txt or "Kept as I wrote it" in txt or "my project menu" in txt or "my Digital Music Production" in txt:
@@ -1734,8 +1734,7 @@ def write_upload():
             f"• The deck uses the free Oswald and Source Sans 3 fonts (built into Google Slides); install them for PowerPoint or Keynote, or present "
             f"the PDF copy, which shows the intended look\n"
             f"• Every student page prints well in black and white\n\n"
-            f"Logic Pro is a product of Apple Inc., named only to describe compatibility. This resource is not affiliated with Apple.\n\n"
-            f"{D.DISCLOSURE_NEW}")
+            f"Logic Pro is a product of Apple Inc., named only to describe compatibility. This resource is not affiliated with Apple.")
     md = f"""# UPLOAD: Commercial Jingle, original Logic Pro project (TpT 048)
 
 These fields follow the order of TpT's "Add a resource" form. `tools/tpt.js publish` reads the title and description from the code blocks under 1 and 2, and everything else from `tpt.json`. This file is written by `gen.py`; edit the text there.

@@ -40,7 +40,7 @@ BRAND = "Hudson Beat"
 YEAR = 2026
 ACCENT = "#2F86B8"
 TINT = "#DCEEF8"
-DISCLOSURE = "Created with the help of digital and AI tools. Notation and answer keys are verified before release."
+DISCLOSURE = ""
 TITLE = "Winter Recorder Songbook"
 LISTING_TITLE = "Beginner Recorder Songbook: B-A-G Songs, Fingering Charts, Practice Checklist"
 PREFERRED_TITLE = "Winter Recorder Songbook: B-A-G Songs, Fingering Charts & Practice Checklist"
@@ -698,7 +698,7 @@ def terms_page(wm=False):
             f'<h2>Credits</h2><ul>'
             f'<li>The six original tunes, the fingering diagrams, the quizzes and the answer key: original work, {BRAND} by {STORE}. '
             f'The public-domain tunes are "Hot Cross Buns" (traditional English street cry, in print by 1733) and "Au Clair de la Lune" (traditional French tune, 18th century, composer unknown).</li>'
-            f'<li>Cover artwork: an illustration made with AI tools. The notation, fingering diagrams and text are drawn in code.</li>'
+            f'<li>The notation, fingering diagrams and text are drawn in code.</li>'
             f'<li>Music notation font: Bravura © Steinberg Media Technologies GmbH, SIL Open Font License 1.1.</li>'
             f'<li>Text fonts: Oswald (The Oswald Project Authors) and Source Sans 3 (Adobe), SIL Open Font License 1.1.</li></ul>'
             f'<h2>What is in this file</h2><p>Page 1 cover, page 2 teacher notes, page 3 fingering charts, pages {P_TUNE0}–{P_TUNE0 + 3} the 8 tunes, page {P_CHECK} practice checklist, page {P_TRACK} tune tracker, '

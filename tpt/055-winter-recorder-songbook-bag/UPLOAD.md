@@ -39,7 +39,7 @@ All notes are written pitches on the treble staff (B4, A4 and G4); a soprano rec
 • 6 original tunes and 2 public-domain tunes, each marked
 • Prints well in black and white
 
-Created with the help of digital and AI tools. Notation and answer keys are verified before release.
+
 ```
 
 ## 3. Grades

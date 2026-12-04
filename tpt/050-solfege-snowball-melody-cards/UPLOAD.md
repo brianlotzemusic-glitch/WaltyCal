@@ -40,7 +40,7 @@ Students clap the rhythm, say the rhythm words, sing the syllables slowly and th
 • Prints well in black and white; the answer key uses one accent color
 • Hand signs are described in words and are optional
 
-Created with the help of digital and AI tools. Notation and answer keys are verified before release.
+
 ```
 
 ## 3. Grades

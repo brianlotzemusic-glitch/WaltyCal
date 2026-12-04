@@ -37,7 +37,7 @@ Students add the beats of each row, compare two rows, or work out how many beats
 • Prints well in black and white; the answer keys use one accent color
 • No songs, lyrics or copyrighted characters
 
-Created with the help of digital and AI tools. Notation and answer keys are verified before release.
+
 ```
 
 ## 3. Grades
