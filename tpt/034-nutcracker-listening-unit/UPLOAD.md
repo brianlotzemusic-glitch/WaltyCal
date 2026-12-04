@@ -46,7 +46,6 @@ WHY TEACHERS LIKE IT
 • Prints well in black and white
 • All pages, maps and instrument art are original. The music is public domain; no recordings are included, so you choose one you can play in class
 
-Created with the help of digital and AI tools. Notation and answer keys are verified before release.
 ```
 
 ## 3. Grades

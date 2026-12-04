@@ -42,7 +42,7 @@ Set a one-minute timer, students name as many notes as they can, then count thei
 • Print in black and white; the answer keys use one accent color
 • Letter names only (no octave numbers); no songs, lyrics or copyrighted characters
 
-Created with the help of digital and AI tools. Notation and answer keys are verified before release.
+
 ```
 
 ## 3. Grades

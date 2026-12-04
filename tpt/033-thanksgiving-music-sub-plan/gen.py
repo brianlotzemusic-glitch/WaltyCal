@@ -59,7 +59,7 @@ ACCENT = "#B5471B"         # this product's single accent (Thanksgiving rust, as
 TINT1, TINT2 = "#D98B66", "#EFC5AE"   # tints of the accent, allowed on cover art
 TITLE = "Thanksgiving Music Sub Plan"
 PRICE = "4.00"
-DISCLOSURE = "Created with the help of digital and AI tools. Notation and answer keys are verified before release."
+DISCLOSURE = ""
 LOW_RES = "--lowres" in sys.argv
 
 BANNED = ("christmas", "xmas", "santa", "hanukkah", "chanukah", "kwanzaa", "nativity", "jesus", "advent",

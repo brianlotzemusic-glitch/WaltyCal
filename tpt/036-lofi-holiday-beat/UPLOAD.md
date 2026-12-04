@@ -52,8 +52,6 @@ GOOD TO KNOW
 • Every student page prints well in black and white
 
 Logic Pro is a product of Apple Inc., named only to describe compatibility. This resource is not affiliated with Apple.
-
-Created with the help of digital and AI tools. Notation and answer keys are verified before release.
 ```
 
 ## 3. Grades

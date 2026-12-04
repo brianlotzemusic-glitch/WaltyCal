@@ -52,7 +52,7 @@ YEAR = 2026
 ACCENT = "#1F6FA8"  # this product's single accent (icy winter blue)
 N_PAGES = 3 + 54 + 1   # cover, teacher notes, reference, 27 worksheets + 27 keys, terms
 PRICE = "4.00"
-DISCLOSURE = "Created with the help of digital and AI tools. Notation and answer keys are verified before release."
+DISCLOSURE = ""
 
 COLORS = {  # crayon name -> answer-key fill
     "blue": "#A5D2F2", "white": "#FFFFFF", "gray": "#B8C0C9", "red": "#D6402F", "green": "#5DB04C",

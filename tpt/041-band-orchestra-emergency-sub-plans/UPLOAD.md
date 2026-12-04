@@ -58,7 +58,7 @@ ACCURATE BY DESIGN
 • Nothing seasonal, so it works any week of the year
 • All lessons, readings, puzzles and art are original. No songs, lyrics or copyrighted characters
 
-Created with the help of digital and AI tools. Notation and answer keys are verified before release.
+
 ```
 
 ## 3. Grades

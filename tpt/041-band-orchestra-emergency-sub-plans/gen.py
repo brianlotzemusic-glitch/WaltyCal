@@ -59,7 +59,7 @@ ACCENT = "#1F6F8B"         # this product's single accent (deep teal-blue)
 TINT1, TINT2 = "#7DB0C4", "#C4DDE8"   # tints of the accent, allowed on cover art
 TITLE = "Band & Orchestra Sub Plans"
 PRICE = "7.00"
-DISCLOSURE = "Created with the help of digital and AI tools. Notation and answer keys are verified before release."
+DISCLOSURE = ""
 LOW_RES = "--lowres" in sys.argv
 
 BANNED = ("christmas", "xmas", "santa", "hanukkah", "chanukah", "kwanzaa", "halloween", "thanksgiving", "easter", "valentine",

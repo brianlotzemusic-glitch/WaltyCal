@@ -46,7 +46,7 @@ ACCENT = "#B3262E"            # Nutcracker red (single accent)
 TINT1, TINT2 = "#D8767C", "#F0C4C7"
 TITLE = "Nutcracker Listening Unit"
 PRICE = "6.00"
-DISCLOSURE = "Created with the help of digital and AI tools. Notation and answer keys are verified before release."
+DISCLOSURE = ""
 LOW_RES = "--lowres" in sys.argv
 
 BANNED = ("rudolph", "frosty", "grinch", "santa", "jingle bell rock", "feliz navidad", "disney", "fantasia", "barbie",
