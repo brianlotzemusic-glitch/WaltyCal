@@ -36,11 +36,11 @@
   \break
   \mark \default bes,4\mf bes,4 bes,4 bes,4 | % 9
   ees,4 ees,4 ees,4 ees,4 \breathe | % 10
-  c2 f,4 f,4 | % 11
+  ees,2 f,4 f,4 | % 11
   f,4 f,4 f,2 \breathe | % 12
   bes,4 bes,4 bes,4 bes,4 | % 13
   g,4 g,4 g,4 g,4 \breathe | % 14
-  c4 c4 f,4 f,4 | % 15
+  ees,4 ees,4 f,4 f,4 | % 15
   bes,1 | % 16
   \break
   \key g \minor \mark \default R1*4/4 | % 17
@@ -54,11 +54,11 @@
   \break
   \key bes \major \mark \default bes,4\f bes,4 bes,4 bes,4 | % 25
   ees,4 ees,4 ees,4 ees,4 \breathe | % 26
-  c2 f,4 f,4 | % 27
+  ees,2 f,4 f,4 | % 27
   f,4 f,4 f,2 \breathe | % 28
   bes,2 bes,4 bes,4 | % 29
   ees,2 ees,2 \breathe | % 30
-  c4^\markup { \italic "rit." } c4 f,4 f,4 | % 31
+  ees,4^\markup { \italic "rit." } ees,4 f,4 f,4 | % 31
   bes,1\mf | % 32
  \bar "|." }
  }

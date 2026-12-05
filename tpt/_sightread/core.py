@@ -120,43 +120,55 @@ PL = {"Flute": None}
 @dataclass(frozen=True)
 class Part:
     name: str; short: str; clef: str; steps: int; semis: int; kind: str; center: int; ranges: dict   # ranges: year -> (lo, hi) WRITTEN midi
-    keysig: bool = True
+    keysig: bool = True; family: str = ""; num: int = 0
 
 def _r(**kw): return {int(k[1]): (midi_of(v[0]), midi_of(v[1])) for k, v in kw.items()}
 PARTS = [
- Part("Flute", "Fl.", "treble", 0, 0, "w", 79, _r(y1=("C4", "A5"), y2=("C4", "C6"), y3=("C4", "D6"), y4=("C4", "F6"))),
- Part("Oboe", "Ob.", "treble", 0, 0, "w", 72, _r(y1=("C4", "E5"), y2=("Bb3", "G5"), y3=("Bb3", "A5"), y4=("Bb3", "C6"))),
- Part("Bassoon", "Bsn.", "bass", 0, 0, "w", 50, _r(y1=("C2", "C4"), y2=("Bb1", "D4"), y3=("Bb1", "F4"), y4=("Bb1", "A4"))),
- Part("Clarinet in Bb", "Cl.", "treble", 1, 2, "w", 70, _r(y1=("E3", "G5"), y2=("E3", "C6"), y3=("E3", "E6"), y4=("E3", "G6"))),
- Part("Bass Clarinet", "B. Cl.", "treble", 8, 14, "w", 55, _r(y1=("E3", "C5"), y2=("E3", "E5"), y3=("E3", "G5"), y4=("E3", "C6"))),
- Part("Alto Saxophone", "A. Sx.", "treble", 5, 9, "w", 66, _r(y1=("C4", "G5"), y2=("Bb3", "A5"), y3=("Bb3", "C6"), y4=("Bb3", "E6"))),
- Part("Tenor Saxophone", "T. Sx.", "treble", 8, 14, "w", 58, _r(y1=("C4", "F5"), y2=("Bb3", "A5"), y3=("Bb3", "C6"), y4=("Bb3", "E6"))),
- Part("Baritone Saxophone", "B. Sx.", "treble", 12, 21, "w", 45, _r(y1=("Bb3", "F5"), y2=("Bb3", "A5"), y3=("Bb3", "C6"), y4=("Bb3", "D6"))),
- Part("Trumpet in Bb", "Tpt.", "treble", 1, 2, "b", 72, _r(y1=("C4", "F5"), y2=("C4", "G5"), y3=("A3", "Bb5"), y4=("F#3", "C6"))),
- Part("Horn in F", "Hn.", "treble", 4, 7, "b", 62, _r(y1=("C4", "D5"), y2=("A3", "E5"), y3=("F#3", "F5"), y4=("C3", "G5"))),
- Part("Trombone", "Tbn.", "bass", 0, 0, "b", 52, _r(y1=("F2", "Bb3"), y2=("E2", "C4"), y3=("E2", "Eb4"), y4=("E2", "F4"))),
- Part("Euphonium (bass clef)", "Euph.", "bass", 0, 0, "b", 52, _r(y1=("F2", "Bb3"), y2=("Bb1", "C4"), y3=("Bb1", "Eb4"), y4=("E1", "F4"))),
- Part("Euphonium (treble clef, Bb)", "Euph. TC", "treble", 8, 14, "b", 52, _r(y1=("F3", "Bb4"), y2=("Bb2", "C5"), y3=("Bb2", "Eb5"), y4=("E2", "F5"))),
- Part("Tuba", "Tuba", "bass", 0, 0, "b", 40, _r(y1=("Bb1", "F3"), y2=("F1", "G3"), y3=("Eb1", "Bb3"), y4=("D1", "C4"))),
- Part("String Bass", "Bass", "bass", 7, 12, "w", 40, _r(y1=("E2", "C4"), y2=("E2", "D4"), y3=("E2", "F4"), y4=("E2", "A4"))),
+ # numbered parts: every number is its own line; part 1 sits highest (centre), 2 and 3 a little lower, 3rd clarinet and 3rd trombone in the lower part of the range
+ Part("Flute 1", "Fl. 1", "treble", 0, 0, "w", 79, _r(y1=("C4", "A5"), y2=("C4", "C6"), y3=("C4", "D6"), y4=("C4", "F6")), family="Flute", num=1),
+ Part("Flute 2", "Fl. 2", "treble", 0, 0, "w", 74, _r(y1=("C4", "A5"), y2=("C4", "C6"), y3=("C4", "D6"), y4=("C4", "F6")), family="Flute", num=2),
+ Part("Oboe 1", "Ob. 1", "treble", 0, 0, "w", 72, _r(y1=("C4", "E5"), y2=("Bb3", "G5"), y3=("Bb3", "A5"), y4=("Bb3", "C6")), family="Oboe", num=1),
+ Part("Oboe 2", "Ob. 2", "treble", 0, 0, "w", 67, _r(y1=("C4", "E5"), y2=("Bb3", "G5"), y3=("Bb3", "A5"), y4=("Bb3", "C6")), family="Oboe", num=2),
+ Part("Bassoon 1", "Bsn. 1", "bass", 0, 0, "w", 52, _r(y1=("C2", "C4"), y2=("Bb1", "D4"), y3=("Bb1", "F4"), y4=("Bb1", "A4")), family="Bassoon", num=1),
+ Part("Bassoon 2", "Bsn. 2", "bass", 0, 0, "w", 46, _r(y1=("C2", "C4"), y2=("Bb1", "D4"), y3=("Bb1", "F4"), y4=("Bb1", "A4")), family="Bassoon", num=2),
+ Part("Clarinet in Bb 1", "Cl. 1", "treble", 1, 2, "w", 74, _r(y1=("E3", "G5"), y2=("E3", "C6"), y3=("E3", "E6"), y4=("E3", "G6")), family="Clarinet", num=1),
+ Part("Clarinet in Bb 2", "Cl. 2", "treble", 1, 2, "w", 68, _r(y1=("E3", "G5"), y2=("E3", "C6"), y3=("E3", "E6"), y4=("E3", "G6")), family="Clarinet", num=2),
+ Part("Clarinet in Bb 3", "Cl. 3", "treble", 1, 2, "w", 60, _r(y1=("E3", "G5"), y2=("E3", "C6"), y3=("E3", "E6"), y4=("E3", "G6")), family="Clarinet", num=3),
+ Part("Bass Clarinet", "B. Cl.", "treble", 8, 14, "w", 55, _r(y1=("E3", "C5"), y2=("E3", "E5"), y3=("E3", "G5"), y4=("E3", "C6")), family="Bass Clarinet", num=0),
+ Part("Alto Saxophone 1", "A. Sx. 1", "treble", 5, 9, "w", 68, _r(y1=("C4", "G5"), y2=("Bb3", "A5"), y3=("Bb3", "C6"), y4=("Bb3", "E6")), family="Alto Saxophone", num=1),
+ Part("Alto Saxophone 2", "A. Sx. 2", "treble", 5, 9, "w", 62, _r(y1=("C4", "G5"), y2=("Bb3", "A5"), y3=("Bb3", "C6"), y4=("Bb3", "E6")), family="Alto Saxophone", num=2),
+ Part("Tenor Saxophone", "T. Sx.", "treble", 8, 14, "w", 58, _r(y1=("C4", "F5"), y2=("Bb3", "A5"), y3=("Bb3", "C6"), y4=("Bb3", "E6")), family="Tenor Saxophone", num=0),
+ Part("Baritone Saxophone", "B. Sx.", "treble", 12, 21, "w", 45, _r(y1=("Bb3", "F5"), y2=("Bb3", "A5"), y3=("Bb3", "C6"), y4=("Bb3", "D6")), family="Baritone Saxophone", num=0),
+ Part("Trumpet in Bb 1", "Tpt. 1", "treble", 1, 2, "b", 74, _r(y1=("C4", "F5"), y2=("C4", "G5"), y3=("A3", "Bb5"), y4=("F#3", "C6")), family="Trumpet", num=1),
+ Part("Trumpet in Bb 2", "Tpt. 2", "treble", 1, 2, "b", 69, _r(y1=("C4", "F5"), y2=("C4", "G5"), y3=("A3", "Bb5"), y4=("F#3", "C6")), family="Trumpet", num=2),
+ Part("Trumpet in Bb 3", "Tpt. 3", "treble", 1, 2, "b", 64, _r(y1=("C4", "F5"), y2=("C4", "G5"), y3=("A3", "Bb5"), y4=("F#3", "C6")), family="Trumpet", num=3),
+ Part("Horn in F 1", "Hn. 1", "treble", 4, 7, "b", 64, _r(y1=("C4", "D5"), y2=("A3", "E5"), y3=("F#3", "F5"), y4=("C3", "G5")), family="Horn", num=1),
+ Part("Horn in F 2", "Hn. 2", "treble", 4, 7, "b", 58, _r(y1=("C4", "D5"), y2=("A3", "E5"), y3=("F#3", "F5"), y4=("C3", "G5")), family="Horn", num=2),
+ Part("Trombone 1", "Tbn. 1", "bass", 0, 0, "b", 56, _r(y1=("F2", "Bb3"), y2=("E2", "C4"), y3=("E2", "Eb4"), y4=("E2", "F4")), family="Trombone", num=1),
+ Part("Trombone 2", "Tbn. 2", "bass", 0, 0, "b", 52, _r(y1=("F2", "Bb3"), y2=("E2", "C4"), y3=("E2", "Eb4"), y4=("E2", "F4")), family="Trombone", num=2),
+ Part("Trombone 3", "Tbn. 3", "bass", 0, 0, "b", 47, _r(y1=("F2", "Bb3"), y2=("E2", "C4"), y3=("E2", "Eb4"), y4=("E2", "F4")), family="Trombone", num=3),
+ Part("Euphonium (bass clef)", "Euph.", "bass", 0, 0, "b", 52, _r(y1=("F2", "Bb3"), y2=("Bb1", "C4"), y3=("Bb1", "Eb4"), y4=("E1", "F4")), family="Euphonium", num=0),
+ Part("Euphonium (treble clef, Bb)", "Euph. TC", "treble", 8, 14, "b", 52, _r(y1=("F3", "Bb4"), y2=("Bb2", "C5"), y3=("Bb2", "Eb5"), y4=("E2", "F5")), family="Euphonium", num=0),
+ Part("Tuba", "Tuba", "bass", 0, 0, "b", 40, _r(y1=("Bb1", "F3"), y2=("F1", "G3"), y3=("Eb1", "Bb3"), y4=("D1", "C4")), family="Tuba", num=0),
+ Part("String Bass", "Bass", "bass", 7, 12, "w", 40, _r(y1=("E2", "C4"), y2=("E2", "D4"), y3=("E2", "F4"), y4=("E2", "A4")), family="String Bass", num=0),
  Part("Snare Drum / Aux", "S.D.", "perc", 0, 0, "p", 0, {}, keysig=False),
  Part("Bass Drum / Aux", "B.D./Aux", "perc", 0, 0, "p", 0, {}, keysig=False),
  Part("Timpani", "Timp.", "bass", 0, 0, "p", 46, _r(y1=("F2", "F3"), y2=("D2", "A3"), y3=("D2", "A3"), y4=("D2", "A3")), keysig=False),
  Part("Mallets (bells / xylophone)", "Mal.", "treble", 0, 0, "p", 79, _r(y1=("C4", "A5"), y2=("C4", "C6"), y3=("C4", "C6"), y4=("C4", "C6"))),
 ]
 _bc = next(p for p in PARTS if p.name == "Euphonium (bass clef)")
-PARTS = [Part(p.name, p.short, p.clef, p.steps, p.semis, p.kind, p.center, {y: (lo + 14, hi + 14) for y, (lo, hi) in _bc.ranges.items()}, p.keysig)
+PARTS = [Part(p.name, p.short, p.clef, p.steps, p.semis, p.kind, p.center, {y: (lo + 14, hi + 14) for y, (lo, hi) in _bc.ranges.items()}, p.keysig, p.family, p.num)
          if p.name == "Euphonium (treble clef, Bb)" else p for p in PARTS]
 PART = {p.name: p for p in PARTS}
 # ---- Difficulty LEVELS (band grade scale) replace the old Year 1-4 ladder. Written ranges are defined at three anchor levels, 1.5, 3 and 5; any level in
 # between is interpolated, so a Foundation example at Level 2.2 or an Upper example at Level 4 gets its own range automatically.
 #   level 1.5 = first-year range (the old Year 1 table), level 3 = a solid middle-school / easy high-school range (old Year 3),
 #   level 5 = a strong high-school band (old Year 4 extended: +2 semitones on top, +1-2 semitones lower for the low instruments).
-_LOW = {"Bassoon", "Bass Clarinet", "Baritone Saxophone", "Trombone", "Euphonium (bass clef)", "Euphonium (treble clef, Bb)", "Tuba", "String Bass"}
+_LOW = {"Bassoon", "Bass Clarinet", "Baritone Saxophone", "Trombone", "Euphonium", "Tuba", "String Bass"}
 for _p in PARTS:
     if _p.ranges:
         _lo, _hi = _p.ranges[4]
-        _p.ranges[5] = (_lo - (1 if _p.name in _LOW else 0), _hi + (3 if _p.name.startswith("Mallets") else 0 if _p.name == "Timpani" else 2))
+        _p.ranges[5] = (_lo - (1 if _p.family in _LOW else 0), _hi + (3 if _p.name.startswith("Mallets") else 0 if _p.name == "Timpani" else 2))
 LEVEL_ANCHORS = ((1.5, 1), (3.0, 3), (5.0, 5))          # level -> key in Part.ranges
 def range_at(part, level):
     """written (lo, hi) of a pitched part at a difficulty level (1.5 to 5), interpolated between the three anchors"""
@@ -174,8 +186,10 @@ def level_of(book, n):
     return round(1.5 + 1.5 * (n - 1) / 99, 2) if book == "Foundation" else round(3.0 + 2.0 * (n - 1) / 99, 2)
 PITCHED = [p for p in PARTS if p.kind != "p" or p.name in ("Timpani", "Mallets (bells / xylophone)")]
 # conductor-score order and groups
-SCORE_ORDER = [["Flute", "Oboe", "Bassoon", "Clarinet in Bb", "Bass Clarinet", "Alto Saxophone", "Tenor Saxophone", "Baritone Saxophone"],
-               ["Trumpet in Bb", "Horn in F", "Trombone", "Euphonium (bass clef)", "Euphonium (treble clef, Bb)", "Tuba", "String Bass"],
+SCORE_ORDER = [["Flute 1", "Flute 2", "Oboe 1", "Oboe 2", "Bassoon 1", "Bassoon 2", "Clarinet in Bb 1", "Clarinet in Bb 2", "Clarinet in Bb 3", "Bass Clarinet",
+                "Alto Saxophone 1", "Alto Saxophone 2", "Tenor Saxophone", "Baritone Saxophone"],
+               ["Trumpet in Bb 1", "Trumpet in Bb 2", "Trumpet in Bb 3", "Horn in F 1", "Horn in F 2", "Trombone 1", "Trombone 2", "Trombone 3",
+                "Euphonium (bass clef)", "Euphonium (treble clef, Bb)", "Tuba", "String Bass"],
                ["Timpani", "Mallets (bells / xylophone)", "Snare Drum / Aux", "Bass Drum / Aux"]]
 
 # ------------------------------------------------------------------ rhythm / pitch tokens

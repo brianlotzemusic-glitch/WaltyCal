@@ -4,7 +4,7 @@ Every check below ran on the data model before and after engraving. gen.py refus
 
 ## #1 First Light  (Foundation, Level 1.5, 32 bars)
 - PASS: measure sums
-- PASS: ranges per instrument and year
+- PASS: ranges per instrument and level
 - PASS: transposition and key signatures (re-read from the engraved pitches)
 - PASS: notation (writable durations)
 - PASS: chord tones, voice leading, parallels
@@ -12,10 +12,11 @@ Every check below ran on the data model before and after engraving. gen.py refus
 - PASS: clashes between all parts at chord changes
 - PASS: playing time and rests
 - PASS: percussion variety
+- PASS: numbered parts play different lines
 
 ## #100 Latin groove  (Foundation, Level 3.0, 32 bars)
 - PASS: measure sums
-- PASS: ranges per instrument and year
+- PASS: ranges per instrument and level
 - PASS: transposition and key signatures (re-read from the engraved pitches)
 - PASS: notation (writable durations)
 - PASS: chord tones, voice leading, parallels
@@ -23,10 +24,11 @@ Every check below ran on the data model before and after engraving. gen.py refus
 - PASS: clashes between all parts at chord changes
 - PASS: playing time and rests
 - PASS: percussion variety
+- PASS: numbered parts play different lines
 
 ## #1 Blue Lantern  (Book 1, Level 3.0, 32 bars)
 - PASS: measure sums
-- PASS: ranges per instrument and year
+- PASS: ranges per instrument and level
 - PASS: transposition and key signatures (re-read from the engraved pitches)
 - PASS: notation (writable durations)
 - PASS: chord tones, voice leading, parallels
@@ -34,10 +36,11 @@ Every check below ran on the data model before and after engraving. gen.py refus
 - PASS: clashes between all parts at chord changes
 - PASS: playing time and rests
 - PASS: percussion variety
+- PASS: numbered parts play different lines
 
 ## #100 Crossroads  (Book 1, Level 5.0, 32 bars)
 - PASS: measure sums
-- PASS: ranges per instrument and year
+- PASS: ranges per instrument and level
 - PASS: transposition and key signatures (re-read from the engraved pitches)
 - PASS: notation (writable durations)
 - PASS: chord tones, voice leading, parallels
@@ -45,10 +48,11 @@ Every check below ran on the data model before and after engraving. gen.py refus
 - PASS: clashes between all parts at chord changes
 - PASS: playing time and rests
 - PASS: percussion variety
+- PASS: numbered parts play different lines
 
 ## #50 Pop-rock anthem  (Book 2, Level 3.99, 32 bars)
 - PASS: measure sums
-- PASS: ranges per instrument and year
+- PASS: ranges per instrument and level
 - PASS: transposition and key signatures (re-read from the engraved pitches)
 - PASS: notation (writable durations)
 - PASS: chord tones, voice leading, parallels
@@ -56,21 +60,33 @@ Every check below ran on the data model before and after engraving. gen.py refus
 - PASS: clashes between all parts at chord changes
 - PASS: playing time and rests
 - PASS: percussion variety
+- PASS: numbered parts play different lines
 
 ## Layout checks on the engraved PDFs
 
 - PASS: Score: 20 pages (expected 20), lilypond warnings 0, margin problems 0
-- PASS: Flute: 3 pages (expected 3), lilypond warnings 0, margin problems 0
-- PASS: Oboe: 3 pages (expected 3), lilypond warnings 0, margin problems 0
-- PASS: Bassoon: 3 pages (expected 3), lilypond warnings 0, margin problems 0
-- PASS: Clarinet_in_Bb: 3 pages (expected 3), lilypond warnings 0, margin problems 0
+- PASS: Flute_1: 3 pages (expected 3), lilypond warnings 0, margin problems 0
+- PASS: Flute_2: 3 pages (expected 3), lilypond warnings 0, margin problems 0
+- PASS: Oboe_1: 3 pages (expected 3), lilypond warnings 0, margin problems 0
+- PASS: Oboe_2: 3 pages (expected 3), lilypond warnings 0, margin problems 0
+- PASS: Bassoon_1: 3 pages (expected 3), lilypond warnings 0, margin problems 0
+- PASS: Bassoon_2: 3 pages (expected 3), lilypond warnings 0, margin problems 0
+- PASS: Clarinet_in_Bb_1: 3 pages (expected 3), lilypond warnings 0, margin problems 0
+- PASS: Clarinet_in_Bb_2: 3 pages (expected 3), lilypond warnings 0, margin problems 0
+- PASS: Clarinet_in_Bb_3: 3 pages (expected 3), lilypond warnings 0, margin problems 0
 - PASS: Bass_Clarinet: 3 pages (expected 3), lilypond warnings 0, margin problems 0
-- PASS: Alto_Saxophone: 3 pages (expected 3), lilypond warnings 0, margin problems 0
+- PASS: Alto_Saxophone_1: 3 pages (expected 3), lilypond warnings 0, margin problems 0
+- PASS: Alto_Saxophone_2: 3 pages (expected 3), lilypond warnings 0, margin problems 0
 - PASS: Tenor_Saxophone: 3 pages (expected 3), lilypond warnings 0, margin problems 0
 - PASS: Baritone_Saxophone: 3 pages (expected 3), lilypond warnings 0, margin problems 0
-- PASS: Trumpet_in_Bb: 3 pages (expected 3), lilypond warnings 0, margin problems 0
-- PASS: Horn_in_F: 3 pages (expected 3), lilypond warnings 0, margin problems 0
-- PASS: Trombone: 3 pages (expected 3), lilypond warnings 0, margin problems 0
+- PASS: Trumpet_in_Bb_1: 3 pages (expected 3), lilypond warnings 0, margin problems 0
+- PASS: Trumpet_in_Bb_2: 3 pages (expected 3), lilypond warnings 0, margin problems 0
+- PASS: Trumpet_in_Bb_3: 3 pages (expected 3), lilypond warnings 0, margin problems 0
+- PASS: Horn_in_F_1: 3 pages (expected 3), lilypond warnings 0, margin problems 0
+- PASS: Horn_in_F_2: 3 pages (expected 3), lilypond warnings 0, margin problems 0
+- PASS: Trombone_1: 3 pages (expected 3), lilypond warnings 0, margin problems 0
+- PASS: Trombone_2: 3 pages (expected 3), lilypond warnings 0, margin problems 0
+- PASS: Trombone_3: 3 pages (expected 3), lilypond warnings 0, margin problems 0
 - PASS: Euphonium_bass_clef: 3 pages (expected 3), lilypond warnings 0, margin problems 0
 - PASS: Euphonium_treble_clef_Bb: 3 pages (expected 3), lilypond warnings 0, margin problems 0
 - PASS: Tuba: 3 pages (expected 3), lilypond warnings 0, margin problems 0

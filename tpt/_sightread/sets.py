@@ -7,8 +7,13 @@ from pieces_new import LATIN, ROCK
 from pieces_y4 import CROSSROADS
 from core import level_of
 
+from plans30 import FULL, SOFT, rotated
+ROT = {("Latin groove", 2): "full_r", ("Blue Lantern", 2): "soft_r", ("Pop-rock anthem", 2): "soft_r", ("Crossroads", 1): "soft_r", ("First Light", 2): "soft_r"}   # roles rotate: 2nd and 3rd players get the tune
+
 def _p(piece, book, n):
-    return dataclasses.replace(piece, num=n, book=book, level=level_of(book, n))
+    plans = dict(piece.plans); plans["soft_r"] = rotated(plans.get("soft", SOFT), 1); plans["full_r"] = rotated(plans.get("full", FULL), 1)
+    secs = [dataclasses.replace(s, plan=ROT[(piece.title, i)]) if (piece.title, i) in ROT else s for i, s in enumerate(piece.sections)]
+    return dataclasses.replace(piece, num=n, book=book, level=level_of(book, n), plans=plans, sections=secs)
 
 # Revised pilot for the five-book plan: Foundation (Level 1.5 to 3) and four Upper books (Level 3 to 5 each)
 PILOT2 = [_p(FIRST_LIGHT, "Foundation", 1), _p(LATIN, "Foundation", 100),

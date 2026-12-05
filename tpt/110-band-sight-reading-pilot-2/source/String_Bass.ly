@@ -27,25 +27,25 @@
 \bookpart { \header { title = "No. 1" instrument = \markup { String Bass — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 1" opus = "Breathe together and keep every long note full and connected, with a steady half-note pulse. Listen across the band so the chords balance." } \new Staff { \clef bass \compressMMRests \time 4/4 \key bes \major \tempo "Andante" 4 = 72 \mark \default bes4\mp bes4 bes2 | % 1
   ees4 ees4 ees2 \breathe | % 2
-  c'2 f2 | % 3
+  ees2 f2 | % 3
   f4 f4 f2 \breathe | % 4
   bes4 bes4 bes2 | % 5
   g4 g4 g2 \breathe | % 6
-  c'4 c'4 f4 f4 | % 7
+  ees4 ees4 f4 f4 | % 7
   bes1 \breathe | % 8
   \break
   \mark \default bes4\mf bes4 bes4 bes4 | % 9
   ees4 ees4 ees4 ees4 \breathe | % 10
-  c'2 f4 f4 | % 11
+  ees2 f4 f4 | % 11
   f4 f4 f2 \breathe | % 12
   bes4 bes4 bes4 bes4 | % 13
   g4 g4 g4 g4 \breathe | % 14
-  c'4 c'4 f4 f4 | % 15
+  ees4 ees4 f4 f4 | % 15
   bes1 \breathe | % 16
   \break
   \key g \minor \mark \default g4\p^\markup { \italic "dolce" } g4 g2 | % 17
   ees4 ees4 ees4 ees4 \breathe | % 18
-  c'2 c'2 | % 19
+  ees2 ees2 | % 19
   d4 d4 d2 \breathe | % 20
   g4\< g4 g2 | % 21
   bes2 bes2 \breathe | % 22
@@ -54,11 +54,11 @@
   \break
   \key bes \major \mark \default bes4\f bes4 bes4 bes4 | % 25
   ees4 ees4 ees4 ees4 \breathe | % 26
-  c'2 f4 f4 | % 27
+  ees2 f4 f4 | % 27
   f4 f4 f2 \breathe | % 28
   bes2 bes4 bes4 | % 29
   ees2 ees2 \breathe | % 30
-  c'4^\markup { \italic "rit." } c'4 f4 f4 | % 31
+  ees4^\markup { \italic "rit." } ees4 f4 f4 | % 31
   bes1\mf | % 32
  \bar "|." }
  }

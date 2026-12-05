@@ -1,0 +1,216 @@
+\version "2.24.3"
+#(set-global-staff-size 15.5)
+
+\paper { paper-width = 8.5\in paper-height = 11\in left-margin = 0.55\in right-margin = 0.55\in top-margin = 0.45\in bottom-margin = 0.5\in
+  indent = 0 ragged-right = ##f ragged-bottom = ##t ragged-last-bottom = ##t page-breaking = #ly:minimal-breaking
+  system-system-spacing = #'((basic-distance . 15) (minimum-distance . 11) (padding . 3) (stretchability . 3))
+  score-system-spacing = #'((basic-distance . 12) (minimum-distance . 9) (padding . 2) (stretchability . 0))
+  markup-system-spacing = #'((basic-distance . 6) (minimum-distance . 4) (padding . 1) (stretchability . 0))
+  score-markup-spacing = #'((basic-distance . 9) (minimum-distance . 6) (padding . 1) (stretchability . 0))
+  scoreTitleMarkup = \markup { \column { \vspace #1.5
+       \fill-line { \fontsize #6 \fromproperty #'header:piece }
+       \vspace #0.2
+       \override #'(line-width . 118) \fontsize #-1 \italic \wordwrap-field #'header:opus \vspace #0.6 } }
+  bookTitleMarkup = ##f
+  oddHeaderMarkup = \markup { \fill-line { \bold \fromproperty #'header:instrument \fromproperty #'page:page-number-string } }
+  evenHeaderMarkup = \markup { \fill-line { \bold \fromproperty #'header:instrument \fromproperty #'page:page-number-string } }
+  oddFooterMarkup = \markup { \fill-line { \fontsize #-3 \fromproperty #'header:footer } }
+  evenFooterMarkup = \markup { \fill-line { \fontsize #-3 \fromproperty #'header:footer } } }
+\layout { \context { \Score \override BarNumber.break-visibility = #end-of-line-invisible barNumberVisibility = #all-bar-numbers-visible
+    \override BarNumber.font-size = #-3 \override RehearsalMark.stencil = #(make-stencil-boxer 0.1 0.8 ly:text-interface::print)
+    \override RehearsalMark.font-size = #1 \override MultiMeasureRest.expand-limit = #1 \override MetronomeMark.padding = #1.2
+    \override RehearsalMark.padding = #0.8 \override StaffGrouper.staff-staff-spacing.basic-distance = #7 \override StaffGrouper.staff-staff-spacing.minimum-distance = #5 \override StaffGrouper.staff-staff-spacing.padding = #0.5 }
+  \context { \Staff \override TimeSignature.break-align-anchor-alignment = #CENTER } }
+
+\header { tagline = ##f }
+
+\bookpart { \header { title = "No. 1" instrument = \markup { Trombone 3 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\score { \header { piece = "No. 1" opus = "Breathe together and keep every long note full and connected, with a steady half-note pulse. Listen across the band so the chords balance." } \new Staff { \clef bass \compressMMRests \time 4/4 \key bes \major \tempo "Andante" 4 = 72 \mark \default R1*4/4 | % 1
+  R1*4/4 | % 2
+  R1*4/4 | % 3
+  R1*4/4 | % 4
+  R1*4/4 | % 5
+  R1*4/4 | % 6
+  R1*4/4 | % 7
+  R1*4/4 | % 8
+  \break
+  \mark \default bes4\mf bes4 bes4 bes4 | % 9
+  ees4 ees4 ees4 ees4 \breathe | % 10
+  ees2 f4 f4 | % 11
+  f4 f4 f2 \breathe | % 12
+  bes4 bes4 bes4 bes4 | % 13
+  g4 g4 g4 g4 \breathe | % 14
+  ees4 ees4 f4 f4 | % 15
+  bes1 | % 16
+  \break
+  \key g \minor \mark \default R1*4/4 | % 17
+  R1*4/4 | % 18
+  R1*4/4 | % 19
+  R1*4/4 | % 20
+  R1*4/4 | % 21
+  R1*4/4 | % 22
+  R1*4/4 | % 23
+  R1*4/4 | % 24
+  \break
+  \key bes \major \mark \default bes4\f bes4 bes4 bes4 | % 25
+  ees4 ees4 ees4 ees4 \breathe | % 26
+  ees2 f4 f4 | % 27
+  f4 f4 f2 \breathe | % 28
+  bes2 bes4 bes4 | % 29
+  ees2 ees2 \breathe | % 30
+  ees4^\markup { \italic "rit." } ees4 f4 f4 | % 31
+  bes1\mf | % 32
+ \bar "|." }
+ }
+\score { \header { piece = "No. 100" opus = "Lock your eighth notes to the rhythm section and keep the anticipations (the 'and' of 2 and 4) light and short. The last section turns to major, so let it shine." } \new Staff { \clef bass \compressMMRests \time 4/4 \key d \minor \tempo "Latin groove" 4 = 112 \mark \default d4.--\mf^\markup { \italic "light and bouncy" } a8-. d4.-- e8-. | % 1
+  d4.-- a8-. d4-- e4-- | % 2
+  g4.-- d8-. g4.-- a8-. | % 3
+  a4.-- e8-. a4-- bes4-- \breathe | % 4
+  d4.-- a8-. d4.-- e8-. | % 5
+  bes4.-- f8-. bes4-- c'4-- | % 6
+  g4.-- d8-. g4.-- a8-. | % 7
+  a4.-- e8-. a4-- bes4-- | % 8
+  \break
+  \key f \major \mark \default R1*4/4 | % 9
+  R1*4/4 | % 10
+  R1*4/4 | % 11
+  R1*4/4 | % 12
+  R1*4/4 | % 13
+  R1*4/4 | % 14
+  R1*4/4 | % 15
+  R1*4/4 | % 16
+  \break
+  \key d \minor \mark \default d4.--\f a8-. d4.-- e8-. | % 17
+  d4.-- a8-. d4-- e4-- | % 18
+  g4.-- d8-. g4.-- a8-. | % 19
+  a4.-- e8-. a4-- bes4-- \breathe | % 20
+  d4.-- a8-. d4.-- e8-. | % 21
+  bes4.-- f8-. bes4-- c'4-- | % 22
+  g4.-- d8-. g4.-- a8-. | % 23
+  a4.-- e8-. a4-- bes4-- \breathe | % 24
+  \break
+  \key d \major \mark \default d4.--^\markup { \italic "brighter" } a8-. d4.-- e8-. | % 25
+  b4.-- fis8-. b4-- cis'4-- | % 26
+  g4.-- d8-. g4.-- a8-. | % 27
+  a4.-- e8-. a4-- b4-- \breathe | % 28
+  d4.-- a8-. d4.-- e8-. | % 29
+  e4.-- b8-. e4-- fis4-- | % 30
+  a4.-- e8-. a4.-- b8-. | % 31
+  d4.--\ff a8-. d4-- e4-- | % 32
+ \bar "|." }
+ } }
+
+\bookpart { \header { title = "No. 1" instrument = \markup { Trombone 3 — Band Sight-Reading: Book 1 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\score { \header { piece = "No. 1" opus = "Swing the eighth notes, long then short, over a relaxed, steady quarter-note pulse. Phrase the bridge softly and build into the last section." } \new Staff { \clef bass \compressMMRests \time 4/4 \key c \minor \tempo "Medium swing" 4 = 108 \mark \default c4--\mf^\markup { \italic "swing eighths" } ees4-- g4-- d4-- | % 1
+  c4-- g4-- c'4-- d4-- | % 2
+  f4-- aes4-- c4-- g4-- | % 3
+  c'4-- g4-- c'4-- c'4-- \breathe | % 4
+  aes4-- c'4-- ees4-- bes4-- | % 5
+  g4-- d4-- g4-- aes4-- | % 6
+  c'4-- ees4-- g4-- c'4-- | % 7
+  g4-- d4-- g4-- d4-- \breathe | % 8
+  \break
+  \mark \default c4-- ees4-- g4-- d4-- | % 9
+  c4-- g4-- c'4-- d4-- | % 10
+  f4-- aes4-- c4-- g4-- | % 11
+  c'4-- g4-- c'4-- c'4-- \breathe | % 12
+  aes4-- c'4-- ees4-- bes4-- | % 13
+  g4-- d4-- g4-- aes4-- | % 14
+  c'4-- ees4-- g4-- c'4-- | % 15
+  g4-- d4-- g4-- d4-- | % 16
+  \break
+  \key ees \major \mark \default R1*4/4 | % 17
+  R1*4/4 | % 18
+  R1*4/4 | % 19
+  R1*4/4 | % 20
+  R1*4/4 | % 21
+  R1*4/4 | % 22
+  R1*4/4 | % 23
+  R1*4/4 | % 24
+  \break
+  \key c \minor \mark \default c4--\f ees4-- g4-- d4-- | % 25
+  c4-- g4-- c'4-- d4-- | % 26
+  f4-- aes4-- c4-- g4-- | % 27
+  c'4-- g4-- c'4-- c'4-- \breathe | % 28
+  aes4-- c'4-- ees4-- bes4-- | % 29
+  g4-- d4-- g4-- aes4-- | % 30
+  g4--^\markup { \italic "rit." } b4-- d4-- aes4-- | % 31
+  c'4--\mf g4-- c'4-- g4-- | % 32
+ \bar "|." }
+ }
+\score { \header { piece = "No. 100" opus = "Count 7/8 as 2+2+3 and 5/4 as 3+2, keeping the eighth note constant. Read the new key signature at the finale before you play it." } \new Staff { \clef bass \compressMMRests \time 2,2,3 7/8 \key c \minor \tempo "Driving" 4 = 96 \mark \default c8->\mf^\markup { \italic "2 + 2 + 3" } c8-. c8-> c8-. c8-> c8-. g,8-. | % 1
+  c8-> c8-. c8-> c8-. c8-> c8-. g,8-. | % 2
+  f8-> f8-. f8-> f8-. f8-> f8-. c8-. | % 3
+  c8-> c8-. c8-> c8-. c8-> c8-. g,8-. | % 4
+  aes,8-> aes,8-. aes,8-> aes,8-. aes,8-> aes,8-. ees8-. \breathe | % 5
+  g,8-> g,8-. g,8-> g,8-. g,8-> g,8-. d8-. | % 6
+  g,8-> g,8-. g,8-> g,8-. g,8-> g,8-. d8-. | % 7
+  c8-> c8-. c8-> c8-. c8-> c8-. g,8-. | % 8
+  \break
+  \time 3,2 5/4 \key g \minor \tempo "Lyrical" 4 = 72 \mark \default R1*5/4 | % 9
+  R1*5/4 | % 10
+  R1*5/4 | % 11
+  R1*5/4 | % 12
+  R1*5/4 | % 13
+  R1*5/4 | % 14
+  R1*5/4 | % 15
+  R1*5/4 | % 16
+  \break
+  \time 2,2,3 7/8 \key c \minor \tempo "Tempo I" 4 = 96 \mark \default c8->\f c8-. c8-> c8-. c8-> c8-. g,8-. | % 17
+  c8-> c8-. c8-> c8-. c8-> c8-. g,8-. | % 18
+  f8-> f8-. f8-> f8-. f8-> f8-. c8-. | % 19
+  c8-> c8-. c8-> c8-. c8-> c8-. g,8-. | % 20
+  aes,8-> aes,8-. aes,8-> aes,8-. aes,8-> aes,8-. ees8-. \breathe | % 21
+  g,8-> g,8-. g,8-> g,8-. g,8-> g,8-. d8-. | % 22
+  g,8-> g,8-. g,8-> g,8-. g,8-> g,8-. d8-. | % 23
+  c8-> c8-. c8-> c8-. c8-> c8-. g,8-. | % 24
+  \break
+  \time 4/4 \key b \major \tempo "Maestoso" 4 = 76 \mark \default b,4-. r4 fis,4-. r4 | % 25
+  e4-. r4 b,4-. r4 | % 26
+  fis4-. r4 cis4-. r4 | % 27
+  b,4-. r4 fis,4-. r4 | % 28
+  b,4-.\< r4 fis,4-. r4 | % 29
+  e4-. r4 b,4-. r4 | % 30
+  fis4-. r4 cis4-. r4 | % 31
+  b4-.\!\ff r4 fis4-. r4 | % 32
+ \bar "|." }
+ } }
+
+\bookpart { \header { title = "No. 50" instrument = \markup { Trombone 3 — Band Sight-Reading: Book 2 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\score { \header { piece = "No. 50" opus = "Keep the eighth notes straight and drive with the drums' backbeat on 2 and 4. Play the accents sharply, make the chorus bigger than the verse, and let the key change lift the whole band." } \new Staff { \clef bass \compressMMRests \time 4/4 \key e \minor \tempo "Driving rock" 4 = 126 \mark \default e8->\mf^\markup { \italic "straight eighths" } e8-. e8-. e8-. e8-> e8-. b8-. fis8-. | % 1
+  c8-> c8-. c8-. c'8-. c8-> g8-. c8-. d8-. | % 2
+  g8-> g8-. g8-. g8-. g8-> g8-. d8-. a8-. | % 3
+  d8-> d8-. d8-. d'8-. d8-> a8-. d8-. e8-. | % 4
+  e8-> e8-. e8-. e8-. e8-> e8-. b8-. fis8-. \breathe | % 5
+  c'8-> c'8-. c'8-. c'8-. c'8-> g8-. c'8-. d'8-. | % 6
+  a8-> a8-. a8-. a8-. a8-> a8-. e8-. b8-. | % 7
+  b8-> b8-. b8-. b8-. b8-> fis8-. b8-. c'8-. | % 8
+  \break
+  \key g \major \mark \default g8->\f^\markup { \italic "chorus: open up" } g8-. g8-. g8-. g8-> g8-. d8-. a8-. | % 9
+  d8-> d8-. d8-. d'8-. d8-> a8-. d8-. e8-. \breathe | % 10
+  e8-> e8-. e8-. e8-. e8-> e8-. b8-. fis8-. | % 11
+  c8-> c8-. c8-. c'8-. c8-> g8-. c8-. d8-. | % 12
+  g8->\< g8-. g8-. g8-. g8-> g8-. d8-. a8-. | % 13
+  d'8-> d'8-. d'8-. d'8-. d'8-> a8-. d'8-. d'8-. | % 14
+  c'8-> c'8-. c'8-. c'8-. c'8-> c'8-. g8-. d'8-. \breathe | % 15
+  d8->\! d8-. d8-. d'8-. d8-> a8-. d8-. e8-. | % 16
+  \break
+  \key e \minor \mark \default R1*4/4 | % 17
+  R1*4/4 | % 18
+  R1*4/4 | % 19
+  R1*4/4 | % 20
+  R1*4/4 | % 21
+  R1*4/4 | % 22
+  R1*4/4 | % 23
+  R1*4/4 | % 24
+  \break
+  \key a \major \mark \default a8->\ff^\markup { \italic "key change: lift" } a8-. a8-. a8-. a8-> a8-. e8-. b8-. | % 25
+  e8-> e8-. e8-. e8-. e8-> b8-. e8-. fis8-. | % 26
+  fis8-> fis8-. fis8-. fis8-. fis8-> fis8-. cis8-. gis8-. | % 27
+  d8-> d8-. d8-. d'8-. d8-> a8-. d8-. e8-. | % 28
+  a8-> a8-. a8-. a8-. a8-> a8-. e8-. b8-. \breathe | % 29
+  e8-> e8-. e8-. e8-. e8-> b8-. e8-. fis8-. | % 30
+  d'8-> d'8-. d'8-. d'8-. d'8-> d'8-. a8-. d'8-. | % 31
+  e8-> e8-. e8-. e8-. e8-> b8-. e8-. fis8-. | % 32
+ \bar "|." }
+ } }

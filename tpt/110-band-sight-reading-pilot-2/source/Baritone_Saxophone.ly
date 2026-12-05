@@ -27,25 +27,25 @@
 \bookpart { \header { title = "No. 1" instrument = \markup { Baritone Saxophone — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 1" opus = "Breathe together and keep every long note full and connected, with a steady half-note pulse. Listen across the band so the chords balance." } \new Staff { \clef treble \compressMMRests \time 4/4 \key g \major \tempo "Andante" 4 = 72 \mark \default g'4\mp g'4 g'2 | % 1
   c'4 c'4 c'2 \breathe | % 2
-  a'2 d'2 | % 3
+  c'2 d'2 | % 3
   d'4 d'4 d'2 \breathe | % 4
   g'4 g'4 g'2 | % 5
   e'4 e'4 e'2 \breathe | % 6
-  a'4 a'4 d'4 d'4 | % 7
+  c'4 c'4 d'4 d'4 | % 7
   g'1 \breathe | % 8
   \break
   \mark \default g'4\mf g'4 g'4 g'4 | % 9
   c'4 c'4 c'4 c'4 \breathe | % 10
-  a'2 d'4 d'4 | % 11
+  c'2 d'4 d'4 | % 11
   d'4 d'4 d'2 \breathe | % 12
   g'4 g'4 g'4 g'4 | % 13
   e'4 e'4 e'4 e'4 \breathe | % 14
-  a'4 a'4 d'4 d'4 | % 15
+  c'4 c'4 d'4 d'4 | % 15
   g'1 \breathe | % 16
   \break
   \key e \minor \mark \default e'4\p^\markup { \italic "dolce" } e'4 e'2 | % 17
   c'4 c'4 c'4 c'4 \breathe | % 18
-  a'2 a'2 | % 19
+  c'2 c'2 | % 19
   b4 b4 b2 \breathe | % 20
   e'4\< e'4 e'2 | % 21
   g'2 g'2 \breathe | % 22
@@ -54,11 +54,11 @@
   \break
   \key g \major \mark \default g'4\f g'4 g'4 g'4 | % 25
   c'4 c'4 c'4 c'4 \breathe | % 26
-  a'2 d'4 d'4 | % 27
+  c'2 d'4 d'4 | % 27
   d'4 d'4 d'2 \breathe | % 28
   g'2 g'4 g'4 | % 29
   c'2 c'2 \breathe | % 30
-  a'4^\markup { \italic "rit." } a'4 d'4 d'4 | % 31
+  c'4^\markup { \italic "rit." } c'4 d'4 d'4 | % 31
   g'1\mf | % 32
  \bar "|." }
  }

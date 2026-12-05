@@ -9,8 +9,8 @@ _SET = sys.argv[1] if len(sys.argv) > 1 else 'pilot2'
 PIECES, _FOLDER = SETS[_SET]
 
 PPQ = 48; K = 4                     # engine ticks (12 per quarter) -> midi ticks
-PROG = {"Flute": 73, "Oboe": 68, "Bassoon": 70, "Clarinet in Bb": 71, "Bass Clarinet": 71, "Alto Saxophone": 65, "Tenor Saxophone": 66,
-        "Baritone Saxophone": 67, "Trumpet in Bb": 56, "Horn in F": 60, "Trombone": 57, "Euphonium (bass clef)": 61, "Tuba": 58,
+PROG = {"Flute": 73, "Oboe": 68, "Bassoon": 70, "Clarinet": 71, "Bass Clarinet": 71, "Alto Saxophone": 65, "Tenor Saxophone": 66,
+        "Baritone Saxophone": 67, "Trumpet": 56, "Horn": 60, "Trombone": 57, "Euphonium": 61, "Tuba": 58,
         "String Bass": 32, "Timpani": 47, "Mallets (bells / xylophone)": 13}
 SKIP = {"Euphonium (treble clef, Bb)"}                 # same player and same sound as the bass-clef part
 CHAN = {}                                               # channel per program (clarinet and bass clarinet share one)
@@ -67,7 +67,7 @@ def render(built, asg, path):
         drums = p.name.startswith(("Snare", "Bass Drum")); ev = []
         if drums: ch = 9
         else:
-            prog = PROG[p.name]
+            prog = PROG[p.family or p.name]
             if prog not in CHAN: CHAN[prog] = next(c for c in range(16) if c != 9 and c not in CHAN.values())
             ch = CHAN[prog]; ev.append((0, 0, bytes([0xC0 | ch, prog])))
         ev.append((0, 0, tname(p.name)))

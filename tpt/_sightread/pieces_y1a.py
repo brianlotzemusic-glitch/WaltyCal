@@ -2,13 +2,7 @@
 from build import *
 
 # role plans: part -> voice. '-' = tacet. Rotated between pieces so every player gets the tune and the support parts.
-Y1_CHORALE_FULL = {"Flute": "mel", "Oboe": "mel", "Clarinet in Bb": "mel", "Trumpet in Bb": "mel", "Mallets (bells / xylophone)": "mal",
-    "Alto Saxophone": "h1", "Horn in F": "h1", "Tenor Saxophone": "h2", "Bass Clarinet": "h2", "Trombone": "h2",
-    "Euphonium (bass clef)": "h2", "Euphonium (treble clef, Bb)": "h2",
-    "Bassoon": "bass", "Baritone Saxophone": "bass", "Tuba": "bass", "String Bass": "bass"}
-Y1_CHORALE_SOFT = {"Flute": "mel", "Oboe": "mel", "Clarinet in Bb": "mel",
-    "Alto Saxophone": "h1", "Horn in F": "h1", "Tenor Saxophone": "h2", "Bass Clarinet": "h2", "Euphonium (bass clef)": "h2", "Euphonium (treble clef, Bb)": "h2",
-    "Bassoon": "bass", "Baritone Saxophone": "bass", "String Bass": "bass", "Mallets (bells / xylophone)": "mal"}
+from plans30 import FULL as Y1_CHORALE_FULL, SOFT as Y1_CHORALE_SOFT
 
 FIRST_LIGHT = Piece(1, 1, "First Light", "Chorale", [
     Section("A", "Bb", "4/4", 8, 58,

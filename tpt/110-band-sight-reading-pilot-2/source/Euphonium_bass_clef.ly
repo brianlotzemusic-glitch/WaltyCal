@@ -25,36 +25,36 @@
 \header { tagline = ##f }
 
 \bookpart { \header { title = "No. 1" instrument = \markup { Euphonium (bass clef) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 1" opus = "Breathe together and keep every long note full and connected, with a steady half-note pulse. Listen across the band so the chords balance." } \new Staff { \clef bass \compressMMRests \time 4/4 \key bes \major \tempo "Andante" 4 = 72 \mark \default d4\mp d4 d2 | % 1
-  ees4 ees4 ees2 \breathe | % 2
-  ees2 f2 | % 3
+\score { \header { piece = "No. 1" opus = "Breathe together and keep every long note full and connected, with a steady half-note pulse. Listen across the band so the chords balance." } \new Staff { \clef bass \compressMMRests \time 4/4 \key bes \major \tempo "Andante" 4 = 72 \mark \default bes4\mp bes4 bes2 | % 1
+  g4 g4 g2 \breathe | % 2
+  g2 f2 | % 3
   f4 f4 f2 \breathe | % 4
   f4 f4 f2 | % 5
   g4 g4 g2 \breathe | % 6
   g4 g4 a4 a4 | % 7
   bes1 \breathe | % 8
   \break
-  \mark \default d4\mf d4 d4 d4 | % 9
-  ees4 ees4 ees4 ees4 \breathe | % 10
-  ees2 f4 f4 | % 11
+  \mark \default bes4\mf bes4 bes4 bes4 | % 9
+  g4 g4 g4 g4 \breathe | % 10
+  g2 f4 f4 | % 11
   f4 f4 f2 \breathe | % 12
-  d4 d4 d4 d4 | % 13
-  d4 d4 d4 d4 \breathe | % 14
-  ees4 ees4 f4 f4 | % 15
+  f4 f4 f4 f4 | % 13
+  g4 g4 g4 g4 \breathe | % 14
+  g4 g4 f4 f4 | % 15
   f1 \breathe | % 16
   \break
-  \key g \minor \mark \default d4\p^\markup { \italic "dolce" } d4 d2 | % 17
-  ees4 ees4 ees4 ees4 \breathe | % 18
-  ees2 ees2 | % 19
-  d4 d4 d2 \breathe | % 20
-  d4\< d4 d2 | % 21
-  d2 d2 \breathe | % 22
-  c4 c4 c2 | % 23
-  c1\! \breathe | % 24
+  \key g \minor \mark \default bes4\p^\markup { \italic "dolce" } bes4 bes2 | % 17
+  g4 g4 g4 g4 \breathe | % 18
+  g2 g2 | % 19
+  fis4 fis4 fis2 \breathe | % 20
+  bes4\< bes4 bes2 | % 21
+  bes2 bes2 \breathe | % 22
+  g4 g4 g2 | % 23
+  f1\! \breathe | % 24
   \break
-  \key bes \major \mark \default d4\f d4 d4 d4 | % 25
-  ees4 ees4 ees4 ees4 \breathe | % 26
-  ees2 f4 f4 | % 27
+  \key bes \major \mark \default bes4\f bes4 bes4 bes4 | % 25
+  g4 g4 g4 g4 \breathe | % 26
+  g2 f4 f4 | % 27
   f4 f4 f2 \breathe | % 28
   f2 f4 f4 | % 29
   g2 g2 \breathe | % 30

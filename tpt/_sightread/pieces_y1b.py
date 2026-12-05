@@ -1,17 +1,9 @@
 """Pilot pieces, Year 1 part B: #25 Harvest Waltz, #50 Parade Ground, #75 Blue Lantern, #100 Harbor Lights."""
 from build import *
 
-def plan(mel, h1, h2, bass, ctr=(), mal=()):
-    d = {}
-    for role, names in (("mel", mel), ("h1", h1), ("h2", h2), ("bass", bass), ("ctr", ctr), ("mal", mal)):
-        for n in names: d[n] = role
-    return d
-
-FL, OB, CL, BCL, AS, TS, BS = "Flute", "Oboe", "Clarinet in Bb", "Bass Clarinet", "Alto Saxophone", "Tenor Saxophone", "Baritone Saxophone"
-TP, HN, TB, EU, ET, TU, SB, BN, MAL = "Trumpet in Bb", "Horn in F", "Trombone", "Euphonium (bass clef)", "Euphonium (treble clef, Bb)", "Tuba", "String Bass", "Bassoon", "Mallets (bells / xylophone)"
-
-FULL = plan([FL, OB, CL, TP], [AS, HN], [TS, BCL, TB, EU, ET], [BN, BS, TU, SB], mal=[MAL])
-SOFT = plan([FL, OB, CL], [AS, HN], [TS, BCL, EU, ET], [BN, BS, SB], mal=[MAL])
+from plans30 import FULL, SOFT, TRIO, rotated
+MAL = 'Mallets (bells / xylophone)'
+TRIO_PLAN = TRIO
 
 # ---------------------------------------------------------------- #25 Harvest Waltz
 A_MEL = "3:q 5:q 3:q | 5:h 3:q | 2:q 4:q 2:q | 3:h. | 4:q 6:q 4:q | 6:q. 4:e 2:q | 5:q 2:q 4:q | 1:h."
@@ -28,7 +20,6 @@ HARVEST = Piece(25, 1, "Harvest Waltz", "Waltz, folk-song style", [
 ], plans={"full": FULL, "soft": SOFT}, blurb="Feel one beat to the bar: a gentle \"one\", then two light pulses. Sing the slower middle section softly, then return to the first tempo.")
 
 # ---------------------------------------------------------------- #50 Parade Ground
-TRIO_PLAN = plan([FL, OB, CL, MAL], [AS, HN], [TS, BCL], [BN, BS, TU, SB], ctr=[TB, EU, ET])
 PARADE = Piece(50, 1, "Parade Ground", "March", [
     Section("A", "Eb", "2/4", 4, 63, "1:e! 1:e! 3:e! 5:e! | 1':q> 5:q> | 5:e! 5:e! 7:e! 5:e! | 5:h>", "I | I | V7 | V7", style="march", plan="full",
             tempo=("March", 116, "q"), dyn={1: "f"}, perc=dict(fill=[4])),

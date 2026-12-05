@@ -25,36 +25,36 @@
 \header { tagline = ##f }
 
 \bookpart { \header { title = "No. 1" instrument = \markup { Euphonium (treble clef, B\flat) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 1" opus = "Breathe together and keep every long note full and connected, with a steady half-note pulse. Listen across the band so the chords balance." } \new Staff { \clef treble \compressMMRests \time 4/4 \key c \major \tempo "Andante" 4 = 72 \mark \default e'4\mp e'4 e'2 | % 1
-  f'4 f'4 f'2 \breathe | % 2
-  f'2 g'2 | % 3
+\score { \header { piece = "No. 1" opus = "Breathe together and keep every long note full and connected, with a steady half-note pulse. Listen across the band so the chords balance." } \new Staff { \clef treble \compressMMRests \time 4/4 \key c \major \tempo "Andante" 4 = 72 \mark \default c''4\mp c''4 c''2 | % 1
+  a'4 a'4 a'2 \breathe | % 2
+  a'2 g'2 | % 3
   g'4 g'4 g'2 \breathe | % 4
   g'4 g'4 g'2 | % 5
   a'4 a'4 a'2 \breathe | % 6
   a'4 a'4 b'4 b'4 | % 7
   c''1 \breathe | % 8
   \break
-  \mark \default e'4\mf e'4 e'4 e'4 | % 9
-  f'4 f'4 f'4 f'4 \breathe | % 10
-  f'2 g'4 g'4 | % 11
+  \mark \default c''4\mf c''4 c''4 c''4 | % 9
+  a'4 a'4 a'4 a'4 \breathe | % 10
+  a'2 g'4 g'4 | % 11
   g'4 g'4 g'2 \breathe | % 12
-  e'4 e'4 e'4 e'4 | % 13
-  e'4 e'4 e'4 e'4 \breathe | % 14
-  f'4 f'4 g'4 g'4 | % 15
+  g'4 g'4 g'4 g'4 | % 13
+  a'4 a'4 a'4 a'4 \breathe | % 14
+  a'4 a'4 g'4 g'4 | % 15
   g'1 \breathe | % 16
   \break
-  \key a \minor \mark \default e'4\p^\markup { \italic "dolce" } e'4 e'2 | % 17
-  f'4 f'4 f'4 f'4 \breathe | % 18
-  f'2 f'2 | % 19
-  e'4 e'4 e'2 \breathe | % 20
-  e'4\< e'4 e'2 | % 21
-  e'2 e'2 \breathe | % 22
-  d'4 d'4 d'2 | % 23
-  d'1\! \breathe | % 24
+  \key a \minor \mark \default c''4\p^\markup { \italic "dolce" } c''4 c''2 | % 17
+  a'4 a'4 a'4 a'4 \breathe | % 18
+  a'2 a'2 | % 19
+  gis'4 gis'4 gis'2 \breathe | % 20
+  c''4\< c''4 c''2 | % 21
+  c''2 c''2 \breathe | % 22
+  a'4 a'4 a'2 | % 23
+  g'1\! \breathe | % 24
   \break
-  \key c \major \mark \default e'4\f e'4 e'4 e'4 | % 25
-  f'4 f'4 f'4 f'4 \breathe | % 26
-  f'2 g'4 g'4 | % 27
+  \key c \major \mark \default c''4\f c''4 c''4 c''4 | % 25
+  a'4 a'4 a'4 a'4 \breathe | % 26
+  a'2 g'4 g'4 | % 27
   g'4 g'4 g'2 \breathe | % 28
   g'2 g'4 g'4 | % 29
   a'2 a'2 \breathe | % 30

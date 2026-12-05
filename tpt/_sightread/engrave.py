@@ -286,14 +286,14 @@ SCORE_PAPER = r"""
   evenFooterMarkup = \markup { \fill-line { \fontsize #-2 \fromproperty #'header:footer } } }
 \layout { \context { \Score \override BarNumber.break-visibility = #end-of-line-invisible barNumberVisibility = #all-bar-numbers-visible
     \override BarNumber.font-size = #-3 \override RehearsalMark.stencil = #(make-stencil-boxer 0.1 0.8 ly:text-interface::print)
-    \override RehearsalMark.font-size = #1 \override MetronomeMark.padding = #1.0 \override StaffGrouper.staff-staff-spacing.basic-distance = #7.5
-    \override StaffGrouper.staff-staff-spacing.minimum-distance = #6 \override StaffGrouper.staff-staff-spacing.padding = #0.5 }
+    \override RehearsalMark.font-size = #1 \override MetronomeMark.padding = #1.0 \override StaffGrouper.staff-staff-spacing.basic-distance = #6.2
+    \override StaffGrouper.staff-staff-spacing.minimum-distance = #5 \override StaffGrouper.staff-staff-spacing.padding = #0.5 }
   \context { \Staff \override TimeSignature.break-align-anchor-alignment = #CENTER } }
 """
 
 SCORE_CLEF = {"Bass Clarinet": "bass", "Baritone Saxophone": "bass", "Euphonium (treble clef, Bb)": "bass", "String Bass": "bass", "Tenor Saxophone": "treble_8"}
 
-def score_ly(builts, assigns, staff_size=11.5):
+def score_ly(builts, assigns, staff_size=8.2):
     s = ['\\version "2.24.3"', f"#(set-global-staff-size {staff_size})", SCORE_PAPER, "\\header { tagline = ##f }", ""]
     for built, asg in zip(builts, assigns):
         groups = []

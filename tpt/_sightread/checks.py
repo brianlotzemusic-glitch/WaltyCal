@@ -161,9 +161,23 @@ def c_percussion(built, asg):
         if best > 3: bad.append(f"{nm}: the same bar {best} times in a row (maximum 3)")
     return bad
 
+def c_independent(built, asg):
+    """numbered parts: in every section each number of a family (Flute 1-2, Clarinet 1-3, Trumpet 1-3, Trombone 1-3 ...) plays a DIFFERENT line from its siblings"""
+    bad = []; fam = {}
+    for p in PARTS:
+        if p.family and p.num: fam.setdefault(p.family, []).append(p)
+    for si, (sec, b0, b1, win) in enumerate(built.secs):
+        for f, ps in fam.items():
+            roles = [(p.name, asg.get((p.name, si))) for p in ps]; got = [(n, a[0]) for n, a in roles if a]
+            seen = {}
+            for n, r in got:
+                if r in seen: bad.append(f"section {sec.label} (bars {b0}-{b1}): {n} and {seen[r]} both play {r}")
+                seen[r] = n
+    return bad
+
 ALL = [("measure sums", c_measures), ("ranges per instrument and level", c_ranges), ("transposition and key signatures (re-read from the engraved pitches)", c_transposition),
        ("notation (writable durations)", c_notation), ("chord tones, voice leading, parallels", c_harmony), ("tune on chord tones at the beat", c_melody_chords),
-       ("clashes between all parts at chord changes", c_clashes), ("playing time and rests", c_playing), ("percussion variety", c_percussion)]
+       ("clashes between all parts at chord changes", c_clashes), ("playing time and rests", c_playing), ("percussion variety", c_percussion), ("numbered parts play different lines", c_independent)]
 
 def run_all(built, asg):
     res = []

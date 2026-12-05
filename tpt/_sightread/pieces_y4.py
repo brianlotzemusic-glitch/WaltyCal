@@ -1,7 +1,6 @@
 """Pilot piece, Year 4 #100: Crossroads (7/8 -> 5/4 -> concert B major, which forces enharmonic respelling for the alto and baritone saxes)."""
 from build import *
-from pieces_y1b import FULL, SOFT, MAL
-FULL_C = dict(FULL); FULL_C[MAL] = 'h1'      # the mallets cannot span the finale's tune, so they double the upper harmony
+from pieces_y1b import FULL, SOFT
 
 A7 = "1:q 3:q 5:q. | 5:q 4:q 3:q. | 4:q 6:q 1':q. | 5:q 3:q 1:q. | 6:q 1':q 3':q. | 2':q 4':q 5':q. | #7:q 5:q 2':q. | 1':h. r:e"
 B5 = "5:h 3:q 1:h | 2:h 4:q 5:h | 3:h 1':q 6:h | 4:h 6:q 4:h | 5:h 3:q 5:h | 1':h 6:q 4:h | 2:q 4:q #7:q 5:h | 1:w r:q"
