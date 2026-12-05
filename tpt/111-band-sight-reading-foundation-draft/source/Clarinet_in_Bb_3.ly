@@ -25,14 +25,14 @@
 \header { tagline = ##f }
 
 \bookpart { \header { title = "No. 1" instrument = \markup { Clarinet in B\flat 3 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 1" opus = "Aim each short note at the long note it leads to, and let the long note sing. Hear the same little tune travel through the band, and shape each four-bar phrase with the dynamics." } \new Staff { \clef treble \compressMMRests \time 4/4 \key c \major \tempo "Andante" 4 = 72 \mark \default r4 g4-.\mp r4 g4-. | % 1
-  r4 g4-. r4 g4-. | % 2
-  r4 a4-. r4 a4-. | % 3
-  r4 a4-. r4 a4-. | % 4
-  r4 b4-. r4 b4-. | % 5
-  r4 g4-. r4 g4-. | % 6
-  r4 g4-. r4 g4-. | % 7
-  r4 g4-. r4 g4-. | % 8
+\score { \header { piece = "No. 1" opus = "Sing every long note with a warm, connected sound, and let the tune pass from the woodwinds to the brass like a conversation." } \new Staff { \clef treble \compressMMRests \time 4/4 \key c \major \tempo "Andante" 4 = 66 \mark \default r4 g'2--\p g'4-- | % 1
+  r4 a'2-- a'4-- | % 2
+  r4 a'2-- a'4-- | % 3
+  r4 g'2-- g'4-- | % 4
+  r4 g'2-- g'4-- | % 5
+  r4 a'2-- a'4-- | % 6
+  r4 g'2-- g'4-- | % 7
+  r4 g'2-- g'4-- | % 8
   \break
   \mark \default R1*4/4 | % 9
   R1*4/4 | % 10
@@ -43,141 +43,26 @@
   R1*4/4 | % 15
   R1*4/4 | % 16
   \break
-  \mark \default b4--\f b2-- b4-- | % 17
-  d'4-- d'2-- d'4-- \breathe | % 18
-  d'4-- d'2-- d'4-- | % 19
-  b4-- b2-- b4-- \breathe | % 20
-  c'4-- c'2-- c'4-- | % 21
-  c'4-- c'2-- c'4-- \breathe | % 22
-  a4-- a2-- a4-- | % 23
-  b4-- b2-- b4-- \breathe | % 24
+  \mark \default g1--\f | % 17
+  a1-- \breathe | % 18
+  g1-- | % 19
+  c'1-- \breathe | % 20
+  a1--\< | % 21
+  g1-- \breathe | % 22
+  a1-- | % 23
+  b1--\! \breathe | % 24
   \break
-  \mark \default g2 a2 | % 25
-  b1 \breathe | % 26
-  f2 g2 | % 27
-  a1 \breathe | % 28
-  a4\> a4 g2 | % 29
-  f4 a4 d'2 \breathe | % 30
-  g2^\markup { \italic "rit." } d'2 | % 31
-  c'1\!\mp | % 32
+  \mark \default g'2--\mf f'2-- | % 25
+  e'1-- \breathe | % 26
+  f'2-- e'2-- | % 27
+  d'1-- \breathe | % 28
+  a'4\> a'4 g'2-- | % 29
+  f'4 a'4 d''2-- \breathe | % 30
+  g'2--^\markup { \italic "rit." } d''2-- | % 31
+  c''1--\!\mp | % 32
  \bar "|." }
  }
-\score { \header { piece = "No. 2" opus = "A short ground bass repeats four times and each time another layer joins in. Listen for it under everything and keep your own line steady and in balance." } \new Staff { \clef treble \compressMMRests \time 4/4 \key f \major \tempo "Moderato" 4 = 88 \mark \default R1*4/4 | % 1
-  R1*4/4 | % 2
-  R1*4/4 | % 3
-  R1*4/4 | % 4
-  R1*4/4 | % 5
-  R1*4/4 | % 6
-  R1*4/4 | % 7
-  R1*4/4 | % 8
-  \break
-  \mark \default r4 a4-.\mp r4 a4-. | % 9
-  r4 c'4-. r4 c'4-. | % 10
-  r4 d'4-. r4 d'4-. | % 11
-  r4 c'4-. r4 c'4-. | % 12
-  r4 bes4-.\< r4 bes4-. | % 13
-  r4 a4-. r4 a4-. | % 14
-  r4 bes4-. r4 bes4-. | % 15
-  r4 g4-.\! r4 g4-. | % 16
-  \break
-  \mark \default a1--\mf | % 17
-  c'1-- \breathe | % 18
-  d'1-- | % 19
-  c'1-- | % 20
-  bes1--\< \breathe | % 21
-  a1-- | % 22
-  bes1-- | % 23
-  g1--\! \breathe | % 24
-  \break
-  \mark \default a'2\f g'2 | % 25
-  g'4 f'4 e'2 | % 26
-  d'4 e'4 d'4 d'4 \breathe | % 27
-  e'2 g'4 bes'4 | % 28
-  bes'4\> g'4 bes'4 c''4 | % 29
-  c''4 bes'4 g'2 \breathe | % 30
-  g'2^\markup { \italic "rit." } e'4 f'4 | % 31
-  f'1\!\mp | % 32
- \bar "|." }
- } }
-
-\bookpart { \header { title = "No. 3" instrument = \markup { Clarinet in B\flat 3 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 3" opus = "The same tune enters again four bars later, so you are always playing a different bar from your neighbours. Count your entrance and listen across the band to stay together." } \new Staff { \clef treble \compressMMRests \time 4/4 \key g \major \tempo "Adagio" 4 = 60 \mark \default r4 b2--\p b4-- | % 1
-  r4 b2-- b4-- | % 2
-  r4 c'2-- c'4-- | % 3
-  r4 a2-- a4-- | % 4
-  r4 b2-- b4-- | % 5
-  r4 b2-- b4-- | % 6
-  r4 c'2-- c'4-- | % 7
-  r4 d'2-- d'4-- | % 8
-  \break
-  \mark \default r4 b4-.\mp r4 b4-. | % 9
-  r4 b4-. r4 b4-. | % 10
-  r4 c'4-. r4 c'4-. | % 11
-  r4 a4-. r4 a4-. | % 12
-  r4 b4-.\< r4 b4-. | % 13
-  r4 b4-. r4 b4-. | % 14
-  r4 c'4-. r4 c'4-. | % 15
-  r4 d'4-.\! r4 d'4-. | % 16
-  \break
-  \mark \default R1*4/4 | % 17
-  R1*4/4 | % 18
-  R1*4/4 | % 19
-  R1*4/4 | % 20
-  R1*4/4 | % 21
-  R1*4/4 | % 22
-  R1*4/4 | % 23
-  R1*4/4 | % 24
-  \break
-  \mark \default d'4\f d'4 d'2 | % 25
-  e'1 \breathe | % 26
-  e'4 fis'4 g'4 fis'4 | % 27
-  fis'4 g'4 fis'4 d'4 \breathe | % 28
-  d'2\> e'2 | % 29
-  e'2 \breathe d'2 | % 30
-  d'2^\markup { \italic "rit." } e'4 g'4 \breathe | % 31
-  g'1\!\mp | % 32
- \bar "|." }
- }
-\score { \header { piece = "No. 4" opus = "Play the long notes full and connected and keep the half-note pulse steady. The opening idea comes back in every phrase, so listen for it in the other parts and match its shape." } \new Staff { \clef treble \compressMMRests \time 4/4 \key c \major \tempo "Andante" 4 = 80 \mark \default g'1--\mp | % 1
-  a'1-- \breathe | % 2
-  a'1-- | % 3
-  g'1-- \breathe | % 4
-  g'1-- | % 5
-  a'1-- \breathe | % 6
-  g'1-- | % 7
-  g'1-- | % 8
-  \break
-  \mark \default r4 c'2-- c'4-- | % 9
-  r4 d'2-- d'4-- | % 10
-  r4 b2-- b4-- | % 11
-  r4 c'2-- c'4-- | % 12
-  r4 c'2--\< c'4-- | % 13
-  r4 a2-- a4-- | % 14
-  r4 a2-- a4-- | % 15
-  r4 b2--\! b4-- | % 16
-  \break
-  \mark \default R1*4/4 | % 17
-  R1*4/4 | % 18
-  R1*4/4 | % 19
-  R1*4/4 | % 20
-  R1*4/4 | % 21
-  R1*4/4 | % 22
-  R1*4/4 | % 23
-  R1*4/4 | % 24
-  \break
-  \mark \default e'1\f | % 25
-  g'1 \breathe | % 26
-  d'1 | % 27
-  f'1 \breathe | % 28
-  a'2\> g'2 | % 29
-  f'2 d''2 \breathe | % 30
-  g'2^\markup { \italic "rit." } d''2 | % 31
-  c''1\!\mp | % 32
- \bar "|." }
- } }
-
-\bookpart { \header { title = "No. 5" instrument = \markup { Clarinet in B\flat 3 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 5" opus = "A short ground bass repeats four times and each time another layer joins in. Listen for it under everything and keep your own line steady and in balance." } \new Staff { \clef treble \compressMMRests \time 4/4 \key f \major \tempo "Moderato" 4 = 92 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 2" opus = "A short bass theme repeats four times and every time another layer joins. Keep your own line steady and in balance, and hear the bass underneath everything." } \new Staff { \clef treble \compressMMRests \time 4/4 \key f \major \tempo "Adagio" 4 = 58 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -187,50 +72,52 @@
   R1*4/4 | % 8
   \break
   \mark \default r4 c'4-.\mp r4 c'4-. | % 9
-  r4 d'4-. r4 d'4-. | % 10
+  r4 c'4-. r4 c'4-. | % 10
   r4 d'4-. r4 d'4-. | % 11
   r4 c'4-. r4 c'4-. | % 12
-  r4 a4-.\< r4 a4-. | % 13
-  r4 bes4-. r4 bes4-. | % 14
+  r4 d'4-.\< r4 d'4-. | % 13
+  r4 c'4-. r4 c'4-. | % 14
   r4 bes4-. r4 bes4-. | % 15
   r4 g4-.\! r4 g4-. | % 16
   \break
   \mark \default c'1--\mf | % 17
-  d'1-- | % 18
-  d'1-- \breathe | % 19
-  c'1-- | % 20
-  a1--\< | % 21
-  bes1-- \breathe | % 22
+  c'1-- \breathe | % 18
+  d'1-- | % 19
+  c'1-- \breathe | % 20
+  d'1--\< | % 21
+  c'1-- \breathe | % 22
   bes1-- | % 23
-  g1--\! | % 24
+  g1--\! \breathe | % 24
   \break
-  \mark \default f'4\f d'4 d'2 \breathe | % 25
-  d'4 e'4 f'4 a'4 | % 26
-  a'4 bes'4 a'4 g'4 | % 27
-  g'2 \breathe e'4 d'4 | % 28
-  f'2\> g'2 | % 29
-  f'4 a'4 g'2 \breathe | % 30
-  g'4^\markup { \italic "rit." } a'4 f'2 | % 31
+  \mark \default f'4\f e'4 d'2 | % 25
+  e'2 \breathe d'2 | % 26
+  d'4 d'4 e'2 \breathe | % 27
+  e'2 g'2 | % 28
+  f'2\> \breathe a'2 | % 29
+  a'2 bes'2 \breathe | % 30
+  c''4^\markup { \italic "rit." } a'4 g'4 f'4 | % 31
   f'1\!\mp | % 32
  \bar "|." }
- }
-\score { \header { piece = "No. 6" opus = "The same tune enters again four bars later, so you are always playing a different bar from your neighbours. Count your entrance and listen across the band to stay together." } \new Staff { \clef treble \compressMMRests \time 4/4 \key g \major \tempo "Andante" 4 = 76 \mark \default r4 b2--\p b4-- | % 1
-  r4 a2-- a4-- | % 2
-  r4 b2-- b4-- | % 3
-  r4 c'2-- c'4-- | % 4
+ } }
+
+\bookpart { \header { title = "No. 3" instrument = \markup { Clarinet in B\flat 3 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\score { \header { piece = "No. 3" opus = "The same tune enters again four bars later, so you are always playing a different bar from your neighbours. Count your entrance and listen across the band." } \new Staff { \clef treble \compressMMRests \time 4/4 \key g \major \tempo "Moderato" 4 = 84 \mark \default r4 b2--\mp b4-- | % 1
+  r4 b2-- b4-- | % 2
+  r4 c'2-- c'4-- | % 3
+  r4 a2-- a4-- | % 4
   r4 b2-- b4-- | % 5
-  r4 a2-- a4-- | % 6
-  r4 g2-- g4-- | % 7
-  r4 g2-- g4-- | % 8
+  r4 b2-- b4-- | % 6
+  r4 c'2-- c'4-- | % 7
+  r4 a2-- a4-- | % 8
   \break
-  \mark \default r4 b4-.\mp r4 b4-. | % 9
-  r4 a4-. r4 a4-. | % 10
-  r4 b4-. r4 b4-. | % 11
-  r4 c'4-. r4 c'4-. | % 12
+  \mark \default r4 b4-. r4 b4-. | % 9
+  r4 b4-. r4 b4-. | % 10
+  r4 c'4-. r4 c'4-. | % 11
+  r4 a4-. r4 a4-. | % 12
   r4 b4-.\< r4 b4-. | % 13
-  r4 a4-. r4 a4-. | % 14
-  r4 g4-. r4 g4-. | % 15
-  r4 g4-.\! r4 g4-. | % 16
+  r4 b4-. r4 b4-. | % 14
+  r4 c'4-. r4 c'4-. | % 15
+  r4 a4-.\! r4 a4-. | % 16
   \break
   \mark \default R1*4/4 | % 17
   R1*4/4 | % 18
@@ -241,56 +128,56 @@
   R1*4/4 | % 23
   R1*4/4 | % 24
   \break
-  \mark \default d'2\f fis'2 | % 25
-  fis'2 e'4 fis'4 \breathe | % 26
-  g'1 | % 27
-  g'4 fis'4 g'2 \breathe | % 28
-  d'4\> e'4 e'4 d'4 | % 29
-  e'2 fis'2 \breathe | % 30
-  fis'2^\markup { \italic "rit." } g'2 | % 31
+  \mark \default g'1\f | % 25
+  g'1 | % 26
+  g'2 \breathe a'4 fis'4 | % 27
+  fis'2 a'2 | % 28
+  g'4\> a'4 g'2 \breathe | % 29
+  g'4 a'4 b'4 a'4 | % 30
+  a'2^\markup { \italic "rit." } g'2 | % 31
   g'1\!\mp | % 32
+ \bar "|." }
+ }
+\score { \header { piece = "No. 4" opus = "Play the quarter notes short and crisp, with a strong beat 1 in every bar, and keep the tempo steady: the drums set the pace." } \new Staff { \clef treble \compressMMRests \time 2/2 \key c \major \tempo "March" 2 = 54 \mark \default r4 c'4-.\mf r4 c'4-. | % 1
+  r4 c'4-. r4 c'4-. | % 2
+  r4 b4-. r4 b4-. | % 3
+  r4 g4-. r4 g4-. | % 4
+  r4 g4-. r4 g4-. | % 5
+  r4 g4-. r4 g4-. | % 6
+  r4 g4-. r4 g4-. | % 7
+  r4 g4-. r4 g4-. | % 8
+  \break
+  \mark \default R1*2/2 | % 9
+  R1*2/2 | % 10
+  R1*2/2 | % 11
+  R1*2/2 | % 12
+  R1*2/2 | % 13
+  R1*2/2 | % 14
+  R1*2/2 | % 15
+  R1*2/2 | % 16
+  \break
+  \mark \default r4 g4-.\f r4 g4-. | % 17
+  r4 g4-. r4 g4-. | % 18
+  r4 g4-. r4 g4-. | % 19
+  r4 g4-. r4 g4-. | % 20
+  r4 c'4-.\< r4 c'4-. | % 21
+  r4 a4-. r4 a4-. | % 22
+  r4 d'4-. r4 d'4-. | % 23
+  r4 b4-.\! r4 b4-. | % 24
+  \break
+  \mark \default e'2\ff f'2 | % 25
+  g'1 | % 26
+  d'2 \breathe e'2 | % 27
+  f'1 | % 28
+  a'4-.\> a'4-. g'2 | % 29
+  f'4-. a'4-. d''2 \breathe | % 30
+  g'2^\markup { \italic "rit." } d''2 | % 31
+  c''1\!\mp | % 32
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 7" instrument = \markup { Clarinet in B\flat 3 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 7" opus = "Aim each short note at the long note it leads to, and let the long note sing. Notice how the tune turns upside down in the second phrase, then returns; keep your tone even through the change." } \new Staff { \clef treble \compressMMRests \time 4/4 \key c \major \tempo "Adagio" 4 = 66 \mark \default r4 g'4-.\mp r4 g'4-. | % 1
-  r4 g'4-. r4 g'4-. | % 2
-  r4 g'4-. r4 g'4-. | % 3
-  r4 g'4-. r4 g'4-. | % 4
-  r4 g'4-. r4 g'4-. | % 5
-  r4 g'4-. r4 g'4-. | % 6
-  r4 g'4-. r4 g'4-. | % 7
-  r4 g'4-. r4 g'4-. | % 8
-  \break
-  \mark \default R1*4/4 | % 9
-  R1*4/4 | % 10
-  R1*4/4 | % 11
-  R1*4/4 | % 12
-  R1*4/4 | % 13
-  R1*4/4 | % 14
-  R1*4/4 | % 15
-  R1*4/4 | % 16
-  \break
-  \mark \default b4--\f b2-- b4-- | % 17
-  g4-- g2-- \breathe g4-- | % 18
-  g4-- g2-- g4-- | % 19
-  g4-- g2-- \breathe g4-- | % 20
-  g4-- g2-- g4-- | % 21
-  a4-- a2-- \breathe a4-- | % 22
-  d'4-- d'2-- d'4-- | % 23
-  b4-- b2-- \breathe b4-- | % 24
-  \break
-  \mark \default g2 a2 | % 25
-  b1 \breathe | % 26
-  f2 g2 | % 27
-  a1 \breathe | % 28
-  a4\> a4 g2 | % 29
-  f4 a4 d'2 \breathe | % 30
-  g2^\markup { \italic "rit." } d'2 | % 31
-  c'1\!\mp | % 32
- \bar "|." }
- }
-\score { \header { piece = "No. 8" opus = "A short ground bass repeats four times and each time another layer joins in. Listen for it under everything and keep your own line steady and in balance." } \new Staff { \clef treble \compressMMRests \time 4/4 \key g \major \tempo "Moderato" 4 = 84 \mark \default R1*4/4 | % 1
+\bookpart { \header { title = "No. 5" instrument = \markup { Clarinet in B\flat 3 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\score { \header { piece = "No. 5" opus = "Listen for the bass theme coming round again under a different tune each time, and match the length of your notes to the players around you." } \new Staff { \clef treble \compressMMRests \time 4/4 \key g \major \tempo "Andante" 4 = 76 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -299,52 +186,50 @@
   R1*4/4 | % 7
   R1*4/4 | % 8
   \break
-  \mark \default r4 b4-.\mp r4 b4-. | % 9
-  r4 c'4-. r4 c'4-. | % 10
+  \mark \default r4 g4-.\mp r4 g4-. | % 9
+  r4 a4-. r4 a4-. | % 10
   r4 b4-. r4 b4-. | % 11
-  r4 a4-. r4 a4-. | % 12
-  r4 b4-.\< r4 b4-. | % 13
-  r4 c'4-. r4 c'4-. | % 14
+  r4 b4-. r4 b4-. | % 12
+  r4 g4-.\< r4 g4-. | % 13
+  r4 b4-. r4 b4-. | % 14
   r4 c'4-. r4 c'4-. | % 15
   r4 a4-.\! r4 a4-. | % 16
   \break
-  \mark \default b1--\mf | % 17
-  c'1-- \breathe | % 18
+  \mark \default g1--\f | % 17
+  a1-- \breathe | % 18
   b1-- | % 19
-  a1-- | % 20
-  b1--\< \breathe | % 21
-  c'1-- | % 22
+  b1-- \breathe | % 20
+  g1--\< | % 21
+  b1-- \breathe | % 22
   c'1-- | % 23
   a1--\! \breathe | % 24
   \break
-  \mark \default d'4\f d'4 d'2 | % 25
-  e'4 d'4 d'2 | % 26
-  e'2 \breathe d'2 | % 27
-  d'2 fis'4 d'4 | % 28
-  d'4\> d'4 e'4 d'4 \breathe | % 29
-  e'4 d'4 d'2 | % 30
-  d'4^\markup { \italic "rit." } e'4 g'2 | % 31
+  \mark \default d'2\mf d'2 | % 25
+  d'2 e'2 \breathe | % 26
+  e'4 d'4 d'2 | % 27
+  d'4 d'4 d'2 \breathe | % 28
+  e'4\> d'4 fis'2 | % 29
+  g'2 fis'2 \breathe | % 30
+  fis'4^\markup { \italic "rit." } g'4 g'2 | % 31
   g'1\!\mp | % 32
  \bar "|." }
- } }
-
-\bookpart { \header { title = "No. 9" instrument = \markup { Clarinet in B\flat 3 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 9" opus = "The same tune enters again four bars later, so you are always playing a different bar from your neighbours. Count your entrance and listen across the band to stay together." } \new Staff { \clef treble \compressMMRests \time 4/4 \key f \major \tempo "Andante" 4 = 84 \mark \default r4 a2--\p a4-- | % 1
-  r4 g2-- g4-- | % 2
-  r4 bes2-- bes4-- | % 3
-  r4 g2-- g4-- | % 4
-  r4 c'2-- c'4-- | % 5
-  r4 c'2-- c'4-- | % 6
-  r4 d'2-- d'4-- | % 7
-  r4 c'2-- c'4-- | % 8
+ }
+\score { \header { piece = "No. 6" opus = "Keep it light and bouncy: short notes, a steady pulse, and the off-beat notes in the accompaniment placed exactly between the beats." } \new Staff { \clef treble \compressMMRests \time 4/4 \key f \major \tempo "Allegretto" 4 = 104 \mark \default c'4--\mf c'2-- c'4-- | % 1
+  d'4-- d'2-- d'4-- | % 2
+  d'4-- d'2-- \breathe d'4-- | % 3
+  c'4-- c'2-- c'4-- | % 4
+  c'4-- c'2-- c'4-- | % 5
+  c'4-- c'2-- \breathe c'4-- | % 6
+  c'4-- c'2-- c'4-- | % 7
+  c'4-- c'2-- c'4-- | % 8
   \break
   \mark \default r4 a4-.\mp r4 a4-. | % 9
-  r4 g4-. r4 g4-. | % 10
+  r4 a4-. r4 a4-. | % 10
   r4 bes4-. r4 bes4-. | % 11
-  r4 g4-. r4 g4-. | % 12
+  r4 bes4-. r4 bes4-. | % 12
   r4 c'4-.\< r4 c'4-. | % 13
-  r4 c'4-. r4 c'4-. | % 14
-  r4 d'4-. r4 d'4-. | % 15
+  r4 d'4-. r4 d'4-. | % 14
+  r4 c'4-. r4 c'4-. | % 15
   r4 c'4-.\! r4 c'4-. | % 16
   \break
   \mark \default R1*4/4 | % 17
@@ -356,33 +241,148 @@
   R1*4/4 | % 23
   R1*4/4 | % 24
   \break
-  \mark \default f'4\f d'4 d'4 d'4 | % 25
-  e'2 f'4 f'4 | % 26
-  f'2 \breathe g'2 | % 27
-  g'1 | % 28
-  a'2\> bes'2 \breathe | % 29
-  bes'1 | % 30
-  c''2^\markup { \italic "rit." } a'4 g'4 | % 31
-  f'1\!\mp | % 32
+  \mark \default a1--\f | % 25
+  a1-- | % 26
+  bes1-- \breathe | % 27
+  c'1-- | % 28
+  d'1--\> | % 29
+  d'1-- \breathe | % 30
+  c'1--^\markup { \italic "rit." } | % 31
+  c'1--\!\mp | % 32
+ \bar "|." }
+ } }
+
+\bookpart { \header { title = "No. 7" instrument = \markup { Clarinet in B\flat 3 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\score { \header { piece = "No. 7" opus = "Play very softly and smoothly, as if rocking a baby: no accents, just long, even, gentle sounds that blend into one." } \new Staff { \clef treble \compressMMRests \time 4/4 \key g \major \tempo "Lento" 4 = 54 \mark \default r4 b2--\pp b4-- | % 1
+  r4 b2-- b4-- | % 2
+  r4 b2-- b4-- | % 3
+  r4 a2-- a4-- | % 4
+  r4 g2-- g4-- | % 5
+  r4 g2-- g4-- | % 6
+  r4 a2-- a4-- | % 7
+  r4 b2-- b4-- | % 8
+  \break
+  \mark \default R1*4/4 | % 9
+  R1*4/4 | % 10
+  R1*4/4 | % 11
+  R1*4/4 | % 12
+  R1*4/4 | % 13
+  R1*4/4 | % 14
+  R1*4/4 | % 15
+  R1*4/4 | % 16
+  \break
+  \mark \default r4 b4-.\mp r4 b4-. | % 17
+  r4 b4-. r4 b4-. | % 18
+  r4 b4-. r4 b4-. | % 19
+  r4 b4-. r4 b4-. | % 20
+  r4 c'4-.\< r4 c'4-. | % 21
+  r4 c'4-. r4 c'4-. | % 22
+  r4 c'4-. r4 c'4-. | % 23
+  r4 d'4-.\! r4 d'4-. | % 24
+  \break
+  \mark \default b1--\p | % 25
+  g2-- \breathe a2-- | % 26
+  a1-- \breathe | % 27
+  fis2-- g2-- | % 28
+  e2--\> \breathe a4 d'4 | % 29
+  c'2-- b4 a4 \breathe | % 30
+  d'2--^\markup { \italic "rit." } a2-- | % 31
+  g1--\!\mp | % 32
  \bar "|." }
  }
-\score { \header { piece = "No. 10" opus = "Aim each short note at the long note it leads to, and let the long note sing. The music grows to its loudest point in the third phrase and then settles into the ending: pace your volume." } \new Staff { \clef treble \compressMMRests \time 4/4 \key c \major \tempo "Moderato" 4 = 96 \mark \default g1--\mp | % 1
-  a1-- | % 2
-  a1-- \breathe | % 3
-  b1-- | % 4
-  c'1-- | % 5
-  a1-- \breathe | % 6
-  g1-- | % 7
-  g1-- | % 8
+\score { \header { piece = "No. 8" opus = "Open with a big, proud brass sound, answer softly in the woodwinds, and bring everyone together for the grand finish: accent the first note of each bar." } \new Staff { \clef treble \compressMMRests \time 2/2 \key f \major \tempo "Maestoso" 2 = 50 \mark \default R1*2/2 | % 1
+  R1*2/2 | % 2
+  R1*2/2 | % 3
+  R1*2/2 | % 4
+  R1*2/2 | % 5
+  R1*2/2 | % 6
+  R1*2/2 | % 7
+  R1*2/2 | % 8
   \break
-  \mark \default r4 b2-- b4-- | % 9
-  r4 a2-- a4-- | % 10
-  r4 a2-- a4-- | % 11
-  r4 c'2-- c'4-- | % 12
-  r4 c'2--\< c'4-- | % 13
-  r4 a2-- a4-- | % 14
-  r4 a2-- a4-- | % 15
-  r4 b2--\! b4-- | % 16
+  \mark \default c'4--\mp c'2-- c'4-- | % 9
+  c'4-- c'2-- c'4-- | % 10
+  c'4-- c'2-- \breathe c'4-- | % 11
+  c'4-- c'2-- c'4-- | % 12
+  c'4--\< c'2-- c'4-- | % 13
+  bes4-- bes2-- \breathe bes4-- | % 14
+  bes4-- bes2-- bes4-- | % 15
+  c'4--\! c'2-- c'4-- | % 16
+  \break
+  \mark \default c'1--\f \breathe | % 17
+  c'1-- | % 18
+  c'1-- | % 19
+  a1-- \breathe | % 20
+  a1--\< | % 21
+  bes1-- | % 22
+  bes1-- \breathe | % 23
+  c'1--\! | % 24
+  \break
+  \mark \default a2->\ff bes2 | % 25
+  c'1-> \breathe | % 26
+  g2-> a2 | % 27
+  bes1-> | % 28
+  d'4->\> d'4 c'2 \breathe | % 29
+  bes4-> a4 g2 | % 30
+  c'2->^\markup { \italic "rit." } g2 | % 31
+  f1->\!\mp | % 32
+ \bar "|." }
+ } }
+
+\bookpart { \header { title = "No. 9" instrument = \markup { Clarinet in B\flat 3 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\score { \header { piece = "No. 9" opus = "This round moves fast, so keep your notes short and your count exact. Know which bar of the tune you are on, and do not rush your entrance." } \new Staff { \clef treble \compressMMRests \time 2/2 \key c \major \tempo "Allegro" 2 = 58 \mark \default r4 c'2--\mf c'4-- | % 1
+  r4 b2-- b4-- | % 2
+  r4 c'2-- c'4-- | % 3
+  r4 b2-- b4-- | % 4
+  r4 c'2-- c'4-- | % 5
+  r4 b2-- b4-- | % 6
+  r4 c'2-- c'4-- | % 7
+  r4 b2-- b4-- | % 8
+  \break
+  \mark \default r4 c'4-. r4 c'4-. | % 9
+  r4 b4-. r4 b4-. | % 10
+  r4 c'4-. r4 c'4-. | % 11
+  r4 b4-. r4 b4-. | % 12
+  r4 c'4-.\< r4 c'4-. | % 13
+  r4 b4-. r4 b4-. | % 14
+  r4 c'4-. r4 c'4-. | % 15
+  r4 b4-.\! r4 b4-. | % 16
+  \break
+  \mark \default R1*2/2 | % 17
+  R1*2/2 | % 18
+  R1*2/2 | % 19
+  R1*2/2 | % 20
+  R1*2/2 | % 21
+  R1*2/2 | % 22
+  R1*2/2 | % 23
+  R1*2/2 | % 24
+  \break
+  \mark \default g4\ff f4 g2 | % 25
+  g2 f2 | % 26
+  f2 e4 f4 \breathe | % 27
+  g2 a2 | % 28
+  g2\> a4 b4 | % 29
+  a4 g4 a4 b4 \breathe | % 30
+  b2^\markup { \italic "rit." } c'4 c'4 | % 31
+  c'1\!\mp | % 32
+ \bar "|." }
+ }
+\score { \header { piece = "No. 10" opus = "Build from a steady walking bass to the big ending: watch how the tune keeps coming back in a new setting and save your loudest playing for the last phrase." } \new Staff { \clef treble \compressMMRests \time 4/4 \key g \major \tempo "Moderato" 4 = 92 \mark \default b1--\mf | % 1
+  b1-- | % 2
+  b1-- \breathe | % 3
+  a1-- | % 4
+  b1-- | % 5
+  b1-- \breathe | % 6
+  a1-- | % 7
+  b1-- | % 8
+  \break
+  \mark \default g4--\mp g2-- \breathe g4-- | % 9
+  a4-- a2-- a4-- | % 10
+  a4-- a2-- a4-- | % 11
+  b4-- b2-- \breathe b4-- | % 12
+  c'4--\< c'2-- c'4-- | % 13
+  a4-- a2-- a4-- | % 14
+  g4-- g2-- \breathe g4-- | % 15
+  a4--\! a2-- a4-- | % 16
   \break
   \mark \default R1*4/4 | % 17
   R1*4/4 | % 18
@@ -393,13 +393,13 @@
   R1*4/4 | % 23
   R1*4/4 | % 24
   \break
-  \mark \default g'2\f f'2 | % 25
-  e'1 | % 26
-  f'2 \breathe e'2 | % 27
-  d'1 | % 28
-  a'4\> a'4 g'2 \breathe | % 29
-  f'4 a'4 d''2 | % 30
-  g'2^\markup { \italic "rit." } d''2 | % 31
-  c''1\!\mp | % 32
+  \mark \default g2->\ff fis2 | % 25
+  g1-> | % 26
+  fis2-> \breathe e2 | % 27
+  fis1-> | % 28
+  e4->\> a4 d'2 \breathe | % 29
+  c'4-> b4 a2 | % 30
+  d'2->^\markup { \italic "rit." } a2 | % 31
+  g1->\!\mp | % 32
  \bar "|." }
  } }

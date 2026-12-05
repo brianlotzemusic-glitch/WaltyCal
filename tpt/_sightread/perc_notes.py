@@ -56,3 +56,41 @@ TITLE_KEY = {"First Light": (1, 1), "Harvest Waltz": (1, 25), "Parade Ground": (
 def note_for(piece, part_name, default):
     key = TITLE_KEY.get(piece.title) or ((1, 1) if piece.title.startswith('Foundation') else None)
     return NOTES.get(key, {}).get(KEY.get(part_name), default)
+
+
+# Foundation characters (examples are numbered, not titled; the style name is the character)
+STYLE_NOTES = {
+ "Hymn": NOTES[(1, 1)],
+ "March": dict(
+  snd="You set the pace. Snare: crisp quarter notes with strong accents on beat 1, and the fill at the end of each phrase leads into the next. Bass drum: two steps per bar, together with the tuba. Aux (crash or any bright sound) on the marked downbeats. Everything gets louder to the last phrase.",
+  timp="Short, dry strokes on the beat, tonic or dominant, doubling the bass line. Damp each note so it does not blur.",
+  mal="Bright, short strokes on the off-beats, with an accent where marked. Keep the tempo exactly with the snare."),
+ "Dance": dict(
+  snd="Keep everything light and bouncy. Snare: short, even strokes and small fills at the ends of phrases. Bass drum: soft and on the beat. Aux (tambourine, shaker or similar) adds the off-beat sparkle. Do not drown the winds.",
+  timp="Light, short strokes locked with the bass line; the off-beats belong to the others.",
+  mal="Play the sparkle on the off-beats, short and bright, exactly between the beats."),
+ "Lullaby": dict(
+  snd="Almost nothing, and very soft: sticks close to the head, brushes if you have them. Play only the written notes, evenly, and let the rests be silent. Aux: one gentle sound (triangle or a soft cymbal) where marked.",
+  timp="Long, soft, warm notes on the tonic or dominant, like a heartbeat; let them ring.",
+  mal="Single soft chimes, evenly spaced, like a music box; let each one ring before the next."),
+ "Fanfare": dict(
+  snd="Big and proud. Snare: strong accents on the first note of each bar and clean fills into the louder phrases. Bass drum: full strokes with the tuba. Aux (crash cymbals) on the marked downbeats and the big final chord.",
+  timp="Strong strokes on the first note of each bar and a rolled-sounding build into the finish, tonic or dominant. Play with the brass.",
+  mal="Bright, accented notes that ring above the band; play the written figures exactly in time with the brass."),
+ "Ground": dict(
+  snd="Steady and supportive. Bass drum with the ground bass, snare light and even as the layers build, aux only where marked. Add weight as each repeat adds players, never more than the winds can balance.",
+  timp="Play the ground bass with the tuba and basses: tonic and dominant, even and warm. You are part of the foundation.",
+  mal="Gentle figures above the ground bass; fit them between the other lines and let each note ring."),
+ "Round": dict(
+  snd="Keep a clear, steady pulse so the entrances line up. Snare: light and even; bass drum: on the beat with the bass line; aux only on the marked downbeats. Count your rests so every entry is exact.",
+  timp="Support the bass line with tonic and dominant notes on the strong beats; keep the sound clear so the tune entries are heard.",
+  mal="Play the written figures steadily over the entries; stay quiet enough that the tune is always heard."),
+ "Finale": dict(
+  snd="Build from a steady, quiet pattern to the biggest sound in the last phrase. Snare: accents where marked and a strong fill into the ending. Bass drum with the bass line. Aux (crash) on the marked downbeats and the last chord.",
+  timp="Support the bass line and add weight to every phrase; the last phrase is the loudest. Tonic and dominant only.",
+  mal="Sparkling figures that grow with the band; keep them even and bright through the loud ending."),
+}
+def note_for(piece, part_name, default):
+    key = TITLE_KEY.get(piece.title)
+    if key is None and piece.title.startswith("Foundation"): return STYLE_NOTES.get(piece.style, NOTES[(1, 1)]).get(KEY.get(part_name), default)
+    return NOTES.get(key, {}).get(KEY.get(part_name), default)

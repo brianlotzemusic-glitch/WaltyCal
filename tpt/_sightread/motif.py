@@ -7,10 +7,11 @@ import random
 
 # ------------------------------------------------------------------ helpers
 DUR = {4: "w", 2: "h", 1: "q"}
+ARTS = {None: lambda n, b, i, k: "", "stacc": lambda n, b, i, k: "!" if b == 1 else "", "marc": lambda n, b, i, k: ">" if i == 0 else "", "ten": lambda n, b, i, k: "-" if b >= 2 else ""}
 def tok(n, beats):
     deg = (n - 1) % 7 + 1; octv = (n - 1) // 7
     return f"{deg}{chr(39) * octv if octv > 0 else ',' * -octv}:{DUR[beats]}"
-def bar_text(bar): return " ".join(tok(n, b) for n, b in bar)
+def bar_text(bar, art=None): return " ".join(tok(n, b) + ARTS[art](n, b, i, len(bar)) for i, (n, b) in enumerate(bar))
 def shift(bars, k): return [[(n + k, b) for n, b in bar] for bar in bars]
 def invert(bars):
     pivot = bars[0][0][0]; return [[(2 * pivot - n, b) for n, b in bar] for bar in bars]
@@ -19,10 +20,12 @@ def beats(bar): return sum(b for _, b in bar)
 RHYTHMS_A = [[1, 1, 2], [2, 1, 1], [1, 1, 1, 1], [2, 2], [1, 1, 2]]      # first bar of the motive
 RHYTHMS_B = [[1, 1, 2], [2, 2], [4], [1, 1, 2], [2, 1, 1]]                            # second bar: ends on a long note
 
-def make_motive(rng, lo, hi, D):
+RH = {"slow": ([[2, 2], [2, 1, 1], [1, 1, 2]], [[2, 2], [4], [2, 1, 1]]), "lively": ([[1, 1, 1, 1], [1, 1, 2], [2, 1, 1]], [[1, 1, 2], [1, 1, 1, 1], [2, 2]]), "mid": (RHYTHMS_A, RHYTHMS_B)}
+
+def make_motive(rng, lo, hi, D, kind="mid"):
     """two bars. Mostly steps and repeated notes, at most one leap, starts on a tonic-chord tone and ends on an open note (3rd, 5th or 2nd above the tonic T)."""
     for _ in range(300):
-        ra, rb = rng.choice(RHYTHMS_A), rng.choice(RHYTHMS_B); n = rng.choice([D(1), D(3), D(5), D(5), D(3)]); notes = [n]; leaps = 0
+        ra, rb = rng.choice(RH[kind][0]), rng.choice(RH[kind][1]); n = rng.choice([D(1), D(3), D(5), D(5), D(3)]); notes = [n]; leaps = 0
         for i in range(len(ra) + len(rb) - 1):
             step = rng.choices([0, 1, -1, 2, -2, 3, -3, 4], [2, 4, 4, 2, 2, 1, 1, 1])[0]
             if abs(step) >= 3: leaps += 1
@@ -68,7 +71,7 @@ def fit(unit, lo, hi):
         if m + k >= lo and t + k <= hi: return shift(unit, k) if k else unit
     return None
 
-def compose(seed, lo, hi, form=0):
+def compose(seed, lo, hi, form=0, kind="mid"):
     """-> 32 bars (lists of (n, beats)) and the motive. One idea, four phrases:
     A  bars 1-8   M, M in sequence, M with a varied rhythm, full close
     B  bars 9-16  M turned upside down, a fragment of M climbing, half close
@@ -77,7 +80,7 @@ def compose(seed, lo, hi, form=0):
     n is a diatonic step; T is the n of the tonic the tune closes on; every note stays inside [lo, hi] (the range the first-year oboe and flute can play)."""
     ctr = (lo + hi) / 2
     def D(d): return min((n for n in range(lo, hi + 1) if (n - 1) % 7 + 1 == d), key=lambda n: abs(n - ctr))      # the step with scale degree d nearest the middle of the range
-    rng = random.Random(seed); M = make_motive(rng, lo, hi, D); r1 = [b for _, b in M[0]]
+    rng = random.Random(seed); M = make_motive(rng, lo, hi, D, kind); r1 = [b for _, b in M[0]]
     k = rng.choice([-1, 1, 2]); bars = []
     u2 = fit(shift(M, k), lo, hi)
     if u2 is None: raise ValueError("sequence out of range")
