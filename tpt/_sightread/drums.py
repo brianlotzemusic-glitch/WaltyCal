@@ -23,7 +23,7 @@ HOW = {"buzz": "a smooth, closed (buzz) roll: press the sticks lightly and let t
 STYLE_AUX = {"march": ["cym", "tamb", "cymr", "tri"], "waltz": ["tri", "cymr", "tamb", "mar"], "swing": ["cymr", "mar", "tamb"], "jig": ["tamb", "tri", "cym"],
              "rock": ["cymr", "tamb", "mar"], "latin": ["mar", "tamb", "wbh", "cymr"], "drive": ["cym", "cymr", "tamb"],
              "pulse": ["tamb", "wbh", "mar", "tri"], "walk": ["wbh", "mar", "tamb", "tri"], "sync": ["tamb", "mar", "wbh", "cymr"],
-             "homo": ["cymr", "tri", "tamb"], "half": ["cymr", "tri", "mar"]}
+             "homo": ["cymr", "tri"], "half": ["cymr", "tri"]}
 AUX_NAME = {"cym": "Crash cymbals", "cymr": "Suspended cymbal", "tri": "Triangle", "tamb": "Tambourine", "mar": "Shaker", "wbh": "Wood block"}
 AUX_HOW = {"cym": "Hold the cymbals loosely, let them ring, and stop the sound on the rests; play the marked beats only.",
            "cymr": "Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound.",
@@ -50,27 +50,35 @@ def make_plan(piece):
         # one example, one or two instruments: keep the first section's instrument if it also suits this style
         first = aux.get(0)
         aux[si] = first if (first in opts and rng.random() < 0.6) else rng.choice(opts)
-    return {"rud": feat, "aux": aux, "seed": piece.num, "seen": set(), "aux_label": None}
+    return {"rud": feat, "aux": aux, "seed": piece.num, "seen": set(), "used": [], "aux_label": None, "aux_used": []}
+
+LAST = {}          # piece number -> the plan of its latest build (what was really written)
 
 def drum_note(piece, which):
-    """focus note for a percussion book"""
-    plan = make_plan(piece); styles = [s.style for s in piece.sections]
+    """focus note for a percussion book, from the rudiments and instruments that really appear in the example"""
+    from build import build
+    build(piece); plan = LAST[piece.num]; styles = [s.style for s in piece.sections]
     base = next((s for s in styles if s not in HL), styles[0]); role = STYLE_ROLE.get(base, "a steady pulse")
     if which == "aux":
-        a0 = plan["aux"][0]; names = [AUX_NAME[plan["aux"][i]] for i in sorted(plan["aux"])]; uniq = []
-        for nm in names:
-            if nm not in uniq: uniq.append(nm)
-        head = " and ".join(uniq).lower()
-        return f"{AUX_NAME[a0]}{' and ' + uniq[1].lower() if len(uniq) > 1 else ''}: {AUX_HOW[a0]} Play {role}, and listen for the winds so that you add colour without covering the melody."
-    feats = plan["rud"]; rs = ", ".join(HOW[r].split(":")[0] for r in feats[:2]) if feats else ""
-    new = feats[0]
-    tail = f" Focus: {HOW[new]}."
-    if len(feats) > 1: tail += f" Also in this example: {HOW[feats[1]].split(':')[0]}."
-    bd = {"march": "Bass drum: two short, firm steps per bar with the tuba.", "waltz": "Bass drum: soft on beat 1 of every bar.",
+        used = plan["aux_used"] or [plan["aux"][0]]; uniq = []
+        for i in used:
+            if i not in uniq: uniq.append(i)
+        first = uniq[0]
+        names = " and ".join(AUX_NAME[i] for i in uniq[:2])
+        more = "".join(" " + AUX_HOW[i] for i in uniq[1:2])
+        return f"{names}. {AUX_HOW[first]}{more} Play {role}, and listen so that you add colour without covering the melody."
+    used = []
+    for r in plan["used"]:
+        if r not in used: used.append(r)
+    if used:
+        tail = f" Focus: {HOW[used[0]]}."
+        if len(used) > 1: tail += " Also in this example: " + ", ".join(HOW[r].split(":")[0] for r in used[1:3]) + "."
+    else: tail = " Focus: even strokes, clear accents and clean entrances."
+    bd = {"march": "Bass drum: two short, firm steps per bar with the tuba.", "waltz": "Bass drum: soft and round on beat 1 of every bar.",
           "swing": "Bass drum: feather the beats, very light.", "jig": "Bass drum: the first beat of each group.",
           "rock": "Bass drum: lock with the bass line.", "latin": "Bass drum: lock with the bass line, soft and short.",
-          "drive": "Bass drum: strong and short on every group."}.get(base, "Bass drum: support the bass line.")
-    return f"Snare: {role}; keep every figure even and let the rests be silent." + tail + " " + bd
+          "drive": "Bass drum: strong and short on every group."}.get(base, "Bass drum: support the bass line and match its note lengths.")
+    return f"Snare: {role}." + tail + " " + bd
 
 
 # ------------------------------------------------------------------ banks of one-bar snare / bass drum cells (tick, duration, accent)
@@ -118,7 +126,7 @@ def rud_fill(name, T, comp):
 
 def _label(plan, name, e):
     if name not in plan["seen"]:
-        plan["seen"].add(name); e.lbl = RUD[name][1]
+        plan["seen"].add(name); plan["used"].append(name); e.lbl = RUD[name][1]
 
 # ------------------------------------------------------------------ auxiliary percussion
 def aux_bar(c, style, spec, inst, plan, rng):
@@ -213,10 +221,10 @@ def perc_bar2(c, style, spec):
             cells = ph.sample(SN[T], 3); sel = [cells[0], cells[2], cells[1], cells[0]][pos] if style != "march" else [cells[0], cells[2], cells[1], cells[2]][pos]
             out["sd"] = [mkev(t, d, None, drum="sn", art=(a[0] if a else "")) for (t, d, *a) in sel]
         if style in VARY_BD and out["bd"] and T in BD and not crash:
-            cell = ph.choice(BD[T]); alt = ph.choice(BD[T]); sel = cell if pos in (0, 2) else alt
+            cb = ph.sample(BD[T], 3); sel = [cb[0], cb[1], cb[0], cb[2]][pos]
             out["bd"] = [mkev(t, d, None, drum="bd") for (t, d, *a) in sel]
     # 3. rudiments: phrase-end fills, cadence rolls
-    fillbar = (pos == 3 and not hl and c.nb >= 8 and not (c.i == 3 and spec.get("si", 0) == 0 and lv < 2.0)) or (endsec and not hl and not c.last_of_piece)
+    fillbar = (pos == 3 and not hl and c.nb >= 8 and not (c.i == 3 and spec.get("si", 0) == 0 and lv < 2.0)) or (endsec and not c.last_of_piece) or (hl and c.i % 8 == 7 and not c.last_of_piece)
     if fillbar and out["sd"] is not None:
         r = plan["rud"][(c.i // 4 + spec.get("si", 0)) % len(plan["rud"])]
         f = rud_fill(r, T, comp)
@@ -236,7 +244,7 @@ def perc_bar2(c, style, spec):
         if ending == "roll": e = mkev(0, T, None, drum="sn", art=">", roll=True); _label(plan, "buzz", e)
         elif ending == "flam": e = mkev(0, min(T, 12), None, drum="sn", art=">", grace=1); _label(plan, "flam", e)
         else: e = mkev(0, min(T, 12), None, drum="sn", art=">")
-        out["sd"] = [e]; out["bd"] = [mkev(0, min(T, 24), None, drum="bd", art=">")]
+        out["sd"] = [e]; out["bd"] = [mkev(0, min(T, 24), None, drum="bd")]
     # 4. the auxiliary line
     inst = plan["aux"][spec.get("si", 0)]
     spec2 = dict(spec)
@@ -244,6 +252,6 @@ def perc_bar2(c, style, spec):
     c.last_of_piece = cx_last
     ax = aux_bar(c, style, spec2, inst, plan, rng)
     if ax and plan["aux_label"] != inst:
-        ax[0].lbl = AUX_NAME[inst]; plan["aux_label"] = inst
+        ax[0].lbl = AUX_NAME[inst]; plan["aux_label"] = inst; plan["aux_used"].append(inst)
     out["ax"] = ax
     return out

@@ -49,7 +49,7 @@ def main():
     chunks = [(i, builts[i:i + CH], asgs[i:i + CH]) for i in range(0, len(builts), CH)]
     for ci, (i, bs, as_) in enumerate(chunks):
         open(f"{WORK}/Score_{ci + 1:02d}.ly", "w").write(score_ly(bs, as_)); jobs.append(f"{WORK}/Score_{ci + 1:02d}.ly")
-    PARTOF = {}
+    PARTOF = {}; TL = {}
     for p in PARTS:
         if p.name.startswith("Bass Drum"): continue          # engraved together with the snare
         nm = "Snare_Drum-Bass_Drum" if p.name == "Snare Drum" else p.name.replace(' / ', '-').replace(' ', '_').replace('(', '').replace(')', '').replace(',', '')
@@ -58,10 +58,13 @@ def main():
     CHUNK_OF = {f"Score_{ci + 1:02d}": bs for ci, (i, bs, as_) in enumerate(chunks)}
     res = compile_all(jobs, WORK); layout = []; bad_n = 0
     import re
-    for j in jobs:                                           # pages LilyPond had to squeeze get tighter system spacing, every other page keeps the roomy spacing
-        if j in PARTOF and res[j][0] == 0:
-            pg = {int(x) - 1 for x in re.findall(r"page (\d+) has been compressed", res[j][1])}
-            if pg: open(j, "w").write(part_ly(builts, asgs, PARTOF[j], tight=pg)); res[j] = compile_all([j], WORK)[j]; print("tight pages", os.path.basename(j), sorted(x + 1 for x in pg))
+    for rnd in (1, 2):                                       # pages LilyPond had to squeeze get tighter system spacing (two levels); every other page keeps the roomy spacing
+        for j in jobs:
+            if j in PARTOF and res[j][0] == 0:
+                pg = {int(x) - 1 for x in re.findall(r"page (\d+) has been compressed", res[j][1])}
+                if pg:
+                    TL.setdefault(j, {}).update({x: rnd for x in pg}); open(j, "w").write(part_ly(builts, asgs, PARTOF[j], tight=TL[j])); res[j] = compile_all([j], WORK)[j]
+                    print("tight pages", os.path.basename(j), rnd, sorted(x + 1 for x in pg))
     for j in jobs:
         rc, log = res[j]; pdf = j[:-3] + ".pdf"; nm = os.path.basename(j)[:-3]
         warns = [l for l in log.splitlines() if "warning" in l.lower() or "error" in l.lower()]

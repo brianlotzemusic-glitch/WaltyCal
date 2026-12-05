@@ -297,7 +297,8 @@ def _aux_staff(built, part, asg, name="", with_marks=True):
 
 COMBINED = "Snare Drum"        # the snare and bass drum are one player's book: two voices on one staff
 
-def part_ly(builts, assigns, part, year_staff=14.5, per_page=2, tight=()):
+def part_ly(builts, assigns, part, year_staff=14.5, per_page=2, tight=None):
+    tight = tight or {}
     """one LilyPond file: the part book. Each page holds `per_page` examples (one bookpart per page); a new school year starts a new page.
     The snare part is engraved together with the bass drum / cymbals part as one two-staff book."""
     if part.name == COMBINED: year_staff = 14
@@ -308,7 +309,8 @@ def part_ly(builts, assigns, part, year_staff=14.5, per_page=2, tight=()):
         cur.append((built, asg))
     if cur: pages.append(cur)
     title = "Snare Drum & Bass Drum" if part.name == COMBINED else instrument_markup(part.name)
-    TIGHT = "\\paper { system-system-spacing = #'((basic-distance . 11.5) (minimum-distance . 8) (padding . 1.5) (stretchability . 1)) }"
+    TIGHT = {1: "\\paper { system-system-spacing = #'((basic-distance . 11.5) (minimum-distance . 8) (padding . 1.5) (stretchability . 1)) }",
+             2: "\\paper { system-system-spacing = #'((basic-distance . 9) (minimum-distance . 6) (padding . 1) (stretchability . 0)) markup-system-spacing = #'((basic-distance . 4) (minimum-distance . 3) (padding . 0.5) (stretchability . 0)) }"}
     for pi, pg in enumerate(pages):
         scores = []
         for built, asg in pg:
@@ -323,7 +325,7 @@ def part_ly(builts, assigns, part, year_staff=14.5, per_page=2, tight=()):
                     staff = f"\\new Staff {{ \\clef {part.clef} \\compressMMRests {music}\n \\bar \"|.\" }}"
             scores.append(f"\\score {{ {_score_header(built, part)} {staff}\n }}")
         y = pg[0][0].piece.book or ('Year ' + str(pg[0][0].piece.year))
-        s.append(f"\\bookpart {{ {TIGHT if pi in tight else ''} {_bookpart_header(pg[0][0], title + ' — The Daily Read: ' + str(y), FOOTER)}\n" + "\n".join(scores) + " }\n")
+        s.append(f"\\bookpart {{ {TIGHT[tight[pi]] if pi in tight else ''} {_bookpart_header(pg[0][0], title + ' — The Daily Read: ' + str(y), FOOTER)}\n" + "\n".join(scores) + " }\n")
     return "\n".join(s)
 
 SCORE_PAPER = r"""

@@ -3,6 +3,7 @@ import dataclasses
 from dataclasses import dataclass, field
 from core import *
 from compose import *
+import drums
 from drums import perc_bar2, make_plan
 
 DEFAULT_WIN = {1: dict(bass=(37, 46), h2=(53, 60), h1=(60, 67)), 2: dict(bass=(38, 49), h2=(45, 59), h1=(52, 68)),
@@ -57,7 +58,7 @@ VOICES = ["mel", "ctr", "h1", "h2", "bass", "mal", "sd", "bd", "tp", "ax"]
 def build(piece):
     bars, slots, secs = [], [], []
     voices = {v: [] for v in VOICES}
-    plan = make_plan(piece); n = 0; prev_key = prev_meter = None; letter = 0
+    plan = make_plan(piece); drums.LAST[piece.num] = plan; n = 0; prev_key = prev_meter = None; letter = 0
     for si, sec in enumerate(piece.sections):
         key, meter = key_of(sec.key), meter_of(sec.meter)
         cxs = []
