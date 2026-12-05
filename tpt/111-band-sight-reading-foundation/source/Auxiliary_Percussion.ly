@@ -350,10 +350,10 @@
   tri2-> r2 | % 15
   tri2->\! tri2:32 | % 16
   \break
-  \mark \default tamb4->^\markup { \tiny \bold "Tambourine" }\f r8 r8 tamb8 r8 r8 r8 | % 17
-  tamb8-> r8 r8 r8 tamb8 r8 r8 r8 | % 18
-  tamb8-> r8 r8 r8 tamb8 r8 r8 r8 | % 19
-  tamb8-> r8 r8 r8 tamb8 r8 r8 r8 | % 20
+  \mark \default tamb4->^\markup { \tiny \bold "Tambourine" }\f r4 tamb8 r8 r4 | % 17
+  tamb8-> r8 r4 tamb8 r8 r4 | % 18
+  tamb8-> r8 r4 tamb8 r8 r4 | % 19
+  tamb8-> r8 r4 tamb8 r8 r4 | % 20
   tamb2->\< tamb2-> | % 21
   tamb2-> tamb2-> | % 22
   tamb2-> tamb2-> | % 23
@@ -949,7 +949,7 @@
   cymr2 r2 | % 7
   r2 cymr2 | % 8
   \break
-  \mark \default mar4->^\markup { \tiny \bold "Shaker" } r8 r8 mar8 mar8 mar8 mar8 | % 9
+  \mark \default mar4->^\markup { \tiny \bold "Shaker" } r4 mar8 mar8 mar8 mar8 | % 9
   mar8-> mar8 mar8 mar8 mar8 mar8 mar8 mar8 | % 10
   mar8-> mar8 mar8 mar8 mar8 mar8 mar8 mar8 | % 11
   mar8-> mar8 mar8 mar8 mar8 mar8 mar8 mar8 | % 12
@@ -958,23 +958,23 @@
   mar8-> mar8 mar8 mar8 mar8 mar8 mar8 mar8 | % 15
   mar8->\! mar8 mar8 mar8 mar8 mar8 mar8 mar8 | % 16
   \break
-  \mark \default wbh4->^\markup { \tiny \bold "Wood block" }\mf r8 r8 wbh8 r8 r8 r8 | % 17
-  wbh8 r8 r8 wbh8 r8 r8 wbh8 r8 | % 18
-  r8 r8 wbh8 r8 wbh8 r8 r8 r8 | % 19
-  wbh8 r8 r8 wbh8 r8 r8 wbh8 r8 | % 20
-  wbh8\< r8 r8 wbh8 r8 r8 wbh8 r8 | % 21
-  r8 r8 wbh8 r8 wbh8 r8 r8 r8 | % 22
-  wbh8 r8 r8 wbh8 r8 r8 wbh8 r8 | % 23
-  r8 r8 wbh8\! r8 wbh8 r8 r8 r8 | % 24
+  \mark \default wbh4->^\markup { \tiny \bold "Wood block" }\mf r4 wbh8 r8 r4 | % 17
+  wbh8 r8 r8 wbh8 r4 wbh8 r8 | % 18
+  r4 wbh8 r8 wbh8 r8 r4 | % 19
+  wbh8 r8 r8 wbh8 r4 wbh8 r8 | % 20
+  wbh8\< r8 r8 wbh8 r4 wbh8 r8 | % 21
+  r4 wbh8 r8 wbh8 r8 r4 | % 22
+  wbh8 r8 r8 wbh8 r4 wbh8 r8 | % 23
+  r4 wbh8\! r8 wbh8 r8 r4 | % 24
   \break
-  \mark \default tamb4->^\markup { \tiny \bold "Tambourine" }\f r8 r8 tamb2-> | % 25
+  \mark \default tamb4->^\markup { \tiny \bold "Tambourine" }\f r4 tamb2-> | % 25
   tamb2-> tamb2-> | % 26
   tamb2-> tamb2-> | % 27
   tamb2-> tamb2-> | % 28
   tamb1:32\> | % 29
   tamb2-> tamb2 | % 30
   tamb2->^\markup { \italic "rit." } tamb2 | % 31
-  tamb4:32->\!\mp r8 r8 r2 | % 32
+  tamb4:32->\!\mp r4 r2 | % 32
  \bar "|." } }
  }
 \score { \header { piece = "No. 26" opus = "Triangle and Crash cymbals. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Hold the cymbals loosely, let them ring, and stop the sound on the rests; play the marked beats only. Play a steady two-step pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Tempo di marcia" 4 = 100 \mark \default tri4->^\markup { \tiny \bold "Triangle" }\mf tri4 tri4 tri4 | % 1
@@ -1101,14 +1101,14 @@
   r2 tri2 | % 7
   r2 tri2 | % 8
   \break
-  \mark \default tamb4->^\markup { \tiny \bold "Tambourine" } r8 r8 r2 | % 9
+  \mark \default tamb4->^\markup { \tiny \bold "Tambourine" } r4 r2 | % 9
   tamb2-> tamb2 | % 10
   tamb2-> tamb2 | % 11
   tamb2-> tamb2 | % 12
-  tamb8->\< r8 r8 r8 tamb8 r8 r8 r8 | % 13
-  tamb8-> r8 r8 r8 tamb8 r8 r8 r8 | % 14
-  tamb8-> r8 r8 r8 tamb8 r8 r8 r8 | % 15
-  tamb8->\! r8 r8 r8 tamb8 r8 r8 r8 | % 16
+  tamb8->\< r8 r4 tamb8 r8 r4 | % 13
+  tamb8-> r8 r4 tamb8 r8 r4 | % 14
+  tamb8-> r8 r4 tamb8 r8 r4 | % 15
+  tamb8->\! r8 r4 tamb8 r8 r4 | % 16
   \break
   \mark \default tri2->^\markup { \tiny \bold "Triangle" }\mf tri2 | % 17
   r2 tri2 | % 18
@@ -1119,14 +1119,14 @@
   r2 tri2 | % 23
   r2 tri2\! | % 24
   \break
-  \mark \default wbh4->^\markup { \tiny \bold "Wood block" }\f r8 r8 r8 r8 wbh8 r8 | % 25
-  r8 r8 wbh8 r8 wbh8 r8 r8 r8 | % 26
-  wbh8 r8 r8 wbh8 r8 r8 wbh8 r8 | % 27
-  r8 r8 wbh8 r8 wbh8 r8 r8 r8 | % 28
-  wbh8\> r8 r8 wbh8 r8 r8 wbh8 r8 | % 29
-  r8 r8 wbh8 r8 wbh8 r8 r8 r8 | % 30
-  wbh8^\markup { \italic "rit." } r8 r8 wbh8 r8 r8 wbh8 r8 | % 31
-  wbh4->\!\mp r8 r8 r2 | % 32
+  \mark \default wbh4->^\markup { \tiny \bold "Wood block" }\f r4 r4 wbh8 r8 | % 25
+  r4 wbh8 r8 wbh8 r8 r4 | % 26
+  wbh8 r8 r8 wbh8 r4 wbh8 r8 | % 27
+  r4 wbh8 r8 wbh8 r8 r4 | % 28
+  wbh8\> r8 r8 wbh8 r4 wbh8 r8 | % 29
+  r4 wbh8 r8 wbh8 r8 r4 | % 30
+  wbh8^\markup { \italic "rit." } r8 r8 wbh8 r4 wbh8 r8 | % 31
+  wbh4->\!\mp r4 r2 | % 32
  \bar "|." } }
  }
 \score { \header { piece = "No. 30" opus = "Triangle and Shaker. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Andante" 4 = 76 \mark \default r4 tri4^\markup { \tiny \bold "Triangle" }\p r4 tri4 | % 1
@@ -1527,14 +1527,14 @@
   tri2-> tri2 | % 15
   tri2->\! tri2 | % 16
   \break
-  \mark \default wbh4->^\markup { \tiny \bold "Wood block" }\f r8 r8 wbh8 r8 r8 r8 | % 17
-  wbh8 r8 r8 wbh8 r8 r8 wbh8 r8 | % 18
-  r8 r8 wbh8 r8 wbh8 r8 r8 r8 | % 19
-  wbh8 r8 r8 wbh8 r8 r8 wbh8 r8 | % 20
-  wbh8\< r8 r8 wbh8 r8 r8 wbh8 r8 | % 21
-  r8 r8 wbh8 r8 wbh8 r8 r8 r8 | % 22
-  wbh8 r8 r8 wbh8 r8 r8 wbh8 r8 | % 23
-  r8 r8 wbh8\! r8 wbh8 r8 r8 r8 | % 24
+  \mark \default wbh4->^\markup { \tiny \bold "Wood block" }\f r4 wbh8 r8 r4 | % 17
+  wbh8 r8 r8 wbh8 r4 wbh8 r8 | % 18
+  r4 wbh8 r8 wbh8 r8 r4 | % 19
+  wbh8 r8 r8 wbh8 r4 wbh8 r8 | % 20
+  wbh8\< r8 r8 wbh8 r4 wbh8 r8 | % 21
+  r4 wbh8 r8 wbh8 r8 r4 | % 22
+  wbh8 r8 r8 wbh8 r4 wbh8 r8 | % 23
+  r4 wbh8\! r8 wbh8 r8 r4 | % 24
   \break
   \mark \default tri2->^\markup { \tiny \bold "Triangle" }\mf r2 | % 25
   r2 tri2 | % 26
@@ -1718,10 +1718,10 @@
   tri2-> r2 | % 15
   tri2->\! tri2:32 | % 16
   \break
-  \mark \default tamb4->^\markup { \tiny \bold "Tambourine" }\mf r8 r8 tamb8 r8 r8 r8 | % 17
-  tamb8-> r8 r8 r8 tamb8 r8 r8 r8 | % 18
-  tamb8-> r8 r8 r8 tamb8 r8 r8 r8 | % 19
-  tamb8-> r8 r8 r8 tamb8 r8 r8 r8 | % 20
+  \mark \default tamb4->^\markup { \tiny \bold "Tambourine" }\mf r4 tamb8 r8 r4 | % 17
+  tamb8-> r8 r4 tamb8 r8 r4 | % 18
+  tamb8-> r8 r4 tamb8 r8 r4 | % 19
+  tamb8-> r8 r4 tamb8 r8 r4 | % 20
   tamb2->\< tamb2-> | % 21
   tamb2-> tamb2-> | % 22
   tamb2-> tamb2-> | % 23
@@ -1861,7 +1861,7 @@
   cymr2 r2 | % 7
   r2 cymr2 | % 8
   \break
-  \mark \default tamb4->^\markup { \tiny \bold "Tambourine" } r8 r8 tamb2-> | % 9
+  \mark \default tamb4->^\markup { \tiny \bold "Tambourine" } r4 tamb2-> | % 9
   tamb2-> tamb2-> | % 10
   tamb2-> tamb2-> | % 11
   tamb2-> tamb2-> | % 12
@@ -1870,7 +1870,7 @@
   tamb2-> tamb2 | % 15
   tamb2->\! tamb2 | % 16
   \break
-  \mark \default tamb4->\mf r8 r8 tamb2-> | % 17
+  \mark \default tamb4->\mf r4 tamb2-> | % 17
   tamb2-> tamb2-> | % 18
   tamb2-> tamb2-> | % 19
   tamb2-> tamb2-> | % 20
@@ -2126,16 +2126,16 @@
   cymr2 r2 | % 7
   r2 cymr2 | % 8
   \break
-  \mark \default wbh4->^\markup { \tiny \bold "Wood block" }\mp r8 r8 r8 r8 wbh8 r8 | % 9
-  r8 r8 wbh8 r8 wbh8 r8 r8 r8 | % 10
-  wbh8 r8 r8 wbh8 r8 r8 wbh8 r8 | % 11
-  r8 r8 wbh8 r8 wbh8 r8 r8 r8 | % 12
-  wbh8\< r8 r8 wbh8 r8 r8 wbh8 r8 | % 13
-  r8 r8 wbh8 r8 wbh8 r8 r8 r8 | % 14
-  wbh8 r8 r8 wbh8 r8 r8 wbh8 r8 | % 15
-  r8 r8 wbh8\! r8 wbh8 r8 r8 r8 | % 16
+  \mark \default wbh4->^\markup { \tiny \bold "Wood block" }\mp r4 r4 wbh8 r8 | % 9
+  r4 wbh8 r8 wbh8 r8 r4 | % 10
+  wbh8 r8 r8 wbh8 r4 wbh8 r8 | % 11
+  r4 wbh8 r8 wbh8 r8 r4 | % 12
+  wbh8\< r8 r8 wbh8 r4 wbh8 r8 | % 13
+  r4 wbh8 r8 wbh8 r8 r4 | % 14
+  wbh8 r8 r8 wbh8 r4 wbh8 r8 | % 15
+  r4 wbh8\! r8 wbh8 r8 r4 | % 16
   \break
-  \tempo "Più mosso" 4 = 64 \mark \default mar4->^\markup { \tiny \bold "Shaker" }\f r8 r8 mar8 mar8 mar8 mar8 | % 17
+  \tempo "Più mosso" 4 = 64 \mark \default mar4->^\markup { \tiny \bold "Shaker" }\f r4 mar8 mar8 mar8 mar8 | % 17
   mar8-> mar8 mar8 mar8 mar8 mar8 mar8 mar8 | % 18
   mar8-> mar8 mar8 mar8 mar8 mar8 mar8 mar8 | % 19
   mar8-> mar8 mar8 mar8 mar8 mar8 mar8 mar8 | % 20
@@ -2478,23 +2478,23 @@
   r2 tri2 | % 15
   r2 tri2\! | % 16
   \break
-  \mark \default tamb4->^\markup { \tiny \bold "Tambourine" }\mf r8 r8 r2 | % 17
+  \mark \default tamb4->^\markup { \tiny \bold "Tambourine" }\mf r4 r2 | % 17
   tamb2-> tamb2 | % 18
   tamb2-> tamb2 | % 19
   tamb2-> tamb2 | % 20
-  tamb8->\< r8 r8 r8 tamb8 r8 r8 r8 | % 21
-  tamb8-> r8 r8 r8 tamb8 r8 r8 r8 | % 22
-  tamb8-> r8 r8 r8 tamb8 r8 r8 r8 | % 23
-  tamb8->\! r8 r8 r8 tamb8 r8 r8 r8 | % 24
+  tamb8->\< r8 r4 tamb8 r8 r4 | % 21
+  tamb8-> r8 r4 tamb8 r8 r4 | % 22
+  tamb8-> r8 r4 tamb8 r8 r4 | % 23
+  tamb8->\! r8 r4 tamb8 r8 r4 | % 24
   \break
-  \mark \default tamb4->\f r8 r8 r2 | % 25
+  \mark \default tamb4->\f r4 r2 | % 25
   tamb2-> tamb2 | % 26
   tamb2-> tamb2 | % 27
   tamb2-> tamb2 | % 28
-  tamb8->\> r8 r8 r8 tamb8 r8 r8 r8 | % 29
-  tamb8-> r8 r8 r8 tamb8 r8 r8 r8 | % 30
-  tamb8->^\markup { \italic "rit." } r8 r8 r8 tamb8 r8 r8 r8 | % 31
-  tamb4:32->\!\mp r8 r8 r2 | % 32
+  tamb8->\> r8 r4 tamb8 r8 r4 | % 29
+  tamb8-> r8 r4 tamb8 r8 r4 | % 30
+  tamb8->^\markup { \italic "rit." } r8 r4 tamb8 r8 r4 | % 31
+  tamb4:32->\!\mp r4 r2 | % 32
  \bar "|." } }
  }
 \score { \header { piece = "No. 66" opus = "Suspended cymbal and Shaker. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Play a light, rolling pulse (swing the eighth notes), and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Medium swing" 4 = 124 \mark \default cymr4^\markup { \tiny \bold "Suspended cymbal" }\mf cymr4 cymr4 cymr4 | % 1
@@ -2925,32 +2925,32 @@
   r2 tri2 | % 7
   r2 tri2 | % 8
   \break
-  \mark \default wbh4->^\markup { \tiny \bold "Wood block" }\mp r8 r8 r8 r8 wbh8 r8 | % 9
-  r8 r8 wbh8 r8 wbh8 r8 r8 r8 | % 10
-  wbh8 r8 r8 wbh8 r8 r8 wbh8 r8 | % 11
-  r8 r8 wbh8 r8 wbh8 r8 r8 r8 | % 12
-  wbh8\< r8 r8 wbh8 r8 r8 wbh8 r8 | % 13
-  r8 r8 wbh8 r8 wbh8 r8 r8 r8 | % 14
-  wbh8 r8 r8 wbh8 r8 r8 wbh8 r8 | % 15
-  r8 r8 wbh8\! r8 wbh8 r8 r8 r8 | % 16
+  \mark \default wbh4->^\markup { \tiny \bold "Wood block" }\mp r4 r4 wbh8 r8 | % 9
+  r4 wbh8 r8 wbh8 r8 r4 | % 10
+  wbh8 r8 r8 wbh8 r4 wbh8 r8 | % 11
+  r4 wbh8 r8 wbh8 r8 r4 | % 12
+  wbh8\< r8 r8 wbh8 r4 wbh8 r8 | % 13
+  r4 wbh8 r8 wbh8 r8 r4 | % 14
+  wbh8 r8 r8 wbh8 r4 wbh8 r8 | % 15
+  r4 wbh8\! r8 wbh8 r8 r4 | % 16
   \break
-  \mark \default tamb4->^\markup { \tiny \bold "Tambourine" }\f r8 r8 r2 | % 17
+  \mark \default tamb4->^\markup { \tiny \bold "Tambourine" }\f r4 r2 | % 17
   tamb2-> tamb2 | % 18
   tamb2-> tamb2 | % 19
   tamb2-> tamb2 | % 20
-  tamb8->\< r8 r8 r8 tamb8 r8 r8 r8 | % 21
-  tamb8-> r8 r8 r8 tamb8 r8 r8 r8 | % 22
-  tamb8-> r8 r8 r8 tamb8 r8 r8 r8 | % 23
-  tamb8->\! r8 r8 r8 tamb8 r8 r8 r8 | % 24
+  tamb8->\< r8 r4 tamb8 r8 r4 | % 21
+  tamb8-> r8 r4 tamb8 r8 r4 | % 22
+  tamb8-> r8 r4 tamb8 r8 r4 | % 23
+  tamb8->\! r8 r4 tamb8 r8 r4 | % 24
   \break
-  \mark \default tamb4->\ff r8 r8 r2 | % 25
+  \mark \default tamb4->\ff r4 r2 | % 25
   tamb2-> tamb2 | % 26
   tamb2-> tamb2 | % 27
   tamb2-> tamb2 | % 28
-  tamb8->\> r8 r8 r8 tamb8 r8 r8 r8 | % 29
-  tamb8-> r8 r8 r8 tamb8 r8 r8 r8 | % 30
-  tamb8->^\markup { \italic "rit." } r8 r8 r8 tamb8 r8 r8 r8 | % 31
-  tamb4:32->\!\mp r8 r8 r2 | % 32
+  tamb8->\> r8 r4 tamb8 r8 r4 | % 29
+  tamb8-> r8 r4 tamb8 r8 r4 | % 30
+  tamb8->^\markup { \italic "rit." } r8 r4 tamb8 r8 r4 | % 31
+  tamb4:32->\!\mp r4 r2 | % 32
  \bar "|." } }
  }
 \score { \header { piece = "No. 78" opus = "Triangle and Tambourine. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3/4 \tempo "Adagio" 4 = 58 \mark \default r4 tri4^\markup { \tiny \bold "Triangle" }\p tri4 | % 1
@@ -3068,19 +3068,19 @@
  } }
 
 \bookpart {  \header { title = "No. 81" instrument = \markup { Auxiliary Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 81" opus = "Tambourine and Triangle. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Play a steady two-step pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/2 \tempo "March" 4 = 108 \mark \default tamb8->^\markup { \tiny \bold "Tambourine" }\mf r8 r8 r8 tamb8 r8 r8 r8 | % 1
-  tamb8-> r8 r8 r8 tamb8 r8 r8 r8 | % 2
-  tamb8-> r8 r8 r8 tamb8 r8 r8 r8 | % 3
-  tamb8-> r8 r8 r8 tamb8 r8 r8 r8 | % 4
+\score { \header { piece = "No. 81" opus = "Tambourine and Triangle. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Play a steady two-step pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/2 \tempo "March" 4 = 108 \mark \default tamb8->^\markup { \tiny \bold "Tambourine" }\mf r8 r4 tamb8 r8 r4 | % 1
+  tamb8-> r8 r4 tamb8 r8 r4 | % 2
+  tamb8-> r8 r4 tamb8 r8 r4 | % 3
+  tamb8-> r8 r4 tamb8 r8 r4 | % 4
   tamb2-> tamb2-> | % 5
   tamb2-> tamb2-> | % 6
   tamb2-> tamb2-> | % 7
   tamb2-> tamb2-> | % 8
   \break
-  \mark \default tamb4->\f r8 r8 tamb8 r8 r8 r8 | % 9
-  tamb8-> r8 r8 r8 tamb8 r8 r8 r8 | % 10
-  tamb8-> r8 r8 r8 tamb8 r8 r8 r8 | % 11
-  tamb8-> r8 r8 r8 tamb8 r8 r8 r8 | % 12
+  \mark \default tamb4->\f r4 tamb8 r8 r4 | % 9
+  tamb8-> r8 r4 tamb8 r8 r4 | % 10
+  tamb8-> r8 r4 tamb8 r8 r4 | % 11
+  tamb8-> r8 r4 tamb8 r8 r4 | % 12
   tamb2->\< tamb2-> | % 13
   tamb2-> tamb2-> | % 14
   tamb2-> tamb2-> | % 15
@@ -3199,10 +3199,10 @@
   cymr2 r2 | % 15
   r2 cymr2\! | % 16
   \break
-  \tempo "Più mosso" 2 = 56 \mark \default tamb4->^\markup { \tiny \bold "Tambourine" }\f r8 r8 tamb8 r8 r8 r8 | % 17
-  tamb8-> r8 r8 r8 tamb8 r8 r8 r8 | % 18
-  tamb8-> r8 r8 r8 tamb8 r8 r8 r8 | % 19
-  tamb8-> r8 r8 r8 tamb8 r8 r8 r8 | % 20
+  \tempo "Più mosso" 2 = 56 \mark \default tamb4->^\markup { \tiny \bold "Tambourine" }\f r4 tamb8 r8 r4 | % 17
+  tamb8-> r8 r4 tamb8 r8 r4 | % 18
+  tamb8-> r8 r4 tamb8 r8 r4 | % 19
+  tamb8-> r8 r4 tamb8 r8 r4 | % 20
   tamb2->\< tamb2-> | % 21
   tamb2-> tamb2-> | % 22
   tamb2-> tamb2-> | % 23
@@ -3238,23 +3238,23 @@
   tri2-> tri2 | % 15
   tri2->\! tri2 | % 16
   \break
-  \mark \default wbh4->^\markup { \tiny \bold "Wood block" }\mf r8 r8 wbh8 r8 r8 r8 | % 17
-  wbh8 r8 r8 wbh8 r8 r8 wbh8 r8 | % 18
-  r8 r8 wbh8 r8 wbh8 r8 r8 r8 | % 19
-  wbh8 r8 r8 wbh8 r8 r8 wbh8 r8 | % 20
-  wbh8\< r8 r8 wbh8 r8 r8 wbh8 r8 | % 21
-  r8 r8 wbh8 r8 wbh8 r8 r8 r8 | % 22
-  wbh8 r8 r8 wbh8 r8 r8 wbh8 r8 | % 23
-  r8 r8 wbh8\! r8 wbh8 r8 r8 r8 | % 24
+  \mark \default wbh4->^\markup { \tiny \bold "Wood block" }\mf r4 wbh8 r8 r4 | % 17
+  wbh8 r8 r8 wbh8 r4 wbh8 r8 | % 18
+  r4 wbh8 r8 wbh8 r8 r4 | % 19
+  wbh8 r8 r8 wbh8 r4 wbh8 r8 | % 20
+  wbh8\< r8 r8 wbh8 r4 wbh8 r8 | % 21
+  r4 wbh8 r8 wbh8 r8 r4 | % 22
+  wbh8 r8 r8 wbh8 r4 wbh8 r8 | % 23
+  r4 wbh8\! r8 wbh8 r8 r4 | % 24
   \break
-  \mark \default mar4->^\markup { \tiny \bold "Shaker" }\f r8 r8 mar8 mar8 mar8 mar8 | % 25
+  \mark \default mar4->^\markup { \tiny \bold "Shaker" }\f r4 mar8 mar8 mar8 mar8 | % 25
   mar8-> mar8 mar8 mar8 mar8 mar8 mar8 mar8 | % 26
   mar8-> mar8 mar8 mar8 mar8 mar8 mar8 mar8 | % 27
   mar8-> mar8 mar8 mar8 mar8 mar8 mar8 mar8 | % 28
   mar8->\> mar8 mar8 mar8 mar8 mar8 mar8 mar8 | % 29
   mar8-> mar8 mar8 mar8 mar8 mar8 mar8 mar8 | % 30
   mar8->^\markup { \italic "rit." } mar8 mar8 mar8 mar8 mar8 mar8 mar8 | % 31
-  mar4->\!\mp r8 r8 r2 | % 32
+  mar4->\!\mp r4 r2 | % 32
  \bar "|." } }
  }
 \score { \header { piece = "No. 86" opus = "Suspended cymbal. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Play a light, even, off-beat dance, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Rhumba" 4 = 114 \mark \default cymr2->^\markup { \tiny \bold "Suspended cymbal" }\mf cymr2 | % 1
@@ -3390,7 +3390,7 @@
   r2 tri2 | % 15
   r2 tri2\! | % 16
   \break
-  \mark \default mar4->^\markup { \tiny \bold "Shaker" }\mf r8 r8 mar8 mar8 mar8 mar8 | % 17
+  \mark \default mar4->^\markup { \tiny \bold "Shaker" }\mf r4 mar8 mar8 mar8 mar8 | % 17
   mar8-> mar8 mar8 mar8 mar8 mar8 mar8 mar8 | % 18
   mar8-> mar8 mar8 mar8 mar8 mar8 mar8 mar8 | % 19
   mar8-> mar8 mar8 mar8 mar8 mar8 mar8 mar8 | % 20
@@ -3399,14 +3399,14 @@
   mar8-> mar8 mar8 mar8 mar8 mar8 mar8 mar8 | % 23
   mar8->\! mar8 mar8 mar8 mar8 mar8 mar8 mar8 | % 24
   \break
-  \mark \default tamb4->^\markup { \tiny \bold "Tambourine" }\f r8 r8 r2 | % 25
+  \mark \default tamb4->^\markup { \tiny \bold "Tambourine" }\f r4 r2 | % 25
   tamb2-> tamb2 | % 26
   tamb2-> tamb2 | % 27
   tamb2-> tamb2 | % 28
-  tamb8->\> r8 r8 r8 tamb8 r8 r8 r8 | % 29
-  tamb8-> r8 r8 r8 tamb8 r8 r8 r8 | % 30
-  tamb8->^\markup { \italic "rit." } r8 r8 r8 tamb8 r8 r8 r8 | % 31
-  tamb4:32->\!\mp r8 r8 r2 | % 32
+  tamb8->\> r8 r4 tamb8 r8 r4 | % 29
+  tamb8-> r8 r4 tamb8 r8 r4 | % 30
+  tamb8->^\markup { \italic "rit." } r8 r4 tamb8 r8 r4 | % 31
+  tamb4:32->\!\mp r4 r2 | % 32
  \bar "|." } }
  }
 \score { \header { piece = "No. 90" opus = "Suspended cymbal and Shaker. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Play a syncopated, offbeat pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Allegretto" 4 = 106 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\mf | % 1
@@ -3646,19 +3646,19 @@
   tri2-> r2 | % 7
   tri2-> tri2:32 | % 8
   \break
-  \mark \default tamb4->^\markup { \tiny \bold "Tambourine" }\mp r8 r8 tamb8 r8 r8 r8 | % 9
-  tamb8-> r8 r8 r8 tamb8 r8 r8 r8 | % 10
-  tamb8-> r8 r8 r8 tamb8 r8 r8 r8 | % 11
-  tamb8-> r8 r8 r8 tamb8 r8 r8 r8 | % 12
+  \mark \default tamb4->^\markup { \tiny \bold "Tambourine" }\mp r4 tamb8 r8 r4 | % 9
+  tamb8-> r8 r4 tamb8 r8 r4 | % 10
+  tamb8-> r8 r4 tamb8 r8 r4 | % 11
+  tamb8-> r8 r4 tamb8 r8 r4 | % 12
   tamb2->\< tamb2-> | % 13
   tamb2-> tamb2-> | % 14
   tamb2-> tamb2-> | % 15
   tamb2->\! tamb2-> | % 16
   \break
-  \tempo "Più mosso" 4 = 75 \mark \default tamb4->\f r8 r8 tamb8 r8 r8 r8 | % 17
-  tamb8-> r8 r8 r8 tamb8 r8 r8 r8 | % 18
-  tamb8-> r8 r8 r8 tamb8 r8 r8 r8 | % 19
-  tamb8-> r8 r8 r8 tamb8 r8 r8 r8 | % 20
+  \tempo "Più mosso" 4 = 75 \mark \default tamb4->\f r4 tamb8 r8 r4 | % 17
+  tamb8-> r8 r4 tamb8 r8 r4 | % 18
+  tamb8-> r8 r4 tamb8 r8 r4 | % 19
+  tamb8-> r8 r4 tamb8 r8 r4 | % 20
   tamb2->\< tamb2-> | % 21
   tamb2-> tamb2-> | % 22
   tamb2-> tamb2-> | % 23
