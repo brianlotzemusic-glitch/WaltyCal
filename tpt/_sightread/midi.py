@@ -100,5 +100,5 @@ def main():
     out = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "109-band-sight-reading-pilot", "midi")); os.makedirs(out, exist_ok=True)
     for P in PIECES:
         CHAN.clear(); b = build(P); asg, errs = assign_all(b); assert not errs, errs
-        name = f"Y{P.year}-{P.num:03d}-{P.title.replace(' ', '-')}.mid"; render(b, asg, os.path.join(out, name)); print(name)
+        name = f"Y{P.year}-{P.num:03d}.mid"; render(b, asg, os.path.join(out, name)); print(name)
 main()

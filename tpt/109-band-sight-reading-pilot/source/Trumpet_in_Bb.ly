@@ -1,14 +1,21 @@
 \version "2.24.3"
-#(set-global-staff-size 18)
+#(set-global-staff-size 16)
 
-\paper { paper-width = 8.5\in paper-height = 11\in left-margin = 0.6\in right-margin = 0.6\in top-margin = 0.55\in bottom-margin = 0.6\in
-  indent = 0 ragged-right = ##f ragged-bottom = ##f ragged-last-bottom = ##f page-breaking = #ly:minimal-breaking
-  system-system-spacing = #'((basic-distance . 34) (minimum-distance . 24) (padding . 6) (stretchability . 400))
-  scoreTitleMarkup = ##f
-  bookTitleMarkup = \markup { \column { \fill-line { \fontsize #3 \bold \fromproperty #'header:title }
-       \fill-line { \italic \fromproperty #'header:subtitle } \fill-line { \bold \fromproperty #'header:instrument \null } \vspace #0.3 } }
-  oddFooterMarkup = \markup { \fill-line { \fontsize #-2 \fromproperty #'header:footer } }
-  evenFooterMarkup = \markup { \fill-line { \fontsize #-2 \fromproperty #'header:footer } } }
+\paper { paper-width = 8.5\in paper-height = 11\in left-margin = 0.55\in right-margin = 0.55\in top-margin = 0.45\in bottom-margin = 0.5\in
+  indent = 0 ragged-right = ##f ragged-bottom = ##t ragged-last-bottom = ##t page-breaking = #ly:minimal-breaking
+  system-system-spacing = #'((basic-distance . 15) (minimum-distance . 11) (padding . 3) (stretchability . 3))
+  score-system-spacing = #'((basic-distance . 12) (minimum-distance . 9) (padding . 2) (stretchability . 0))
+  markup-system-spacing = #'((basic-distance . 6) (minimum-distance . 4) (padding . 1) (stretchability . 0))
+  score-markup-spacing = #'((basic-distance . 9) (minimum-distance . 6) (padding . 1) (stretchability . 0))
+  scoreTitleMarkup = \markup { \column { \vspace #1.5
+       \fill-line { \fontsize #6 \fromproperty #'header:piece }
+       \vspace #0.2
+       \override #'(line-width . 112) \fontsize #0 \italic \wordwrap-field #'header:opus \vspace #0.6 } }
+  bookTitleMarkup = ##f
+  oddHeaderMarkup = \markup { \fill-line { \bold \fromproperty #'header:instrument \fromproperty #'page:page-number-string } }
+  evenHeaderMarkup = \markup { \fill-line { \bold \fromproperty #'header:instrument \fromproperty #'page:page-number-string } }
+  oddFooterMarkup = \markup { \fill-line { \fontsize #-3 \fromproperty #'header:footer } }
+  evenFooterMarkup = \markup { \fill-line { \fontsize #-3 \fromproperty #'header:footer } } }
 \layout { \context { \Score \override BarNumber.break-visibility = #end-of-line-invisible barNumberVisibility = #all-bar-numbers-visible
     \override BarNumber.font-size = #-3 \override RehearsalMark.stencil = #(make-stencil-boxer 0.1 0.8 ly:text-interface::print)
     \override RehearsalMark.font-size = #1 \override MultiMeasureRest.expand-limit = #1 \override MetronomeMark.padding = #1.2
@@ -17,8 +24,8 @@
 
 \header { tagline = ##f }
 
-\bookpart { \header { title = "001  First Light" subtitle = "Year 1 · Chorale" instrument = \markup { Trumpet in B\flat } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
- \score { \new Staff { \clef treble \compressMMRests \time 4/4 \key c \major \tempo "Andante" 4 = 72 \mark \default R1*4/4 | % 1
+\bookpart { \header { title = "No. 1" instrument = \markup { Trumpet in B\flat — Year 1 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\score { \header { piece = "No. 1" opus = "Breathe together and keep every long note full and connected, with a steady half-note pulse. Listen across the band so the chords balance." } \new Staff { \clef treble \compressMMRests \time 4/4 \key c \major \tempo "Andante" 4 = 72 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -54,10 +61,8 @@
   f''4^\markup { \italic "rit." } e''4 d''4 b'4 | % 31
   c''1\mf | % 32
  \bar "|." }
- } }
-
-\bookpart { \header { title = "025  Harvest Waltz" subtitle = "Year 1 · Waltz, folk-song style" instrument = \markup { Trumpet in B\flat } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
- \score { \new Staff { \clef treble \compressMMRests \time 3/4 \key g \major \tempo "Moderato waltz" 4 = 120 \mark \default b'4\mf d''4 b'4 | % 1
+ }
+\score { \header { piece = "No. 25" opus = "Feel one beat to the bar: a gentle 'one', then two light pulses. Sing the slower middle section softly, then return to the first tempo." } \new Staff { \clef treble \compressMMRests \time 3/4 \key g \major \tempo "Moderato waltz" 4 = 120 \mark \default b'4\mf d''4 b'4 | % 1
   d''2 b'4 | % 2
   a'4 c''4 a'4 | % 3
   b'2. \breathe | % 4
@@ -95,8 +100,8 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "050  Parade Ground" subtitle = "Year 1 · March" instrument = \markup { Trumpet in B\flat } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
- \score { \new Staff { \clef treble \compressMMRests \time 2/4 \key f \major \tempo "March" 4 = 116 \mark \default f'8-.\f f'8-. a'8-. c''8-. | % 1
+\bookpart { \header { title = "No. 50" instrument = \markup { Trumpet in B\flat — Year 1 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\score { \header { piece = "No. 50" opus = "Play the eighths short and the accents strong, and keep the march tempo steady. Make the trio smooth and legato, then drive into the finish." } \new Staff { \clef treble \compressMMRests \time 2/4 \key f \major \tempo "March" 4 = 116 \mark \default f'8-.\f f'8-. a'8-. c''8-. | % 1
   f''4-> c''4-> | % 2
   c''8-. c''8-. e''8-. c''8-. | % 3
   c''2-> | % 4
@@ -132,10 +137,8 @@
   e''4-> c''4-> | % 31
   f''2-> | % 32
  \bar "|." }
- } }
-
-\bookpart { \header { title = "075  Blue Lantern" subtitle = "Year 1 · Medium swing" instrument = \markup { Trumpet in B\flat } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
- \score { \new Staff { \clef treble \compressMMRests \time 4/4 \key d \minor \tempo "Medium swing" 4 = 108 \mark \default d'4\mf^\markup { \italic "swing eighths" } f'8 g'8 a'2 | % 1
+ }
+\score { \header { piece = "No. 75" opus = "Swing the eighth notes, long then short, over a relaxed, steady quarter-note pulse. Phrase the bridge softly and build into the last section." } \new Staff { \clef treble \compressMMRests \time 4/4 \key d \minor \tempo "Medium swing" 4 = 108 \mark \default d'4\mf^\markup { \italic "swing eighths" } f'8 g'8 a'2 | % 1
   a'4 bes'8 a'8 f'2 | % 2
   g'4 bes'8 d''8 bes'4 g'4 \breathe | % 3
   f'2 a'4 r4 | % 4
@@ -173,8 +176,8 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "100  Harbor Lights" subtitle = "Year 1 · Jig, hymn and maestoso" instrument = \markup { Trumpet in B\flat } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
- \score { \new Staff { \clef treble \compressMMRests \time 6/8 \key g \minor \tempo "Jig tempo" 4. = 84 \mark \default d''4.\mf^\markup { \italic "dancing" } bes'8 g'8 bes'8 | % 1
+\bookpart { \header { title = "No. 100" instrument = \markup { Trumpet in B\flat — Year 1 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\score { \header { piece = "No. 100" opus = "The tempo and key change at nearly every rehearsal letter, so read each key signature and tempo mark before you play and keep the beat steady through every change." } \new Staff { \clef treble \compressMMRests \time 6/8 \key g \minor \tempo "Jig tempo" 4. = 84 \mark \default d''4.\mf^\markup { \italic "dancing" } bes'8 g'8 bes'8 | % 1
   d''8 ees''8 d''8 bes'4. | % 2
   c''4. ees''8 c''8 g'8 | % 3
   bes'4. g'4. | % 4
@@ -212,8 +215,8 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "100  Crossroads" subtitle = "Year 4 · Odd meters and a key change" instrument = \markup { Trumpet in B\flat } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
- \score { \new Staff { \clef treble \compressMMRests \time 2,2,3 7/8 \key d \minor \tempo "Driving" 4 = 96 \mark \default d'4\mf^\markup { \italic "2 + 2 + 3" } f'4 a'4. | % 1
+\bookpart { \header { title = "No. 100" instrument = \markup { Trumpet in B\flat — Year 4 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\score { \header { piece = "No. 100" opus = "Count 7/8 as 2+2+3 and 5/4 as 3+2, keeping the eighth note constant. Read the new key signature at the finale before you play it." } \new Staff { \clef treble \compressMMRests \time 2,2,3 7/8 \key d \minor \tempo "Driving" 4 = 96 \mark \default d'4\mf^\markup { \italic "2 + 2 + 3" } f'4 a'4. | % 1
   a'4 g'4 f'4. | % 2
   g'4 bes'4 d''4. | % 3
   a'4 f'4 d'4. | % 4

@@ -3,9 +3,9 @@
 
 \paper { paper-width = 17\in paper-height = 11\in left-margin = 0.7\in right-margin = 0.6\in top-margin = 0.45\in bottom-margin = 0.5\in
   indent = 2.6\cm short-indent = 0 ragged-right = ##f ragged-bottom = ##f systems-per-page = 1 page-breaking = #ly:minimal-breaking
-  scoreTitleMarkup = ##f
-  bookTitleMarkup = \markup { \column { \fill-line { \fontsize #3 \bold \fromproperty #'header:title }
-       \fill-line { \italic \fromproperty #'header:subtitle } \vspace #0.2 } }
+  bookTitleMarkup = ##f
+  scoreTitleMarkup = \markup { \column { \line { \fontsize #3 \bold \fromproperty #'header:piece }
+       \fontsize #-1 \wordwrap-field #'header:opus \vspace #0.2 } }
   oddFooterMarkup = \markup { \fill-line { \fontsize #-2 \fromproperty #'header:footer } }
   evenFooterMarkup = \markup { \fill-line { \fontsize #-2 \fromproperty #'header:footer } } }
 \layout { \context { \Score \override BarNumber.break-visibility = #end-of-line-invisible barNumberVisibility = #all-bar-numbers-visible
@@ -16,8 +16,8 @@
 
 \header { tagline = ##f }
 
-\bookpart { \header { title = "001  First Light" subtitle = "Year 1 · Chorale"  footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
- \score { << \new StaffGroup << \new Staff \with { instrumentName = "Fl." } { \clef "treble" \time 4/4 \key bes \major \tempo "Andante" 4 = 72 \mark \default f'4\mp f'4 bes'2 | % 1
+\bookpart { \header { title = "No. 1"  footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+ \score { \header { piece = "No. 1" opus = "Breathe together and keep every long note full and connected, with a steady half-note pulse. Listen across the band so the chords balance." } << \new StaffGroup << \new Staff \with { instrumentName = "Fl." } { \clef "treble" \time 4/4 \key bes \major \tempo "Andante" 4 = 72 \mark \default f'4\mp f'4 bes'2 | % 1
   g'4 g'4 bes'2 | % 2
   c''2 a'2 | % 3
   c''4 bes'4 a'2 | % 4
@@ -702,8 +702,8 @@
   cymc2->\mf r2 | % 32
  \bar "|." } >> >> } }
 
-\bookpart { \header { title = "025  Harvest Waltz" subtitle = "Year 1 · Waltz, folk-song style"  footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
- \score { << \new StaffGroup << \new Staff \with { instrumentName = "Fl." } { \clef "treble" \time 3/4 \key f \major \tempo "Moderato waltz" 4 = 120 \mark \default a'4\mf c''4 a'4 | % 1
+\bookpart { \header { title = "No. 25"  footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+ \score { \header { piece = "No. 25" opus = "Feel one beat to the bar: a gentle 'one', then two light pulses. Sing the slower middle section softly, then return to the first tempo." } << \new StaffGroup << \new Staff \with { instrumentName = "Fl." } { \clef "treble" \time 3/4 \key f \major \tempo "Moderato waltz" 4 = 120 \mark \default a'4\mf c''4 a'4 | % 1
   c''2 a'4 | % 2
   g'4 bes'4 g'4 | % 3
   a'2. | % 4
@@ -1388,8 +1388,8 @@
   <bd cymc>4->\f r2 | % 32
  \bar "|." } >> >> } }
 
-\bookpart { \header { title = "050  Parade Ground" subtitle = "Year 1 · March"  footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
- \score { << \new StaffGroup << \new Staff \with { instrumentName = "Fl." } { \clef "treble" \time 2/4 \key ees \major \tempo "March" 4 = 116 \mark \default ees'8-.\f ees'8-. g'8-. bes'8-. | % 1
+\bookpart { \header { title = "No. 50"  footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+ \score { \header { piece = "No. 50" opus = "Play the eighths short and the accents strong, and keep the march tempo steady. Make the trio smooth and legato, then drive into the finish." } << \new StaffGroup << \new Staff \with { instrumentName = "Fl." } { \clef "treble" \time 2/4 \key ees \major \tempo "March" 4 = 116 \mark \default ees'8-.\f ees'8-. g'8-. bes'8-. | % 1
   ees''4-> bes'4-> | % 2
   bes'8-. bes'8-. d''8-. bes'8-. | % 3
   bes'2-> | % 4
@@ -2074,8 +2074,8 @@
   <bd cymc>4-> bd4 | % 32
  \bar "|." } >> >> } }
 
-\bookpart { \header { title = "075  Blue Lantern" subtitle = "Year 1 · Medium swing"  footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
- \score { << \new StaffGroup << \new Staff \with { instrumentName = "Fl." } { \clef "treble" \time 4/4 \key c \minor \tempo "Medium swing" 4 = 108 \mark \default c'4\mf^\markup { \italic "swing eighths" } ees'8 f'8 g'2 | % 1
+\bookpart { \header { title = "No. 75"  footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+ \score { \header { piece = "No. 75" opus = "Swing the eighth notes, long then short, over a relaxed, steady quarter-note pulse. Phrase the bridge softly and build into the last section." } << \new StaffGroup << \new Staff \with { instrumentName = "Fl." } { \clef "treble" \time 4/4 \key c \minor \tempo "Medium swing" 4 = 108 \mark \default c'4\mf^\markup { \italic "swing eighths" } ees'8 f'8 g'2 | % 1
   g'4 aes'8 g'8 ees'2 | % 2
   f'4 aes'8 c''8 aes'4 f'4 | % 3
   ees'2 g'4 r4 | % 4
@@ -2760,8 +2760,8 @@
   <bd cymc>4->\mf r4 bd4-- r4 | % 32
  \bar "|." } >> >> } }
 
-\bookpart { \header { title = "100  Harbor Lights" subtitle = "Year 1 · Jig, hymn and maestoso"  footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
- \score { << \new StaffGroup << \new Staff \with { instrumentName = "Fl." } { \clef "treble" \time 6/8 \key f \minor \tempo "Jig tempo" 4. = 84 \mark \default c''4.\mf^\markup { \italic "dancing" } aes'8 f'8 aes'8 | % 1
+\bookpart { \header { title = "No. 100"  footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+ \score { \header { piece = "No. 100" opus = "The tempo and key change at nearly every rehearsal letter, so read each key signature and tempo mark before you play and keep the beat steady through every change." } << \new StaffGroup << \new Staff \with { instrumentName = "Fl." } { \clef "treble" \time 6/8 \key f \minor \tempo "Jig tempo" 4. = 84 \mark \default c''4.\mf^\markup { \italic "dancing" } aes'8 f'8 aes'8 | % 1
   c''8 des''8 c''8 aes'4. | % 2
   bes'4. des''8 bes'8 f'8 | % 3
   aes'4. f'4. | % 4
@@ -3446,8 +3446,8 @@
   <bd cymc>4->\ff r8 bd4. | % 32
  \bar "|." } >> >> } }
 
-\bookpart { \header { title = "100  Crossroads" subtitle = "Year 4 · Odd meters and a key change"  footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
- \score { << \new StaffGroup << \new Staff \with { instrumentName = "Fl." } { \clef "treble" \time 2,2,3 7/8 \key c \minor \tempo "Driving" 4 = 96 \mark \default c'4\mf^\markup { \italic "2 + 2 + 3" } ees'4 g'4. | % 1
+\bookpart { \header { title = "No. 100"  footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+ \score { \header { piece = "No. 100" opus = "Count 7/8 as 2+2+3 and 5/4 as 3+2, keeping the eighth note constant. Read the new key signature at the finale before you play it." } << \new StaffGroup << \new Staff \with { instrumentName = "Fl." } { \clef "treble" \time 2,2,3 7/8 \key c \minor \tempo "Driving" 4 = 96 \mark \default c'4\mf^\markup { \italic "2 + 2 + 3" } ees'4 g'4. | % 1
   g'4 f'4 ees'4. | % 2
   f'4 aes'4 c''4. | % 3
   g'4 ees'4 c'4. | % 4

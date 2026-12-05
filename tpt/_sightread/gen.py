@@ -3,13 +3,10 @@
 import sys, os, shutil, glob, subprocess, datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from checks import *
-from pieces_y1a import FIRST_LIGHT
-from pieces_y1b import HARVEST, PARADE, BLUE, HARBOR
-from pieces_y4 import CROSSROADS
+from gen_pieces import PIECES
 import numpy as np
 from PIL import Image
 
-PIECES = [FIRST_LIGHT, HARVEST, PARADE, BLUE, HARBOR, CROSSROADS]
 OUT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "109-band-sight-reading-pilot"))
 WORK = "/tmp/sr_gen"
 
@@ -27,6 +24,9 @@ def margin_problems(pdf, min_mm=9):
             if sl.any(): bad.append(f"{os.path.basename(f)}: ink within {min_mm} mm of the {nm} edge")
         os.remove(f)
     return bad
+
+PER_PAGE = 2
+PART_PAGES = sum(-(-sum(1 for P in PIECES if P.year == y) // PER_PAGE) for y in sorted({P.year for P in PIECES}))
 
 def main():
     shutil.rmtree(WORK, ignore_errors=True); os.makedirs(WORK)
@@ -49,7 +49,7 @@ def main():
     for j in jobs:
         rc, log = res[j]; pdf = j[:-3] + ".pdf"; nm = os.path.basename(j)[:-3]
         warns = [l for l in log.splitlines() if "warning" in l.lower() or "error" in l.lower()]
-        want = 4 * len(PIECES) if nm == "Score" else len(PIECES)
+        want = 4 * len(PIECES) if nm == "Score" else PART_PAGES
         pages = pdf_pages(pdf) if os.path.exists(pdf) else -1
         mp = margin_problems(pdf) if pages > 0 else ["no pdf"]
         ok = rc == 0 and not warns and pages == want and not mp

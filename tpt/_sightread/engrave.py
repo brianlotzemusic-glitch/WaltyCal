@@ -189,14 +189,21 @@ HEADER_FONT = ""
 def esc(s): return s.replace('"', "'")
 
 PARTS_PAPER = r"""
-\paper { paper-width = 8.5\in paper-height = 11\in left-margin = 0.6\in right-margin = 0.6\in top-margin = 0.55\in bottom-margin = 0.6\in
-  indent = 0 ragged-right = ##f ragged-bottom = ##f ragged-last-bottom = ##f page-breaking = #ly:minimal-breaking
-  system-system-spacing = #'((basic-distance . 34) (minimum-distance . 24) (padding . 6) (stretchability . 400))
-  scoreTitleMarkup = ##f
-  bookTitleMarkup = \markup { \column { \fill-line { \fontsize #3 \bold \fromproperty #'header:title }
-       \fill-line { \italic \fromproperty #'header:subtitle } \fill-line { \bold \fromproperty #'header:instrument \null } \vspace #0.3 } }
-  oddFooterMarkup = \markup { \fill-line { \fontsize #-2 \fromproperty #'header:footer } }
-  evenFooterMarkup = \markup { \fill-line { \fontsize #-2 \fromproperty #'header:footer } } }
+\paper { paper-width = 8.5\in paper-height = 11\in left-margin = 0.55\in right-margin = 0.55\in top-margin = 0.45\in bottom-margin = 0.5\in
+  indent = 0 ragged-right = ##f ragged-bottom = ##t ragged-last-bottom = ##t page-breaking = #ly:minimal-breaking
+  system-system-spacing = #'((basic-distance . 15) (minimum-distance . 11) (padding . 3) (stretchability . 3))
+  score-system-spacing = #'((basic-distance . 12) (minimum-distance . 9) (padding . 2) (stretchability . 0))
+  markup-system-spacing = #'((basic-distance . 6) (minimum-distance . 4) (padding . 1) (stretchability . 0))
+  score-markup-spacing = #'((basic-distance . 9) (minimum-distance . 6) (padding . 1) (stretchability . 0))
+  scoreTitleMarkup = \markup { \column { \vspace #1.5
+       \fill-line { \fontsize #6 \fromproperty #'header:piece }
+       \vspace #0.2
+       \override #'(line-width . 112) \fontsize #0 \italic \wordwrap-field #'header:opus \vspace #0.6 } }
+  bookTitleMarkup = ##f
+  oddHeaderMarkup = \markup { \fill-line { \bold \fromproperty #'header:instrument \fromproperty #'page:page-number-string } }
+  evenHeaderMarkup = \markup { \fill-line { \bold \fromproperty #'header:instrument \fromproperty #'page:page-number-string } }
+  oddFooterMarkup = \markup { \fill-line { \fontsize #-3 \fromproperty #'header:footer } }
+  evenFooterMarkup = \markup { \fill-line { \fontsize #-3 \fromproperty #'header:footer } } }
 \layout { \context { \Score \override BarNumber.break-visibility = #end-of-line-invisible barNumberVisibility = #all-bar-numbers-visible
     \override BarNumber.font-size = #-3 \override RehearsalMark.stencil = #(make-stencil-boxer 0.1 0.8 ly:text-interface::print)
     \override RehearsalMark.font-size = #1 \override MultiMeasureRest.expand-limit = #1 \override MetronomeMark.padding = #1.2
@@ -204,40 +211,55 @@ PARTS_PAPER = r"""
   \context { \Staff \override TimeSignature.break-align-anchor-alignment = #CENTER } }
 """
 
-def _bookpart_header(built, part_title, footer):
+HEADER_FONT = ""
+def esc(s): return s.replace('"', "'")
+
+
+def _bookpart_header(built, part_title, footer, year=None):
     p = built.piece
-    return (f'\\header {{ title = "{p.num:03d}  {esc(p.title)}" subtitle = "Year {p.year} · {esc(p.style)}" '
-            f'instrument = \\markup {{ {part_title} }} footer = "{esc(footer)}" }}')
+    return (f'\\header {{ title = "No. {p.num}" instrument = \\markup {{ {part_title} }} footer = "{esc(footer)}" }}')
+
+def _score_header(built):
+    return f'\\header {{ piece = "No. {built.piece.num}" opus = "{esc(built.piece.blurb)}" }}'
 
 FOOTER = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music"
 
 def instrument_markup(name):
     return name.replace(" in Bb", " in B\\flat").replace(", Bb)", ", B\\flat)").replace("(", " (").replace("  ", " ")
 
-def part_ly(builts, assigns, part, year_staff=18):
-    """one LilyPond file: the part book (one example per page)."""
+def part_ly(builts, assigns, part, year_staff=16, per_page=2):
+    """one LilyPond file: the part book. Each page holds `per_page` examples (one bookpart per page); a new school year starts a new page."""
     s = ['\\version "2.24.3"', f"#(set-global-staff-size {year_staff})", PARTS_PAPER, "\\header { tagline = ##f }", ""]
+    pages, cur = [], []
     for built, asg in zip(builts, assigns):
-        bars = part_bars(built, part, asg); apply_breaths(bars, plan_breaths(built, asg).get(part.name, set()))
-        if part.name.startswith("Snare"): kind, clef = "sd", ""
-        elif part.name.startswith("Bass Drum"): kind, clef = "bd", ""
-        else: kind, clef = None, f"\\clef {part.clef}"
-        music = staff_music(built, part, bars, False, True, True, kind)
-        if kind == "sd":
-            staff = f"\\new DrumStaff \\with {{ \\override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table {SDSTYLE}) \\override Clef.stencil = ##f }} \\drummode {{ \\compressMMRests {music}\n \\bar \"|.\" }}"
-        elif kind == "bd":
-            staff = f"\\new DrumStaff \\with {{ \\override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table {BDSTYLE}) \\override Clef.stencil = ##f }} \\drummode {{ \\compressMMRests {music}\n \\bar \"|.\" }}"
-        else:
-            staff = f"\\new Staff {{ {clef} \\compressMMRests {music}\n \\bar \"|.\" }}"
-        s.append(f"\\bookpart {{ {_bookpart_header(built, instrument_markup(part.name), FOOTER)}\n \\score {{ {staff}\n }} }}\n")
+        if cur and (len(cur) == per_page or cur[0][0].piece.year != built.piece.year): pages.append(cur); cur = []
+        cur.append((built, asg))
+    if cur: pages.append(cur)
+    for pg in pages:
+        scores = []
+        for built, asg in pg:
+            bars = part_bars(built, part, asg); apply_breaths(bars, plan_breaths(built, asg).get(part.name, set()))
+            if part.name.startswith("Snare"): kind, clef = "sd", ""
+            elif part.name.startswith("Bass Drum"): kind, clef = "bd", ""
+            else: kind, clef = None, f"\\clef {part.clef}"
+            music = staff_music(built, part, bars, False, True, True, kind)
+            if kind == "sd":
+                staff = f"\\new DrumStaff \\with {{ \\override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table {SDSTYLE}) \\override Clef.stencil = ##f }} \\drummode {{ \\compressMMRests {music}\n \\bar \"|.\" }}"
+            elif kind == "bd":
+                staff = f"\\new DrumStaff \\with {{ \\override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table {BDSTYLE}) \\override Clef.stencil = ##f }} \\drummode {{ \\compressMMRests {music}\n \\bar \"|.\" }}"
+            else:
+                staff = f"\\new Staff {{ {clef} \\compressMMRests {music}\n \\bar \"|.\" }}"
+            scores.append(f"\\score {{ {_score_header(pg[0][0]) if False else _score_header(built)} {staff}\n }}")
+        y = pg[0][0].piece.year
+        s.append(f"\\bookpart {{ {_bookpart_header(pg[0][0], instrument_markup(part.name) + ' — Year ' + str(y), FOOTER)}\n" + "\n".join(scores) + " }\n")
     return "\n".join(s)
 
 SCORE_PAPER = r"""
 \paper { paper-width = 17\in paper-height = 11\in left-margin = 0.7\in right-margin = 0.6\in top-margin = 0.45\in bottom-margin = 0.5\in
   indent = 2.6\cm short-indent = 0 ragged-right = ##f ragged-bottom = ##f systems-per-page = 1 page-breaking = #ly:minimal-breaking
-  scoreTitleMarkup = ##f
-  bookTitleMarkup = \markup { \column { \fill-line { \fontsize #3 \bold \fromproperty #'header:title }
-       \fill-line { \italic \fromproperty #'header:subtitle } \vspace #0.2 } }
+  bookTitleMarkup = ##f
+  scoreTitleMarkup = \markup { \column { \line { \fontsize #3 \bold \fromproperty #'header:piece }
+       \fontsize #-1 \wordwrap-field #'header:opus \vspace #0.2 } }
   oddFooterMarkup = \markup { \fill-line { \fontsize #-2 \fromproperty #'header:footer } }
   evenFooterMarkup = \markup { \fill-line { \fontsize #-2 \fromproperty #'header:footer } } }
 \layout { \context { \Score \override BarNumber.break-visibility = #end-of-line-invisible barNumberVisibility = #all-bar-numbers-visible
@@ -267,7 +289,7 @@ def score_ly(builts, assigns, staff_size=11.5):
                 else: st = f"\\new Staff \\with {{ {name} }} {{ \\clef \"{SCORE_CLEF.get(nm, part.clef)}\" {music}\n \\bar \"|.\" }}"
                 staves.append(st); first = False
             groups.append("\\new StaffGroup << " + "\n".join(staves) + " >>")
-        s.append(f"\\bookpart {{ {_bookpart_header(built, '', FOOTER).replace('instrument = ' + chr(92) + 'markup {  }', '')}\n \\score {{ << " + "\n".join(groups) + " >> } }\n")
+        s.append(f"\\bookpart {{ {_bookpart_header(built, '', FOOTER).replace('instrument = ' + chr(92) + 'markup {  }', '')}\n \\score {{ {_score_header(built)} << " + "\n".join(groups) + " >> } }\n")
     return "\n".join(s)
 
 # ------------------------------------------------------------------ compile

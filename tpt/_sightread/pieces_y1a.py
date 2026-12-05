@@ -27,4 +27,4 @@ FIRST_LIGHT = Piece(1, 1, "First Light", "Chorale", [
         melody="5:q 5:q 1':q 3':q | 6:q 6:q 1':q 4':q | 2':h 7:q 2':q | 2':q 1':q 7:h | 3':h 1':q 3':q | 4':h 1':h | 4':q 3':q 2':q 7:q | 1':w",
         chords="I | IV | ii V | V | I | IV | ii V | I", style="homo", plan="full", dyn={1: "f", 8: "mf"}, hairpins=[(1, 1, "cresc")] if False else [],
         text={7: "rit."}, perc=dict(tp=True, sdp=True, bdp=True, crash=[1, 8], roll=[8])),
-], plans={"full": Y1_CHORALE_FULL, "soft": Y1_CHORALE_SOFT}, blurb="A hymn-like chorale: the tune moves through the band; a minor-key middle section.")
+], plans={"full": Y1_CHORALE_FULL, "soft": Y1_CHORALE_SOFT}, blurb="Breathe together and keep every long note full and connected, with a steady half-note pulse. Listen across the band so the chords balance.")
