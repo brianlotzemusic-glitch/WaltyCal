@@ -178,7 +178,7 @@ def ly_events(evs, cx, drum_staff, dyn_pending, extra):
             if e.w is None and not e.drum: return f"r{d}"
             _m = {"sn": "sn", "rim": "ss", "bd": "bd", "cym": "cymc", "cymr": "cymr", "ride": "cymr", "tri": "tri", "tamb": "tamb", "mar": "mar", "wbh": "wbh"}; _n = [_m[x] for x in e.drum.split("+")]
             name = _n[0] if len(_n) == 1 else "<" + " ".join(_n) + ">"
-            pre = "\\slashedGrace sn8 " if e.grace == 1 else "\\grace { sn32[ sn32] } " if e.grace == 2 else ""
+            pre = "\\acciaccatura sn8 " if e.grace == 1 else "\\appoggiatura { sn32[ sn32] } " if e.grace == 2 else ""        # flam: slashed grace note slurred to its main note; drag: two small slurred notes
             lab = f'^\\markup {{ \\tiny \\bold "{e.lbl}" }}' if e.lbl else ""
             if e.stk:
                 opp = "l" if e.stk == "R" else "r"; txt = (opp * e.grace if e.grace else "") + e.stk
@@ -433,7 +433,7 @@ def _drum_pair_staff(built, sd_part, bd_part, asg, name="", with_marks=True):
         ups.append(u); bars2.append(d)
     up = merge_mm(ups); bars2 = merge_mm(bars2)
     w = f"\\override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table {PAIRSTYLE})" + ((f' instrumentName = {name}' if name.startswith("\\markup") else f' instrumentName = "{name}"') if name else "")
-    return (f"\\new DrumStaff \\with {{ {w} }} << \\new DrumVoice {{ \\voiceOne \\override Rest.staff-position = #3 \\override MultiMeasureRest.staff-position = #2 \\override DynamicLineSpanner.direction = #DOWN \\drummode {{ \\compressMMRests {{ " + "\n  ".join(up) + "\n \\bar \"|.\" } } } "
+    return (f"\\new DrumStaff \\with {{ {w} }} << \\new DrumVoice {{ \\voiceOne \\override Slur.direction = #DOWN \\override Rest.staff-position = #3 \\override MultiMeasureRest.staff-position = #2 \\override DynamicLineSpanner.direction = #DOWN \\drummode {{ \\compressMMRests {{ " + "\n  ".join(up) + "\n \\bar \"|.\" } } } "
             f"\\new DrumVoice {{ \\voiceTwo \\override Rest.staff-position = #-4.5 \\override MultiMeasureRest.staff-position = #-3 \\drummode {{ " + "\n  ".join(bars2) + "\n \\bar \"|.\" } } " + (("\\new DrumVoice { \\dynamicDown \\drummode { " + _dyn_voice(built, dyn) + " } } ") if dyn else "") + ">>")
 
 AXSTYLE = "'((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))"

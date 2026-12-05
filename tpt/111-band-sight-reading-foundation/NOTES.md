@@ -44,3 +44,5 @@ Title "The Daily Read" (subtitle "Band Sight-Reading"); cover page is page 1 of 
 When one voice (snare or bass drum) is silent for a whole bar, its rest is omitted; only a bar where both are silent shows a bar rest.
 
 Bass drum hits on beat 1 (or 3) followed by silent beats are written as half, dotted-half or whole notes instead of a quarter plus quarter rests (snare hits keep quarter notes and rests, because a long snare note would read as a roll).
+
+In the snare/bass drum book the dynamics, hairpins and text sit in a voice of their own, written below the first hit of the bar whichever drum plays it, so one dynamic serves both instruments.
