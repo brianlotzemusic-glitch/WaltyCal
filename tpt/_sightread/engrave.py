@@ -54,6 +54,14 @@ def part_bars(built, part, asg, concert_view=False):
         bars.append(norm_rests(out, cx) if voice in ("sd", "bd", "tp", "ax") else out)
     return bars
 
+def rest_cells(cx):
+    """the grid rests and hits are written on: quarter notes in simple meters (cut time included), the meter's own groups in compound / irregular meters"""
+    T = cx.meter.ticks
+    gs = [12] * (T // 12) if (cx.meter.den in (2, 4) and T % 12 == 0) else list(cx.meter.beats)
+    out, t = [], 0
+    for g in gs: out.append((t, g)); t += g
+    return out
+
 def norm_rests(evs, cx):
     """percussion rests the way they are printed in published band parts: a rest never straddles the middle of a bar (no half rest on beats 2-3), a
     half rest only on beat 1 or 3 (beat 1 in 3/4), every other rest is a quarter rest per beat, and rests inside a beat are eighth or sixteenth rests"""
@@ -63,8 +71,7 @@ def norm_rests(evs, cx):
         if isr(x) and merged and isr(merged[-1]) and merged[-1].t + merged[-1].dur == x.t: merged[-1] = PE(merged[-1].t, merged[-1].dur + x.dur)
         else: merged.append(x)
     if len(merged) == 1 and isr(merged[0]): return merged
-    beats = list(cx.meter.beats); starts = []; t = 0
-    for g in beats: starts.append(t); t += g
+    cells = rest_cells(cx); starts = [s for s, g in cells]; beats = [g for s, g in cells]
     even = all(g == 12 for g in beats)
     out = []
     for x in merged:
@@ -310,18 +317,35 @@ def merge_percussion(built, sd_part, bd_part, asg):
                 if nm == "bd": dn[e.t] = PE(e.t, e.dur, drum="bd", art=e.art)
                 else:
                     up.setdefault(e.t, {"n": [], "d": [], "art": "", "roll": False}); u = up[e.t]; u["n"].append(nm); u["d"].append(e.dur); u["art"] = u["art"] or e.art
+        def mk(ht, d, h):
+            if isinstance(h, PE): return PE(ht, d, drum=h.drum, art=h.art, grace=h.grace, stk=h.stk)
+            return PE(ht, d, drum="+".join(sorted(set(h["n"]), key=lambda x: ["sn", "rim", "cym", "cymr"].index(x) if x in ("sn", "rim", "cym", "cymr") else 9)), art=h["art"], roll=h["roll"], grace=h.get("grace", 0), lbl=h.get("lbl", ""), stk=h.get("stk", ""))
         def line(hits):
-            out, t = [], 0
-            ts = sorted(hits)
-            for i, ht in enumerate(ts):
-                h = hits[ht]; nxt = ts[i + 1] if i + 1 < len(ts) else T
-                if isinstance(h, PE): d, ev = min(h.dur, nxt - ht), h; ev = PE(ht, d, drum=h.drum, art=h.art)
-                else:
-                    d = max(h["d"]) if h["roll"] else min(h["d"]); d = min(d, nxt - ht)
-                    ev = PE(ht, d, drum="+".join(sorted(set(h["n"]), key=lambda x: ["sn", "rim", "cym", "cymr"].index(x) if x in ("sn", "rim", "cym", "cymr") else 9)), art=h["art"], roll=h["roll"], grace=h.get("grace", 0), lbl=h.get("lbl", ""), stk=h.get("stk", ""))
-                if ht > t: out.append(PE(t, ht - t))
-                out.append(ev); t = ht + d
-            if t < T: out.append(PE(t, T - t))
+            """simple, legible drum rhythm: there is no sustain, so a hit is written as the beat unit (quarter note on a beat, eighths when the beat is divided,
+            an eighth after an eighth rest on an offbeat); rests only fill whole silent beats and the offbeat before a hit, never the tail of a note.
+            Rolls keep their written length."""
+            ts = sorted(hits); out = []; cells = rest_cells(cx); skip = 0
+            isroll = lambda h: (h.roll if isinstance(h, PE) else h["roll"])
+            for (c0, g) in cells:
+                if c0 < skip: continue
+                inc = [t for t in ts if c0 <= t < c0 + g]
+                rl = [t for t in inc if isroll(hits[t])]
+                if rl:                                                   # a roll: keep its length (up to the next hit), then carry on after it
+                    t0 = rl[0]; nxt = min([t for t in ts if t > t0] + [T]); h = hits[t0]
+                    d = max(h["d"]) if not isinstance(h, PE) else h.dur
+                    d = min(d, nxt - t0)
+                    pre = [t for t in inc if t < t0]
+                    for t in pre: out.append(mk(t, 6 if t % 12 == 0 and t0 - t >= 6 else max(x for x in (12, 6, 3) if x <= t0 - t), hits[t]))
+                    if pre: out.insert(len(out) - len(pre), PE(c0, pre[0] - c0)) if pre[0] > c0 else None
+                    elif t0 > c0: out.append(PE(c0, t0 - c0))
+                    out.append(mk(t0, d, h)); skip = t0 + d; continue
+                if not inc: out.append(PE(c0, g)); continue
+                if inc[0] > c0: out.append(PE(c0, inc[0] - c0))
+                for k, t in enumerate(inc):
+                    end = inc[k + 1] if k + 1 < len(inc) else c0 + g; room = end - t; o = t - c0
+                    d = next(x for x in ((18, 12, 6, 3) if g == 18 else (12, 6, 3)) if x <= room and o % x == 0)
+                    out.append(mk(t, d, hits[t]))
+                    if room > d: out.append(PE(t + d, room - d))
             return norm_rests(out, cx) if out else [PE(0, T)]
         upper.append(line(up)); lower.append(line(dn))
     return upper, lower
