@@ -33,7 +33,7 @@ def B(book, inst, kind):  # full-bleed rising bars behind; text stacked at top; 
 .t small{{display:block;font-weight:300;font-size:92pt}}
 .book{{position:absolute;left:.7in;top:5.4in;font-weight:700;font-size:62pt;letter-spacing:8pt;border-top:5pt solid #fff;padding-top:14pt}}
 .lvl{{position:absolute;left:.7in;top:6.85in;font-weight:500;font-size:20pt;letter-spacing:5pt}}
-.inst{{position:absolute;left:.7in;right:.7in;bottom:1.0in;font-weight:700;font-size:44pt;letter-spacing:4pt;background:#fff;color:{col};padding:14pt 22pt 6pt}}
+.inst{{position:absolute;left:.7in;right:.7in;bottom:1.0in;font-weight:700;font-size:44pt;letter-spacing:4pt;background:#fff;color:{col};height:.95in;padding:3.6pt 22pt 0;display:flex;align-items:center;line-height:1}}
 .foot{{position:absolute;left:.7in;bottom:.45in;font-weight:300;font-size:10pt;letter-spacing:2pt}}</style>
 <div class="bars">{bars}</div><div class="top">100 examples · Full concert band</div>
 <div class="t">Band<small>Sight-<br>Reading</small></div><div class="book">{h}</div><div class="lvl">{lvl}</div>
