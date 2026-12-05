@@ -155,11 +155,12 @@ Format: `- [ ] title (grades; what's in it; price; season)`. Tick when released.
 - [x] 3. Holiday Logic Pro Project Pack, Volume 1: the first 8 winter Logic kits (031 036 040 045 048 053 057 are live; build when the 8th holiday Logic kit is live), about 30-35% off. Condition: 8 holiday Logic kits have `uploaded`.
 - [x] 4. Holiday Logic Pro Project Mega Pack: all holiday Logic kits (16 or more), about 35% off. Condition: 16 holiday Logic kits have `uploaded`
 
-## Band Sight-Reading Books (owner order, 4 Dec 2026; spec `tpt/SIGHTREADING-BOOKS.md`)
-Not for the shift dispatcher: the engineer session builds the engraving pipeline and the PILOT (6 examples), the owner approves, then the books are generated in batches. Do not start these items from a shift.
-- [ ] PILOT: Year 1 #1, #25, #50, #75, #100 and Year 4 #100 (full score + all 19 parts), shown to the owner for approval
-- [ ] Book 1: Year 1 Band Sight-Reading, 100 full-band examples (Grade 2 to 2.5)
-- [ ] Book 2: Year 2 Band Sight-Reading (Grade 2.5 to 3)
-- [ ] Book 3: Year 3 Band Sight-Reading (Grade 3 to 3.5)
-- [ ] Book 4: Year 4 Band Sight-Reading (Grade 3.5 to 4)
-- [ ] Four-Year Band Sight-Reading Bundle (after all four are live)
+## Band Sight-Reading Books (owner order, 4 Dec 2026, revised to FIVE books 5 Dec; spec `tpt/SIGHTREADING-BOOKS.md`)
+Not for the shift dispatcher: the engineer session builds the engraving pipeline and the pilots, the owner approves, then the books are generated in batches. Do not start these items from a shift.
+- [ ] REVISED PILOT: Foundation #1 and #100, Upper Book 1 #1 (Level 3) and #100 (Level 5), one Upper example at Level 4 (score + all 19 parts)
+- [ ] Foundation: Band Sight-Reading Foundation, 100 full-band examples (Level 1.5 to 3), for the low freshman group
+- [ ] Book 1: Upper Ensemble (Level 3 to 5), flat-side emphasis
+- [ ] Book 2: Upper Ensemble (Level 3 to 5), sharp-side emphasis
+- [ ] Book 3: Upper Ensemble (Level 3 to 5), minor and modal emphasis
+- [ ] Book 4: Upper Ensemble (Level 3 to 5), modulation and enharmonic emphasis
+- [ ] Five-Book Band Sight-Reading Bundle (after all five are live)

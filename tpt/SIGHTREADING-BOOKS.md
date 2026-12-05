@@ -1,17 +1,19 @@
 # Band Sight-Reading Books (owner order, 4 Dec 2026)
 
-Owner: "full band sightreading books ... progress in difficulty as the year goes on, 100 examples in each book ... 4 books ...
+Owner: "full band sightreading books ... progress in difficulty as the year goes on, 100 examples in each book ... 5 books ...
 bring the band eventually through all 12 keys, tons of key signatures and genuinely challenge them. Each example should be about
-32 measures long and have different sections." Later: "the 4 books would be for the 4 years that students are in the program".
+32 measures long and have different sections." Later: "the 5 books would be for the 4 years that students are in the program".
 
-## Decisions (owner answers, 4 Dec 2026)
-- **Four books = four years** (Year 1 to Year 4, about grades 9 to 12). 100 examples per book, 400 in all. Inside each book the
-  examples also get harder from #1 to #100 (ten steps of ten examples).
-- **Difficulty** (band grade scale): Year 1 about 2 to 2.5, Year 2 about 2.5 to 3, Year 3 about 3 to 3.5, Year 4 about 3.5 to 4 and
-  genuinely hard for strong seniors.
-- **Keys**: gradual, all 12 major and minor keys by Year 4. Year 1: concert Bb, Eb, F, Ab, C and their relative minors (up to 4
-  flats and 1 sharp). Year 2 adds G, D, Db and more minors. Year 3 adds A, E, B/Cb and Gb/F#. Year 4 uses all 12 freely, with
-  modulations inside examples.
+## Decisions (owner answers, 4 to 5 Dec 2026; the 5 Dec answers REPLACE the earlier four-year plan)
+- **FIVE books** (owner, 5 Dec: "I actually want it to be 5 books"). 100 examples each, 500 in all. Inside each book the examples
+  get harder from #1 to #100 (ten steps of ten).
+  - **Foundation book** for the LOW FRESHMAN group. The same book is used every year by that group. Difficulty Level 1.5 to 3.
+  - **Upper-ensemble Books 1, 2, 3 and 4**: one per year of a student's four years, so nobody plays the same book twice. All four
+    are ABOUT THE SAME DIFFICULTY (no Year 1 to Year 4 ladder), and each runs from Level 3 at #1 to Level 5 at #100.
+- **Keys**: every book works through the keys as it goes. The four upper books ROTATE EMPHASIS: each touches all 12 major and
+  minor keys but leans on a different set, so the four years feel different (the engineer proposes the split to the owner;
+  for example Book 1 flat-side keys, Book 2 sharp-side keys, Book 3 minor and modal, Book 4 modulating and enharmonic). Foundation
+  starts in concert Bb, Eb, F, Ab, C and their relative minors and adds G and D toward the end.
 - **Sections**: BOTH meanings. Every example has contrasting musical sections (for example A, B, A' or A, B, C, coda; a change of
   key, meter, tempo or style inside the piece) AND each band section plays a different role (melody, harmony, counter-line, bass
   line, rhythm and groove); roles rotate between examples so every player gets melody and support parts.
@@ -19,9 +21,10 @@ bring the band eventually through all 12 keys, tons of key signatures and genuin
   (b) one PART BOOK PDF per instrument (100 pages, one example per page: 32 measures as 4 systems of 8 measures, with rehearsal
   marks and bar numbers). Audio and MusicXML are NOT included (owner left audio out of scope; default is none).
 - **License**: one director's whole band (copies for every player in their own ensemble or ensembles; not for other directors).
-- **Review**: PILOT FIRST. Six examples are built and shown to the owner, a band director, before any more are made: Year 1 #1, #25,
-  #50, #75, #100 and Year 4 #100 (full score plus all parts). The owner approves the pilot before the 400 are generated.
-- **Pricing and listing**: decided after the pilot. Plan: four single-year listings plus a Four-Year Bundle. No AI-disclosure line
+- **Review**: PILOT FIRST. The first pilot (tpt/109-band-sight-reading-pilot, six examples) proved the machinery. A second, revised
+  pilot is built for the five-book plan: Foundation #1 and #100, Upper Book 1 #1 (Level 3) and #100 (Level 5), plus one more Upper
+  example at Level 4. The owner approves it before any book is generated.
+- **Pricing and listing**: decided after the pilot. Plan: five listings (Foundation, Book 1 to 4) plus a five-book bundle; titles "Band Sight-Reading: Foundation" and "Band Sight-Reading: Book 1" to "Book 4" (owner chose these). No AI-disclosure line
   (owner decision, 4 Dec 2026). Titles <= 80 characters, Hudson Beat cover (STYLE.md 3b), no drawn instruments on covers.
 
 - **Percussion books (owner, 5 Dec 2026)**: snare drum and bass drum share ONE book (two voices on one staff); the "cymbals" line is generic aux percussion (any suitable instrument). Timpani and mallets keep their own books.
