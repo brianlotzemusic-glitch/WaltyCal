@@ -3386,40 +3386,40 @@
  } }
 
 \bookpart {  \header { title = "No. 47" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 47" opus = "Snare: a light, rolling pulse (swing the eighth notes). Focus: a drag: two quick grace notes before the main note; keep the two small notes soft and close, then play the main note strongly. Also in this example: a flam. Bass drum: feather the beats, very light." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Swing" 4 = 102 \mark \default r4 r8 sn8\mf r4 r8 sn8 | % 1
-  r4 r8 sn8 r8 sn8 r8 sn8 | % 2
-  r8 sn8 r8 sn8 r4 sn4-> | % 3
-  r2 sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 4
-  r4 r8 sn8 r4 r8 sn8 | % 5
-  r4 r8 sn8 r8 sn8 r8 sn8 | % 6
-  r8 sn8 r8 sn8 r4 sn4-> | % 7
-  r2 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 8
+\score { \header { piece = "No. 47" opus = "Snare: a light, rolling pulse (swing the eighth notes). Focus: a drag: two quick grace notes before the main note; keep the two small notes soft and close, then play the main note strongly. Also in this example: a flam. Bass drum: feather the beats, very light." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Swing" 4 = 102 \mark \default r4 sn4\mf r4 sn4 | % 1
+  r4 sn4 r4 sn4 | % 2
+  r4 sn4 r4 sn4-> | % 3
+  r4 sn4 sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 4
+  r4 sn4 r4 sn4 | % 5
+  r4 sn4 r4 sn4 | % 6
+  r4 sn4 r4 sn4-> | % 7
+  r4 sn4 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 8
   \break
-  \mark \default r4 r8 sn8\mp r4 r8 sn8 | % 9
-  r4 r8 sn8 r8 sn8 r8 sn8 | % 10
-  r8 sn8 r8 sn8 r4 sn4-> | % 11
-  r2 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 12
-  r4 r8 sn8\< r4 r8 sn8 | % 13
-  r4 r8 sn8 r8 sn8 r8 sn8 | % 14
-  r8 sn8 r8 sn8 r4 sn4-> | % 15
-  r2 sn4^\markup { \tiny "R" }\! \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 16
+  \mark \default r4 sn4\mp r4 sn4 | % 9
+  r4 sn4 r4 sn4 | % 10
+  r4 sn4 r4 sn4-> | % 11
+  r4 sn4 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 12
+  r4 sn4\< r4 sn4 | % 13
+  r4 sn4 r4 sn4 | % 14
+  r4 sn4 r4 sn4-> | % 15
+  r4 sn4\! sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 16
   \break
-  \mark \default r4 r8 sn8\f r4 r8 sn8 | % 17
-  r4 r8 sn8 r8 sn8 r8 sn8 | % 18
-  r8 sn8 r8 sn8 r4 sn4-> | % 19
-  r2 sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 20
-  r4 r8 sn8\< r4 r8 sn8 | % 21
-  r4 r8 sn8 r8 sn8 r8 sn8 | % 22
-  r8 sn8 r8 sn8 r4 sn4-> | % 23
-  r2 \slashedGrace sn8 sn4^\markup { \tiny "lR" }\! \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 24
+  \mark \default r4 sn4\f r4 sn4 | % 17
+  r4 sn4 r4 sn4 | % 18
+  r4 sn4 r4 sn4-> | % 19
+  r4 sn4 sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 20
+  r4 sn4\< r4 sn4 | % 21
+  r4 sn4 r4 sn4 | % 22
+  r4 sn4 r4 sn4-> | % 23
+  r4 sn4\! \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 24
   \break
-  \mark \default r4 r8 sn8\mf r4 r8 sn8 | % 25
-  r4 r8 sn8 r8 sn8 r8 sn8 | % 26
-  r8 sn8 r8 sn8 r4 sn4-> | % 27
-  r2 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 28
-  r4 r8 sn8\> r4 r8 sn8 | % 29
-  r4 r8 sn8 r8 sn8 r8 sn8 | % 30
-  r8 sn8^\markup { \italic "rit." } r8 sn8 r4 sn4-> | % 31
+  \mark \default r4 sn4\mf r4 sn4 | % 25
+  r4 sn4 r4 sn4 | % 26
+  r4 sn4 r4 sn4-> | % 27
+  r4 sn4 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 28
+  r4 sn4\> r4 sn4 | % 29
+  r4 sn4 r4 sn4 | % 30
+  r4 sn4^\markup { \italic "rit." } r4 sn4-> | % 31
   sn4->\!\mp r4 r2 | % 32
  \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 bd4 r4 bd4 bd4 | % 1
   bd4 r4 bd4 r4 | % 2
@@ -3750,40 +3750,40 @@
   bd4. r4. | % 32
  \bar "|." } } >>
  }
-\score { \header { piece = "No. 52" opus = "Snare: a light, rolling pulse (swing the eighth notes). Focus: a drag: two quick grace notes before the main note; keep the two small notes soft and close, then play the main note strongly. Also in this example: a 5-stroke roll, a smooth, closed (buzz) roll. Bass drum: feather the beats, very light." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Easy swing" 4 = 124 \mark \default r4 r8 sn8\mf r4 r8 sn8 | % 1
-  r4 r8 sn8 r8 sn8 r8 sn8 | % 2
-  r8 sn8 r8 sn8 r4 sn4-> | % 3
-  r2 sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 4
-  r4 r8 sn8 r4 r8 sn8 | % 5
-  r4 r8 sn8 r8 sn8 r8 sn8 | % 6
-  r8 sn8 r8 sn8 r4 sn4-> | % 7
-  r2 sn16^\markup { \tiny "L" } sn16^\markup { \tiny "L" } sn16^\markup { \tiny "R" } sn16^\markup { \tiny "R" } sn4->^\markup { \tiny "L" } | % 8
+\score { \header { piece = "No. 52" opus = "Snare: a light, rolling pulse (swing the eighth notes). Focus: a drag: two quick grace notes before the main note; keep the two small notes soft and close, then play the main note strongly. Also in this example: a 5-stroke roll, a smooth, closed (buzz) roll. Bass drum: feather the beats, very light." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Easy swing" 4 = 124 \mark \default r4 sn4\mf r4 sn4 | % 1
+  r4 sn4 r4 sn4 | % 2
+  r4 sn4 r4 sn4-> | % 3
+  r4 sn4 sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 4
+  r4 sn4 r4 sn4 | % 5
+  r4 sn4 r4 sn4 | % 6
+  r4 sn4 r4 sn4-> | % 7
+  r4 sn4 sn16^\markup { \tiny "L" } sn16^\markup { \tiny "L" } sn16^\markup { \tiny "R" } sn16^\markup { \tiny "R" } sn4->^\markup { \tiny "L" } | % 8
   \break
-  \mark \default r4 r8 sn8\mp r4 r8 sn8 | % 9
-  r4 r8 sn8 r8 sn8 r8 sn8 | % 10
-  r8 sn8 r8 sn8 r4 sn4-> | % 11
-  r2 sn16^\markup { \tiny "L" } sn16^\markup { \tiny "L" } sn16^\markup { \tiny "R" } sn16^\markup { \tiny "R" } sn4->^\markup { \tiny "L" } | % 12
-  r4 r8 sn8\< r4 r8 sn8 | % 13
-  r4 r8 sn8 r8 sn8 r8 sn8 | % 14
-  r8 sn8 r8 sn8 r4 sn4-> | % 15
-  r2 sn2:32->\! | % 16
+  \mark \default r4 sn4\mp r4 sn4 | % 9
+  r4 sn4 r4 sn4 | % 10
+  r4 sn4 r4 sn4-> | % 11
+  r4 sn4 sn16^\markup { \tiny "L" } sn16^\markup { \tiny "L" } sn16^\markup { \tiny "R" } sn16^\markup { \tiny "R" } sn4->^\markup { \tiny "L" } | % 12
+  r4 sn4\< r4 sn4 | % 13
+  r4 sn4 r4 sn4 | % 14
+  r4 sn4 r4 sn4-> | % 15
+  r4 sn4\! sn2:32-> | % 16
   \break
-  \tempo "Più mosso" 4 = 133 \mark \default r4 r8 sn8\f r4 r8 sn8 | % 17
-  r4 r8 sn8 r8 sn8 r8 sn8 | % 18
-  r8 sn8 r8 sn8 r4 sn4-> | % 19
-  r2 sn2:32-> | % 20
-  r4 r8 sn8\< r4 r8 sn8 | % 21
-  r4 r8 sn8 r8 sn8 r8 sn8 | % 22
-  r8 sn8 r8 sn8 r4 sn4-> | % 23
-  r2 sn4^\markup { \tiny "R" }\! \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 24
+  \tempo "Più mosso" 4 = 133 \mark \default r4 sn4\f r4 sn4 | % 17
+  r4 sn4 r4 sn4 | % 18
+  r4 sn4 r4 sn4-> | % 19
+  r4 sn4 sn2:32-> | % 20
+  r4 sn4\< r4 sn4 | % 21
+  r4 sn4 r4 sn4 | % 22
+  r4 sn4 r4 sn4-> | % 23
+  r4 sn4\! sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 24
   \break
-  \mark \default r4 r8 sn8\mf r4 r8 sn8 | % 25
-  r4 r8 sn8 r8 sn8 r8 sn8 | % 26
-  r8 sn8 r8 sn8 r4 sn4-> | % 27
-  r2 sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 28
-  r4 r8 sn8\> r4 r8 sn8 | % 29
-  r4 r8 sn8 r8 sn8 r8 sn8 | % 30
-  r8 sn8^\markup { \italic "rit." } r8 sn8 r4 sn4-> | % 31
+  \mark \default r4 sn4\mf r4 sn4 | % 25
+  r4 sn4 r4 sn4 | % 26
+  r4 sn4 r4 sn4-> | % 27
+  r4 sn4 sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 28
+  r4 sn4\> r4 sn4 | % 29
+  r4 sn4 r4 sn4 | % 30
+  r4 sn4^\markup { \italic "rit." } r4 sn4-> | % 31
   \slashedGrace sn8 sn4->\!\mp r4 r2 | % 32
  \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 bd4 r4 bd4 r4 | % 1
   bd4 r4 r2 | % 2
@@ -4334,40 +4334,40 @@
   bd4 r4 r2 | % 32
  \bar "|." } } >>
  }
-\score { \header { piece = "No. 60" opus = "Snare: a light, rolling pulse (swing the eighth notes). Focus: a drag: two quick grace notes before the main note; keep the two small notes soft and close, then play the main note strongly. Also in this example: a 5-stroke roll, a smooth, closed (buzz) roll. Bass drum: feather the beats, very light." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Medium swing" 4 = 106 \mark \default r4 r8 sn8\mf r4 r8 sn8 | % 1
-  r4 r8 sn8 r8 sn8 r8 sn8 | % 2
-  r8 sn8 r8 sn8 r4 sn4-> | % 3
-  r2 sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 4
-  r4 r8 sn8 r4 r8 sn8 | % 5
-  r4 r8 sn8 r8 sn8 r8 sn8 | % 6
-  r8 sn8 r8 sn8 r4 sn4-> | % 7
-  r2 sn16^\markup { \tiny "L" } sn16^\markup { \tiny "L" } sn16^\markup { \tiny "R" } sn16^\markup { \tiny "R" } sn4->^\markup { \tiny "L" } | % 8
+\score { \header { piece = "No. 60" opus = "Snare: a light, rolling pulse (swing the eighth notes). Focus: a drag: two quick grace notes before the main note; keep the two small notes soft and close, then play the main note strongly. Also in this example: a 5-stroke roll, a smooth, closed (buzz) roll. Bass drum: feather the beats, very light." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Medium swing" 4 = 106 \mark \default r4 sn4\mf r4 sn4 | % 1
+  r4 sn4 r4 sn4 | % 2
+  r4 sn4 r4 sn4-> | % 3
+  r4 sn4 sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 4
+  r4 sn4 r4 sn4 | % 5
+  r4 sn4 r4 sn4 | % 6
+  r4 sn4 r4 sn4-> | % 7
+  r4 sn4 sn16^\markup { \tiny "L" } sn16^\markup { \tiny "L" } sn16^\markup { \tiny "R" } sn16^\markup { \tiny "R" } sn4->^\markup { \tiny "L" } | % 8
   \break
-  \mark \default r4 r8 sn8\mp r4 r8 sn8 | % 9
-  r4 r8 sn8 r8 sn8 r8 sn8 | % 10
-  r8 sn8 r8 sn8 r4 sn4-> | % 11
-  r2 sn16^\markup { \tiny "L" } sn16^\markup { \tiny "L" } sn16^\markup { \tiny "R" } sn16^\markup { \tiny "R" } sn4->^\markup { \tiny "L" } | % 12
-  r4 r8 sn8\< r4 r8 sn8 | % 13
-  r4 r8 sn8 r8 sn8 r8 sn8 | % 14
-  r8 sn8 r8 sn8 r4 sn4-> | % 15
-  r2 sn2:32->\! | % 16
+  \mark \default r4 sn4\mp r4 sn4 | % 9
+  r4 sn4 r4 sn4 | % 10
+  r4 sn4 r4 sn4-> | % 11
+  r4 sn4 sn16^\markup { \tiny "L" } sn16^\markup { \tiny "L" } sn16^\markup { \tiny "R" } sn16^\markup { \tiny "R" } sn4->^\markup { \tiny "L" } | % 12
+  r4 sn4\< r4 sn4 | % 13
+  r4 sn4 r4 sn4 | % 14
+  r4 sn4 r4 sn4-> | % 15
+  r4 sn4\! sn2:32-> | % 16
   \break
-  \tempo "Più mosso" 4 = 114 \mark \default r4 r8 sn8\f r4 r8 sn8 | % 17
-  r4 r8 sn8 r8 sn8 r8 sn8 | % 18
-  r8 sn8 r8 sn8 r4 sn4-> | % 19
-  r2 sn2:32-> | % 20
-  r4 r8 sn8\< r4 r8 sn8 | % 21
-  r4 r8 sn8 r8 sn8 r8 sn8 | % 22
-  r8 sn8 r8 sn8 r4 sn4-> | % 23
-  r2 sn4^\markup { \tiny "R" }\! \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 24
+  \tempo "Più mosso" 4 = 114 \mark \default r4 sn4\f r4 sn4 | % 17
+  r4 sn4 r4 sn4 | % 18
+  r4 sn4 r4 sn4-> | % 19
+  r4 sn4 sn2:32-> | % 20
+  r4 sn4\< r4 sn4 | % 21
+  r4 sn4 r4 sn4 | % 22
+  r4 sn4 r4 sn4-> | % 23
+  r4 sn4\! sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 24
   \break
-  \mark \default r4 r8 sn8\mf r4 r8 sn8 | % 25
-  r4 r8 sn8 r8 sn8 r8 sn8 | % 26
-  r8 sn8 r8 sn8 r4 sn4-> | % 27
-  r2 sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 28
-  r4 r8 sn8\> r4 r8 sn8 | % 29
-  r4 r8 sn8 r8 sn8 r8 sn8 | % 30
-  r8 sn8^\markup { \italic "rit." } r8 sn8 r4 sn4-> | % 31
+  \mark \default r4 sn4\mf r4 sn4 | % 25
+  r4 sn4 r4 sn4 | % 26
+  r4 sn4 r4 sn4-> | % 27
+  r4 sn4 sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 28
+  r4 sn4\> r4 sn4 | % 29
+  r4 sn4 r4 sn4 | % 30
+  r4 sn4^\markup { \italic "rit." } r4 sn4-> | % 31
   sn1:32->\!\mp | % 32
  \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 bd4 bd4 bd4 r4 | % 1
   bd4 r4 bd4 bd4 | % 2
@@ -4772,40 +4772,40 @@
   bd4 r4 r2 | % 32
  \bar "|." } } >>
  }
-\score { \header { piece = "No. 66" opus = "Snare: a light, rolling pulse (swing the eighth notes). Focus: flam taps: a flam, then a single tap, with hands alternating; keep the taps lighter than the flams. Also in this example: a 5-stroke roll, a smooth, closed (buzz) roll. Bass drum: feather the beats, very light." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Medium swing" 4 = 124 \mark \default r4 r8 sn8\mf r4 r8 sn8 | % 1
-  r4 r8 sn8 r8 sn8 r8 sn8 | % 2
-  r8 sn8 r8 sn8 r4 sn4-> | % 3
-  r2 \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \slashedGrace sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 4
-  r4 r8 sn8 r4 r8 sn8 | % 5
-  r4 r8 sn8 r8 sn8 r8 sn8 | % 6
-  r8 sn8 r8 sn8 r4 sn4-> | % 7
-  r2 sn16^\markup { \tiny "L" } sn16^\markup { \tiny "L" } sn16^\markup { \tiny "R" } sn16^\markup { \tiny "R" } sn4->^\markup { \tiny "L" } | % 8
+\score { \header { piece = "No. 66" opus = "Snare: a light, rolling pulse (swing the eighth notes). Focus: flam taps: a flam, then a single tap, with hands alternating; keep the taps lighter than the flams. Also in this example: a 5-stroke roll, a smooth, closed (buzz) roll. Bass drum: feather the beats, very light." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Medium swing" 4 = 124 \mark \default r4 sn4\mf r4 sn4 | % 1
+  r4 sn4 r4 sn4 | % 2
+  r4 sn4 r4 sn4-> | % 3
+  r4 sn4 \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \slashedGrace sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 4
+  r4 sn4 r4 sn4 | % 5
+  r4 sn4 r4 sn4 | % 6
+  r4 sn4 r4 sn4-> | % 7
+  r4 sn4 sn16^\markup { \tiny "L" } sn16^\markup { \tiny "L" } sn16^\markup { \tiny "R" } sn16^\markup { \tiny "R" } sn4->^\markup { \tiny "L" } | % 8
   \break
-  \mark \default r4 r8 sn8\mp r4 r8 sn8 | % 9
-  r4 r8 sn8 r8 sn8 r8 sn8 | % 10
-  r8 sn8 r8 sn8 r4 sn4-> | % 11
-  r2 sn16^\markup { \tiny "L" } sn16^\markup { \tiny "L" } sn16^\markup { \tiny "R" } sn16^\markup { \tiny "R" } sn4->^\markup { \tiny "L" } | % 12
-  r4 r8 sn8\< r4 r8 sn8 | % 13
-  r4 r8 sn8 r8 sn8 r8 sn8 | % 14
-  r8 sn8 r8 sn8 r4 sn4-> | % 15
-  r2 sn2:32->\! | % 16
+  \mark \default r4 sn4\mp r4 sn4 | % 9
+  r4 sn4 r4 sn4 | % 10
+  r4 sn4 r4 sn4-> | % 11
+  r4 sn4 sn16^\markup { \tiny "L" } sn16^\markup { \tiny "L" } sn16^\markup { \tiny "R" } sn16^\markup { \tiny "R" } sn4->^\markup { \tiny "L" } | % 12
+  r4 sn4\< r4 sn4 | % 13
+  r4 sn4 r4 sn4 | % 14
+  r4 sn4 r4 sn4-> | % 15
+  r4 sn4\! sn2:32-> | % 16
   \break
-  \tempo "Più mosso" 4 = 133 \mark \default r4 r8 sn8\f r4 r8 sn8 | % 17
-  r4 r8 sn8 r8 sn8 r8 sn8 | % 18
-  r8 sn8 r8 sn8 r4 sn4-> | % 19
-  r2 sn2:32-> | % 20
-  r4 r8 sn8\< r4 r8 sn8 | % 21
-  r4 r8 sn8 r8 sn8 r8 sn8 | % 22
-  r8 sn8 r8 sn8 r4 sn4-> | % 23
-  r2 \slashedGrace sn8 sn8^\markup { \tiny "lR" }\! sn8^\markup { \tiny "L" } \slashedGrace sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 24
+  \tempo "Più mosso" 4 = 133 \mark \default r4 sn4\f r4 sn4 | % 17
+  r4 sn4 r4 sn4 | % 18
+  r4 sn4 r4 sn4-> | % 19
+  r4 sn4 sn2:32-> | % 20
+  r4 sn4\< r4 sn4 | % 21
+  r4 sn4 r4 sn4 | % 22
+  r4 sn4 r4 sn4-> | % 23
+  r4 sn4\! \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \slashedGrace sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 24
   \break
-  \mark \default r4 r8 sn8\mf r4 r8 sn8 | % 25
-  r4 r8 sn8 r8 sn8 r8 sn8 | % 26
-  r8 sn8 r8 sn8 r4 sn4-> | % 27
-  r2 \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \slashedGrace sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 28
-  r4 r8 sn8\> r4 r8 sn8 | % 29
-  r4 r8 sn8 r8 sn8 r8 sn8 | % 30
-  r8 sn8^\markup { \italic "rit." } r8 sn8 r4 sn4-> | % 31
+  \mark \default r4 sn4\mf r4 sn4 | % 25
+  r4 sn4 r4 sn4 | % 26
+  r4 sn4 r4 sn4-> | % 27
+  r4 sn4 \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \slashedGrace sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 28
+  r4 sn4\> r4 sn4 | % 29
+  r4 sn4 r4 sn4 | % 30
+  r4 sn4^\markup { \italic "rit." } r4 sn4-> | % 31
   sn1:32->\!\mp | % 32
  \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 bd4 bd4 bd4 r4 | % 1
   bd4 r4 r2 | % 2
