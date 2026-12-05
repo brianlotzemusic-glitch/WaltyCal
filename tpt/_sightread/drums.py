@@ -216,11 +216,12 @@ def perc_bar2(c, style, spec):
     ph = random.Random(plan["seed"] * 31 + c.i // 4 + 7 * spec.get("si", 0))
     # 2. the snare and bass drum choose their cells from a bank, per four-bar phrase
     crash = n in spec.get("crash", []) or (newsec and not hl)
-    if not hl and T in SN and not comp:
-        if style in VARY_SN and not crash and not spec.get("roll") and not any(e.roll for e in out["sd"]) and out["sd"]:
-            cells = ph.sample(SN[T], 3); sel = [cells[0], cells[2], cells[1], cells[0]][pos] if style != "march" else [cells[0], cells[2], cells[1], cells[2]][pos]
-            out["sd"] = [mkev(t, d, None, drum="sn", art=(a[0] if a else "")) for (t, d, *a) in sel]
-        if style in VARY_BD and out["bd"] and T in BD and not crash:
+    if T in SN and not comp:
+        if (style in VARY_SN or hl) and not crash and not spec.get("roll") and not any(e.roll for e in out["sd"]) and out["sd"]:
+            bank = [x for x in SN[T] if not hl or len(x) <= 5]          # the chorale-like textures keep it quiet: few hits, no accents
+            cells = ph.sample(bank, 3); sel = [cells[0], cells[2], cells[1], cells[0]][pos] if style != "march" else [cells[0], cells[2], cells[1], cells[2]][pos]
+            out["sd"] = [mkev(t, d, None, drum="sn", art=("" if hl else (a[0] if a else ""))) for (t, d, *a) in sel]
+        if (style in VARY_BD or hl) and out["bd"] and T in BD and not crash:
             cb = ph.sample(BD[T], 3); sel = [cb[0], cb[1], cb[0], cb[2]][pos]
             out["bd"] = [mkev(t, d, None, drum="bd") for (t, d, *a) in sel]
     # 3. rudiments: phrase-end fills, cadence rolls
