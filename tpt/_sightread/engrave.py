@@ -248,7 +248,7 @@ def merge_mm(bars):
         i = j
     return out
 
-def staff_music(built, part, bars, concert_view, with_marks, compress, drum_kind=None, quiet=False, as_list=False):
+def staff_music(built, part, bars, concert_view, with_marks, compress, drum_kind=None, quiet=False, as_list=False, sound=None, sink=None):
     """the LilyPond music of one staff for one example (all bars)."""
     plan = _dyn_plan(built); out = []; cur_dyn = None; pend_end = False
     hs_open = False
@@ -262,6 +262,7 @@ def staff_music(built, part, bars, concert_view, with_marks, compress, drum_kind
         if cx.mark and not quiet: pre.append("\\mark \\default")
         p = plan.get(cx.n, {})
         sounding = any(e.w is not None or e.drum for e in evs)
+        if sound is not None: sounding = sound[bi]
         dyn = p.get("dyn") if p.get("dyn") != cur_dyn else None
         hs = p.get("hs") if (sounding and p.get("hs")) else None
         he = bool(p.get("he")) and sounding and hs_open
@@ -271,7 +272,9 @@ def staff_music(built, part, bars, concert_view, with_marks, compress, drum_kind
         if hs: hs_open = True
         if he: hs_open = False
         if quiet: dyn = hs = txt = None; he = False
-        body, _ = ly_events(evs, cx, drum_kind is not None, [dyn if sounding else None, hs, he, txt], None)
+        if sink is not None:                       # dynamics are collected and written in a voice of their own (see _drum_pair_staff)
+            sink.append((dyn if sounding else None, hs, he, txt)); body, _ = ly_events(evs, cx, drum_kind is not None, [None, None, False, None], None)
+        else: body, _ = ly_events(evs, cx, drum_kind is not None, [dyn if sounding else None, hs, he, txt], None)
         out.append((" ".join(pre) + " " + body + f" | % {cx.n}").strip())
         if (bi + 1) % 8 == 0 and bi + 1 < len(bars): out[-1] += "\n  \\break"
     return out if as_list else "\n  ".join(merge_mm(out))
@@ -385,11 +388,42 @@ def merge_percussion(built, sd_part, bd_part, asg):
 
 def _pair_music(built, sd_part, bd_part, asg, with_marks=True):
     up_bars, dn_bars = merge_percussion(built, sd_part, bd_part, asg)
-    return (staff_music(built, sd_part, up_bars, False, with_marks, True, "sd", False, True), staff_music(built, bd_part, dn_bars, False, False, True, "bd", True, True))
+    if not with_marks:
+        return (staff_music(built, sd_part, up_bars, False, False, True, "sd", False, True), staff_music(built, bd_part, dn_bars, False, False, True, "bd", True, True), None)
+    sound = [any(x.drum for x in u) or any(x.drum for x in d) for u, d in zip(up_bars, dn_bars)]
+    sink = []
+    up = staff_music(built, sd_part, up_bars, False, True, True, "sd", False, True, sound, sink)
+    dn = staff_music(built, bd_part, dn_bars, False, False, True, "bd", True, True)
+    firsts = [min([x.t for x in u if x.drum] + [x.t for x in d if x.drum] + [10 ** 6]) for u, d in zip(up_bars, dn_bars)]
+    return up, dn, (sink, firsts)
+
+def _skips(n):
+    """a span of n ticks as written skips"""
+    out = []
+    for v in (48, 36, 24, 18, 12, 9, 6, 3):
+        while n >= v: out.append(f"s{DUR[v]}"); n -= v
+    return out
+
+def _dyn_voice(built, dyn):
+    """one bar after another of skips; the dynamic (and any hairpin or text) sits on the skip that starts at the bar's first hit of EITHER drum, so it is
+    written below the first note, whichever voice plays it"""
+    sink, firsts = dyn; bars = []
+    for (d, hs, he, txt), cx, f in zip(sink, built.bars, firsts):
+        T = cx.meter.ticks; tok = ""
+        if he: tok += "\\!"
+        if d: tok += f"\\{d}"
+        if hs: tok += "\\<" if hs == "cresc" else "\\>"
+        if txt: tok += f'^\\markup {{ \\italic "{txt}" }}'
+        if not tok: bars.append(" ".join(_skips(T))); continue
+        f = f if f < T else 0
+        parts = (_skips(f) if f else []) + _skips(T - f)
+        parts[len(_skips(f)) if f else 0] += tok
+        bars.append(" ".join(parts))
+    return "\n  ".join(bars)
 
 def _drum_pair_staff(built, sd_part, bd_part, asg, name="", with_marks=True):
     import re
-    up, dn = _pair_music(built, sd_part, bd_part, asg, with_marks); ups, bars2 = [], []
+    up, dn, dyn = _pair_music(built, sd_part, bd_part, asg, with_marks); ups, bars2 = [], []
     for u, d in zip(up, dn):
         d = d.replace("\\break", "")
         ur, dr = "R1*" in u.split("|")[0], "R1*" in d.split("|")[0]
@@ -400,7 +434,7 @@ def _drum_pair_staff(built, sd_part, bd_part, asg, name="", with_marks=True):
     up = merge_mm(ups); bars2 = merge_mm(bars2)
     w = f"\\override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table {PAIRSTYLE})" + ((f' instrumentName = {name}' if name.startswith("\\markup") else f' instrumentName = "{name}"') if name else "")
     return (f"\\new DrumStaff \\with {{ {w} }} << \\new DrumVoice {{ \\voiceOne \\override Rest.staff-position = #3 \\override MultiMeasureRest.staff-position = #2 \\override DynamicLineSpanner.direction = #DOWN \\drummode {{ \\compressMMRests {{ " + "\n  ".join(up) + "\n \\bar \"|.\" } } } "
-            f"\\new DrumVoice {{ \\voiceTwo \\override Rest.staff-position = #-4.5 \\override MultiMeasureRest.staff-position = #-3 \\drummode {{ " + "\n  ".join(bars2) + "\n \\bar \"|.\" } } >>")
+            f"\\new DrumVoice {{ \\voiceTwo \\override Rest.staff-position = #-4.5 \\override MultiMeasureRest.staff-position = #-3 \\drummode {{ " + "\n  ".join(bars2) + "\n \\bar \"|.\" } } " + (("\\new DrumVoice { \\dynamicDown \\drummode { " + _dyn_voice(built, dyn) + " } } ") if dyn else "") + ">>")
 
 AXSTYLE = "'((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))"
 AUXNAME = "Auxiliary Percussion"
