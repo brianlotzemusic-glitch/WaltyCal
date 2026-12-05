@@ -294,7 +294,7 @@ PARTS_PAPER = r"""
          \override #'(font-name . "TeX Gyre Schola Bold") \fontsize #10 \fromproperty #'header:number
          \hspace #1.2 \with-color #(x11-color 'grey55) \override #'(thickness . 1.6) \draw-line #'(0 . 4.6) \hspace #1.4
          \column { \vspace #0.15
-           \with-color #(x11-color 'grey35) \fontsize #-3 \bold \caps "Focus"
+           \with-color #(x11-color 'grey35) \fontsize #-1 \bold "FOCUS"
            \vspace #0.25
            \override #'(line-width . 112) \fontsize #-0.5 \wordwrap-field #'header:opus } }
        \vspace #0.5 \with-color #(x11-color 'grey70) \draw-hline \vspace #0.4 } }
@@ -492,7 +492,7 @@ SCORE_PAPER = r"""
        \override #'(baseline-skip . 2.4) \line {
          \override #'(font-name . "TeX Gyre Schola Bold") \fontsize #5 \fromproperty #'header:number
          \hspace #1 \with-color #(x11-color 'grey55) \override #'(thickness . 1.4) \draw-line #'(0 . 3.4) \hspace #1
-         \column { \with-color #(x11-color 'grey35) \fontsize #-3 \bold "FOCUS"
+         \column { \with-color #(x11-color 'grey35) \fontsize #-1 \bold "FOCUS"
            \override #'(line-width . 190) \fontsize #-1 \wordwrap-field #'header:opus } }
        \vspace #0.3 } }
   oddFooterMarkup = \markup { \fill-line { \fontsize #-2 \fromproperty #'header:footer } }
