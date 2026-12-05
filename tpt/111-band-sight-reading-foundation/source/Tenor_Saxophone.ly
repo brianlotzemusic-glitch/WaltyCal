@@ -7,10 +7,15 @@
   score-system-spacing = #'((basic-distance . 12) (minimum-distance . 9) (padding . 2) (stretchability . 0))
   markup-system-spacing = #'((basic-distance . 6) (minimum-distance . 4) (padding . 1) (stretchability . 0))
   score-markup-spacing = #'((basic-distance . 9) (minimum-distance . 6) (padding . 1) (stretchability . 0))
-  scoreTitleMarkup = \markup { \column { \vspace #1.5
-       \fill-line { \fontsize #6 \fromproperty #'header:piece }
-       \vspace #0.2
-       \override #'(line-width . 118) \fontsize #-1 \italic \wordwrap-field #'header:opus \vspace #0.6 } }
+  scoreTitleMarkup = \markup { \column { \vspace #1.6
+       \override #'(baseline-skip . 2.4) \line {
+         \override #'(font-name . "TeX Gyre Schola Bold") \fontsize #10 \fromproperty #'header:number
+         \hspace #1.2 \with-color #(x11-color 'grey55) \override #'(thickness . 1.6) \draw-line #'(0 . 4.6) \hspace #1.4
+         \column { \vspace #0.15
+           \with-color #(x11-color 'grey35) \fontsize #-1 \bold "FOCUS"
+           \vspace #0.25
+           \override #'(line-width . 112) \fontsize #-0.5 \wordwrap-field #'header:opus } }
+       \vspace #0.5 \with-color #(x11-color 'grey70) \draw-hline \vspace #0.4 } }
   bookTitleMarkup = ##f
   oddHeaderMarkup = \markup { \fill-line { \bold \fromproperty #'header:instrument \fromproperty #'page:page-number-string } }
   evenHeaderMarkup = \markup { \fill-line { \bold \fromproperty #'header:instrument \fromproperty #'page:page-number-string } }
@@ -27,8 +32,8 @@
 
 \header { tagline = ##f }
 
-\bookpart {  \header { title = "No. 1" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 1" opus = "Sing every long note with a warm, connected sound, and let the tune pass from the woodwinds to the brass like a conversation." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key c \major \tempo "Andante" 4 = 66 \mark \default r4 g'2--\p g'4-- | % 1
+\bookpart {  \header { title = "No. 1" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 1" number = "1" opus = "Sing every long note with a warm, connected sound, and let the tune pass from the woodwinds to the brass like a conversation." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key c \major \tempo "Andante" 4 = 66 \mark \default r4 g'2--\p g'4-- | % 1
   r4 a'2-- a'4-- | % 2
   r4 a'2-- a'4-- | % 3
   r4 g'2-- g'4-- | % 4
@@ -65,7 +70,7 @@
   g'1\!\mp | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 2" opus = "A short bass theme repeats four times and every time another layer joins. Keep your own line steady and in balance, and hear the bass underneath everything." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key f \major \tempo "Adagio" 4 = 58 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 2" number = "2" opus = "A short bass theme repeats four times and every time another layer joins. Keep your own line steady and in balance, and hear the bass underneath everything." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key f \major \tempo "Adagio" 4 = 58 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -103,8 +108,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 3" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 3" opus = "The same tune enters again four bars later, so you are always playing a different bar from your neighbours. Count your entrance and listen across the band." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key g \major \tempo "Moderato" 4 = 84 \mark \default r4 b'2--\mp b'4-- | % 1
+\bookpart {  \header { title = "No. 3" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 3" number = "3" opus = "The same tune enters again four bars later, so you are always playing a different bar from your neighbours. Count your entrance and listen across the band." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key g \major \tempo "Moderato" 4 = 84 \mark \default r4 b'2--\mp b'4-- | % 1
   r4 b'2-- b'4-- | % 2
   r4 c''2-- c''4-- | % 3
   r4 a'2-- a'4-- | % 4
@@ -141,7 +146,7 @@
   b'4--\!\mp b'2-- \breathe b'4-- | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 4" opus = "Play the quarter notes short and crisp, with a strong beat 1 in every bar, and keep the tempo steady: the drums set the pace." } \new Staff { \clef treble \compressMMRests { \time 2/2 \key c \major \tempo "March" 2 = 54 \mark \default r4 c''4-.\mf r4 c''4-. | % 1
+\score { \header { piece = "No. 4" number = "4" opus = "Play the quarter notes short and crisp, with a strong beat 1 in every bar, and keep the tempo steady: the drums set the pace." } \new Staff { \clef treble \compressMMRests { \time 2/2 \key c \major \tempo "March" 2 = 54 \mark \default r4 c''4-.\mf r4 c''4-. | % 1
   r4 c''4-. r4 c''4-. | % 2
   r4 b'4-. r4 b'4-. | % 3
   r4 g'4-. r4 g'4-. | % 4
@@ -179,8 +184,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 5" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 5" opus = "Listen for the bass theme coming round again under a different tune each time, and match the length of your notes to the players around you." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key g \major \tempo "Andante" 4 = 76 \mark \default R1*4/4 | % 1
+\bookpart {  \header { title = "No. 5" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 5" number = "5" opus = "Listen for the bass theme coming round again under a different tune each time, and match the length of your notes to the players around you." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key g \major \tempo "Andante" 4 = 76 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -217,7 +222,7 @@
   g'4--\!\mp g'2-- g'4-- | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 6" opus = "Keep it light and bouncy: short notes, a steady pulse, and the off-beat notes in the accompaniment placed exactly between the beats." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key f \major \tempo "Allegretto" 4 = 104 \mark \default c''4--\mf c''2-- c''4-- | % 1
+\score { \header { piece = "No. 6" number = "6" opus = "Keep it light and bouncy: short notes, a steady pulse, and the off-beat notes in the accompaniment placed exactly between the beats." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key f \major \tempo "Allegretto" 4 = 104 \mark \default c''4--\mf c''2-- c''4-- | % 1
   d''4-- d''2-- d''4-- | % 2
   d''4-- d''2-- \breathe d''4-- | % 3
   c''4-- c''2-- c''4-- | % 4
@@ -255,8 +260,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 7" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 7" opus = "Play very softly and smoothly, as if rocking a baby: no accents, just long, even, gentle sounds that blend into one." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key g \major \tempo "Lento" 4 = 54 \mark \default r4 b'2--\pp b'4-- | % 1
+\bookpart {  \header { title = "No. 7" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 7" number = "7" opus = "Play very softly and smoothly, as if rocking a baby: no accents, just long, even, gentle sounds that blend into one." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key g \major \tempo "Lento" 4 = 54 \mark \default r4 b'2--\pp b'4-- | % 1
   r4 b'2-- b'4-- | % 2
   r4 b'2-- b'4-- | % 3
   r4 a'2-- a'4-- | % 4
@@ -293,7 +298,7 @@
   r4 b'2--\!\mp b'4-- | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 8" opus = "Open with a big, proud brass sound, answer softly in the woodwinds, and bring everyone together for the grand finish: accent the first note of each bar." } \new Staff { \clef treble \compressMMRests { \time 2/2 \key f \major \tempo "Maestoso" 2 = 50 \mark \default a'4\f a'4 a'2 | % 1
+\score { \header { piece = "No. 8" number = "8" opus = "Open with a big, proud brass sound, answer softly in the woodwinds, and bring everyone together for the grand finish: accent the first note of each bar." } \new Staff { \clef treble \compressMMRests { \time 2/2 \key f \major \tempo "Maestoso" 2 = 50 \mark \default a'4\f a'4 a'2 | % 1
   a'1 | % 2
   bes'4 bes'4 bes'2 \breathe | % 3
   c''1 | % 4
@@ -331,8 +336,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 9" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 9" opus = "This round moves fast, so keep your notes short and your count exact. Know which bar of the tune you are on, and do not rush your entrance." } \new Staff { \clef treble \compressMMRests { \time 2/2 \key c \major \tempo "Allegro" 2 = 58 \mark \default r4 c''2--\mf c''4-- | % 1
+\bookpart {  \header { title = "No. 9" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 9" number = "9" opus = "This round moves fast, so keep your notes short and your count exact. Know which bar of the tune you are on, and do not rush your entrance." } \new Staff { \clef treble \compressMMRests { \time 2/2 \key c \major \tempo "Allegro" 2 = 58 \mark \default r4 c''2--\mf c''4-- | % 1
   r4 b'2-- b'4-- | % 2
   r4 c''2-- c''4-- | % 3
   r4 b'2-- b'4-- | % 4
@@ -369,7 +374,7 @@
   g'4--\!\mp g'2-- g'4-- | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 10" opus = "Build from a steady walking bass to the big ending: watch how the tune keeps coming back in a new setting and save your loudest playing for the last phrase." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key g \major \tempo "Moderato" 4 = 92 \mark \default b'1--\mf | % 1
+\score { \header { piece = "No. 10" number = "10" opus = "Build from a steady walking bass to the big ending: watch how the tune keeps coming back in a new setting and save your loudest playing for the last phrase." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key g \major \tempo "Moderato" 4 = 92 \mark \default b'1--\mf | % 1
   b'1-- | % 2
   b'1-- \breathe | % 3
   a'1-- | % 4
@@ -407,8 +412,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 11" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 11" opus = "Sing every long note with a warm, connected sound, and let the tune pass between sections like a conversation.  This piece uses dotted half notes: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key d \minor \tempo "Moderato" 4 = 64 \mark \default r4 d''2--\p d''4-- | % 1
+\bookpart {  \header { title = "No. 11" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 11" number = "11" opus = "Sing every long note with a warm, connected sound, and let the tune pass between sections like a conversation.  This piece uses dotted half notes: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key d \minor \tempo "Moderato" 4 = 64 \mark \default r4 d''2--\p d''4-- | % 1
   r4 a'2-- a'4-- | % 2
   r4 d''2-- d''4-- | % 3
   r4 d''2-- d''4-- | % 4
@@ -445,7 +450,7 @@
   d''1\!\mp | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 12" opus = "Feel one big beat to the bar: a light first beat, then two soft ones." } \new Staff { \clef treble \compressMMRests { \time 3/4 \key f \major \tempo "Waltz" 4 = 116 \mark \default r4 c''4-.\mp c''4-. | % 1
+\score { \header { piece = "No. 12" number = "12" opus = "Feel one big beat to the bar: a light first beat, then two soft ones." } \new Staff { \clef treble \compressMMRests { \time 3/4 \key f \major \tempo "Waltz" 4 = 116 \mark \default r4 c''4-.\mp c''4-. | % 1
   r4 d''4-. d''4-. | % 2
   r4 d''4-. d''4-. | % 3
   r4 a'4-. a'4-. | % 4
@@ -483,8 +488,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 13" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 13" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  This piece uses dotted half notes: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key d \minor \tempo "Andante" 4 = 74 \mark \default R1*4/4 | % 1
+\bookpart {  \header { title = "No. 13" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 13" number = "13" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  This piece uses dotted half notes: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key d \minor \tempo "Andante" 4 = 74 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -521,7 +526,7 @@
   d''4--\!\mp d''2-- d''4-- | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 14" opus = "Keep it light and bouncy, with a steady pulse and the off-beats placed exactly between the beats." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key f \major \tempo "Vivace" 4 = 108 \mark \default c''4--\mf c''2-- c''4-- | % 1
+\score { \header { piece = "No. 14" number = "14" opus = "Keep it light and bouncy, with a steady pulse and the off-beats placed exactly between the beats." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key f \major \tempo "Vivace" 4 = 108 \mark \default c''4--\mf c''2-- c''4-- | % 1
   c''4-- c''2-- c''4-- | % 2
   c''4-- c''2-- \breathe c''4-- | % 3
   c''4-- c''2-- c''4-- | % 4
@@ -559,8 +564,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 15" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 15" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses dotted half notes: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key d \minor \tempo "Moderato" 4 = 82 \mark \default r4 d''2--\mp d''4-- | % 1
+\bookpart {  \header { title = "No. 15" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 15" number = "15" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses dotted half notes: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key d \minor \tempo "Moderato" 4 = 82 \mark \default r4 d''2--\mp d''4-- | % 1
   r4 d''2-- d''4-- | % 2
   r4 bes'2-- bes'4-- | % 3
   r4 a'2-- a'4-- | % 4
@@ -597,7 +602,7 @@
   a'4--\!\mp a'2-- \breathe a'4-- | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 16" opus = "Sing this like a folk song: relaxed, with the tune clear and the accompaniment never louder than the tune." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key f \major \tempo "Andante" 4 = 92 \mark \default r4 a'4-.\mf r4 a'4-. | % 1
+\score { \header { piece = "No. 16" number = "16" opus = "Sing this like a folk song: relaxed, with the tune clear and the accompaniment never louder than the tune." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key f \major \tempo "Andante" 4 = 92 \mark \default r4 a'4-.\mf r4 a'4-. | % 1
   r4 bes'4-. r4 bes'4-. | % 2
   r4 bes'4-. r4 bes'4-. | % 3
   r4 g'4-. r4 g'4-. | % 4
@@ -635,8 +640,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 17" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 17" opus = "Shape each phrase: grow toward the middle and settle at the end, and keep your tone even.  This piece uses dotted half notes: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key d \minor \tempo "Moderato" 4 = 66 \mark \default r4 a'2--\p a'4-- | % 1
+\bookpart {  \header { title = "No. 17" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 17" number = "17" opus = "Shape each phrase: grow toward the middle and settle at the end, and keep your tone even.  This piece uses dotted half notes: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key d \minor \tempo "Moderato" 4 = 66 \mark \default r4 a'2--\p a'4-- | % 1
   r4 a'2-- a'4-- | % 2
   r4 bes'2-- bes'4-- | % 3
   r4 bes'2-- bes'4-- | % 4
@@ -673,7 +678,7 @@
   d''1\!\mp | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 18" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance." } \new Staff { \clef treble \compressMMRests { \time 3/4 \key f \major \tempo "Adagio" 4 = 64 \mark \default R1*3/4 | % 1
+\score { \header { piece = "No. 18" number = "18" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance." } \new Staff { \clef treble \compressMMRests { \time 3/4 \key f \major \tempo "Adagio" 4 = 64 \mark \default R1*3/4 | % 1
   R1*3/4 | % 2
   R1*3/4 | % 3
   R1*3/4 | % 4
@@ -711,8 +716,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 19" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 19" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses dotted half notes: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key d \minor \tempo "Allegro" 4 = 80 \mark \default r4 a'2--\mp a'4-- | % 1
+\bookpart {  \header { title = "No. 19" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 19" number = "19" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses dotted half notes: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key d \minor \tempo "Allegro" 4 = 80 \mark \default r4 a'2--\mp a'4-- | % 1
   r4 bes'2-- bes'4-- | % 2
   r4 c''2-- c''4-- | % 3
   r4 cis''2-- cis''4-- | % 4
@@ -749,7 +754,7 @@
   a'4--\!\mp a'2-- a'4-- | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 20" opus = "Short notes, bright sound: do not let the tempo drag." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key f \major \tempo "Vivace" 4 = 98 \mark \default c''4--\mf c''2-- c''4-- | % 1
+\score { \header { piece = "No. 20" number = "20" opus = "Short notes, bright sound: do not let the tempo drag." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key f \major \tempo "Vivace" 4 = 98 \mark \default c''4--\mf c''2-- c''4-- | % 1
   d''4-- d''2-- d''4-- | % 2
   d''4-- d''2-- \breathe d''4-- | % 3
   a'4-- a'2-- a'4-- | % 4
@@ -787,8 +792,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 21" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 21" opus = "Keep it light and bouncy, with a steady pulse and the off-beats placed exactly between the beats.  This piece uses eighth notes: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key d \minor \tempo "Allegretto" 4 = 108 \mark \default d''4--\mf d''2-- d''4-- | % 1
+\bookpart {  \header { title = "No. 21" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 21" number = "21" opus = "Keep it light and bouncy, with a steady pulse and the off-beats placed exactly between the beats.  This piece uses eighth notes: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key d \minor \tempo "Allegretto" 4 = 108 \mark \default d''4--\mf d''2-- d''4-- | % 1
   c''4-- c''2-- c''4-- | % 2
   bes'4-- bes'2-- \breathe bes'4-- | % 3
   bes'4-- bes'2-- bes'4-- | % 4
@@ -825,7 +830,7 @@
   d''1--\!\mp | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 22" opus = "Listen so no one sticks out: the tune should float and everyone else should support.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key g \minor \tempo "Adagio" 4 = 50 \mark \default r4 bes'2--\pp bes'4-- | % 1
+\score { \header { piece = "No. 22" number = "22" opus = "Listen so no one sticks out: the tune should float and everyone else should support.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key g \minor \tempo "Adagio" 4 = 50 \mark \default r4 bes'2--\pp bes'4-- | % 1
   r4 a'2-- a'4-- | % 2
   r4 bes'2-- bes'4-- | % 3
   r4 c''2-- c''4-- | % 4
@@ -863,8 +868,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 23" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 23" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  This piece uses eighth notes: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 3/4 \key g \major \tempo "Moderato" 4 = 66 \mark \default R1*3/4 | % 1
+\bookpart {  \header { title = "No. 23" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 23" number = "23" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  This piece uses eighth notes: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 3/4 \key g \major \tempo "Moderato" 4 = 66 \mark \default R1*3/4 | % 1
   R1*3/4 | % 2
   R1*3/4 | % 3
   R1*3/4 | % 4
@@ -901,7 +906,7 @@
   d''2.--\!\mp | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 24" opus = "Shape each phrase: grow toward the middle and settle at the end, and keep your tone even.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key a \minor \tempo "Andante" 4 = 72 \mark \default r4 c''2--\p c''4-- | % 1
+\score { \header { piece = "No. 24" number = "24" opus = "Shape each phrase: grow toward the middle and settle at the end, and keep your tone even.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key a \minor \tempo "Andante" 4 = 72 \mark \default r4 c''2--\p c''4-- | % 1
   r4 c''2-- c''4-- | % 2
   r4 c''2-- c''4-- | % 3
   r4 a'2-- a'4-- | % 4
@@ -939,8 +944,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 25" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 25" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses eighth notes: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 2/2 \key b \minor \tempo "Allegro" 4 = 84 \mark \default r4 b'2--\mp b'4-- | % 1
+\bookpart {  \header { title = "No. 25" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 25" number = "25" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses eighth notes: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 2/2 \key b \minor \tempo "Allegro" 4 = 84 \mark \default r4 b'2--\mp b'4-- | % 1
   r4 b'2-- b'4-- | % 2
   r4 b'2-- b'4-- | % 3
   r4 cis''2-- cis''4-- | % 4
@@ -977,7 +982,7 @@
   d''4--\!\mp d''2-- \breathe d''4-- | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 26" opus = "Every beat 1 is the strongest: lean into it, and match your note lengths exactly." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key f \major \tempo "Tempo di marcia" 4 = 100 \mark \default r4 a'4-.\mf r4 a'4-. | % 1
+\score { \header { piece = "No. 26" number = "26" opus = "Every beat 1 is the strongest: lean into it, and match your note lengths exactly." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key f \major \tempo "Tempo di marcia" 4 = 100 \mark \default r4 a'4-.\mf r4 a'4-. | % 1
   r4 bes'4-. r4 bes'4-. | % 2
   r4 c''4-. r4 c''4-. | % 3
   r4 a'4-. r4 a'4-. | % 4
@@ -1015,8 +1020,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 27" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 27" opus = "Keep it light and bouncy, with a steady pulse and the off-beats placed exactly between the beats.  This piece uses eighth notes: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key bes \major \tempo "Allegretto" 4 = 96 \mark \default bes'4--\mf bes'2-- bes'4-- | % 1
+\bookpart {  \header { title = "No. 27" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 27" number = "27" opus = "Keep it light and bouncy, with a steady pulse and the off-beats placed exactly between the beats.  This piece uses eighth notes: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key bes \major \tempo "Allegretto" 4 = 96 \mark \default bes'4--\mf bes'2-- bes'4-- | % 1
   g'4-- g'2-- g'4-- | % 2
   a'4-- a'2-- \breathe a'4-- | % 3
   bes'4-- bes'2-- bes'4-- | % 4
@@ -1053,7 +1058,7 @@
   d''1--\!\mp | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 28" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key e \minor \tempo "Andante" 4 = 66 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 28" number = "28" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key e \minor \tempo "Andante" 4 = 66 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -1091,8 +1096,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 29" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 29" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses eighth notes: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 2/2 \key c \major \tempo "Allegretto" 4 = 92 \mark \default r4 c''2--\mp c''4-- | % 1
+\bookpart {  \header { title = "No. 29" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 29" number = "29" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses eighth notes: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 2/2 \key c \major \tempo "Allegretto" 4 = 92 \mark \default r4 c''2--\mp c''4-- | % 1
   r4 d''2-- d''4-- | % 2
   r4 c''2-- c''4-- | % 3
   r4 c''2-- c''4-- | % 4
@@ -1129,7 +1134,7 @@
   g'4--\!\mp g'2-- g'4-- | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 30" opus = "Shape each phrase: grow toward the middle and settle at the end, and keep your tone even." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key d \major \tempo "Andante" 4 = 76 \mark \default r4 d''2--\p d''4-- | % 1
+\score { \header { piece = "No. 30" number = "30" opus = "Shape each phrase: grow toward the middle and settle at the end, and keep your tone even." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key d \major \tempo "Andante" 4 = 76 \mark \default r4 d''2--\p d''4-- | % 1
   r4 a'2-- a'4-- | % 2
   r4 a'2-- a'4-- | % 3
   r4 cis''2-- cis''4-- | % 4
@@ -1167,8 +1172,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 31" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 31" opus = "Sing this like a folk song: relaxed, with the tune clear and the accompaniment never louder than the tune.  This piece uses dotted quarters: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key b \minor \tempo "Andante" 4 = 98 \mark \default r4 d''4-.\mf r4 d''4-. | % 1
+\bookpart {  \header { title = "No. 31" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 31" number = "31" opus = "Sing this like a folk song: relaxed, with the tune clear and the accompaniment never louder than the tune.  This piece uses dotted quarters: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key b \minor \tempo "Andante" 4 = 98 \mark \default r4 d''4-.\mf r4 d''4-. | % 1
   r4 d''4-. r4 d''4-. | % 2
   r4 b'4-. r4 b'4-. | % 3
   r4 b'4-. r4 b'4-. | % 4
@@ -1205,7 +1210,7 @@
   r4 d''2--\!\mp d''4-- | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 32" opus = "Open with a big, proud brass sound, answer softly, and bring everyone together for the grand finish: accent the first note of each bar." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key f \major \tempo "Moderato" 2 = 50 \mark \default c''4\f c''4 c''2 | % 1
+\score { \header { piece = "No. 32" number = "32" opus = "Open with a big, proud brass sound, answer softly, and bring everyone together for the grand finish: accent the first note of each bar." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key f \major \tempo "Moderato" 2 = 50 \mark \default c''4\f c''4 c''2 | % 1
   c''2 c''2 | % 2
   d''4 d''4 d''2 \breathe | % 3
   d''2 d''2 | % 4
@@ -1243,8 +1248,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 33" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 33" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  This piece uses dotted quarters: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key bes \major \tempo "Adagio" 4 = 76 \mark \default R1*4/4 | % 1
+\bookpart {  \header { title = "No. 33" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 33" number = "33" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  This piece uses dotted quarters: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key bes \major \tempo "Adagio" 4 = 76 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -1281,7 +1286,7 @@
   d''4--\!\mp d''2-- d''4-- | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 34" opus = "Feel one big beat to the bar: a light first beat, then two soft ones.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 3/4 \key e \minor \tempo "Moderato waltz" 4 = 132 \mark \default r4 b'4-.\mp b'4-. | % 1
+\score { \header { piece = "No. 34" number = "34" opus = "Feel one big beat to the bar: a light first beat, then two soft ones.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 3/4 \key e \minor \tempo "Moderato waltz" 4 = 132 \mark \default r4 b'4-.\mp b'4-. | % 1
   r4 b'4-. b'4-. | % 2
   r4 b'4-. b'4-. | % 3
   r4 c''4-. c''4-. | % 4
@@ -1319,8 +1324,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 35" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 35" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses dotted quarters: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key c \major \tempo "Allegretto" 4 = 96 \mark \default r4 c''2--\mp c''4-- | % 1
+\bookpart {  \header { title = "No. 35" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 35" number = "35" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses dotted quarters: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key c \major \tempo "Allegretto" 4 = 96 \mark \default r4 c''2--\mp c''4-- | % 1
   r4 b'2-- b'4-- | % 2
   r4 c''2-- c''4-- | % 3
   r4 c''2-- c''4-- | % 4
@@ -1357,7 +1362,7 @@
   c''4--\!\mp c''2-- c''4-- | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 36" opus = "Keep it light and bouncy, with a steady pulse and the off-beats placed exactly between the beats." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key d \major \tempo "Allegretto" 4 = 106 \mark \default a'4--\mf a'2-- a'4-- | % 1
+\score { \header { piece = "No. 36" number = "36" opus = "Keep it light and bouncy, with a steady pulse and the off-beats placed exactly between the beats." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key d \major \tempo "Allegretto" 4 = 106 \mark \default a'4--\mf a'2-- a'4-- | % 1
   g'4-- g'2-- g'4-- | % 2
   g'4-- g'2-- \breathe g'4-- | % 3
   a'4-- a'2-- a'4-- | % 4
@@ -1395,8 +1400,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 37" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 37" opus = "Listen so no one sticks out: the tune should float and everyone else should support.  This piece uses dotted quarters: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key d \minor \tempo "Adagio" 4 = 50 \mark \default r4 d''2--\pp d''4-- | % 1
+\bookpart {  \header { title = "No. 37" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 37" number = "37" opus = "Listen so no one sticks out: the tune should float and everyone else should support.  This piece uses dotted quarters: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key d \minor \tempo "Adagio" 4 = 50 \mark \default r4 d''2--\pp d''4-- | % 1
   r4 d''2-- d''4-- | % 2
   r4 c''2-- c''4-- | % 3
   r4 cis''2-- cis''4-- | % 4
@@ -1433,7 +1438,7 @@
   r4 d''2--\!\mp d''4-- | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 38" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 3/4 \key g \minor \tempo "Moderato" 4 = 58 \mark \default R1*3/4 | % 1
+\score { \header { piece = "No. 38" number = "38" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 3/4 \key g \minor \tempo "Moderato" 4 = 58 \mark \default R1*3/4 | % 1
   R1*3/4 | % 2
   R1*3/4 | % 3
   R1*3/4 | % 4
@@ -1471,8 +1476,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 39" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 39" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses dotted quarters: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key g \major \tempo "Moderato" 4 = 94 \mark \default r4 g'2--\mp g'4-- | % 1
+\bookpart {  \header { title = "No. 39" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 39" number = "39" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses dotted quarters: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key g \major \tempo "Moderato" 4 = 94 \mark \default r4 g'2--\mp g'4-- | % 1
   r4 a'2-- a'4-- | % 2
   r4 c''2-- c''4-- | % 3
   r4 a'2-- a'4-- | % 4
@@ -1509,7 +1514,7 @@
   g'4--\!\mp g'2-- g'4-- | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 40" opus = "Sing every long note with a warm, connected sound, and let the tune pass between sections like a conversation.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 2/2 \key a \minor \tempo "Adagio" 4 = 64 \mark \default r4 a'2--\p a'4-- | % 1
+\score { \header { piece = "No. 40" number = "40" opus = "Sing every long note with a warm, connected sound, and let the tune pass between sections like a conversation.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 2/2 \key a \minor \tempo "Adagio" 4 = 64 \mark \default r4 a'2--\p a'4-- | % 1
   r4 b'2-- b'4-- | % 2
   r4 c''2-- c''4-- | % 3
   r4 a'2-- a'4-- | % 4
@@ -1547,8 +1552,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 41" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 41" opus = "Open with a big, proud brass sound, answer softly, and bring everyone together for the grand finish: accent the first note of each bar.  This piece uses syncopation: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key c \major \tempo "Moderato" 2 = 50 \mark \default g'2\f g'4 g'4 | % 1
+\bookpart {  \header { title = "No. 41" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 41" number = "41" opus = "Open with a big, proud brass sound, answer softly, and bring everyone together for the grand finish: accent the first note of each bar.  This piece uses syncopation: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key c \major \tempo "Moderato" 2 = 50 \mark \default g'2\f g'4 g'4 | % 1
   g'2 g'2 | % 2
   g'2 \breathe g'4 g'4 | % 3
   g'2 g'2 | % 4
@@ -1585,7 +1590,7 @@
   r4 g'4-.\!\mp r4 g'4-. | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 42" opus = "Shape each phrase: grow toward the middle and settle at the end, and keep your tone even." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key d \major \tempo "Andante" 4 = 62 \mark \default r4 a'2--\p a'4-- | % 1
+\score { \header { piece = "No. 42" number = "42" opus = "Shape each phrase: grow toward the middle and settle at the end, and keep your tone even." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key d \major \tempo "Andante" 4 = 62 \mark \default r4 a'2--\p a'4-- | % 1
   r4 g'2-- g'4-- | % 2
   r4 a'2-- a'4-- | % 3
   r4 a'2-- a'4-- | % 4
@@ -1623,8 +1628,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 43" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 43" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  This piece uses syncopation: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 3/4 \key d \minor \tempo "Andante" 4 = 76 \mark \default R1*3/4 | % 1
+\bookpart {  \header { title = "No. 43" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 43" number = "43" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  This piece uses syncopation: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 3/4 \key d \minor \tempo "Andante" 4 = 76 \mark \default R1*3/4 | % 1
   R1*3/4 | % 2
   R1*3/4 | % 3
   R1*3/4 | % 4
@@ -1661,7 +1666,7 @@
   a'2.--\!\mp | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 44" opus = "Every beat 1 is the strongest: lean into it, and match your note lengths exactly.  It is in a minor key, so listen for the darker colour and watch for accidentals. Watch for the key change in the second phrase." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key g \minor \tempo "Tempo di marcia" 4 = 112 \mark \default r4 bes'4-.\mf r4 bes'4-. | % 1
+\score { \header { piece = "No. 44" number = "44" opus = "Every beat 1 is the strongest: lean into it, and match your note lengths exactly.  It is in a minor key, so listen for the darker colour and watch for accidentals. Watch for the key change in the second phrase." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key g \minor \tempo "Tempo di marcia" 4 = 112 \mark \default r4 bes'4-.\mf r4 bes'4-. | % 1
   r4 a'4-. r4 a'4-. | % 2
   r4 a'4-. r4 a'4-. | % 3
   r4 g'4-. r4 g'4-. | % 4
@@ -1699,8 +1704,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 45" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 45" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses syncopation: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 2/2 \key g \major \tempo "Moderato" 4 = 98 \mark \default r4 b'2--\mp b'4-- | % 1
+\bookpart {  \header { title = "No. 45" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 45" number = "45" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses syncopation: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 2/2 \key g \major \tempo "Moderato" 4 = 98 \mark \default r4 b'2--\mp b'4-- | % 1
   r4 a'2-- a'4-- | % 2
   r4 g'2-- g'4-- | % 3
   r4 g'2-- g'4-- | % 4
@@ -1737,7 +1742,7 @@
   g'4--\!\mp g'2-- g'4-- | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 46" opus = "The dotted rhythms bounce: play the short note short and light.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 6/8 \key a \minor \tempo "Allegro" 4. = 68 \mark \default r8 c''8-.\mf c''8-. r8 c''8-. c''8-. | % 1
+\score { \header { piece = "No. 46" number = "46" opus = "The dotted rhythms bounce: play the short note short and light.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 6/8 \key a \minor \tempo "Allegro" 4. = 68 \mark \default r8 c''8-.\mf c''8-. r8 c''8-. c''8-. | % 1
   r8 b'8-. b'8-. r8 b'8-. b'8-. | % 2
   r8 c''8-. c''8-. r8 c''8-. c''8-. | % 3
   r8 d''8-. d''8-. r8 d''8-. d''8-. | % 4
@@ -1775,8 +1780,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 47" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 47" opus = "Play the off-beats lightly so the groove bounces.  This piece uses syncopation: count them carefully before you play. It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key b \minor \tempo \markup { \bold "Swing!" \concat { "(" \note {8} #UP \note {8} #UP " = " \note {4} #UP \raise #1 \tiny "3" \note {8} #UP ")" } } 4 = 102 \mark \default r4 b'4-.\mf r4 b'4-. | % 1
+\bookpart {  \header { title = "No. 47" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 47" number = "47" opus = "Play the off-beats lightly so the groove bounces.  This piece uses syncopation: count them carefully before you play. It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key b \minor \tempo \markup { \bold "Swing!" \concat { "(" \note {8} #UP \note {8} #UP " = " \note {4} #UP \raise #1 \tiny "3" \note {8} #UP ")" } } 4 = 102 \mark \default r4 b'4-.\mf r4 b'4-. | % 1
   cis''4.-- cis''8-. r2 | % 2
   r4 d''4-. r4 d''4-. | % 3
   cis''4.-- cis''8-. r2 | % 4
@@ -1813,7 +1818,7 @@
   d''4.--\!\mp d''8-. r2 | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 48" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key f \major \tempo "Adagio" 4 = 62 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 48" number = "48" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key f \major \tempo "Adagio" 4 = 62 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -1851,8 +1856,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 49" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 49" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses syncopation: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 2/2 \key bes \major \tempo "Allegro" 4 = 100 \mark \default r4 bes'2--\mp bes'4-- | % 1
+\bookpart {  \header { title = "No. 49" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 49" number = "49" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses syncopation: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 2/2 \key bes \major \tempo "Allegro" 4 = 100 \mark \default r4 bes'2--\mp bes'4-- | % 1
   r4 a'2-- a'4-- | % 2
   r4 bes'2-- bes'4-- | % 3
   r4 a'2-- a'4-- | % 4
@@ -1889,7 +1894,7 @@
   bes'4--\!\mp bes'2-- bes'4-- | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 50" opus = "Shape each phrase: grow toward the middle and settle at the end, and keep your tone even.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key e \minor \tempo "Moderato" 4 = 64 \mark \default r4 b'2--\p b'4-- | % 1
+\score { \header { piece = "No. 50" number = "50" opus = "Shape each phrase: grow toward the middle and settle at the end, and keep your tone even.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key e \minor \tempo "Moderato" 4 = 64 \mark \default r4 b'2--\p b'4-- | % 1
   r4 a'2-- a'4-- | % 2
   r4 b'2-- b'4-- | % 3
   r4 g'2-- g'4-- | % 4
@@ -1927,8 +1932,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 51" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 51" opus = "Feel two big beats to the bar, each in three: lilting and light, never heavy.  This piece uses sixteenth notes: count them carefully before you play. Watch for the key change in the second phrase." } \new Staff { \clef treble \compressMMRests { \time 6/8 \key g \major \tempo "Jig tempo" 4. = 60 \mark \default r8 g'8-.\mf g'8-. r8 g'8-. g'8-. | % 1
+\bookpart {  \header { title = "No. 51" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 51" number = "51" opus = "Feel two big beats to the bar, each in three: lilting and light, never heavy.  This piece uses sixteenth notes: count them carefully before you play. Watch for the key change in the second phrase." } \new Staff { \clef treble \compressMMRests { \time 6/8 \key g \major \tempo "Jig tempo" 4. = 60 \mark \default r8 g'8-.\mf g'8-. r8 g'8-. g'8-. | % 1
   r8 g'8-. g'8-. r8 g'8-. g'8-. | % 2
   r8 g'8-. g'8-. r8 g'8-. g'8-. | % 3
   r8 a'8-. a'8-. r8 a'8-. a'8-. | % 4
@@ -1965,7 +1970,7 @@
   r8 b'8-.\!\mp b'8-. r8 b'8-. b'8-. | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 52" opus = "Swing the eighth notes: long, then short, over a relaxed, steady quarter-note pulse.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key a \minor \tempo "Easy swing" 4 = 124 \mark \default r4 a''4-.\mf r4 a''4-. | % 1
+\score { \header { piece = "No. 52" number = "52" opus = "Swing the eighth notes: long, then short, over a relaxed, steady quarter-note pulse.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key a \minor \tempo "Easy swing" 4 = 124 \mark \default r4 a''4-.\mf r4 a''4-. | % 1
   g''4.-- g''8-. r2 | % 2
   r4 g''4-. r4 g''4-. | % 3
   f''4.-- f''8-. r2 | % 4
@@ -2003,8 +2008,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 53" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 53" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  This piece uses sixteenth notes: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key b \minor \tempo "Moderato" 4 = 72 \mark \default R1*4/4 | % 1
+\bookpart {  \header { title = "No. 53" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 53" number = "53" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  This piece uses sixteenth notes: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key b \minor \tempo "Moderato" 4 = 72 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -2041,7 +2046,7 @@
   d''4--\!\mp d''2-- \breathe d''4-- | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 54" opus = "Sing this like a folk song: relaxed, with the tune clear and the accompaniment never louder than the tune.  Watch for the key change in the second phrase." } \new Staff { \clef treble \compressMMRests { \time 2/4 \key f \major \tempo "Allegretto" 4 = 86 \mark \default r4 f''4-.\mf | % 1
+\score { \header { piece = "No. 54" number = "54" opus = "Sing this like a folk song: relaxed, with the tune clear and the accompaniment never louder than the tune.  Watch for the key change in the second phrase." } \new Staff { \clef treble \compressMMRests { \time 2/4 \key f \major \tempo "Allegretto" 4 = 86 \mark \default r4 f''4-.\mf | % 1
   r4 f''4-. | % 2
   r4 f''4-. | % 3
   r4 g''4-. | % 4
@@ -2079,8 +2084,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 55" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 55" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses sixteenth notes: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key bes \major \tempo "Allegro" 4 = 82 \mark \default r4 bes'2--\mp bes'4-- | % 1
+\bookpart {  \header { title = "No. 55" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 55" number = "55" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses sixteenth notes: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key bes \major \tempo "Allegro" 4 = 82 \mark \default r4 bes'2--\mp bes'4-- | % 1
   r4 bes'2-- bes'4-- | % 2
   r4 a'2-- a'4-- | % 3
   r4 g'2-- g'4-- | % 4
@@ -2117,7 +2122,7 @@
   bes'4--\!\mp bes'2-- bes'4-- | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 56" opus = "Shape each phrase: grow toward the middle and settle at the end, and keep your tone even.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 2/2 \key e \minor \tempo "Moderato" 4 = 60 \mark \default r4 b'2--\p b'4-- | % 1
+\score { \header { piece = "No. 56" number = "56" opus = "Shape each phrase: grow toward the middle and settle at the end, and keep your tone even.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 2/2 \key e \minor \tempo "Moderato" 4 = 60 \mark \default r4 b'2--\p b'4-- | % 1
   r4 c''2-- c''4-- | % 2
   r4 c''2-- c''4-- | % 3
   r4 g'2-- g'4-- | % 4
@@ -2155,8 +2160,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 57" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 57" opus = "Play the short notes short and the accented notes strong, and keep the tempo steady: the drums set the pace.  This piece uses sixteenth notes: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 2/2 \key c \major \tempo "March" 4 = 114 \mark \default r4 g'4-.\mf r4 g'4-. | % 1
+\bookpart {  \header { title = "No. 57" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 57" number = "57" opus = "Play the short notes short and the accented notes strong, and keep the tempo steady: the drums set the pace.  This piece uses sixteenth notes: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 2/2 \key c \major \tempo "March" 4 = 114 \mark \default r4 g'4-.\mf r4 g'4-. | % 1
   r4 g'4-. r4 g'4-. | % 2
   r4 g'4-. r4 g'4-. | % 3
   r4 a'4-. r4 a'4-. | % 4
@@ -2193,7 +2198,7 @@
   r4 g'4-.\!\mp r4 g'4-. | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 58" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance." } \new Staff { \clef treble \compressMMRests { \time 3/4 \key d \major \tempo "Andante" 4 = 62 \mark \default R1*3/4 | % 1
+\score { \header { piece = "No. 58" number = "58" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance." } \new Staff { \clef treble \compressMMRests { \time 3/4 \key d \major \tempo "Andante" 4 = 62 \mark \default R1*3/4 | % 1
   R1*3/4 | % 2
   R1*3/4 | % 3
   R1*3/4 | % 4
@@ -2231,8 +2236,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 59" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 59" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses sixteenth notes: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key d \minor \tempo "Allegretto" 4 = 80 \mark \default r4 f''2--\mp f''4-- | % 1
+\bookpart {  \header { title = "No. 59" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 59" number = "59" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses sixteenth notes: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key d \minor \tempo "Allegretto" 4 = 80 \mark \default r4 f''2--\mp f''4-- | % 1
   r4 g''2-- g''4-- | % 2
   r4 e''2-- e''4-- | % 3
   r4 e''2-- e''4-- | % 4
@@ -2269,7 +2274,7 @@
   a'4--\!\mp a'2-- a'4-- | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 60" opus = "Swing the eighth notes: long, then short, over a relaxed, steady quarter-note pulse.  It is in a minor key, so listen for the darker colour and watch for accidentals. Watch for the key change in the second phrase." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key g \minor \tempo "Medium swing" 4 = 106 \mark \default r4 bes'4-.\mf r4 bes'4-. | % 1
+\score { \header { piece = "No. 60" number = "60" opus = "Swing the eighth notes: long, then short, over a relaxed, steady quarter-note pulse.  It is in a minor key, so listen for the darker colour and watch for accidentals. Watch for the key change in the second phrase." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key g \minor \tempo "Medium swing" 4 = 106 \mark \default r4 bes'4-.\mf r4 bes'4-. | % 1
   a'4.-- a'8-. r2 | % 2
   r4 a'4-. r4 a'4-. | % 3
   g'4.-- g'8-. r2 | % 4
@@ -2307,8 +2312,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 61" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 61" opus = "The dotted rhythms bounce: play the short note short and light.  This piece uses dotted-eighth and sixteenth rhythms: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 6/8 \key bes \major \tempo "Allegro" 4. = 70 \mark \default r8 f''8-.\mf f''8-. r8 f''8-. f''8-. | % 1
+\bookpart {  \header { title = "No. 61" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 61" number = "61" opus = "The dotted rhythms bounce: play the short note short and light.  This piece uses dotted-eighth and sixteenth rhythms: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 6/8 \key bes \major \tempo "Allegro" 4. = 70 \mark \default r8 f''8-.\mf f''8-. r8 f''8-. f''8-. | % 1
   r8 f''8-. f''8-. r8 f''8-. f''8-. | % 2
   r8 f''8-. f''8-. r8 f''8-. f''8-. | % 3
   r8 ees''8-. ees''8-. r8 ees''8-. ees''8-. | % 4
@@ -2345,7 +2350,7 @@
   r8 f''8-.\!\mp f''8-. r8 f''8-. f''8-. | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 62" opus = "Keep the accompaniment short and soft so the tune floats on top.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 3/4 \key d \minor \tempo "Tempo di valse" 4 = 108 \mark \default r4 a'4-.\mp a'4-. | % 1
+\score { \header { piece = "No. 62" number = "62" opus = "Keep the accompaniment short and soft so the tune floats on top.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 3/4 \key d \minor \tempo "Tempo di valse" 4 = 108 \mark \default r4 a'4-.\mp a'4-. | % 1
   r4 bes'4-. bes'4-. | % 2
   r4 g'4-. g'4-. | % 3
   r4 a'4-. a'4-. | % 4
@@ -2383,8 +2388,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 63" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 63" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  This piece uses dotted-eighth and sixteenth rhythms: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 3/4 \key c \major \tempo "Adagio" 4 = 60 \mark \default R1*3/4 | % 1
+\bookpart {  \header { title = "No. 63" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 63" number = "63" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  This piece uses dotted-eighth and sixteenth rhythms: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 3/4 \key c \major \tempo "Adagio" 4 = 60 \mark \default R1*3/4 | % 1
   R1*3/4 | % 2
   R1*3/4 | % 3
   R1*3/4 | % 4
@@ -2421,7 +2426,7 @@
   e''2.--\!\mp | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 64" opus = "Lock your notes to the rhythm section and keep the anticipations on the 'and' of 2 and 4 light and short.  Watch for the key change in the second phrase." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key d \major \tempo "Bossa nova" 4 = 104 \mark \default r8 a'8-.\mf r8 a'8-. r8 a'8-. r8 a'8-. | % 1
+\score { \header { piece = "No. 64" number = "64" opus = "Lock your notes to the rhythm section and keep the anticipations on the 'and' of 2 and 4 light and short.  Watch for the key change in the second phrase." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key d \major \tempo "Bossa nova" 4 = 104 \mark \default r8 a'8-.\mf r8 a'8-. r8 a'8-. r8 a'8-. | % 1
   r8 a'8-. r8 a'8-. r4 a'4-. | % 2
   r8 a'8-. r8 a'8-. r8 a'8-. r8 a'8-. | % 3
   r8 a'8-. r8 a'8-. r4 a'4-. | % 4
@@ -2459,8 +2464,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 65" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 65" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses dotted-eighth and sixteenth rhythms: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 2/2 \key a \minor \tempo "Allegretto" 4 = 98 \mark \default r4 c''2--\mp c''4-- | % 1
+\bookpart {  \header { title = "No. 65" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 65" number = "65" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses dotted-eighth and sixteenth rhythms: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 2/2 \key a \minor \tempo "Allegretto" 4 = 98 \mark \default r4 c''2--\mp c''4-- | % 1
   r4 b'2-- b'4-- | % 2
   r4 c''2-- c''4-- | % 3
   r4 b'2-- b'4-- | % 4
@@ -2497,7 +2502,7 @@
   c''4--\!\mp c''2-- c''4-- | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 66" opus = "Play the off-beats lightly so the groove bounces.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key b \minor \tempo "Medium swing" 4 = 124 \mark \default r4 fis'4-.\mf r4 fis'4-. | % 1
+\score { \header { piece = "No. 66" number = "66" opus = "Play the off-beats lightly so the groove bounces.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key b \minor \tempo "Medium swing" 4 = 124 \mark \default r4 fis'4-.\mf r4 fis'4-. | % 1
   fis'4.-- fis'8-. r2 | % 2
   r4 fis'4-. r4 fis'4-. | % 3
   g'4.-- g'8-. r2 | % 4
@@ -2535,8 +2540,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 67" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 67" opus = "Every beat 1 is the strongest: lean into it, and match your note lengths exactly.  This piece uses dotted-eighth and sixteenth rhythms: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 2/4 \key g \major \tempo "Alla marcia" 4 = 100 \mark \default r8 b'8-.\mf r8 b'8-. | % 1
+\bookpart {  \header { title = "No. 67" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 67" number = "67" opus = "Every beat 1 is the strongest: lean into it, and match your note lengths exactly.  This piece uses dotted-eighth and sixteenth rhythms: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 2/4 \key g \major \tempo "Alla marcia" 4 = 100 \mark \default r8 b'8-.\mf r8 b'8-. | % 1
   r8 b'8-. r8 b'8-. | % 2
   r8 a'8-. r8 a'8-. | % 3
   r8 g'8-. r8 g'8-. | % 4
@@ -2573,7 +2578,7 @@
   r8 b'8-.\!\mp r8 b'8-. | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 68" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key a \major \tempo "Moderato" 4 = 64 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 68" number = "68" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key a \major \tempo "Moderato" 4 = 64 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -2611,8 +2616,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 69" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 69" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses dotted-eighth and sixteenth rhythms: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 2/2 \key fis \minor \tempo "Moderato" 4 = 100 \mark \default r4 cis''2--\mp cis''4-- | % 1
+\bookpart {  \header { title = "No. 69" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 69" number = "69" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses dotted-eighth and sixteenth rhythms: count them carefully before you play." } \new Staff { \clef treble \compressMMRests { \time 2/2 \key fis \minor \tempo "Moderato" 4 = 100 \mark \default r4 cis''2--\mp cis''4-- | % 1
   r4 d''2-- d''4-- | % 2
   r4 e''2-- e''4-- | % 3
   r4 eis''2-- eis''4-- | % 4
@@ -2649,7 +2654,7 @@
   a'4--\!\mp a'2-- a'4-- | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 70" opus = "Feel one big beat to the bar: a light first beat, then two soft ones.  Watch for the key change in the second phrase." } \new Staff { \clef treble \compressMMRests { \time 3/4 \key f \major \tempo "Moderato waltz" 4 = 116 \mark \default r4 a'4-.\mp a'4-. | % 1
+\score { \header { piece = "No. 70" number = "70" opus = "Feel one big beat to the bar: a light first beat, then two soft ones.  Watch for the key change in the second phrase." } \new Staff { \clef treble \compressMMRests { \time 3/4 \key f \major \tempo "Moderato waltz" 4 = 116 \mark \default r4 a'4-.\mp a'4-. | % 1
   r4 a'4-. a'4-. | % 2
   r4 bes'4-. bes'4-. | % 3
   r4 g'4-. g'4-. | % 4
@@ -2687,8 +2692,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 71" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 71" opus = "Lock your notes to the rhythm section and keep the anticipations on the 'and' of 2 and 4 light and short.  Watch for the key change in the second phrase." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key a \major \tempo "Rhumba" 4 = 102 \mark \default r8 a'8-.\mf r8 a'8-. r8 a'8-. r8 a'8-. | % 1
+\bookpart {  \header { title = "No. 71" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 71" number = "71" opus = "Lock your notes to the rhythm section and keep the anticipations on the 'and' of 2 and 4 light and short.  Watch for the key change in the second phrase." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key a \major \tempo "Rhumba" 4 = 102 \mark \default r8 a'8-.\mf r8 a'8-. r8 a'8-. r8 a'8-. | % 1
   r8 a'8-. r8 a'8-. r4 a'4-. | % 2
   r8 b'8-. r8 b'8-. r8 b'8-. r8 b'8-. | % 3
   r8 a'8-. r8 a'8-. r4 a'4-. | % 4
@@ -2725,7 +2730,7 @@
   r8 a''8-.\!\mp r8 a''8-. r4 a''4-. | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 72" opus = "Keep the eighth notes straight and drive with the drums' backbeat on 2 and 4; make the loud sections bigger than the soft ones.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key fis \minor \tempo "Driving rock" 4 = 126 \mark \default r4 fis'4->\mf r4 fis'4-> | % 1
+\score { \header { piece = "No. 72" number = "72" opus = "Keep the eighth notes straight and drive with the drums' backbeat on 2 and 4; make the loud sections bigger than the soft ones.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key fis \minor \tempo "Driving rock" 4 = 126 \mark \default r4 fis'4->\mf r4 fis'4-> | % 1
   r4 fis'4-> r4 fis'4-> | % 2
   r4 gis'4-> r4 gis'4-> | % 3
   r4 gis'4-> r4 gis'8-> gis'8-> | % 4
@@ -2763,8 +2768,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 73" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 73" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key c \major \tempo "Andante" 4 = 62 \mark \default R1*4/4 | % 1
+\bookpart {  \header { title = "No. 73" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 73" number = "73" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key c \major \tempo "Andante" 4 = 62 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -2801,7 +2806,7 @@
   g'4--\!\mp g'2-- g'4-- | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 74" opus = "Every beat 1 is the strongest: lean into it, and match your note lengths exactly.  Watch for the key change in the second phrase." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key d \major \tempo "Tempo di marcia" 4 = 112 \mark \default r4 fis'4-.\mf r4 fis'4-. | % 1
+\score { \header { piece = "No. 74" number = "74" opus = "Every beat 1 is the strongest: lean into it, and match your note lengths exactly.  Watch for the key change in the second phrase." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key d \major \tempo "Tempo di marcia" 4 = 112 \mark \default r4 fis'4-.\mf r4 fis'4-. | % 1
   r4 fis'4-. r4 fis'4-. | % 2
   r4 b'4-. r4 b'4-. | % 3
   r4 b'4-. r4 b'4-. | % 4
@@ -2839,8 +2844,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 75" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 75" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key a \minor \tempo "Moderato" 4 = 88 \mark \default r4 a'2--\mp a'4-- | % 1
+\bookpart {  \header { title = "No. 75" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 75" number = "75" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key a \minor \tempo "Moderato" 4 = 88 \mark \default r4 a'2--\mp a'4-- | % 1
   r4 a'2-- a'4-- | % 2
   r4 b'2-- b'4-- | % 3
   r4 b'2-- b'4-- | % 4
@@ -2877,7 +2882,7 @@
   c''4--\!\mp c''2-- c''4-- | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 76" opus = "Feel one big beat to the bar: a light first beat, then two soft ones.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 3/4 \key b \minor \tempo "Moderato waltz" 4 = 116 \mark \default r4 d''4-.\mp d''4-. | % 1
+\score { \header { piece = "No. 76" number = "76" opus = "Feel one big beat to the bar: a light first beat, then two soft ones.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 3/4 \key b \minor \tempo "Moderato waltz" 4 = 116 \mark \default r4 d''4-.\mp d''4-. | % 1
   r4 cis''4-. cis''4-. | % 2
   r4 b'4-. b'4-. | % 3
   r4 d''4-. d''4-. | % 4
@@ -2915,8 +2920,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 77" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 77" opus = "Open with a big, proud brass sound, answer softly, and bring everyone together for the grand finish: accent the first note of each bar.  Watch for the key change in the second phrase." } \new Staff { \clef treble \compressMMRests { \time 2/2 \key f \major \tempo "Moderato" 2 = 52 \mark \default a'8\f a'4. a'2 | % 1
+\bookpart {  \header { title = "No. 77" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 77" number = "77" opus = "Open with a big, proud brass sound, answer softly, and bring everyone together for the grand finish: accent the first note of each bar.  Watch for the key change in the second phrase." } \new Staff { \clef treble \compressMMRests { \time 2/2 \key f \major \tempo "Moderato" 2 = 52 \mark \default a'8\f a'4. a'2 | % 1
   a'2 a'2 | % 2
   f'8 f'4. f'2 | % 3
   f'2 \breathe f'2 | % 4
@@ -2953,7 +2958,7 @@
   r4 c''4-.\!\mp r4 c''4-. | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 78" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance." } \new Staff { \clef treble \compressMMRests { \time 3/4 \key bes \major \tempo "Adagio" 4 = 58 \mark \default R1*3/4 | % 1
+\score { \header { piece = "No. 78" number = "78" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance." } \new Staff { \clef treble \compressMMRests { \time 3/4 \key bes \major \tempo "Adagio" 4 = 58 \mark \default R1*3/4 | % 1
   R1*3/4 | % 2
   R1*3/4 | % 3
   R1*3/4 | % 4
@@ -2991,8 +2996,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 79" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 79" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key d \minor \tempo "Allegro" 4 = 90 \mark \default r4 f'2--\mp f'4-- | % 1
+\bookpart {  \header { title = "No. 79" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 79" number = "79" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key d \minor \tempo "Allegro" 4 = 90 \mark \default r4 f'2--\mp f'4-- | % 1
   r4 f'2-- f'4-- | % 2
   r4 g'2-- g'4-- | % 3
   r4 e'2-- e'4-- | % 4
@@ -3029,7 +3034,7 @@
   f''4--\!\mp f''2-- f''4-- | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 80" opus = "Keep the eighth notes straight and drive with the drums' backbeat on 2 and 4; make the loud sections bigger than the soft ones.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key e \minor \tempo "Straight eighths" 4 = 126 \mark \default r4 g'4->\mf r4 g'4-> | % 1
+\score { \header { piece = "No. 80" number = "80" opus = "Keep the eighth notes straight and drive with the drums' backbeat on 2 and 4; make the loud sections bigger than the soft ones.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key e \minor \tempo "Straight eighths" 4 = 126 \mark \default r4 g'4->\mf r4 g'4-> | % 1
   r4 g'4-> r4 g'4-> | % 2
   r4 a'4-> r4 a'4-> | % 3
   r4 a'4-> r4 a'8-> a'8-> | % 4
@@ -3067,8 +3072,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 81" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 81" opus = "Every beat 1 is the strongest: lean into it, and match your note lengths exactly.  It is in a minor key, so listen for the darker colour and watch for accidentals. Watch for the key change in the second phrase." } \new Staff { \clef treble \compressMMRests { \time 2/2 \key d \minor \tempo "March" 4 = 108 \mark \default r4 f'4-.\mf r4 f'4-. | % 1
+\bookpart {  \header { title = "No. 81" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 81" number = "81" opus = "Every beat 1 is the strongest: lean into it, and match your note lengths exactly.  It is in a minor key, so listen for the darker colour and watch for accidentals. Watch for the key change in the second phrase." } \new Staff { \clef treble \compressMMRests { \time 2/2 \key d \minor \tempo "March" 4 = 108 \mark \default r4 f'4-.\mf r4 f'4-. | % 1
   r4 f'4-. r4 f'4-. | % 2
   r4 g'4-. r4 g'4-. | % 3
   r4 g'4-. r4 g'4-. | % 4
@@ -3105,7 +3110,7 @@
   r4 a'4-.\!\mp r4 a'4-. | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 82" opus = "Keep it light and bouncy, with a steady pulse and the off-beats placed exactly between the beats.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key e \minor \tempo "Allegro moderato" 4 = 100 \mark \default g''4--\mf g''2-- g''4-- | % 1
+\score { \header { piece = "No. 82" number = "82" opus = "Keep it light and bouncy, with a steady pulse and the off-beats placed exactly between the beats.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key e \minor \tempo "Allegro moderato" 4 = 100 \mark \default g''4--\mf g''2-- g''4-- | % 1
   fis''4-- fis''2-- fis''4-- | % 2
   e''4-- e''2-- e''4-- | % 3
   e''4-- e''2-- \breathe e''4-- | % 4
@@ -3143,8 +3148,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 83" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 83" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance." } \new Staff { \clef treble \compressMMRests { \time 3/4 \key g \major \tempo "Moderato" 4 = 60 \mark \default R1*3/4 | % 1
+\bookpart {  \header { title = "No. 83" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 83" number = "83" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance." } \new Staff { \clef treble \compressMMRests { \time 3/4 \key g \major \tempo "Moderato" 4 = 60 \mark \default R1*3/4 | % 1
   R1*3/4 | % 2
   R1*3/4 | % 3
   R1*3/4 | % 4
@@ -3181,7 +3186,7 @@
   b'2.--\!\mp | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 84" opus = "Open with a big, proud brass sound, answer softly, and bring everyone together for the grand finish: accent the first note of each bar.  Watch for the key change in the second phrase." } \new Staff { \clef treble \compressMMRests { \time 2/2 \key e \major \tempo "Maestoso" 2 = 52 \mark \default b'2.\f b'4 | % 1
+\score { \header { piece = "No. 84" number = "84" opus = "Open with a big, proud brass sound, answer softly, and bring everyone together for the grand finish: accent the first note of each bar.  Watch for the key change in the second phrase." } \new Staff { \clef treble \compressMMRests { \time 2/2 \key e \major \tempo "Maestoso" 2 = 52 \mark \default b'2.\f b'4 | % 1
   b'4 b'4 b'2 | % 2
   b'2. b'4 | % 3
   b'4 b'4 b'2 \breathe | % 4
@@ -3219,8 +3224,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 85" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 85" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 2/2 \key fis \minor \tempo "Allegro" 4 = 92 \mark \default r4 fis'2--\mp fis'4-- | % 1
+\bookpart {  \header { title = "No. 85" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 85" number = "85" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 2/2 \key fis \minor \tempo "Allegro" 4 = 92 \mark \default r4 fis'2--\mp fis'4-- | % 1
   r4 gis'2-- gis'4-- | % 2
   r4 fis'2-- fis'4-- | % 3
   r4 gis'2-- gis'4-- | % 4
@@ -3257,7 +3262,7 @@
   a'4--\!\mp a'2-- a'4-- | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 86" opus = "Lock your notes to the rhythm section and keep the anticipations on the 'and' of 2 and 4 light and short." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key c \major \tempo "Rhumba" 4 = 114 \mark \default r8 g'8-.\mf r8 g'8-. r8 g'8-. r8 g'8-. | % 1
+\score { \header { piece = "No. 86" number = "86" opus = "Lock your notes to the rhythm section and keep the anticipations on the 'and' of 2 and 4 light and short." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key c \major \tempo "Rhumba" 4 = 114 \mark \default r8 g'8-.\mf r8 g'8-. r8 g'8-. r8 g'8-. | % 1
   r8 g'8-. r8 g'8-. r4 g'4-. | % 2
   r8 g'8-. r8 g'8-. r8 g'8-. r8 g'8-. | % 3
   r8 g'8-. r8 g'8-. r4 g'4-. | % 4
@@ -3295,8 +3300,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 87" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 87" opus = "Keep the eighth notes straight and drive with the drums' backbeat on 2 and 4; make the loud sections bigger than the soft ones.  Watch for the key change in the second phrase." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key d \major \tempo "Driving rock" 4 = 112 \mark \default r4 fis'4->\mf r4 fis'4-> | % 1
+\bookpart {  \header { title = "No. 87" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 87" number = "87" opus = "Keep the eighth notes straight and drive with the drums' backbeat on 2 and 4; make the loud sections bigger than the soft ones.  Watch for the key change in the second phrase." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key d \major \tempo "Driving rock" 4 = 112 \mark \default r4 fis'4->\mf r4 fis'4-> | % 1
   r4 g'4-> r4 g'4-> | % 2
   r4 g'4-> r4 g'4-> | % 3
   r4 a'4-> r4 a'8-> a'8-> | % 4
@@ -3333,7 +3338,7 @@
   r4 a'4->\!\mp r4 a'8-> a'8-> | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 88" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key a \minor \tempo "Andante" 4 = 66 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 88" number = "88" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key a \minor \tempo "Andante" 4 = 66 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -3371,8 +3376,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 89" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 89" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 2/2 \key cis \minor \tempo "Allegretto" 4 = 86 \mark \default r4 cis''2--\mp cis''4-- | % 1
+\bookpart {  \header { title = "No. 89" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 89" number = "89" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 2/2 \key cis \minor \tempo "Allegretto" 4 = 86 \mark \default r4 cis''2--\mp cis''4-- | % 1
   r4 cis''2-- cis''4-- | % 2
   r4 cis''2-- cis''4-- | % 3
   r4 bis'2-- bis'4-- | % 4
@@ -3409,7 +3414,7 @@
   e''4--\!\mp e''2-- e''4-- | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 90" opus = "Short notes, bright sound: do not let the tempo drag.  Watch for the key change in the second phrase." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key f \major \tempo "Allegretto" 4 = 106 \mark \default a'4--\mf a'2-- a'4-- | % 1
+\score { \header { piece = "No. 90" number = "90" opus = "Short notes, bright sound: do not let the tempo drag.  Watch for the key change in the second phrase." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key f \major \tempo "Allegretto" 4 = 106 \mark \default a'4--\mf a'2-- a'4-- | % 1
   bes'4-- bes'2-- bes'4-- | % 2
   bes'4-- bes'2-- bes'4-- | % 3
   c''4-- c''2-- \breathe c''4-- | % 4
@@ -3447,8 +3452,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 91" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 91" opus = "Play the short notes short and the accented notes strong, and keep the tempo steady: the drums set the pace.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 2/4 \key fis \minor \tempo "Alla marcia" 4 = 106 \mark \default r8 fis''8-.\mf r8 fis''8-. | % 1
+\bookpart {  \header { title = "No. 91" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 91" number = "91" opus = "Play the short notes short and the accented notes strong, and keep the tempo steady: the drums set the pace.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 2/4 \key fis \minor \tempo "Alla marcia" 4 = 106 \mark \default r8 fis''8-.\mf r8 fis''8-. | % 1
   r8 fis''8-. r8 fis''8-. | % 2
   r8 fis''8-. r8 fis''8-. | % 3
   r8 fis''8-. r8 fis''8-. | % 4
@@ -3485,7 +3490,7 @@
   r8 a'8-.\!\mp r8 a'8-. | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 92" opus = "Short notes, bright sound: do not let the tempo drag.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key b \minor \tempo "Vivace" 4 = 110 \mark \default d''4--\mf d''2-- d''4-- | % 1
+\score { \header { piece = "No. 92" number = "92" opus = "Short notes, bright sound: do not let the tempo drag.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key b \minor \tempo "Vivace" 4 = 110 \mark \default d''4--\mf d''2-- d''4-- | % 1
   cis''4-- cis''2-- cis''4-- | % 2
   g''4-- g''2-- g''4-- | % 3
   g''4-- g''2-- \breathe g''4-- | % 4
@@ -3523,8 +3528,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 93" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 93" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key g \major \tempo "Adagio" 4 = 62 \mark \default R1*4/4 | % 1
+\bookpart {  \header { title = "No. 93" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 93" number = "93" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key g \major \tempo "Adagio" 4 = 62 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -3561,7 +3566,7 @@
   g'4--\!\mp g'2-- g'4-- | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 94" opus = "Open with a big, proud brass sound, answer softly, and bring everyone together for the grand finish: accent the first note of each bar.  Watch for the key change in the second phrase." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key e \major \tempo "Allegro maestoso" 2 = 50 \mark \default gis'2.\f gis'4 | % 1
+\score { \header { piece = "No. 94" number = "94" opus = "Open with a big, proud brass sound, answer softly, and bring everyone together for the grand finish: accent the first note of each bar.  Watch for the key change in the second phrase." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key e \major \tempo "Allegro maestoso" 2 = 50 \mark \default gis'2.\f gis'4 | % 1
   gis'2 gis'2 | % 2
   gis'2. gis'4 | % 3
   a'2 \breathe a'2 | % 4
@@ -3599,8 +3604,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 95" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 95" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key fis \minor \tempo "Allegretto" 4 = 84 \mark \default r4 fis'2--\mp fis'4-- | % 1
+\bookpart {  \header { title = "No. 95" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 95" number = "95" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key fis \minor \tempo "Allegretto" 4 = 84 \mark \default r4 fis'2--\mp fis'4-- | % 1
   r4 fis'2-- fis'4-- | % 2
   r4 fis'2-- fis'4-- | % 3
   r4 gis'2-- gis'4-- | % 4
@@ -3637,7 +3642,7 @@
   a'4--\!\mp a'2-- a'4-- | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 96" opus = "Sing every long note with a warm, connected sound, and let the tune pass between sections like a conversation.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 2/2 \key b \minor \tempo "Andante" 4 = 70 \mark \default r4 fis'2--\p fis'4-- | % 1
+\score { \header { piece = "No. 96" number = "96" opus = "Sing every long note with a warm, connected sound, and let the tune pass between sections like a conversation.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 2/2 \key b \minor \tempo "Andante" 4 = 70 \mark \default r4 fis'2--\p fis'4-- | % 1
   r4 g'2-- g'4-- | % 2
   r4 fis'2-- fis'4-- | % 3
   r4 fis'2-- fis'4-- | % 4
@@ -3675,8 +3680,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 97" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 97" opus = "Lock your notes to the rhythm section and keep the anticipations on the 'and' of 2 and 4 light and short.  Watch for the key change in the second phrase." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key g \major \tempo "Bossa nova" 4 = 108 \mark \default r8 g'8-.\mf r8 g'8-. r8 g'8-. r8 g'8-. | % 1
+\bookpart {  \header { title = "No. 97" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 97" number = "97" opus = "Lock your notes to the rhythm section and keep the anticipations on the 'and' of 2 and 4 light and short.  Watch for the key change in the second phrase." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key g \major \tempo "Bossa nova" 4 = 108 \mark \default r8 g'8-.\mf r8 g'8-. r8 g'8-. r8 g'8-. | % 1
   r8 g'8-. r8 g'8-. r4 g'4-. | % 2
   r8 g'8-. r8 g'8-. r8 g'8-. r8 g'8-. | % 3
   r8 fis'8-. r8 fis'8-. r4 fis'4-. | % 4
@@ -3713,7 +3718,7 @@
   r8 b'8-.\!\mp r8 b'8-. r4 b'4-. | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 98" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance." } \new Staff { \clef treble \compressMMRests { \time 3/4 \key e \major \tempo "Moderato" 4 = 60 \mark \default R1*3/4 | % 1
+\score { \header { piece = "No. 98" number = "98" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance." } \new Staff { \clef treble \compressMMRests { \time 3/4 \key e \major \tempo "Moderato" 4 = 60 \mark \default R1*3/4 | % 1
   R1*3/4 | % 2
   R1*3/4 | % 3
   R1*3/4 | % 4
@@ -3751,8 +3756,8 @@
  \bar "|." } }
  } }
 
-\bookpart {  \header { title = "No. 99" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 99" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key fis \minor \tempo "Moderato" 4 = 88 \mark \default r4 a'2--\mp a'4-- | % 1
+\bookpart {  \header { title = "No. 99" instrument = \markup { Tenor Saxophone — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\score { \header { piece = "No. 99" number = "99" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key fis \minor \tempo "Moderato" 4 = 88 \mark \default r4 a'2--\mp a'4-- | % 1
   r4 fis'2-- fis'4-- | % 2
   r4 fis'2-- fis'4-- | % 3
   r4 eis'2-- eis'4-- | % 4
@@ -3789,7 +3794,7 @@
   a'4--\!\mp a'2-- a'4-- | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 100" opus = "Play the short notes short and the accented notes strong, and keep the tempo steady: the drums set the pace.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 2/4 \key b \minor \tempo "Alla marcia" 4 = 116 \mark \default r8 d''8-.\mf r8 d''8-. | % 1
+\score { \header { piece = "No. 100" number = "100" opus = "Play the short notes short and the accented notes strong, and keep the tempo steady: the drums set the pace.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 2/4 \key b \minor \tempo "Alla marcia" 4 = 116 \mark \default r8 d''8-.\mf r8 d''8-. | % 1
   r8 d''8-. r8 d''8-. | % 2
   r8 e''8-. r8 e''8-. | % 3
   r8 e''8-. r8 e''8-. | % 4

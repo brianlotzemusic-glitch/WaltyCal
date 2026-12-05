@@ -54,6 +54,28 @@ def part_bars(built, part, asg, concert_view=False):
         bars.append(norm_rests(out, cx) if voice in ("sd", "bd", "tp", "ax") else out)
     return bars
 
+def absorb_long(out, cx):
+    """bass drum only: a hit on beat 1 (or beat 3 of 4/4) that is followed by silent beats is written as one longer note instead of a quarter plus rests
+    (half note, dotted half or whole note), because that is the simpler thing to read: the quarter-note rests between the hits disappear"""
+    T = cx.meter.ticks; cells = rest_cells(cx); even = all(g == 12 for s, g in cells)
+    hits = [x for x in out if x.drum]
+    if not hits or any(x.roll for x in hits): return out
+    new = []
+    for i, x in enumerate(hits):
+        nxt = hits[i + 1].t if i + 1 < len(hits) else T; gap = nxt - x.t; d = x.dur
+        if even and cells:
+            if x.t == 0 and gap >= 48 and T == 48: d = 48
+            elif x.t == 0 and gap >= 36 and T in (36, 48): d = 36
+            elif x.t % 24 == 0 and gap >= 24: d = 24
+        elif x.t == 0 and gap >= 36 and T == 36: d = 36
+        new.append(PE(x.t, max(d, x.dur) if d != x.dur else x.dur, drum=x.drum, art=x.art, stk=x.stk))
+    res = []; t = 0
+    for x in new:
+        if x.t > t: res.append(PE(t, x.t - t))
+        res.append(x); t = x.t + x.dur
+    if t < T: res.append(PE(t, T - t))
+    return res
+
 def rest_cells(cx):
     """the grid rests and hits are written on: quarter notes in simple meters (cut time included), the meter's own groups in compound / irregular meters"""
     T = cx.meter.ticks
@@ -156,7 +178,7 @@ def ly_events(evs, cx, drum_staff, dyn_pending, extra):
             if e.w is None and not e.drum: return f"r{d}"
             _m = {"sn": "sn", "rim": "ss", "bd": "bd", "cym": "cymc", "cymr": "cymr", "ride": "cymr", "tri": "tri", "tamb": "tamb", "mar": "mar", "wbh": "wbh"}; _n = [_m[x] for x in e.drum.split("+")]
             name = _n[0] if len(_n) == 1 else "<" + " ".join(_n) + ">"
-            pre = "\\slashedGrace sn8 " if e.grace == 1 else "\\grace { sn32[ sn32] } " if e.grace == 2 else ""
+            pre = "\\acciaccatura sn8 " if e.grace == 1 else "\\appoggiatura { sn32[ sn32] } " if e.grace == 2 else ""        # flam: slashed grace note slurred to its main note; drag: two small slurred notes
             lab = f'^\\markup {{ \\tiny \\bold "{e.lbl}" }}' if e.lbl else ""
             if e.stk:
                 opp = "l" if e.stk == "R" else "r"; txt = (opp * e.grace if e.grace else "") + e.stk
@@ -226,7 +248,7 @@ def merge_mm(bars):
         i = j
     return out
 
-def staff_music(built, part, bars, concert_view, with_marks, compress, drum_kind=None, quiet=False, as_list=False):
+def staff_music(built, part, bars, concert_view, with_marks, compress, drum_kind=None, quiet=False, as_list=False, sound=None, sink=None):
     """the LilyPond music of one staff for one example (all bars)."""
     plan = _dyn_plan(built); out = []; cur_dyn = None; pend_end = False
     hs_open = False
@@ -240,6 +262,7 @@ def staff_music(built, part, bars, concert_view, with_marks, compress, drum_kind
         if cx.mark and not quiet: pre.append("\\mark \\default")
         p = plan.get(cx.n, {})
         sounding = any(e.w is not None or e.drum for e in evs)
+        if sound is not None: sounding = sound[bi]
         dyn = p.get("dyn") if p.get("dyn") != cur_dyn else None
         hs = p.get("hs") if (sounding and p.get("hs")) else None
         he = bool(p.get("he")) and sounding and hs_open
@@ -249,7 +272,9 @@ def staff_music(built, part, bars, concert_view, with_marks, compress, drum_kind
         if hs: hs_open = True
         if he: hs_open = False
         if quiet: dyn = hs = txt = None; he = False
-        body, _ = ly_events(evs, cx, drum_kind is not None, [dyn if sounding else None, hs, he, txt], None)
+        if sink is not None:                       # dynamics are collected and written in a voice of their own (see _drum_pair_staff)
+            sink.append((dyn if sounding else None, hs, he, txt)); body, _ = ly_events(evs, cx, drum_kind is not None, [None, None, False, None], None)
+        else: body, _ = ly_events(evs, cx, drum_kind is not None, [dyn if sounding else None, hs, he, txt], None)
         out.append((" ".join(pre) + " " + body + f" | % {cx.n}").strip())
         if (bi + 1) % 8 == 0 and bi + 1 < len(bars): out[-1] += "\n  \\break"
     return out if as_list else "\n  ".join(merge_mm(out))
@@ -264,10 +289,15 @@ PARTS_PAPER = r"""
   score-system-spacing = #'((basic-distance . 12) (minimum-distance . 9) (padding . 2) (stretchability . 0))
   markup-system-spacing = #'((basic-distance . 6) (minimum-distance . 4) (padding . 1) (stretchability . 0))
   score-markup-spacing = #'((basic-distance . 9) (minimum-distance . 6) (padding . 1) (stretchability . 0))
-  scoreTitleMarkup = \markup { \column { \vspace #1.5
-       \fill-line { \fontsize #6 \fromproperty #'header:piece }
-       \vspace #0.2
-       \override #'(line-width . 118) \fontsize #-1 \italic \wordwrap-field #'header:opus \vspace #0.6 } }
+  scoreTitleMarkup = \markup { \column { \vspace #1.6
+       \override #'(baseline-skip . 2.4) \line {
+         \override #'(font-name . "TeX Gyre Schola Bold") \fontsize #10 \fromproperty #'header:number
+         \hspace #1.2 \with-color #(x11-color 'grey55) \override #'(thickness . 1.6) \draw-line #'(0 . 4.6) \hspace #1.4
+         \column { \vspace #0.15
+           \with-color #(x11-color 'grey35) \fontsize #-1 \bold "FOCUS"
+           \vspace #0.25
+           \override #'(line-width . 112) \fontsize #-0.5 \wordwrap-field #'header:opus } }
+       \vspace #0.5 \with-color #(x11-color 'grey70) \draw-hline \vspace #0.4 } }
   bookTitleMarkup = ##f
   oddHeaderMarkup = \markup { \fill-line { \bold \fromproperty #'header:instrument \fromproperty #'page:page-number-string } }
   evenHeaderMarkup = \markup { \fill-line { \bold \fromproperty #'header:instrument \fromproperty #'page:page-number-string } }
@@ -294,12 +324,13 @@ def _bookpart_header(built, part_title, footer, year=None):
 def _score_header(built, part=None):
     from perc_notes import note_for
     txt = note_for(built.piece, part.name, built.piece.blurb) if part else built.piece.blurb
-    return f'\\header {{ piece = "No. {built.piece.num}" opus = "{esc(txt)}" }}'
+    return f'\\header {{ piece = "No. {built.piece.num}" number = "{built.piece.num}" opus = "{esc(txt)}" }}'
 
-FOOTER = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music"
+FOOTER = "Hudson Beat · The Daily Read"
 
 def instrument_markup(name):
-    return name.replace(" in Bb", " in B\\flat").replace(", Bb)", ", B\\flat)").replace("(", " (").replace("  ", " ")
+    FL = '\\concat { B \\override #\'(font-name . "FreeSerif Bold") "♭" }'
+    return name.replace(" in Bb", " in " + FL).replace(", Bb)", ", " + FL + ")").replace("(", " (").replace("  ", " ")
 
 # Standard band notation on ONE five-line staff with the percussion clef: snare on the third space (stems up), bass drum on the bottom space (stems down),
 # crash / ride / other aux as x noteheads above the staff (stems up with the snare). Positions: lines are -4 -2 0 2 4, spaces -3 -1 1 3, above the staff 5.
@@ -322,7 +353,7 @@ def merge_percussion(built, sd_part, bd_part, asg):
         def mk(ht, d, h):
             if isinstance(h, PE): return PE(ht, d, drum=h.drum, art=h.art, grace=h.grace, stk=h.stk)
             return PE(ht, d, drum="+".join(sorted(set(h["n"]), key=lambda x: ["sn", "rim", "cym", "cymr"].index(x) if x in ("sn", "rim", "cym", "cymr") else 9)), art=h["art"], roll=h["roll"], grace=h.get("grace", 0), lbl=h.get("lbl", ""), stk=h.get("stk", ""))
-        def line(hits):
+        def line(hits, absorb=False):
             """simple, legible drum rhythm: there is no sustain, so a hit is written as the beat unit (quarter note on a beat, eighths when the beat is divided,
             an eighth after an eighth rest on an offbeat); rests only fill whole silent beats and the offbeat before a hit, never the tail of a note.
             Rolls keep their written length."""
@@ -356,17 +387,49 @@ def merge_percussion(built, sd_part, bd_part, asg):
                     d = next(x for x in ((18, 12, 6, 3) if g == 18 else (12, 6, 3)) if x <= room and o % x == 0)
                     out.append(mk(t, d, hits[t]))
                     if room > d: out.append(PE(t + d, room - d))
+            if absorb and out: out = absorb_long(out, cx)
             return norm_rests(out, cx) if out else [PE(0, T)]
-        upper.append(line(up)); lower.append(line(dn))
+        upper.append(line(up)); lower.append(line(dn, True))
     return upper, lower
 
 def _pair_music(built, sd_part, bd_part, asg, with_marks=True):
     up_bars, dn_bars = merge_percussion(built, sd_part, bd_part, asg)
-    return (staff_music(built, sd_part, up_bars, False, with_marks, True, "sd", False, True), staff_music(built, bd_part, dn_bars, False, False, True, "bd", True, True))
+    if not with_marks:
+        return (staff_music(built, sd_part, up_bars, False, False, True, "sd", False, True), staff_music(built, bd_part, dn_bars, False, False, True, "bd", True, True), None)
+    sound = [any(x.drum for x in u) or any(x.drum for x in d) for u, d in zip(up_bars, dn_bars)]
+    sink = []
+    up = staff_music(built, sd_part, up_bars, False, True, True, "sd", False, True, sound, sink)
+    dn = staff_music(built, bd_part, dn_bars, False, False, True, "bd", True, True)
+    firsts = [min([x.t for x in u if x.drum] + [x.t for x in d if x.drum] + [10 ** 6]) for u, d in zip(up_bars, dn_bars)]
+    return up, dn, (sink, firsts)
+
+def _skips(n):
+    """a span of n ticks as written skips"""
+    out = []
+    for v in (48, 36, 24, 18, 12, 9, 6, 3):
+        while n >= v: out.append(f"s{DUR[v]}"); n -= v
+    return out
+
+def _dyn_voice(built, dyn):
+    """one bar after another of skips; the dynamic (and any hairpin or text) sits on the skip that starts at the bar's first hit of EITHER drum, so it is
+    written below the first note, whichever voice plays it"""
+    sink, firsts = dyn; bars = []
+    for (d, hs, he, txt), cx, f in zip(sink, built.bars, firsts):
+        T = cx.meter.ticks; tok = ""
+        if he: tok += "\\!"
+        if d: tok += f"\\{d}"
+        if hs: tok += "\\<" if hs == "cresc" else "\\>"
+        if txt: tok += f'^\\markup {{ \\italic "{txt}" }}'
+        if not tok: bars.append(" ".join(_skips(T))); continue
+        f = f if f < T else 0
+        parts = (_skips(f) if f else []) + _skips(T - f)
+        parts[len(_skips(f)) if f else 0] += tok
+        bars.append(" ".join(parts))
+    return "\n  ".join(bars)
 
 def _drum_pair_staff(built, sd_part, bd_part, asg, name="", with_marks=True):
     import re
-    up, dn = _pair_music(built, sd_part, bd_part, asg, with_marks); ups, bars2 = [], []
+    up, dn, dyn = _pair_music(built, sd_part, bd_part, asg, with_marks); ups, bars2 = [], []
     for u, d in zip(up, dn):
         d = d.replace("\\break", "")
         ur, dr = "R1*" in u.split("|")[0], "R1*" in d.split("|")[0]
@@ -376,8 +439,8 @@ def _drum_pair_staff(built, sd_part, bd_part, asg, name="", with_marks=True):
         ups.append(u); bars2.append(d)
     up = merge_mm(ups); bars2 = merge_mm(bars2)
     w = f"\\override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table {PAIRSTYLE})" + ((f' instrumentName = {name}' if name.startswith("\\markup") else f' instrumentName = "{name}"') if name else "")
-    return (f"\\new DrumStaff \\with {{ {w} }} << \\new DrumVoice {{ \\voiceOne \\override Rest.staff-position = #3 \\override MultiMeasureRest.staff-position = #2 \\override DynamicLineSpanner.direction = #DOWN \\drummode {{ \\compressMMRests {{ " + "\n  ".join(up) + "\n \\bar \"|.\" } } } "
-            f"\\new DrumVoice {{ \\voiceTwo \\override Rest.staff-position = #-4.5 \\override MultiMeasureRest.staff-position = #-3 \\drummode {{ " + "\n  ".join(bars2) + "\n \\bar \"|.\" } } >>")
+    return (f"\\new DrumStaff \\with {{ {w} }} << \\new DrumVoice {{ \\voiceOne \\override Slur.direction = #DOWN \\override Slur.height-limit = #0.45 \\override Rest.staff-position = #3 \\override MultiMeasureRest.staff-position = #2 \\override DynamicLineSpanner.direction = #DOWN \\drummode {{ \\compressMMRests {{ " + "\n  ".join(up) + "\n \\bar \"|.\" } } } "
+            f"\\new DrumVoice {{ \\voiceTwo \\override Rest.staff-position = #-5.2 \\override MultiMeasureRest.staff-position = #-3 \\drummode {{ " + "\n  ".join(bars2) + "\n \\bar \"|.\" } } " + (("\\new DrumVoice { \\dynamicDown \\drummode { " + _dyn_voice(built, dyn) + " } } ") if dyn else "") + ">>")
 
 AXSTYLE = "'((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))"
 AUXNAME = "Auxiliary Percussion"
@@ -425,8 +488,13 @@ SCORE_PAPER = r"""
 \paper { paper-width = 17\in paper-height = 11\in left-margin = 0.7\in right-margin = 0.6\in top-margin = 0.45\in bottom-margin = 0.5\in
   indent = 2.6\cm short-indent = 0 ragged-right = ##f ragged-bottom = ##f systems-per-page = 1 page-breaking = #ly:minimal-breaking
   bookTitleMarkup = ##f
-  scoreTitleMarkup = \markup { \column { \line { \fontsize #3 \bold \fromproperty #'header:piece }
-       \fontsize #-1 \wordwrap-field #'header:opus \vspace #0.2 } }
+  scoreTitleMarkup = \markup { \column {
+       \override #'(baseline-skip . 2.4) \line {
+         \override #'(font-name . "TeX Gyre Schola Bold") \fontsize #5 \fromproperty #'header:number
+         \hspace #1 \with-color #(x11-color 'grey55) \override #'(thickness . 1.4) \draw-line #'(0 . 3.4) \hspace #1
+         \column { \with-color #(x11-color 'grey35) \fontsize #-1 \bold "FOCUS"
+           \override #'(line-width . 190) \fontsize #-1 \wordwrap-field #'header:opus } }
+       \vspace #0.3 } }
   oddFooterMarkup = \markup { \fill-line { \fontsize #-2 \fromproperty #'header:footer } }
   evenFooterMarkup = \markup { \fill-line { \fontsize #-2 \fromproperty #'header:footer } } }
 \layout { \context { \Score \override BarNumber.break-visibility = #end-of-line-invisible barNumberVisibility = #all-bar-numbers-visible

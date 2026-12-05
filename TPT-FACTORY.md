@@ -314,8 +314,10 @@ exact title (read-only, once a day) and recorded in `live-url`; the Mac-owned `u
 - `WAITING`: nothing; the Mac hasn't tried yet. `PAUSED-ALL` (no allow line): a person paused everything; leave it.
 
 ## Rotation (keeps usage low)
-The dispatcher re-reads its whole conversation on every step. On the first shift of each month, after the builds, it starts
-its replacement: `create_session` (claude-code-remote; load with ToolSearch) with source_url
+The dispatcher re-reads its whole conversation on every step, so a long-running session costs more every shift (owner, 5 Dec 2026:
+usage is too high). Rotate when EITHER (a) it is the first shift of a month OR (b) your own context has passed 350,000 tokens: at the start of every
+shift call `get_session` (claude-code-remote) with no session_id and read external_metadata.context_usage.used_tokens. After the builds, start
+your replacement: `create_session` (claude-code-remote; load with ToolSearch) with source_url
 https://github.com/brianlotzemusic-glitch/WaltyCal, source_revision `shop-factory`, model `claude-sonnet-5-5`, title
 "TpT factory (Mon YYYY)", and a prompt that only syncs, pushes one LOG line and replies "ready". When that line is on the
 branch, `create_trigger` with the same cron and prompt as the current shift routine (the enabled one named "TpT factory: shifts…" in `list_triggers`; read it with `get_trigger`) and
