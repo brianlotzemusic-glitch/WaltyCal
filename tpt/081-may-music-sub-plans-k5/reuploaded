@@ -1,20 +1,20 @@
 {
-  "at": "2026-12-04T18:20:08.942Z",
+  "at": "2026-12-05T17:20:35.741Z",
   "tool": "tools/tpt.js reupload",
   "url": "https://www.teacherspayteachers.com/Product/May-Music-Sub-Plans-K-5-AAPI-Heritage-Instruments-Spring-No-Prep-No-Tech-18518940",
-  "marker_sha256": "617364df8802ed97b62f9c7a8d0b446c1400678cb069d964ff9b431a543a81bc",
+  "marker_sha256": "4e6ee4bd5b33c27f47addd7e9d82b7c72c4717353dfb1f8e1c1fc6c3e7d0a40a",
   "files": [
     {
       "slot": "product",
       "file": "may-music-sub-plans-k5.pdf",
-      "bytes": 2045435,
-      "sha256": "5aff71dd9abb323d20bb390a40a7ef6fd869899e37febf5a2a3b718627231e84"
+      "bytes": 2045021,
+      "sha256": "69a56a4e9afb627eb97bf5530e1d7090eac950d3ed138d45991482b5f4bb3659"
     },
     {
       "slot": "preview",
       "file": "may-music-sub-plans-k5-PREVIEW.pdf",
       "bytes": 99466,
-      "sha256": "f6fe00af38632ed35758733ab90ca73e3896416b26bb7cc5324b669c6270d4c1",
+      "sha256": "1f286ab7a66a55f0124af0026d0c78301898c2ce75b1908bd401e749263cea3e",
       "not_uploaded": "TpT already had a file of exactly this size"
     },
     {
@@ -42,15 +42,22 @@
       "sha256": "09ffd9f72d0811e699580d71918e6c93b7bb8dd4ac09fbf54a13dbf1f679ee9c"
     }
   ],
-  "fix": [],
+  "fix": [
+    "description"
+  ],
+  "fix_verified": {
+    "description_chars": 3889,
+    "description_sha256": "c134faa81aeb267fd53e0fd2f672849c00804a0005cd3af08a6c02d8dcc12565",
+    "verified_on_public_page": true
+  },
   "verified_by": "file cards on the edit page",
   "verdicts": [
     {
       "slot": "product",
       "file": "may-music-sub-plans-k5.pdf",
       "verdict": "match",
-      "before": "MayMusicSubPlansK5AAPIHeritageInstrumentsSpringNoPrepNoTech.pdf Last updated: Nov 26, 2026 at 8:52 AM EST See Revision History 1.96 MB",
-      "after": "maymusicsubplansk5.pdf Last updated: Nov 26, 2026 at 8:52 AM EST See Revision History 1.95 MB"
+      "before": "MayMusicSubPlansK5AAPIHeritageInstrumentsSpringNoPrepNoTech.pdf Last updated: Dec 4, 2026 at 1:20 PM EST See Revision History 1.95 MB",
+      "after": "maymusicsubplansk5.pdf Last updated: Dec 4, 2026 at 1:20 PM EST See Revision History 1.95 MB"
     },
     {
       "slot": "preview",
@@ -63,29 +70,29 @@
       "slot": "thumb1",
       "file": "cover.png",
       "verdict": "match",
-      "before": "Main Cover cover.png (45.71 kB) Last updated: Nov 26, 2026 at 9:52 AM EST",
-      "after": "Cancel Main Cover cover.png (45.71 kB) Last updated: Dec 4, 2026 at 2:19 PM EST"
+      "before": "Main Cover cover.png (45.71 kB) Last updated: Dec 4, 2026 at 2:19 PM EST",
+      "after": "Cancel Main Cover cover.png (45.71 kB) Last updated: Dec 5, 2026 at 1:20 PM EST"
     },
     {
       "slot": "thumb2",
       "file": "preview-1.png",
       "verdict": "match",
-      "before": "Thumbnail (Optional) preview1.png (36.56 kB) Last updated: Nov 26, 2026 at 9:52 AM EST",
-      "after": "Cancel Thumbnail (Optional) preview1.png (36.56 kB) Last updated: Dec 4, 2026 at 2:19 PM EST"
+      "before": "Thumbnail (Optional) preview1.png (36.56 kB) Last updated: Dec 4, 2026 at 2:19 PM EST",
+      "after": "Cancel Thumbnail (Optional) preview1.png (36.56 kB) Last updated: Dec 5, 2026 at 1:20 PM EST"
     },
     {
       "slot": "thumb3",
       "file": "preview-2.png",
       "verdict": "match",
-      "before": "Thumbnail (Optional) preview2.png (37.69 kB) Last updated: Nov 26, 2026 at 9:52 AM EST",
-      "after": "Cancel Thumbnail (Optional) preview2.png (37.69 kB) Last updated: Dec 4, 2026 at 2:19 PM EST"
+      "before": "Thumbnail (Optional) preview2.png (37.69 kB) Last updated: Dec 4, 2026 at 2:19 PM EST",
+      "after": "Cancel Thumbnail (Optional) preview2.png (37.69 kB) Last updated: Dec 5, 2026 at 1:20 PM EST"
     },
     {
       "slot": "thumb4",
       "file": "preview-3.png",
       "verdict": "match",
-      "before": "Thumbnail (Optional) preview3.png (38.53 kB) Last updated: Nov 26, 2026 at 9:52 AM EST",
-      "after": "Cancel Thumbnail (Optional) preview3.png (38.53 kB) Last updated: Dec 4, 2026 at 2:19 PM EST"
+      "before": "Thumbnail (Optional) preview3.png (38.53 kB) Last updated: Dec 4, 2026 at 2:19 PM EST",
+      "after": "Cancel Thumbnail (Optional) preview3.png (38.53 kB) Last updated: Dec 5, 2026 at 1:20 PM EST"
     }
   ],
   "save": "TpT answered the save (POST 302 https://www.teacherspayteachers.com/itemsDigital/editNext/18518940)"

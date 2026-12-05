@@ -1,20 +1,21 @@
 {
-  "at": "2026-12-04T18:17:11.018Z",
+  "at": "2026-12-05T17:17:38.350Z",
   "tool": "tools/tpt.js reupload",
   "url": "https://www.teacherspayteachers.com/Product/February-Music-Sub-Plans-K-5-Black-History-Month-Musicians-No-Prep-No-Tech-18490935",
-  "marker_sha256": "a8dc777e6caf318bc9918d8aa4bd7b4e7924b747da8824f2d1fba5c012a9dfcb",
+  "marker_sha256": "ae309c64ece22aa2cb791fdb29a4ad3dcd5e313bfc50f578fdcf8b1c4a2638c1",
   "files": [
     {
       "slot": "product",
       "file": "february-music-sub-plans-k5.pdf",
-      "bytes": 1766544,
-      "sha256": "5497d9df86f7ce93825bea52457679075f432a44db006e433fd2eba9d4509b0f"
+      "bytes": 1766126,
+      "sha256": "7ce65851507c0c986f961cc2af69f20cd192f4fb6898e1fb16baecb17f3e858d"
     },
     {
       "slot": "preview",
       "file": "february-music-sub-plans-k5-PREVIEW.pdf",
       "bytes": 99605,
-      "sha256": "6de68c0713f3d8301e9950a09fa202c0e344e6c6f16d1e84f67c0711bec1b881"
+      "sha256": "f76375fc046303bba7eff02eb401afa4d9ff5c17a3d5d9c9eebf69f463023b0e",
+      "not_uploaded": "TpT already had a file of exactly this size"
     },
     {
       "slot": "thumb1",
@@ -41,50 +42,57 @@
       "sha256": "0c752218c37192e7e1f4830e7ab6d8612d1522df480a382b8fd46104772b6d5c"
     }
   ],
-  "fix": [],
+  "fix": [
+    "description"
+  ],
+  "fix_verified": {
+    "description_chars": 3360,
+    "description_sha256": "894160c3efb1c9e075e9cce20c4960e480a1bc901261bea31e55a0759ff77738",
+    "verified_on_public_page": true
+  },
   "verified_by": "file cards on the edit page",
   "verdicts": [
     {
       "slot": "product",
       "file": "february-music-sub-plans-k5.pdf",
       "verdict": "match",
-      "before": "FebruaryMusicSubPlansK5BlackHistoryMonthMusiciansNoPrepNoTech.pdf Last updated: Nov 24, 2026 at 8:45 AM EST See Revision History 1.69 MB",
-      "after": "februarymusicsubplansk5.pdf Last updated: Nov 24, 2026 at 8:45 AM EST See Revision History 1.68 MB"
+      "before": "FebruaryMusicSubPlansK5BlackHistoryMonthMusiciansNoPrepNoTech.pdf Last updated: Dec 4, 2026 at 1:17 PM EST See Revision History 1.68 MB",
+      "after": "februarymusicsubplansk5.pdf Last updated: Dec 4, 2026 at 1:17 PM EST See Revision History 1.68 MB"
     },
     {
       "slot": "preview",
       "file": "february-music-sub-plans-k5-PREVIEW.pdf",
       "verdict": "match",
-      "before": "Preview demoFebruaryMusicSubPlansK5BlackHistoryMonthMusiciansNoPrepNoTech18490935.pdf (97.28 kB) Last updated: Nov 24, 2026 at 8:45 AM EST See Revision History",
-      "after": "Preview februarymusicsubplansk5PREVIEW.pdf (97.27 kB) Last updated: Dec 4, 2026 at 1:17 PM EST See Revision History"
+      "before": "Preview demoFebruaryMusicSubPlansK5BlackHistoryMonthMusiciansNoPrepNoTech18490935.pdf (97.27 kB) Last updated: Dec 4, 2026 at 1:17 PM EST See Revision History",
+      "after": "Preview demoFebruaryMusicSubPlansK5BlackHistoryMonthMusiciansNoPrepNoTech18490935.pdf (97.27 kB) Last updated: Dec 4, 2026 at 1:17 PM EST See Revision History"
     },
     {
       "slot": "thumb1",
       "file": "cover.png",
       "verdict": "match",
-      "before": "Main Cover cover.png (42.56 kB) Last updated: Nov 24, 2026 at 9:45 AM EST",
-      "after": "Cancel Main Cover cover.png (42.56 kB) Last updated: Dec 4, 2026 at 2:16 PM EST"
+      "before": "Main Cover cover.png (42.56 kB) Last updated: Dec 4, 2026 at 2:16 PM EST",
+      "after": "Cancel Main Cover cover.png (42.56 kB) Last updated: Dec 5, 2026 at 1:17 PM EST"
     },
     {
       "slot": "thumb2",
       "file": "preview-1.png",
       "verdict": "match",
-      "before": "Thumbnail (Optional) preview1.png (34.69 kB) Last updated: Nov 24, 2026 at 9:45 AM EST",
-      "after": "Cancel Thumbnail (Optional) preview1.png (34.69 kB) Last updated: Dec 4, 2026 at 2:16 PM EST"
+      "before": "Thumbnail (Optional) preview1.png (34.69 kB) Last updated: Dec 4, 2026 at 2:16 PM EST",
+      "after": "Cancel Thumbnail (Optional) preview1.png (34.69 kB) Last updated: Dec 5, 2026 at 1:17 PM EST"
     },
     {
       "slot": "thumb3",
       "file": "preview-2.png",
       "verdict": "match",
-      "before": "Thumbnail (Optional) preview2.png (36.61 kB) Last updated: Nov 24, 2026 at 9:45 AM EST",
-      "after": "Cancel Thumbnail (Optional) preview2.png (36.61 kB) Last updated: Dec 4, 2026 at 2:17 PM EST"
+      "before": "Thumbnail (Optional) preview2.png (36.61 kB) Last updated: Dec 4, 2026 at 2:17 PM EST",
+      "after": "Cancel Thumbnail (Optional) preview2.png (36.61 kB) Last updated: Dec 5, 2026 at 1:17 PM EST"
     },
     {
       "slot": "thumb4",
       "file": "preview-3.png",
       "verdict": "match",
-      "before": "Thumbnail (Optional) preview3.png (38.17 kB) Last updated: Nov 24, 2026 at 9:45 AM EST",
-      "after": "Cancel Thumbnail (Optional) preview3.png (38.18 kB) Last updated: Dec 4, 2026 at 2:17 PM EST"
+      "before": "Thumbnail (Optional) preview3.png (38.18 kB) Last updated: Dec 4, 2026 at 2:17 PM EST",
+      "after": "Cancel Thumbnail (Optional) preview3.png (38.18 kB) Last updated: Dec 5, 2026 at 1:17 PM EST"
     }
   ],
   "save": "TpT answered the save (POST 302 https://www.teacherspayteachers.com/itemsDigital/editNext/18490935)"

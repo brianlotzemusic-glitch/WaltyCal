@@ -1,38 +1,31 @@
 {
-  "ran_at": "2026-12-05T14:46:01.953Z",
+  "ran_at": "2026-12-05T18:23:33.952Z",
   "published": [],
   "failed": [],
   "needs_login": false,
   "paused": false,
   "pending_before": [],
   "reupload": {
-    "ran_at": "2026-12-05T14:46:02.103Z",
+    "ran_at": "2026-12-05T18:23:34.372Z",
     "replaced": [
       {
-        "item": "007-music-sub-plans-k5",
-        "url": "https://www.teacherspayteachers.com/Product/Music-Sub-Plans-K-5-5-No-Prep-Emergency-Days-No-Tech-Worksheets-Games-17914739",
-        "files": 6
+        "item": "093-color-by-note-growing-bundle",
+        "url": "https://www.teacherspayteachers.com/Product/Color-By-Note-Growing-Bundle-6-Music-Coloring-Sets-Rhythm-Notes-Gr-1-6-18628333",
+        "files": 0
       },
       {
-        "item": "008-dmp1-beat-from-nothing",
-        "url": "https://www.teacherspayteachers.com/Product/Beat-From-Nothing-Logic-Pro-Drum-Programming-Unit-High-School-Music-Tech-17921029",
-        "files": 6
+        "item": "096-dmp2-projects-bundle",
+        "url": "https://www.teacherspayteachers.com/Product/Logic-Pro-Projects-Bundle-13-Music-Production-Projects-High-School-18559312",
+        "files": 0
       },
       {
-        "item": "074-winter-holiday-music-mega-bundle",
-        "url": "https://www.teacherspayteachers.com/Product/Music-Mega-Bundle-23-Resources-Rhythm-Color-by-Note-Games-Gr-K-6-18475132",
+        "item": "099-holiday-logic-pro-project-pack-vol1",
+        "url": "https://www.teacherspayteachers.com/Product/Logic-Pro-Project-Pack-Volume-1-8-Music-Production-Projects-High-School-18568638",
         "files": 0
       }
     ],
     "failed": [],
-    "waiting": [
-      "077-february-music-sub-plans-k5",
-      "081-may-music-sub-plans-k5",
-      "091-year-long-music-sub-plans-bundle",
-      "093-color-by-note-growing-bundle",
-      "096-dmp2-projects-bundle",
-      "099-holiday-logic-pro-project-pack-vol1"
-    ],
+    "waiting": [],
     "skipped": [
       "030-dmp1-units-1-6-bundle: tpt-bundle"
     ],
