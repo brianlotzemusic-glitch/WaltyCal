@@ -257,4 +257,7 @@ def perc_bar2(c, style, spec):
     if ax and plan["aux_label"] != inst:
         ax[0].lbl = AUX_NAME[inst]; plan["aux_label"] = inst; plan["aux_used"].append(inst)
     out["ax"] = ax
+    # drums are not marked staccato or tenuto and the bass drum carries no accents: only the snare's and the aux's accents stay (fewer marks, easier to read)
+    for e in out["sd"] + ax: e.art = ">" if ">" in e.art else ""
+    for e in out["bd"]: e.art = ""
     return out
