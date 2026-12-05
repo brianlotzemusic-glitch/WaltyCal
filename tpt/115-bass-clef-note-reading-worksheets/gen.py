@@ -1,19 +1,19 @@
 #!/usr/bin/env python3
-"""Treble Clef Note Reading Worksheets (TpT 113): build the resource and verify it.
+"""Bass Clef Note Reading Worksheets (TpT 115): build the resource and verify it. Companion of 113 (Treble Clef).
 
     python3 gen.py           build everything (PDFs, PNGs, UPLOAD.md, tpt.json) into this folder
     python3 gen.py --check   verify every note, answer, count, drawing, page, font and file
 
-25 pages: cover, teacher page, treble clef reference (line and space names, Every Good Boy Does Fine, FACE, ledger notes), 15 worksheets in 3 levels
-  Level 1 (5 pages)  the five lines (E G B D F), the four spaces (F A C E), lines and spaces together, line or space?, up and down the staff
-  Level 2 (4 pages)  middle C and D below the staff, G A B above it, above and below, the whole range C to B
+25 pages: cover, teacher page, bass clef reference (line and space names, Good Boys Do Fine Always, All Cows Eat Grass, ledger notes), 15 worksheets in 3 levels
+  Level 1 (5 pages)  the five lines (G B D F A), the four spaces (A C E G), lines and spaces together, line or space?, up and down the staff
+  Level 2 (4 pages)  low C, D, E, F below the staff, B and middle C above it, above and below, the whole range C to C
   Level 3 (6 pages)  mixed reading, spell the word (2 sheets), draw the note, write the word in notes, read the note patterns
 then a 10-point check, an "I can" page, 3 answer-key pages, thank-you and terms.
 
-Range of the whole product: C4 (middle C, on the first ledger line below the staff) up to B5 (above the first ledger line above the staff), quarter notes only, naturals only.
-Everything is drawn in code (Bravura treble clef and note heads, staff lines, ledger lines and stems as SVG lines). Stems go down for notes on or above the middle line (B4)
+Range of the whole product: C2 (second ledger line below the staff) up to C4 (middle C, first ledger line above), quarter notes only, naturals only.
+Everything is drawn in code (Bravura bass clef and note heads, staff lines, ledger lines and stems as SVG lines). Stems go down for notes on or above the middle line (D3)
 and up for notes below it. Every answer (note names, line or space, spelled words, scores) is derived from the drawn positions: `--check` re-reads each drawn staff from its
-coordinates (staff lines, notehead centre, ledger lines, stems) with its own walk up the musical alphabet from the bottom line E4, and compares the result with the data the
+coordinates (staff lines, F clef origin, notehead centre, ledger lines, stems) with its own walk up the musical alphabet from the bottom line G2, and compares the result with the data the
 page was built from, the blanks, the prompts and the answer-key text. No pictures of real-world objects: only notation, letters, numbers and geometric shapes.
 """
 import json
@@ -36,7 +36,7 @@ FONTS = os.path.join(TPT, "fonts")
 BUILD = os.path.join(HERE, "build")
 RENDER_JS = os.path.join(TPT, "tools", "render.js")
 
-SLUG = "treble-clef-note-reading-worksheets"
+SLUG = "bass-clef-note-reading-worksheets"
 PDF = os.path.join(HERE, f"{SLUG}.pdf")
 PREVIEW_PDF = os.path.join(HERE, f"{SLUG}-PREVIEW.pdf")
 COVER_PNG = os.path.join(HERE, "cover.png")
@@ -47,15 +47,15 @@ TPT_JSON = os.path.join(HERE, "tpt.json")
 STORE = "Brian Lotze"
 BRAND = "Hudson Beat"
 YEAR = 2026
-ACCENT = "#5CC1BC"            # this product's single accent (clear teal)
-TITLE = "Treble Clef"
+ACCENT = "#F0A64B"            # this product's single accent (warm amber; 113 treble is teal)
+TITLE = "Bass Clef"
 SUBTITLE = "Note Reading Worksheets"
 PRICE = "4.50"
-LISTING_TITLE = "Treble Clef Note Reading Worksheets | Lines and Spaces, Ledger Lines | Gr 2-5"
+LISTING_TITLE = "Bass Clef Note Reading Worksheets | Lines and Spaces, Ledger Lines | Gr 3-8"
 TAGS = ["Worksheets", "Printables", "Activities", "Assessment", "Homework"]
-GRADES = ["2nd-grade", "3rd-grade", "4th-grade", "5th-grade"]
+GRADES = ["3rd-grade", "5th-grade", "6th-grade", "8th-grade"]
 SUBJECTS = ["Music"]
-SEED = 113
+SEED = 115
 N_PAGES = 25
 
 # ---------------------------------------------------------------- font metrics
@@ -98,17 +98,20 @@ def gbox(cp):
 
 
 
-# ---------------------------------------------------------------- pitches (treble clef; half = half-spaces above the bottom line E4: line 1 = 0, space 1 = 1, ... line 5 = 8)
+# ---------------------------------------------------------------- pitches (bass clef; half = half-spaces above the bottom line G2: line 1 = 0, space 1 = 1, ... line 5 = 8)
 LETTERS = "CDEFGAB"
-RANGE_ALL = "C4 D4 E4 F4 G4 A4 B4 C5 D5 E5 F5 G5 A5 B5".split()       # the whole product: middle C up to B above the staff
-LINE_NOTES = "E4 G4 B4 D5 F5".split()                                  # Every Good Boy Does Fine
-SPACE_NOTES = "F4 A4 C5 E5".split()                                    # FACE
-BELOW_NOTES = ["C4", "D4"]                                             # middle C (1st ledger line below) and D (space under the bottom line)
-ABOVE_NOTES = ["G5", "A5", "B5"]                                       # G (space above the top line), A (on the 1st ledger line above), B (above that ledger line)
-STAFF_RANGE = RANGE_ALL[2:11]                                          # E4 .. F5
-MNEMONIC = ["Every", "Good", "Boy", "Does", "Fine"]
-CLEF_CP = 0xE050
+RANGE_ALL = "C2 D2 E2 F2 G2 A2 B2 C3 D3 E3 F3 G3 A3 B3 C4".split()     # the whole product: low C (2nd ledger line below) up to middle C (1st ledger line above)
+LINE_NOTES = "G2 B2 D3 F3 A3".split()                                  # Good Boys Do Fine Always
+SPACE_NOTES = "A2 C3 E3 G3".split()                                    # All Cows Eat Grass
+BELOW_NOTES = ["C2", "D2", "E2", "F2"]                                 # C on the 2nd ledger line, D between the ledger lines, E on the 1st ledger line, F in the space under the bottom line
+ABOVE_NOTES = ["B3", "C4"]                                             # B in the space above the top line, middle C on the 1st ledger line above
+STAFF_RANGE = RANGE_ALL[4:13]                                          # G2 .. A3
+MNEMONIC = ["Good", "Boys", "Do", "Fine", "Always"]
+MNEMONIC_SP = ["All", "Cows", "Eat", "Grass"]
+CLEF_CP = 0xE062
 HEAD_CP = 0xE0A4
+LOW, HIGH = -4, 10             # half-step of the lowest and highest note (C2, C4)
+CLEF_LINE_Y = -3.0             # the F clef is drawn with its origin on line 4 (F3), between its two dots
 
 
 def dia(p):
@@ -116,7 +119,7 @@ def dia(p):
 
 
 def half(p):
-    return dia(p) - dia("E4")
+    return dia(p) - dia("G2")
 
 
 def stem_up(h):
@@ -132,17 +135,17 @@ def ledger_halves(h):
 
 
 def hint(p):
-    """The short hint printed with a draw-the-note prompt: it makes (letter, hint) point at exactly one pitch of C4..B5."""
+    """The short hint printed with a draw-the-note prompt: it makes (letter, hint) point at exactly one pitch of C2..C4."""
     h = half(p)
-    return {-2: "middle C", -1: "just below the staff", 9: "just above the staff", 10: "on the ledger line above", 11: "above the ledger line"}.get(
-        h, "low" if p in ("E4", "F4") else "high" if p in ("E5", "F5") else "")
+    return {-4: "2nd ledger line below", -3: "between ledger lines", -2: "ledger line below", -1: "just below the staff", 9: "just above the staff", 10: "middle C"}.get(
+        h, "low" if p in ("G2", "A2") else "high" if p in ("G3", "A3") else "")
 
 
 def pos_text(p):
     h = half(p)
     if 0 <= h <= 8:
         return f"line {h // 2 + 1}" if h % 2 == 0 else f"space {(h + 1) // 2}"
-    return {-2: "ledger line below", -1: "below the staff", 9: "above the staff", 10: "ledger line above", 11: "above the ledger line"}[h]
+    return {-4: "2nd ledger line", -3: "between ledgers", -2: "ledger line", -1: "below the staff", 9: "above the staff", 10: "middle C"}[h]
 
 
 def line_or_space(h):
@@ -190,13 +193,13 @@ class Fig:
 
 
 def build_row(notes, n, W):
-    """One treble staff W staff spaces wide with n note slots; notes = pitches to draw in the first len(notes) slots (quarter notes)."""
+    """One bass staff W staff spaces wide with n note slots; notes = pitches to draw in the first len(notes) slots (quarter notes)."""
     f = Fig()
     xe = W - 1.2
     spc = (xe - 0.6 - X0) / n
     for i in range(5):
         f.line(0, -i, W, -i, SW, "sl")
-    f.glyph(CLEF_CP, 0.5 - gbox(CLEF_CP)[0], -1.0, "cf")                 # the G clef curls round the second line (G4)
+    f.glyph(CLEF_CP, 0.5 - gbox(CLEF_CP)[0], CLEF_LINE_Y, "cf")           # the F clef: its two dots sit either side of line 4 (F3)
     f.line(xe, -4, xe, 0, SW, "bl")
     f.rect(xe + 0.55, -4, 0.5, 4, "tk")
     for i, p in enumerate(notes):
@@ -237,6 +240,15 @@ def up_for(rows):
     return math.ceil((max(ink_up(r) for r in rows) + 0.55) * 10) / 10
 
 
+def ink_down(notes):
+    """How far (staff spaces) the ink of a staff row with these notes reaches below the bottom line."""
+    return build_row(notes, max(1, len(notes)), 50).bb[3]
+
+
+def down_for(rows):
+    return max(BELOW, math.ceil((max(ink_down(r) for r in rows) + 0.6) * 10) / 10)
+
+
 # ---------------------------------------------------------------- one worksheet row
 BOXH = 19.0
 BELOW = 2.2           # staff spaces from the bottom line to the top of whatever sits under the staff
@@ -254,23 +266,25 @@ def letter_dims(fsize, hints=False):
     return lb, (lb + 13 + 4 if hints else lb + 0.24 * fsize + 4)
 
 
-def row_height(up, s, mode, hints=False, fsize=15):
-    base = (up + BELOW) * s
+def row_height(up, s, mode, hints=False, fsize=15, dn=BELOW):
+    base = (up + dn) * s
     extra = {"name": BOXH + 8, "spell": BOXH + 8, "spell2": BOXH + 32, "ls": 19 + BOXH + 8}.get(mode)
     if extra is None:
         extra = letter_dims(fsize, hints and mode == "draw")[1] + 5
     return base + extra
 
 
-def staff_row(pid, notes, n, y, s, xl, wpt, up, mode, kind="row", prompts=None, hints=None, num=None, fsize=15):
+def staff_row(pid, notes, n, y, s, xl, wpt, up, mode, kind="row", prompts=None, hints=None, num=None, fsize=15, dn=None):
     """One staff row with its clef and notes plus whatever the mode puts under the staff:
     name: a box under each note. ls: L / S circles and a box. spell: boxes and a word box on the right. spell2: boxes and a word line below.
     draw: a prompt letter (and hint) under each empty slot. keydraw / letters: the letter under each note. Returns (svg, height)."""
+    if dn is None:
+        dn = down_for([notes]) if notes else BELOW
     ys = y + up * s
     f = build_row(notes, n, wpt / s)
-    zone = (xl - 8, y, wpt + 16, (up + BELOW) * s)
+    zone = (xl - 8, y, wpt + 16, (up + dn) * s)
     g, tx, ty = put(f, pid, xl, ys, s, zone, kind)
-    below = ys + BELOW * s
+    below = ys + dn * s
     out = [g]
     if num is not None:
         out.append(num_badge(xl - 20, ys, num, pid))
@@ -300,14 +314,14 @@ def staff_row(pid, notes, n, y, s, xl, wpt, up, mode, kind="row", prompts=None, 
             if mode == "draw" and hints and hints[i]:
                 hs = fit_size(hints[i], SS6, f.spc * s - 6, 9.5, 8.0)
                 out.append(ftext(cx, below + lb + 13, hints[i], hs, SS6, 600, "Source Sans 3", "middle", fill="#333", cell=cell, cls="hn", ident=pid, extra=f'data-i="{i}"'))
-    return "".join(out), row_height(up, s, mode, bool(hints), fsize)
+    return "".join(out), row_height(up, s, mode, bool(hints), fsize, dn)
 
 
 # ---------------------------------------------------------------- independent decoding of a drawn row (nothing here uses the data the page was built from)
 def walk_pitch(h):
-    """Name of the note h half-spaces above the bottom line (E4), found by stepping up or down the musical alphabet one line or space at a time."""
+    """Name of the note h half-spaces above the bottom line (G2), found by stepping up or down the musical alphabet one line or space at a time."""
     seq = "ABCDEFG"
-    i, octv, n = seq.index("E"), 4, h
+    i, octv, n = seq.index("G"), 2, h
     while n > 0:
         i = (i + 1) % 7
         if seq[i] == "C":
@@ -332,8 +346,8 @@ def decode_row(g, inner):
     if len(set(xs_)) != 1:
         errs.append("the five staff lines do not have the same length")
     clefs = els(inner, "text", "cf")
-    if len(clefs) != 1 or clefs[0]["data-cp"] != f"{CLEF_CP:X}" or abs(float(clefs[0]["y"]) - (yb - 1.0)) > 0.01:
-        errs.append("the treble clef must be the G clef (U+E050) with its origin on line 2 (G4)")
+    if len(clefs) != 1 or clefs[0]["data-cp"] != f"{CLEF_CP:X}" or abs(float(clefs[0]["y"]) - (yb - 3.0)) > 0.01:
+        errs.append("the bass clef must be the F clef (U+E062) with its origin on line 4 (F3), between its two dots")
     heads = sorted(els(inner, "text", "nh"), key=lambda a: float(a["x"]))
     stems, leds = els(inner, "line", "sm"), els(inner, "line", "ld")
     n0, spc = X0, float(g["data-spc"])
@@ -549,40 +563,40 @@ def P(s):
     return s.split()
 
 
-WORDS_B = [("CAB", P("C5 A4 B4")), ("BAG", P("B4 A4 G4")), ("FACE", P("F4 A4 C5 E5")), ("BEAD", P("B4 E5 A4 D5")), ("DEAF", P("D5 E5 A4 F4")), ("EGG", P("E4 G4 G4"))]
-WORDS_C = [("ADD", P("A4 D4 D5")), ("CAGE", P("C4 A4 G5 E5")), ("BADGE", P("B5 A5 D5 G4 E4")), ("FADE", P("F5 A4 D4 E5")), ("FED", P("F4 E4 D4")), ("ACE", P("A5 C5 E4"))]
-WORDS_E = [("FACE", P("F4 A4 C5 E5")), ("BEAD", P("B4 E5 A4 D5")), ("CAGE", P("C5 A4 G4 E5")), ("BADGE", P("B4 A4 D5 G4 E4")), ("DEAF", P("D5 E5 A4 F4"))]
-D_STAFF = [P("E4 A4 D5 F5"), P("G4 C5 F4 B4"), P("E5 C5 A4 F4")]
-D_LEDGER = [P("C4 G5 A5 D4"), P("B5 D4 C4 A5")]
+WORDS_B = [("CAB", P("C3 A2 B2")), ("BAG", P("B2 A2 G2")), ("FACE", P("F3 A3 C3 E3")), ("BEAD", P("B2 E3 A2 D3")), ("DEAF", P("D3 E3 A2 F3")), ("EGG", P("E3 G2 G3"))]
+WORDS_C = [("ADD", P("A2 D2 D3")), ("CAGE", P("C2 A2 G3 E3")), ("BADGE", P("B3 A3 D3 G2 E2")), ("FADE", P("F3 A2 D2 E3")), ("FED", P("F2 E2 D2")), ("ACE", P("A3 C4 E3"))]
+WORDS_E = [("FACE", P("F3 A3 C3 E3")), ("BEAD", P("B2 E3 A2 D3")), ("CAGE", P("C3 A2 G2 E3")), ("BADGE", P("B2 A2 D3 G2 E3")), ("DEAF", P("D3 E3 A2 F3"))]
+D_STAFF = [P("G2 C3 F3 B2"), P("A3 D3 G2 E3"), P("G3 E3 C3 A2")]
+D_LEDGER = [P("C2 B3 E2 C4"), P("C4 D2 F2 B3")]
 
-AS_NAME = P("B4 F5 C5 G4")
-AS_LED = P("C4 A5")
-AS_WORDS = [("FADE", P("F4 A4 D5 E5")), ("BEG", P("B4 E5 G4"))]
-AS_DRAW = P("F5 D4")
+AS_NAME = P("B2 F3 C3 G3")
+AS_LED = P("C4 D2")
+AS_WORDS = [("FADE", P("F3 A2 D3 E3")), ("BEG", P("B2 E3 G2"))]
+AS_DRAW = P("F3 E2")
 AS_POINTS = len(AS_NAME) + len(AS_LED) + len(AS_WORDS) + len(AS_DRAW)
 
 HOW = {
-    "1A": "<b>Name the notes on the lines.</b> Every note here sits on a line. Count the lines from the bottom: they are <b>E G B D F</b>, as in <b>E</b>very <b>G</b>ood <b>B</b>oy <b>D</b>oes <b>F</b>ine. "
+    "1A": "<b>Name the notes on the lines.</b> Every note here sits on a line. Count the lines from the bottom: they are <b>G B D F A</b>, as in <b>G</b>ood <b>B</b>oys <b>D</b>o <b>F</b>ine <b>A</b>lways. "
           "Write the letter name in the box under each note.",
-    "1B": "<b>Name the notes in the spaces.</b> Every note here sits in a space. Count the spaces from the bottom: they spell <b>F A C E</b>, the word <b>FACE</b>. "
+    "1B": "<b>Name the notes in the spaces.</b> Every note here sits in a space. Count the spaces from the bottom: they are <b>A C E G</b>, as in <b>A</b>ll <b>C</b>ows <b>E</b>at <b>G</b>rass. "
           "Write the letter name in the box under each note.",
-    "1C": "<b>Lines and spaces together.</b> Some notes sit on a line and some sit in a space. Think <b>Every Good Boy Does Fine</b> for the lines and <b>FACE</b> for the spaces. "
+    "1C": "<b>Lines and spaces together.</b> Some notes sit on a line and some sit in a space. Think <b>Good Boys Do Fine Always</b> for the lines and <b>All Cows Eat Grass</b> for the spaces. "
           "Write the letter name in the box under each note.",
     "1D": "<b>Line or space?</b> For each note, circle <b>L</b> if it sits on a line or <b>S</b> if it sits in a space. Then write its letter name in the box.",
     "1E": "<b>Up and down the staff.</b> Each row steps up or down, one line or space at a time, so the letters go up or down the musical alphabet <b>A B C D E F G</b>. "
           "Write the name of every note.",
-    "2A": "<b>Below the staff.</b> <b>Middle C</b> sits on its own little line, a ledger line, under the staff. <b>D</b> sits in the space just below the bottom line. "
+    "2A": "<b>Below the staff.</b> <b>F</b> sits in the space just below the bottom line. <b>E</b> sits on the first ledger line, <b>D</b> sits between the two ledger lines and <b>C</b> sits on the second ledger line. "
           "Some notes on the staff are mixed in. Write the name of every note.",
-    "2B": "<b>Above the staff.</b> <b>G</b> sits in the space just above the top line. <b>A</b> sits on a ledger line above that, and <b>B</b> sits just above the ledger line. "
+    "2B": "<b>Above the staff.</b> <b>B</b> sits in the space just above the top line. <b>Middle C</b> sits on its own little line, a ledger line, above that. "
           "Some notes on the staff are mixed in. Write the name of every note.",
     "2C": "<b>Above and below.</b> Notes can sit above the staff, below it, and on it. Look for the ledger lines, then write the name of every note.",
-    "2D": "<b>The whole range, C to B.</b> Each row steps up or down, so say the letters as you go. The notes run from middle C up to B above the staff. "
+    "2D": "<b>The whole range, C to C.</b> Each row steps up or down, so say the letters as you go. The notes run from low C, two ledger lines below the staff, up to middle C above it. "
           "Write the name of every note.",
     "3A": "<b>Mixed reading.</b> Notes on the lines, in the spaces and on ledger lines are all mixed together. Write the name of every note.",
     "3B": "<b>Spell the word.</b> The notes in each row spell a word. Write the letter name in the box under each note, then write the whole word in the word box.",
     "3C": "<b>Spell the word, round 2.</b> Some of these words use notes above and below the staff. Write the letter name under each note, then write the word in the word box.",
-    "3D": "<b>Draw the note.</b> Draw a quarter note for each letter: a filled-in note head on the right line or space, with a stem. Stem rule: on or above the middle line (B) "
-          "the stem goes <b>down</b>, below it the stem goes <b>up</b>. <b>E</b> and <b>F</b> say low or high. In part B, use the hint.",
+    "3D": "<b>Draw the note.</b> Draw a quarter note for each letter: a filled-in note head on the right line or space, with a stem. Stem rule: on or above the middle line (D) "
+          "the stem goes <b>down</b>, below it the stem goes <b>up</b>. <b>G</b> and <b>A</b> say low or high. In part B, use the hint.",
     "3E": "<b>Write the word in notes.</b> Draw a quarter note on the staff for each letter to spell the word. A letter can be drawn in more than one place; any right letter counts. "
           "Stem rule: down on or above the middle line, up below it.",
     "3F": "<b>Read the note patterns.</b> The notes in each row move by steps and skips. Write the name of every note.",
@@ -593,17 +607,17 @@ SHEETS = [
     dict(id="1B", level=1, kind="name", name="Notes in the Spaces", rows=mk_rows(SPACE_NOTES, 5, 8, "1B"), s=8.5, short="Notes in the spaces"),
     dict(id="1C", level=1, kind="name", name="Lines and Spaces", rows=mk_rows(STAFF_RANGE, 5, 8, "1C"), s=8.5, short="Lines and spaces"),
     dict(id="1D", level=1, kind="ls", name="Line or Space?", rows=mk_rows(STAFF_RANGE, 4, 7, "1D"), s=8.5, short="Line or space?"),
-    dict(id="1E", level=1, kind="name", name="Up and Down the Staff", rows=[run("E4", 1), run("F5", -1), run("F4", 1), run("E5", -1), P("E4 G4 B4 D5 F5 D5 B4 G4")], s=8.5, short="Up and down"),
-    dict(id="2A", level=2, kind="name", name="Below the Staff", rows=mk_rows(P("C4 D4 E4 F4 G4"), 5, 8, "2A", must=("C4", "D4")), s=8.5, short="Below the staff"),
-    dict(id="2B", level=2, kind="name", name="Above the Staff", rows=mk_rows(P("D5 E5 F5 G5 A5 B5"), 5, 8, "2B", must=("G5", "A5", "B5")), s=8.5, short="Above the staff"),
-    dict(id="2C", level=2, kind="name", name="Above and Below", rows=mk_rows(RANGE_ALL, 5, 8, "2C", min_out=3), s=8.5, short="Above and below"),
-    dict(id="2D", level=2, kind="name", name="The Whole Range, C to B", rows=[run("C4", 1), run("C5", -1), run("G4", 1), run("B5", -1), run("A4", 1)], s=8.5, short="Whole range C to B"),
-    dict(id="3A", level=3, kind="name", name="Mixed Reading", rows=mk_rows(RANGE_ALL, 5, 8, "3A", min_out=2), s=8.5, short="Mixed reading"),
+    dict(id="1E", level=1, kind="name", name="Up and Down the Staff", rows=[run("G2", 1), run("A3", -1), run("A2", 1), run("G3", -1), P("G2 B2 D3 F3 A3 F3 D3 B2")], s=8.5, short="Up and down"),
+    dict(id="2A", level=2, kind="name", name="Below the Staff", rows=mk_rows(P("C2 D2 E2 F2 G2 A2 B2"), 5, 8, "2A", must=("C2", "D2", "E2")), s=8.0, short="Below the staff"),
+    dict(id="2B", level=2, kind="name", name="Above the Staff", rows=mk_rows(P("E3 F3 G3 A3 B3 C4"), 5, 8, "2B", must=("B3", "C4")), s=8.5, short="Above the staff"),
+    dict(id="2C", level=2, kind="name", name="Above and Below", rows=mk_rows(RANGE_ALL, 5, 8, "2C", min_out=3), s=8.0, short="Above and below"),
+    dict(id="2D", level=2, kind="name", name="The Whole Range, C to C", rows=[run("C2", 1), run("C4", -1), run("E2", 1), run("B3", -1), run("D2", 1)], s=8.0, short="Whole range C to C"),
+    dict(id="3A", level=3, kind="name", name="Mixed Reading", rows=mk_rows(RANGE_ALL, 5, 8, "3A", min_out=2), s=8.0, short="Mixed reading"),
     dict(id="3B", level=3, kind="spell", name="Spell the Word", words=WORDS_B, rows=[r for _, r in WORDS_B], s=7.0, short="Spell the word"),
     dict(id="3C", level=3, kind="spell", name="Spell the Word, Round 2", words=WORDS_C, rows=[r for _, r in WORDS_C], s=7.0, short="Spell the word 2"),
     dict(id="3D", level=3, kind="draw", name="Draw the Note", rows=D_STAFF + D_LEDGER, s=7.0, short="Draw the note"),
-    dict(id="3E", level=3, kind="words", name="Write the Word in Notes", words=WORDS_E, rows=[r for _, r in WORDS_E], s=8.0, short="Write the word in notes"),
-    dict(id="3F", level=3, kind="name", name="Read the Note Patterns", rows=mk_rows(RANGE_ALL, 5, 8, "3F", min_out=2, max_jump=3), s=8.5, short="Note patterns"),
+    dict(id="3E", level=3, kind="words", name="Write the Word in Notes", words=WORDS_E, rows=[r for _, r in WORDS_E], s=7.6, short="Write the word in notes"),
+    dict(id="3F", level=3, kind="name", name="Read the Note Patterns", rows=mk_rows(RANGE_ALL, 5, 8, "3F", min_out=2, max_jump=3), s=8.0, short="Note patterns"),
 ]
 SHEET_BY_ID = {s["id"]: s for s in SHEETS}
 LEVEL_NAME = {1: "Lines and Spaces", 2: "Ledger Lines", 3: "Mixed Reading, Words and Drawing"}
@@ -656,7 +670,7 @@ def ranges():
 
 def sheet_title(sid):
     if sid == "AS":
-        return "Treble Clef Check", "CHECK", f"Score ___ / {AS_POINTS}"
+        return "Bass Clef Check", "CHECK", f"Score ___ / {AS_POINTS}"
     sh = SHEET_BY_ID[sid]
     k = LEVEL_SHEETS[sh["level"]].index(sid) + 1
     return f"Level {sh['level']} · {sh['name']}", f"LEVEL {sh['level']}", f"Sheet {k} of {len(LEVEL_SHEETS[sh['level']])}"
@@ -675,10 +689,11 @@ def sheet_name(sh):
     mode = {"name": "name", "ls": "ls", "spell": "spell"}[sh["kind"]]
     rows, s = sh["rows"], sh["s"]
     up = up_for(rows)
+    dn = down_for(rows)
     wpt = 340 if mode == "spell" else WPT
     out, y = [], 0.0
     for i, row in enumerate(rows):
-        svgrow, h = staff_row(f'{sh["id"]}-{i + 1}', row, len(row), y, s, XL, wpt, up, mode, num=i + 1)
+        svgrow, h = staff_row(f'{sh["id"]}-{i + 1}', row, len(row), y, s, XL, wpt, up, mode, num=i + 1, dn=dn)
         out.append(svgrow)
         y += h + GAP
         if i < len(rows) - 1:
@@ -689,13 +704,13 @@ def sheet_name(sh):
 def sheet_draw(sh):
     s = sh["s"]
     out, y = [], 0.0
-    for part, grp, up in (("A  Lines and spaces", D_STAFF, 6.1), ("B  Ledger lines: use the hint", D_LEDGER, 6.7)):
+    for part, grp, up, dn in (("A  Lines and spaces", D_STAFF, 5.6, BELOW), ("B  Ledger lines: use the hint", D_LEDGER, 6.1, 3.3)):
         out.append(text(0, y + 12, part, 12.5, 700, anchor="start", upper=True, extra='letter-spacing="0.04em"'))
         out.append(f'<line x1="0" y1="{y + 17}" x2="540" y2="{y + 17}" stroke="#000" stroke-width="1.4"/>')
         y += 24
         for i, row in enumerate(grp):
             idx = (D_STAFF + D_LEDGER).index(row)
-            svgrow, h = staff_row(f'{sh["id"]}-{idx + 1}', [], len(row), y, s, XL, WPT, up, "draw", prompts=[p[0] for p in row], hints=[hint(p) for p in row], num=idx + 1)
+            svgrow, h = staff_row(f'{sh["id"]}-{idx + 1}', [], len(row), y, s, XL, WPT, up, "draw", prompts=[p[0] for p in row], hints=[hint(p) for p in row], num=idx + 1, dn=dn)
             out.append(svgrow)
             y += h + GAP
     return svg(540, y, "".join(out)), y
@@ -705,7 +720,7 @@ def sheet_words(sh):
     s = sh["s"]
     out, y = [], 0.0
     for i, (w, row) in enumerate(sh["words"]):
-        svgrow, h = staff_row(f'{sh["id"]}-{i + 1}', [], len(row), y, s, XL, WPT, 6.7, "draw", prompts=list(w), num=i + 1, fsize=17)
+        svgrow, h = staff_row(f'{sh["id"]}-{i + 1}', [], len(row), y, s, XL, WPT, 6.1, "draw", prompts=list(w), num=i + 1, fsize=17, dn=3.3)
         out.append(svgrow)
         y += h + GAP
         if i < len(sh["words"]) - 1:
@@ -725,25 +740,25 @@ def sheet_as(sh=None):
     HW = 246
     out.append(heading_rule(12, f"1  Name the notes  ({len(AS_NAME)} points)", 0, 262) + heading_rule(12, f"2  Ledger-line notes  ({len(AS_LED)} points)", 278, 262))
     y = 26
-    a, h1 = staff_row("AS1-1", AS_NAME, len(AS_NAME), y, s, 8, HW, 6.0, "name")
-    b, h2 = staff_row("AS2-1", AS_LED, len(AS_LED), y, s, 286, HW, 6.7, "name")
+    a, h1 = staff_row("AS1-1", AS_NAME, len(AS_NAME), y, s, 8, HW, 5.6, "name", dn=3.0)
+    b, h2 = staff_row("AS2-1", AS_LED, len(AS_LED), y, s, 286, HW, 6.1, "name", dn=3.0)
     out += [a, b]
     y += max(h1, h2) + 14
     out.append(heading_rule(y + 12, f"3  Spell the word  ({len(AS_WORDS)} points)"))
     y += 26
     ys_ = []
     for i, (w, row) in enumerate(AS_WORDS):
-        r, h = staff_row(f"AS3-{i + 1}", row, len(row), y, s, 8 + i * 278, HW, 6.0, "spell2")
+        r, h = staff_row(f"AS3-{i + 1}", row, len(row), y, s, 8 + i * 278, HW, 5.6, "spell2", dn=3.0)
         out.append(r)
         ys_.append(h)
     y += max(ys_) + 14
     out.append(heading_rule(y + 12, f"4  Draw the note  ({len(AS_DRAW)} points)"))
     y += 26
-    r, h = staff_row("AS4-1", [], len(AS_DRAW), y, s, 8, HW, 6.7, "draw", prompts=[p[0] for p in AS_DRAW], hints=[hint(p) for p in AS_DRAW])
+    r, h = staff_row("AS4-1", [], len(AS_DRAW), y, s, 8, HW, 6.1, "draw", prompts=[p[0] for p in AS_DRAW], hints=[hint(p) for p in AS_DRAW], dn=3.0)
     out.append(r)
-    out.append(text(288, y + 6.7 * s - 14, "Stem rule", 11, 700, anchor="start", upper=True, extra='letter-spacing="0.08em"'))
-    out.append(text(288, y + 6.7 * s + 3, "Down on or above the middle line (B).", 11, 500, "Source Sans 3", "start", "#222"))
-    out.append(text(288, y + 6.7 * s + 18, "Up below the middle line.", 11, 500, "Source Sans 3", "start", "#222"))
+    out.append(text(288, y + 6.1 * s - 14, "Stem rule", 11, 700, anchor="start", upper=True, extra='letter-spacing="0.08em"'))
+    out.append(text(288, y + 6.1 * s + 3, "Down on or above the middle line (D).", 11, 500, "Source Sans 3", "start", "#222"))
+    out.append(text(288, y + 6.1 * s + 18, "Up below the middle line.", 11, 500, "Source Sans 3", "start", "#222"))
     y += h + 6
     return svg(540, y, "".join(out)), y
 
@@ -803,12 +818,12 @@ def key_sheet_block(sid, x, y):
             yy += h
     elif sh["kind"] == "draw":
         for i, row in enumerate(sh["rows"]):
-            r, h = key_staff_row(f"{sid}-{i + 1}", row, len(row), x, yy, 6.1 if i < len(D_STAFF) else 6.7, i + 1, prompts=[p[0] for p in row])
+            r, h = key_staff_row(f"{sid}-{i + 1}", row, len(row), x, yy, 5.6 if i < len(D_STAFF) else 6.1, i + 1, prompts=[p[0] for p in row])
             out.append(r)
             yy += h
     else:
         for i, (w, row) in enumerate(sh["words"]):
-            r, h = key_staff_row(f"{sid}-{i + 1}", row, len(row), x, yy, 6.7, i + 1, prompts=list(w))
+            r, h = key_staff_row(f"{sid}-{i + 1}", row, len(row), x, yy, 6.1, i + 1, prompts=list(w))
             out.append(r)
             yy += h
     return "".join(out), yy - y + 8
@@ -821,7 +836,7 @@ def key_as_block(x, y):
         r, h = key_text_row(pid, lab, ans, x, yy)
         out.append(r)
         yy += h
-    r, h = key_staff_row("AS4-1", AS_DRAW, len(AS_DRAW), x, yy + 2, 6.7, "4", prompts=[p[0] for p in AS_DRAW])
+    r, h = key_staff_row("AS4-1", AS_DRAW, len(AS_DRAW), x, yy + 2, 6.1, "4", prompts=[p[0] for p in AS_DRAW])
     out.append(r)
     yy += h + 2
     out.append(text(x, yy + 10, f"Score: {len(AS_NAME)} + {len(AS_LED)} + {len(AS_WORDS)} + {len(AS_DRAW)} = {AS_POINTS}", 9.5, 500, anchor="start", fill="#444", upper=True, extra='letter-spacing="0.06em"'))
@@ -857,8 +872,8 @@ def ref_page(page_no):
     s = 8.5
     parts, y = [], 0.0
     sections = [
-        ("The five lines: Every Good Boy Does Fine", "REF-LINES", LINE_NOTES, [f"line {i + 1}" for i in range(5)], MNEMONIC),
-        ("The four spaces: they spell FACE", "REF-SPACES", SPACE_NOTES, [f"space {i + 1}" for i in range(4)], ["F", "A", "C", "E"]),
+        ("The five lines: Good Boys Do Fine Always", "REF-LINES", LINE_NOTES, [f"line {i + 1}" for i in range(5)], MNEMONIC),
+        ("The four spaces: All Cows Eat Grass", "REF-SPACES", SPACE_NOTES, [f"space {i + 1}" for i in range(4)], MNEMONIC_SP),
         ("Notes below and above the staff: ledger lines", "REF-LEDGER", BELOW_NOTES + ABOVE_NOTES, [pos_text(p) for p in BELOW_NOTES + ABOVE_NOTES], None),
     ]
     for title, pid, notes, labs, words in sections:
@@ -879,21 +894,21 @@ def ref_page(page_no):
                 parts.append(ftext(cx, yl + 28, words[i], 11.5, OSW7, 700, "Oswald", "middle", fill="#000", cell=(cx - spc * s / 2, yl + 16, spc * s, 17), cls="rw", ident=pid, extra=f'data-i="{i}"'))
         y += h + (36 if words else 18) + 8
     body = svg(540, y, "".join(parts))
-    return (f'<section class="page doc t" data-ref="1"><div class="rule"><h1>Treble Clef Reference</h1>'
-            f'<div class="l" style="font-size:12.5pt">Lines and spaces count from the bottom · note names · the notes from middle C to B</div></div>'
+    return (f'<section class="page doc t" data-ref="1"><div class="rule"><h1>Bass Clef Reference</h1>'
+            f'<div class="l" style="font-size:12.5pt">Lines and spaces count from the bottom · note names · the notes from low C to middle C</div></div>'
             f'<div style="margin-top:2pt">{body}</div>'
             f'<div class="cols"><div><h2>Counting the staff</h2><p>The staff has <b>five lines</b> and <b>four spaces</b>. Count both from the bottom: line 1 is the bottom line, space 1 is the space between line 1 and line 2. '
-            f'The treble clef curls round line 2, which is the note <b>G</b>.</p></div>'
-            f'<div><h2>Stems</h2><p>A note on or above the <b>middle line</b> (B) has its stem on the <b>left</b>, pointing <b>down</b>. A note below the middle line has its stem on the <b>right</b>, pointing <b>up</b>. '
-            f'In this set <b>middle C</b> sits on a ledger line below the staff.</p></div></div>'
+            f'The two dots of the bass clef sit either side of line 4, which is the note <b>F</b>.</p></div>'
+            f'<div><h2>Stems</h2><p>A note on or above the <b>middle line</b> (D) has its stem on the <b>left</b>, pointing <b>down</b>. A note below the middle line has its stem on the <b>right</b>, pointing <b>up</b>. '
+            f'In this set <b>middle C</b> sits on a ledger line above the staff.</p></div></div>'
             f'<div style="flex:1"></div>{foot(f"Page {page_no}")}</section>')
 
 
 # ---------------------------------------------------------------- the "I can" page
-CAN_LIST = [("E G B D F", "I can name the notes on the five lines: E G B D F"), ("F A C E", "I can name the notes in the four spaces: F A C E"),
-            ("L or S", "I can tell a line note from a space note"), ("C D", "I can name middle C and the D below the staff"),
-            ("G A B", "I can name the notes G, A and B above the staff"), ("C-A-B", "I can read the notes in a row and spell a word"),
-            ("write", "I can draw a note with its stem the right way"), ("10", "I can read all the notes from middle C to B")]
+CAN_LIST = [("G B D F A", "I can name the notes on the five lines: G B D F A"), ("A C E G", "I can name the notes in the four spaces: A C E G"),
+            ("L or S", "I can tell a line note from a space note"), ("C D E F", "I can name the notes below the staff: C, D, E and F"),
+            ("B C", "I can name B and middle C above the staff"), ("C-A-B", "I can read the notes in a row and spell a word"),
+            ("write", "I can draw a note with its stem the right way"), ("10", "I can read all the notes from low C to middle C")]
 
 
 def can_page(page_no):
@@ -909,7 +924,7 @@ def can_page(page_no):
         for cx in (386, 441, 505):
             out.append(f'<rect x="{cx - 11}" y="{y + RW / 2 - 14}" width="22" height="22" rx="4" fill="#fff" stroke="#000" stroke-width="1.4"/>')
     H = 20 + len(CAN_LIST) * RW
-    return (f'<section class="page" data-can="1">{top("My treble clef reading: I can…", "I CAN", "Treble clef")}{NAME}'
+    return (f'<section class="page" data-can="1">{top("My bass clef reading: I can…", "I CAN", "Bass clef")}{NAME}'
             f'<div class="how">Color or tick one box for each line. Come back to this page after each level and after the check.</div>'
             f'<div class="body"><div>{svg(540, H + 2, "".join(out))}</div></div>'
             f'<div class="how" style="text-align:center;margin-bottom:6pt"><b>Level 1</b> ☐ &nbsp; <b>Level 2</b> ☐ &nbsp; <b>Level 3</b> ☐ &nbsp; <b>Check score</b> ___ / {AS_POINTS}</div>{foot(f"Page {page_no}")}</section>')
@@ -934,18 +949,18 @@ def teacher_page(page_no):
             ("Thank you, terms", pr(pg("thanks"), pg("terms")), "license, credits, rating")]
     trs = "".join(f"<tr><td><b>{a}</b></td><td style='white-space:nowrap'>{b}</td><td>{c}</td></tr>" for a, b, c in rows)
     return (f'<section class="page doc t"><div class="rule"><h1>Teacher Page: How to Use</h1>'
-            f'<div class="l" style="font-size:12.5pt">{TITLE} {SUBTITLE} · grades 2–5 · {rg["total"]} pages · 15 worksheets, a check and answer keys</div></div>'
+            f'<div class="l" style="font-size:12.5pt">{TITLE} {SUBTITLE} · grades 3–8 · {rg["total"]} pages · 15 worksheets, a check and answer keys</div></div>'
             f'<div class="cols"><div>'
             f'<h2>What it is</h2>'
-            f'<p>Students read notes on the treble clef staff in three levels, from the five lines and four spaces to ledger-line notes, spelling words with notes and drawing notes. '
+            f'<p>Students read notes on the bass clef staff in three levels, from the five lines and four spaces to ledger-line notes, spelling words with notes and drawing notes. '
             f'Every staff, clef, note and ledger line is drawn in standard notation, and every answer on the keys matches the drawn note.</p>'
             f'<h2>The three levels</h2><ul>'
-            f'<li><b>Level 1:</b> the five lines (E G B D F), the four spaces (F A C E), both together, line or space, up and down the staff. Notes from E (bottom line) to F (top line).</li>'
-            f'<li><b>Level 2:</b> adds middle C and D below the staff, and G, A and B above it. The full range is <b>middle C up to B</b>: 14 notes, C D E F G A B twice.</li>'
+            f'<li><b>Level 1:</b> the five lines (G B D F A), the four spaces (A C E G), both together, line or space, up and down the staff. Notes from G (bottom line) to A (top line).</li>'
+            f'<li><b>Level 2:</b> adds C, D, E and F below the staff, and B and middle C above it. The full range is <b>low C up to middle C</b>: 15 notes, two ledger lines below the staff and one above.</li>'
             f'<li><b>Level 3:</b> mixed reading, spell the word, draw the note, write the word in notes, note patterns.</li></ul>'
-            f'<h2>Mnemonics</h2><p><b>Lines</b> (bottom to top): <b>E</b>very <b>G</b>ood <b>B</b>oy <b>D</b>oes <b>F</b>ine. <b>Spaces</b>: <b>F A C E</b>, which spells FACE.</p>'
-            f'<h2>Stems</h2><p>Notes on or above the middle line (B) have stems down, on the left of the head. Notes below it have stems up, on the right. '
-            f'Students follow the same rule when they draw notes. On the draw sheets E and F say low or high.</p>'
+            f'<h2>Mnemonics</h2><p><b>Lines</b> (bottom to top): <b>G</b>ood <b>B</b>oys <b>D</b>o <b>F</b>ine <b>A</b>lways. <b>Spaces</b>: <b>A</b>ll <b>C</b>ows <b>E</b>at <b>G</b>rass.</p>'
+            f'<h2>Stems</h2><p>Notes on or above the middle line (D) have stems down, on the left of the head. Notes below it have stems up, on the right. '
+            f'Students follow the same rule when they draw notes. On the draw sheets G and A say low or high.</p>'
             f'<h2>A routine that works</h2><ol>'
             f'<li>Read the reference page (page {pg("ref")}) together and say the mnemonics.</li>'
             f'<li>Do one Level 1 sheet as a class, then the rest in pairs or alone.</li>'
@@ -953,22 +968,22 @@ def teacher_page(page_no):
             f'</div><div>'
             f'<h2>What’s inside ({rg["total"]} pages)</h2><table><tr><th>Part</th><th>Pages</th><th>Contents</th></tr>{trs}</table>'
             f'<h2>Which grade</h2><ul>'
-            f'<li><b>Grade 2:</b> Level 1 with the reference page open, teacher-led.</li>'
-            f'<li><b>Grades 3–4:</b> Levels 1 and 2, with spelling and drawing as extension.</li>'
-            f'<li><b>Grade 5:</b> Levels 2 and 3 and the check as an assessment.</li></ul>'
+            f'<li><b>Grades 3–4:</b> Level 1 with the reference page open, teacher-led.</li>'
+            f'<li><b>Grades 5–6:</b> Levels 1 and 2, with spelling and drawing as extension.</li>'
+            f'<li><b>Grades 7–8:</b> Levels 2 and 3 and the check as a quick assessment for band, orchestra and choir students new to the bass clef.</li></ul>'
             f'<h2>Scoring the check</h2><p>The check (page {pg("sheet", "AS")}) is {AS_POINTS} points: name 4 notes, name 2 ledger notes, spell 2 words, draw 2 notes. The answer key is on page {pg("key", 2)} and {pg("key", 3)}.</p>'
-            f'<h2>Standards</h2><p>Supports reading and identifying notation (National Core Arts Standards, Music, MU:Pr4.2, grades 2–5).</p>'
+            f'<h2>Standards</h2><p>Supports reading and identifying notation (National Core Arts Standards, Music, MU:Pr4.2, grades 3–8).</p>'
             f'<p class="small">Quarter notes and naturals only. Prints well in black and white. No songs, lyrics or copyrighted characters.</p>'
             f'</div></div><div style="flex:1"></div>{foot(f"Page {page_no}")}</section>')
 
 
 def thanks_page(page_no):
-    notes = P("A4 C5 E5")
+    notes = P("A2 C3 E3 G3")
     deco, _ = staff_row("THX-1", notes, len(notes), 0, 9.5, 120, 300, up_for([notes]), "letters", kind="row thanks", fsize=17)
     decos = svg(540, row_height(up_for([notes]), 9.5, "letters", False, 17) + 2, deco, "display:block;margin:6pt auto 0")
     return (f'<section class="page doc xl" data-thanks="1"><div class="rule"><h1>Thank you!</h1>'
             f'<div class="l" style="font-size:14pt">Please rate this resource</div></div>'
-            f'<p>Thank you for choosing {TITLE} {SUBTITLE}. I hope your students are reading the treble clef with confidence: A, C, E, you are an ace reader!</p>'
+            f'<p>Thank you for choosing {TITLE} {SUBTITLE}. I hope your students are reading the bass clef with confidence, from the low C below the staff to middle C above it.</p>'
             f'{decos}'
             f'<h2>Please leave a rating</h2><p>Please leave a rating: you earn TpT credits for feedback, and it helps other teachers find this.</p>'
             f'<ol><li>Open My Purchases on Teachers Pay Teachers.</li><li>Find this resource and choose Leave a Rating.</li>'
@@ -1022,7 +1037,7 @@ def hero_card(c, x, y, rot, k=CARD_K):
 def hero_svg(width_css):
     W, H = 376 + CARD_W * CARD_K, 204 + CARD_H * CARD_K
     boxes = []
-    for i, (lab, big, size0) in enumerate((("Lines", "EVERY GOOD BOY DOES FINE", 25), ("Spaces", "F · A · C · E", 36))):
+    for i, (lab, big, size0) in enumerate((("Lines", "GOOD BOYS DO FINE ALWAYS", 25), ("Spaces", "ALL COWS EAT GRASS", 30))):
         y0 = 6 + i * 94
         size = fit_size(big, OSW7, 330, size0, 14)
         boxes.append(f'<rect x="376" y="{y0}" width="{CARD_W * CARD_K}" height="82" rx="10" fill="#000"/>'
@@ -1037,9 +1052,9 @@ def cover_page():
     rg = ranges()
     return (f'<section class="page cover"><div class="store">{BRAND}</div>'
             f'<div class="panel"><div style="width:6.5in">{hero_svg("100%")}</div></div>'
-            f'<div class="ctitle"><div class="a">LINES · SPACES · LEDGER LINES</div><div class="b">TREBLE CLEF</div><div class="b2">NOTE READING WORKSHEETS</div>'
+            f'<div class="ctitle"><div class="a">LINES · SPACES · LEDGER LINES</div><div class="b">BASS CLEF</div><div class="b2">NOTE READING WORKSHEETS</div>'
             f'<div class="c">Write the note names · spell words with notes · draw the notes</div></div>'
-            f'<div class="cband">Grades 2–5 <em>·</em> 3 levels <em>·</em> 15 worksheets <em>·</em> answer keys <em>·</em> {rg["total"]} pages</div></section>')
+            f'<div class="cband">Grades 3–8 <em>·</em> 3 levels <em>·</em> 15 worksheets <em>·</em> answer keys <em>·</em> {rg["total"]} pages</div></section>')
 
 
 # ---------------------------------------------------------------- page assembly
@@ -1114,14 +1129,14 @@ def cover_square():
         f'<div class="rib" style="left:26px;bottom:-24px;font-size:30px;padding:7px 14px 8px;transform:rotate(-3deg)">3 levels</div>'
         f'<div class="rib" style="right:26px;bottom:-24px;font-size:30px;padding:7px 14px 8px;transform:rotate(2deg)">Answer keys included</div></div>'
         f'<div class="hd" style="font-size:46px;margin-top:40px">Lines · Spaces · Ledger Lines</div>'
-        f'<div class="hd" style="font-size:124px;margin-top:2px">Treble Clef</div>'
+        f'<div class="hd" style="font-size:124px;margin-top:2px">Bass Clef</div>'
         f'<div class="hd" style="font-size:62px;margin-top:6px">Note Reading Worksheets</div>'
         f'<div class="sub" style="font-size:28px;margin-top:10px">Write the note names · spell words · draw the notes</div>'
-        f'<div class="band">Grades 2–5 <em>·</em> 3 levels <em>·</em> 15 worksheets <em>·</em> {rg["total"]} pages</div></div>')
+        f'<div class="band">Grades 3–8 <em>·</em> 3 levels <em>·</em> 15 worksheets <em>·</em> {rg["total"]} pages</div></div>')
 
 
 def preview_square_1(imgs):
-    labs = [("Level 1", "The five lines and four spaces"), ("Level 2", "Ledger lines: middle C to B"), ("Level 3", "Draw the note, spell the word")]
+    labs = [("Level 1", "The five lines and four spaces"), ("Level 2", "Ledger lines: low C to middle C"), ("Level 3", "Draw the note, spell the word")]
     tiles = "".join(f'<div style="width:290px"><div class="shot"><img src="{src}"><div class="swm" style="font-size:70px">PREVIEW</div></div>'
                     f'<div class="lbl">{a}<span>{b}</span></div></div>' for src, (a, b) in zip(imgs, labs))
     return sq_doc(
@@ -1129,7 +1144,7 @@ def preview_square_1(imgs):
         f'<div class="hd" style="font-size:72px;margin-top:20px">3 levels of note reading</div>'
         f'<div class="sub" style="font-size:27px;margin-top:6px">Lines and spaces, then ledger lines, then words and drawing</div>'
         f'<div style="display:flex;gap:30px;margin-top:44px;align-items:flex-start;width:940px;justify-content:center">{tiles}</div>'
-        f'<div class="band">Treble clef <em>·</em> middle C to B <em>·</em> quarter notes <em>·</em> naturals</div></div>')
+        f'<div class="band">Bass clef <em>·</em> low C to middle C <em>·</em> quarter notes <em>·</em> naturals</div></div>')
 
 
 def preview_square_2(img1, img2):
@@ -1147,8 +1162,8 @@ def preview_square_2(img1, img2):
 
 def preview_square_3(imgs):
     rg = ranges()
-    labels = [("Teacher page", "how to use, grade guide"), ("Treble clef reference", "lines, spaces, ledger notes"), ("Write the word", "draw the notes"),
-              ("Treble clef check", f"{AS_POINTS} points"), ("“I can” checklist", "student self-check"), ("Answer key", "drawn answers")]
+    labels = [("Teacher page", "how to use, grade guide"), ("Bass clef reference", "lines, spaces, ledger notes"), ("Write the word", "draw the notes"),
+              ("Bass clef check", f"{AS_POINTS} points"), ("“I can” checklist", "student self-check"), ("Answer key", "drawn answers")]
     tiles = "".join(f'<div style="width:236px"><div class="shot"><img src="{src}"></div><div class="lbl" style="margin-top:12px">{a}<span>{b}</span></div></div>'
                     for src, (a, b) in zip(imgs, labels))
     return sq_doc(
@@ -1197,31 +1212,31 @@ def tpt_json(pages):
 def description():
     rg = ranges()
     n = rg["total"]
-    return f"""Students guess at note names instead of reading the staff? These 15 no-prep treble clef note reading worksheets take grade 2-5 students from the five lines and four spaces to ledger-line notes, spelling words with notes and drawing notes, in three levels, with answer keys. Every staff, clef and note is drawn in standard notation with the note names written (or drawn) by the student, so you see at once who can read the treble clef.
+    return f"""Students guess at bass clef note names instead of reading the staff? These 15 no-prep bass clef note reading worksheets take grade 3-8 students from the five lines and four spaces to ledger-line notes, spelling words with notes and drawing notes, in three levels, with answer keys. Every staff, clef and note is drawn in standard notation with the note names written (or drawn) by the student, so you see at once who can read the bass clef. It pairs with my Treble Clef Note Reading Worksheets when you want both clefs.
 
 WHAT'S INCLUDED ({n} pages, PDF, US Letter)
 • Cover page (1 page)
 • Teacher page: how to use, grade guide, scoring (1 page)
-• Treble clef reference: line and space names, Every Good Boy Does Fine, FACE, ledger notes (1 page)
+• Bass clef reference: line and space names, Good Boys Do Fine Always, All Cows Eat Grass, ledger notes (1 page)
 • Level 1 worksheets: the five lines, the four spaces, lines and spaces together, line or space, up and down the staff (5 pages)
-• Level 2 worksheets: middle C and D below the staff, G A B above the staff, above and below, the whole range C to B (4 pages)
+• Level 2 worksheets: C D E F below the staff, B and middle C above the staff, above and below, the whole range C to C (4 pages)
 • Level 3 worksheets: mixed reading, two spell-the-word sheets, draw the note, write the word in notes, read the note patterns (6 pages)
-• Treble clef check: {AS_POINTS} points (1 page)
+• Bass clef check: {AS_POINTS} points (1 page)
 • "I can" checklist for students (1 page)
 • Answer keys for all 15 worksheets and the check (3 pages)
 • Thank-you and please-rate page (1 page)
 • Terms of use (1 page)
 
 THE NOTES
-• Level 1: the five lines E G B D F and the four spaces F A C E (bottom line to top line)
-• Level 2: adds middle C and D below the staff, and G, A and B above it: the full range is middle C up to B (14 notes)
+• Level 1: the five lines G B D F A and the four spaces A C E G (bottom line to top line)
+• Level 2: adds C, D, E and F below the staff, and B and middle C above it: the full range is low C up to middle C (15 notes)
 • Quarter notes and naturals only, with stems drawn the standard way: down for notes on or above the middle line, up below it
-• Mnemonics on the reference page: Every Good Boy Does Fine (lines) and FACE (spaces)
+• Mnemonics on the reference page: Good Boys Do Fine Always (lines) and All Cows Eat Grass (spaces)
 
 HOW IT WORKS
 Students read each staff and write the note name in the box under every note. Level 1 builds the lines and spaces, Level 2 adds the ledger-line notes, and Level 3 mixes everything: the notes spell short words (CAB, BAG, FACE, BEAD...) and students draw notes for a given letter or word. A {AS_POINTS}-point check and an "I can" page show who is ready to move on, and the answer keys show every note name and every drawn note.
 
-• Grades 2-5
+• Grades 3-8: general music, band, orchestra and choir
 • Non-seasonal: works all year
 • Prints well in black and white
 • No songs, lyrics or copyrighted characters
@@ -1234,7 +1249,7 @@ Follow the Hudson Beat store for new music resources every week.
 def upload_md():
     rg = ranges()
     n = rg["total"]
-    return f"""# UPLOAD: Treble Clef Note Reading Worksheets (TpT 113)
+    return f"""# UPLOAD: Bass Clef Note Reading Worksheets (TpT 115)
 
 These fields follow the order of TpT's "Add a resource" form. `tools/tpt.js publish` reads the title and description from the code blocks under 1 and 2, and everything else from `tpt.json`.
 
@@ -1258,7 +1273,7 @@ These fields follow the order of TpT's "Add a resource" form. `tools/tpt.js publ
 
 ## 3. Grades
 
-2nd, 3rd, 4th, 5th (`2nd-grade`, `3rd-grade`, `4th-grade`, `5th-grade` in tpt.json).
+3rd, 5th, 6th, 8th (`3rd-grade`, `5th-grade`, `6th-grade`, `8th-grade` in tpt.json). TpT allows four grades, so these four are spread across the 3-8 range the listing text names; swap in 4th or 7th if you prefer.
 
 ## 4. Subjects and tags
 
@@ -1275,7 +1290,7 @@ These fields follow the order of TpT's "Add a resource" form. `tools/tpt.js publ
 
 ## 6. Standards (optional)
 
-National Core Arts Standards, Music: MU:Pr4.2 (reading and identifying notation), grades 2-5. Leave blank if unsure.
+National Core Arts Standards, Music: MU:Pr4.2 (reading and identifying notation), grades 3-8. Leave blank if unsure.
 
 ## 7. Price
 
@@ -1288,8 +1303,8 @@ Paid. Preview PDF (4 pages, watermarked "PREVIEW"): Level 1 lines and spaces, Le
 ## 9. Before you click publish
 
 - [ ] Cover and previews show "HUDSON BEAT" in type; footers read "© 2026 Brian Lotze · Hudson Beat · For single-classroom use".
-- [ ] Run `node tools/tpt.js publish tpt/113-treble-clef-note-reading-worksheets --dry-run` first to confirm the tags and the "Other Digital Goods - No Physical Media" tax code.
-- [ ] No "Part of the ... Bundle" line and no mention of a Bass Clef set: add either only when it is true.
+- [ ] Run `node tools/tpt.js publish tpt/115-bass-clef-note-reading-worksheets --dry-run` first to confirm the tags and the "Other Digital Goods - No Physical Media" tax code.
+- [ ] No "Part of the ... Bundle" line: the description only says it pairs with the Treble Clef Note Reading Worksheets (113). Add a bundle line only when a bundle exists.
 """
 
 
@@ -1482,7 +1497,7 @@ def edge_errors(path, label, accent=ACCENT):
 
 # ---------------------------------------------------------------- checks
 BLANK_OK = {pg("key", n) for n in (1, 2, 3)}          # key pages may have empty space at the bottom
-ALL_WALK = [walk_pitch(h) for h in range(-2, 12)]
+ALL_WALK = [walk_pitch(h) for h in range(LOW, HIGH + 1)]
 ENGLISH = {"CAB", "BAG", "FACE", "BEAD", "DEAF", "EGG", "ADD", "CAGE", "BADGE", "FADE", "FED", "ACE", "BEG"}
 
 
@@ -1583,7 +1598,7 @@ def letters_errors(h, pid, label, g, notes, want_letters, tol=0.6):
 
 
 def resolve_prompt(letter, hnt):
-    """All pitches of C4..B5 that a draw-the-note prompt (letter + hint) could mean."""
+    """All pitches of C2..C4 that a draw-the-note prompt (letter + hint) could mean."""
     return [p for p in ALL_WALK if p[0] == letter and hint(p) == hnt]
 
 
@@ -1654,7 +1669,7 @@ def verify_sheet(sh):
 
 
 def half_walk(p):
-    return [h for h in range(-2, 12) if walk_pitch(h) == p][0]
+    return [h for h in range(LOW, HIGH + 1) if walk_pitch(h) == p][0]
 
 
 def els_text(h, cls):
@@ -1795,12 +1810,13 @@ def verify_pool():
         errs.append("line or space note names wrong")
     if STAFF_RANGE != [walk_pitch(h) for h in range(0, 9)]:
         errs.append("staff range wrong")
-    if BELOW_NOTES != [walk_pitch(-2), walk_pitch(-1)] or ABOVE_NOTES != [walk_pitch(h) for h in (9, 10, 11)]:
+    if BELOW_NOTES != [walk_pitch(h) for h in (-4, -3, -2, -1)] or ABOVE_NOTES != [walk_pitch(h) for h in (9, 10)]:
         errs.append("ledger note names wrong")
-    if "".join(w[0] for w in MNEMONIC) != "EGBDF" or "".join(p[0] for p in LINE_NOTES) != "EGBDF" or "".join(p[0] for p in SPACE_NOTES) != "FACE":
+    if ("".join(w[0] for w in MNEMONIC) != "GBDFA" or "".join(p[0] for p in LINE_NOTES) != "GBDFA" or "".join(w[0] for w in MNEMONIC_SP) != "ACEG"
+            or "".join(p[0] for p in SPACE_NOTES) != "ACEG" or " ".join(MNEMONIC) != "Good Boys Do Fine Always" or " ".join(MNEMONIC_SP) != "All Cows Eat Grass"):
         errs.append("mnemonics do not match the lines and spaces")
     # known reference positions, typed by hand
-    for p, h in (("E4", 0), ("G4", 2), ("B4", 4), ("D5", 6), ("F5", 8), ("F4", 1), ("A4", 3), ("C5", 5), ("E5", 7), ("C4", -2), ("D4", -1), ("G5", 9), ("A5", 10), ("B5", 11)):
+    for p, h in (("G2", 0), ("B2", 2), ("D3", 4), ("F3", 6), ("A3", 8), ("A2", 1), ("C3", 3), ("E3", 5), ("G3", 7), ("C2", -4), ("D2", -3), ("E2", -2), ("F2", -1), ("B3", 9), ("C4", 10)):
         if half(p) != h or walk_pitch(h) != p:
             errs.append(f"{p} should be half-step {h}")
     pairs = [(p[0], hint(p)) for p in ALL_WALK]
@@ -1810,7 +1826,7 @@ def verify_pool():
         sid, rows = sh["id"], sh["rows"]
         flat = [p for r in rows for p in r]
         if set(flat) - set(RANGE_ALL):
-            errs.append(f"sheet {sid}: notes outside C4..B5")
+            errs.append(f"sheet {sid}: notes outside C2..C4")
         if sh["level"] == 1 and set(flat) - set(STAFF_RANGE):
             errs.append(f"sheet {sid}: Level 1 uses notes outside the staff")
         if sh["level"] == 2 and any(not any(half(p) < 0 or half(p) > 8 for p in r) for r in rows):
@@ -1819,12 +1835,12 @@ def verify_pool():
             errs.append("1A must use exactly the five line notes")
         if sid == "1B" and set(flat) != set(SPACE_NOTES):
             errs.append("1B must use exactly the four space notes")
-        if sid == "2A" and (set(flat) - set(BELOW_NOTES + P("E4 F4 G4")) or any(not {"C4", "D4"} <= set(r) for r in rows)):
+        if sid == "2A" and (set(flat) - set(BELOW_NOTES + P("G2 A2 B2")) or any(not {"C2", "D2", "E2"} <= set(r) for r in rows)):
             errs.append("2A: wrong notes")
-        if sid == "2B" and (set(flat) - set(P("D5 E5 F5") + ABOVE_NOTES) or any(not set(ABOVE_NOTES) <= set(r) for r in rows)):
+        if sid == "2B" and (set(flat) - set(P("E3 F3 G3 A3") + ABOVE_NOTES) or any(not set(ABOVE_NOTES) <= set(r) for r in rows)):
             errs.append("2B: wrong notes")
         if sid == "2D" and set(flat) != set(RANGE_ALL):
-            errs.append("2D must run over the whole range C4..B5")
+            errs.append("2D must run over the whole range C2..C4")
         if sh["kind"] in ("name", "spell") and any(a == b for r in rows for a, b in zip(r, r[1:])) and sh["kind"] == "name":
             errs.append(f"sheet {sid}: the same note twice in a row")
         if sh["kind"] in ("spell", "words"):
@@ -1873,7 +1889,7 @@ def verify_misc_pages():
             if 0 <= hh <= 8:
                 exp = f"line {hh // 2 + 1}" if hh % 2 == 0 else f"space {(hh + 1) // 2}"
             else:
-                exp = {-2: "ledger line below", -1: "below the staff", 9: "above the staff", 10: "ledger line above", 11: "above the ledger line"}[hh]
+                exp = {-4: "2nd ledger line", -3: "between ledgers", -2: "ledger line", -1: "below the staff", 9: "above the staff", 10: "middle C"}[hh]
             if labs[k]["data-s"] != exp:
                 errs.append(f"{pid} note {k + 1}: label {labs[k]['data-s']!r}, the drawing says {exp!r}")
             if pid != "REF-LEDGER" and words[k]["data-s"][0] != p[0]:
@@ -1881,18 +1897,18 @@ def verify_misc_pages():
         errs += text_box_errors(labs, f"{pid} labels", pad=2.0, gap=1.0)
         errs += text_box_errors(words, f"{pid} words", pad=2.0, gap=1.0)
         if pid == "REF-LINES" and [w["data-s"] for w in words] != MNEMONIC:
-            errs.append("reference: the line mnemonic is not Every Good Boy Does Fine")
-        if pid == "REF-SPACES" and "".join(w["data-s"] for w in words) != "FACE":
-            errs.append("reference: the spaces do not spell FACE")
+            errs.append("reference: the line mnemonic is not Good Boys Do Fine Always")
+        if pid == "REF-SPACES" and [w["data-s"] for w in words] != MNEMONIC_SP:
+            errs.append("reference: the space mnemonic is not All Cows Eat Grass")
     # I can page
     errs += text_box_errors(els_text(can_page(0), "can"), "I can", pad=3.0)
     errs += text_box_errors(els_text(can_page(0), "cicon"), "I can icons", pad=3.0)
     # thank-you decoration
     h = thanks_page(0)
-    e_, notes, g = row_errors(h, "THX-1", "thanks staff", P("A4 C5 E5"), 3, "row thanks")
+    e_, notes, g = row_errors(h, "THX-1", "thanks staff", P("A2 C3 E3 G3"), 4, "row thanks")
     errs += e_
     if notes:
-        errs += letters_errors(h, "THX-1", "thanks staff", g, notes, list("ACE"))
+        errs += letters_errors(h, "THX-1", "thanks staff", g, notes, list("ACEG"))
     # cover hero cards
     hs = hero_svg("100%")
     for c in HERO_CARDS:
@@ -1980,7 +1996,7 @@ def verify_files():
     for i, t in enumerate(txt, 1):
         if i == 1:
             continue
-        for key, needle in (("teacher", "Teacher Page: How to Use"), ("ref", "Treble Clef Reference"), ("can", "I CAN"), ("thanks", "Thank you!"), ("terms", "Terms of Use")):
+        for key, needle in (("teacher", "Teacher Page: How to Use"), ("ref", "Bass Clef Reference"), ("can", "I CAN"), ("thanks", "Thank you!"), ("terms", "Terms of Use")):
             if needle.upper() in t[:240].upper():
                 where.setdefault(key, i)
     for key in ("teacher", "ref", "can", "thanks", "terms"):
@@ -1999,7 +2015,7 @@ def verify_files():
         if sid not in sum(KEY_COLS[1 + [pg("key", n) for n in (1, 2, 3)].index(key_page_of(sid))], []):
             errs.append(f"sheet {sid} is not on key page {key_page_of(sid)}")
     tn = txt[ix["teacher"] - 1]
-    for need in (rg["keys"], f"{rg['total']} pages", "15 worksheets", f"{AS_POINTS} points", str(pg("ref")), "middle C up to B"):
+    for need in (rg["keys"], f"{rg['total']} pages", "15 worksheets", f"{AS_POINTS} points", str(pg("ref")), "low C up to middle C"):
         if str(need).lower() not in tn.lower():
             errs.append(f"teacher page: '{need}' not found")
     ptxt = [PdfReader(PREVIEW_PDF).pages[i].extract_text() for i in range(len(PREVIEW_PICKS))]
@@ -2050,8 +2066,10 @@ def verify_files():
             errs.append("UPLOAD.md: description should open with the teacher's problem")
         if "15 " not in first or "answer keys" not in first:
             errs.append("UPLOAD.md: first lines should state the payoff (15 worksheets, answer keys)")
-        if re.search(r"Part of the .* Bundle", d) or re.search(r"bass", d, re.I):
-            errs.append("UPLOAD.md: bundle or bass clef claim present but not true yet")
+        if re.search(r"Part of the .* Bundle", d) or re.search(r"\bbundle\b", d, re.I):
+            errs.append("UPLOAD.md: bundle claim present but no bundle exists yet")
+        if "Treble Clef Note Reading Worksheets" not in d:
+            errs.append("UPLOAD.md: description should mention that it pairs with the Treble Clef set")
     for need in (f"${PRICE}", f"{len(rd.pages)} pages"):
         if need not in up:
             errs.append(f"UPLOAD.md: missing '{need}'")
@@ -2078,9 +2096,9 @@ def check():
         print("\n".join(" - " + e for e in errs[:80]))
         sys.exit(1)
     n_notes = sum(len(r) for sh in SHEETS for r in sh["rows"]) + len(AS_NAME) + len(AS_LED) + sum(len(r) for _, r in AS_WORDS) + len(AS_DRAW)
-    print(f"CHECK OK: {len(SHEETS)} worksheets plus the {AS_POINTS}-point check ({n_notes} notes in all); every drawn staff re-read from its coordinates (five staff lines, G clef on line 2, "
-          f"note head on its line or space, ledger lines, stem side and direction, final bar line) and decoded by a walk up the alphabet from E4; note names, line or space, spelled words, "
-          f"prompts and hints, answer boxes and the answer-key text and drawn answers all equal what the drawings give; range C4 to B5 only; every drawing inside its box with padding >= its stroke width; "
+    print(f"CHECK OK: {len(SHEETS)} worksheets plus the {AS_POINTS}-point check ({n_notes} notes in all); every drawn staff re-read from its coordinates (five staff lines, F clef on line 4, "
+          f"note head on its line or space, ledger lines, stem side and direction, final bar line) and decoded by a walk up the alphabet from G2; note names, line or space, spelled words, "
+          f"prompts and hints, answer boxes and the answer-key text and drawn answers all equal what the drawings give; range C2 to C4 only; every drawing inside its box with padding >= its stroke width; "
           f"key staff space >= 5.5 pt and text >= 8 pt; PDF {len(plan())} Letter pages (footer gap >= 8px, side margins, no blank band), preview {len(PREVIEW_PICKS)} watermarked pages, fonts embedded; "
           f"images 2000x2000 with clear edges; UPLOAD.md page counts add up; no AI wording; tpt.json ok.")
 
