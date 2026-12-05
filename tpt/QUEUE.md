@@ -157,7 +157,7 @@ Format: `- [ ] title (grades; what's in it; price; season)`. Tick when released.
 
 ## Band Sight-Reading Books (owner order, 4 Dec 2026, revised to FIVE books 5 Dec; spec `tpt/SIGHTREADING-BOOKS.md`)
 Not for the shift dispatcher: the engineer session builds the engraving pipeline and the pilots, the owner approves, then the books are generated in batches. Do not start these items from a shift.
-- [ ] REVISED PILOT: Foundation #1 and #100, Upper Book 1 #1 (Level 3) and #100 (Level 5), one Upper example at Level 4 (score + all 19 parts)
+- [ ] REVISED PILOT: Foundation #1 and #100, Upper Book 1 #1 (Level 3) and #100 (Level 5), one Upper example at Level 4 (score + all 30 parts)
 - [ ] Foundation: Band Sight-Reading Foundation, 100 full-band examples (Level 1.5 to 3), for the low freshman group
 - [ ] Book 1: Upper Ensemble (Level 3 to 5), flat-side emphasis
 - [ ] Book 2: Upper Ensemble (Level 3 to 5), sharp-side emphasis
