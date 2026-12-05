@@ -25,8 +25,8 @@ def html(book, subtitle, kind, inst=''):
 @font-face{{font-family:Oswald;font-weight:300;src:url(file://{FONTS}/oswald-latin-300-normal.woff2)}}
 @page{{size:8.5in 11in;margin:0}}*{{box-sizing:border-box;margin:0}}
 body{{width:8.5in;height:11in;background:{col};color:#fff;font-family:Oswald;text-transform:uppercase;position:relative;overflow:hidden}}
-.store{{position:absolute;left:.7in;right:.7in;top:.55in;display:flex;justify-content:space-between;align-items:flex-end;font-weight:500;font-size:13pt;letter-spacing:3pt;border-bottom:3pt solid #fff;padding-bottom:10pt}}.inst{{font-weight:700;font-size:21pt;letter-spacing:3pt;text-align:right}}
-.t{{position:absolute;left:.7in;top:1.35in;font-weight:700;line-height:.9;font-size:112pt;letter-spacing:-1pt}}
+.store{{position:absolute;left:.7in;right:.7in;top:.98in;display:flex;justify-content:space-between;align-items:flex-end;font-weight:500;font-size:13pt;letter-spacing:3pt;border-bottom:3pt solid #fff;padding-bottom:10pt}}.inst{{position:absolute;right:.7in;top:.4in;font-weight:700;font-size:23pt;letter-spacing:3pt;text-align:right}}
+.t{{position:absolute;left:.7in;top:1.78in;font-weight:700;line-height:.9;font-size:112pt;letter-spacing:-1pt}}
 .t small{{display:block;font-size:76pt;letter-spacing:-1pt}}
 .book{{position:absolute;left:.7in;top:5.05in;background:#fff;color:{col};font-weight:700;font-size:58pt;letter-spacing:6pt;padding:6pt 26pt 0 26pt;line-height:1.15}}
 .lvl{{position:absolute;left:.7in;top:6.25in;font-weight:500;font-size:22pt;letter-spacing:5pt}}
@@ -36,12 +36,12 @@ body{{width:8.5in;height:11in;background:{col};color:#fff;font-family:Oswald;tex
 .bars i{{flex:1;background:{dark};display:block;border-radius:2pt}}
 .foot{{position:absolute;left:.7in;right:.7in;bottom:.5in;font-weight:300;font-size:10.5pt;letter-spacing:2pt;display:flex;justify-content:space-between;border-top:2pt solid #fff;padding-top:8pt}}
 </style>
-<div class="store"><span>100 examples &nbsp;·&nbsp; Full concert band</span><span class="inst">{inst}</span></div>
+<div class="inst">{inst}</div><div class="store"><span>100 examples &nbsp;·&nbsp; Full concert band</span></div>
 <div class="t">Band<small>Sight-</small><small>Reading</small></div>
 <div class="book">{head}</div><div class="lvl">{level}</div>
 <div class="sub">{subtitle}<span>{kind}</span></div>
 <div class="bars">{bars}</div>
-<div class="foot"><span>&copy; 2026 Brian Lotze</span><span>For one director's own ensembles</span></div>"""
+<div class="foot"><span>&copy; 2026 Brian Lotze</span></div>"""
 
 def instrument_text(name):
     return name.replace(" in Bb", " in B♭").replace(", Bb)", ", B♭)")

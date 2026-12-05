@@ -16,19 +16,19 @@ def invert(bars):
     pivot = bars[0][0][0]; return [[(2 * pivot - n, b) for n, b in bar] for bar in bars]
 def beats(bar): return sum(b for _, b in bar)
 
-RHYTHMS_A = [[1, 1, 2], [2, 1, 1], [1, 1, 1, 1], [2, 2], [1, 1, 2], [1, 2, 1]]      # first bar of the motive
+RHYTHMS_A = [[1, 1, 2], [2, 1, 1], [1, 1, 1, 1], [2, 2], [1, 1, 2]]      # first bar of the motive
 RHYTHMS_B = [[1, 1, 2], [2, 2], [4], [1, 1, 2], [2, 1, 1]]                            # second bar: ends on a long note
 
-def make_motive(rng, lo=1, hi=8):
-    """two bars. Mostly steps and repeated notes, at most one leap, ends on an open note (3, 5 or 2)."""
-    for _ in range(200):
-        ra, rb = rng.choice(RHYTHMS_A), rng.choice(RHYTHMS_B); n = rng.choice([1, 3, 5, 5, 3]); notes = [n]; leaps = 0
+def make_motive(rng, lo, hi, T):
+    """two bars. Mostly steps and repeated notes, at most one leap, starts on a tonic-chord tone and ends on an open note (3rd, 5th or 2nd above the tonic T)."""
+    for _ in range(300):
+        ra, rb = rng.choice(RHYTHMS_A), rng.choice(RHYTHMS_B); n = rng.choice([T, T + 2, T + 4, T + 4, T + 2]); notes = [n]; leaps = 0
         for i in range(len(ra) + len(rb) - 1):
             step = rng.choices([0, 1, -1, 2, -2, 3, -3, 4], [2, 4, 4, 2, 2, 1, 1, 1])[0]
             if abs(step) >= 3: leaps += 1
             n = min(hi, max(lo, n + step)); notes.append(n)
-        notes[-1] = rng.choice([3, 5, 2, 5])
-        if leaps > 1 or len(set(notes)) < 3 or max(notes) - min(notes) > 5: continue
+        notes[-1] = rng.choice([T + 2, T + 4, T + 1, T + 4])
+        if leaps > 1 or len(set(notes)) < 3 or max(notes) - min(notes) > 5 or min(notes) < lo or max(notes) > hi: continue
         if sum(1 for a, b in zip(notes, notes[1:]) if a == b) > 2: continue
         bars, i = [], 0
         for r in (ra, rb):
@@ -52,44 +52,45 @@ def augment(bar):
     return first, second
 
 def approach_bar(rhythm, end_note, via):
-    """a bar that walks in steps from `via` to `end_note` using the motive's rhythm"""
-    k = len(rhythm); notes = [via]
-    for i in range(1, k): notes.append(notes[-1] + (1 if end_note > notes[-1] else -1 if end_note < notes[-1] else 0))
-    notes[-1] = end_note if k > 1 else via
+    """a bar whose notes walk in steps from `via` to `end_note` (one note per rhythm value)"""
+    k = len(rhythm)
+    if k == 1: return [(end_note, rhythm[0])]
+    notes = [round(via + (end_note - via) * i / (k - 1)) for i in range(k)]
     return [(n, b) for n, b in zip(notes, rhythm)]
 
-# ------------------------------------------------------------------ the whole piece
-def compose(seed, form=0):
-    """-> 32 bars (lists of (n, beats)), the motive, and a description of the form"""
-    rng = random.Random(seed); M = make_motive(rng); r1 = [b for _, b in M[0]]
-    m_end = M[1][-1][0]
-    bars = []
-    # phrase A (1-8): statement, sequence answer, varied restatement, full close
-    u1 = M
-    u2 = shift(M, rng.choice([-1, 1, 2]) if form != 2 else -2)
-    u3 = [vary_rhythm(M[0], rng), M[1]] if form != 1 else shift(M, 0)
-    pac = [approach_bar(r1, 2, rng.choice([5, 4, 3])) if sum(r1) == 4 else [(2, 4)], [(1, 4)]]
-    bars += u1 + u2 + u3 + pac
-    # phrase B (9-16): the motive turned upside down, fragmented and sequenced upward, half close
-    inv = invert(M); inv = shift(inv, 1 + max(0, 3 - min(n for b in inv for n, _ in b)))        # keep it in range
-    u5 = inv; u6 = shift(inv, -1)
-    frag = M[0]; u7 = [shift([frag], 0)[0], shift([frag], 1)[0]]
-    hc = [approach_bar(r1, 4, rng.choice([2, 3, 4])), [(5, 4)]]
-    bars += u5 + u6 + u7 + hc
-    # phrase C (17-24): the motive returns, climbs to a climax, half close
-    u9 = M; u10 = shift(M, 2); u11 = shift(M, 3 if form != 2 else 4)
-    hc2 = [approach_bar(r1, 6, rng.choice([5, 4])), [(5, 4)]]
-    bars += u9 + u10 + u11 + hc2
-    # phrase D (25-32): the motive in long notes, then the cadence
+def fit(unit, lo, hi):
+    """bring a two-bar unit inside [lo, hi] by octaves (keeps the shape); None when it cannot fit"""
+    t = max(n for bar in unit for n, _ in bar); m = min(n for bar in unit for n, _ in bar)
+    for k in (0, -7, 7, -14):
+        if m + k >= lo and t + k <= hi: return shift(unit, k) if k else unit
+    return None
+
+def compose(seed, lo, hi, T, form=0):
+    """-> 32 bars (lists of (n, beats)) and the motive. One idea, four phrases:
+    A  bars 1-8   M, M in sequence, M with a varied rhythm, full close
+    B  bars 9-16  M turned upside down, a fragment of M climbing, half close
+    C  bars 17-24 M returns, climbs by sequence to the climax, half close
+    D  bars 25-32 M in long notes (augmentation), then the cadence
+    n is a diatonic step; T is the n of the tonic the tune closes on; every note stays inside [lo, hi] (the range the first-year oboe and flute can play)."""
+    rng = random.Random(seed); M = make_motive(rng, lo, hi, T); r1 = [b for _, b in M[0]]
+    k = rng.choice([-1, 1, 2]); bars = []
+    u2 = fit(shift(M, k), lo, hi)
+    if u2 is None: raise ValueError("sequence out of range")
+    bars += M + u2 + [vary_rhythm(M[0], rng), M[1]] + [approach_bar(r1, T + 1, T + 4), [(T, 4)]]
+    inv = fit(invert(M), lo, hi)
+    if inv is None: raise ValueError("inversion out of range")
+    inv2 = fit(shift(inv, -1), lo, hi)
+    if inv2 is None: raise ValueError("inversion sequence out of range")
+    f2 = shift([M[0]], 1)[0]
+    if max(n for n, _ in f2) > hi: f2 = M[0]
+    bars += inv + inv2 + [M[0], f2] + [approach_bar(r1, T + 3, T + 2 if rng.random() < .5 else T + 5), [(rng.choice([T + 4, T + 4, T + 1]), 4)]]
+    u10 = fit(shift(M, 2), lo, hi); u11 = fit(shift(M, 3 + (1 if form else 0)), lo, hi)
+    if u10 is None or u11 is None: raise ValueError("climb out of range")
+    bars += M + u10 + u11 + [approach_bar(r1, T + 3, T + 5), [(T + 4, 4)]]
     a1, a2 = augment(M[0]); b1, b2 = augment(shift([M[0]], -1)[0])
-    pen = [approach_bar(r1, 2, rng.choice([4, 3, 5])), [(2, 2), (2, 2)]] if form != 1 else [[(4, 2), (2, 2)], [(2, 2), (2, 2)]]
-    final = [(1, 4)]
-    bars += [a1, a2, b1, b2] if True else []
-    bars = bars[:24] + [a1, a2, b1, b2] + [approach_bar(r1, 2, 4), [(5, 2), (2, 2)], [(1, 4)]][:0]
-    # bars 25-28 augmented; 29-30 penultimate (ii-V area), 31 dominant, 32 tonic
-    bars = bars[:28] + [approach_bar(r1, 4, 6), approach_bar(r1, 2, 4) if sum(r1) == 4 else [(2, 4)], [(2, 2), (7 - 7 + 2, 2)], [(1, 4)]]
-    bars = [b for b in bars]
-    return bars, M
+    bars += [a1, a2, b1, b2, approach_bar(r1, T + 4, T + 5), approach_bar(r1, T + 1, T + 3), [(T + 4, 2), (T + 1, 2)], [(T, 4)]]
+    if any(n < lo or n > hi for bar in bars for n, _ in bar): raise ValueError("out of range")
+    return [list(b) for b in bars], M
 
 # ------------------------------------------------------------------ harmony chosen to fit the tune
 TRI = {"I": (1, 3, 5), "ii": (2, 4, 6), "iii": (3, 5, 7), "IV": (4, 6, 1), "V": (5, 7, 2), "vi": (6, 1, 3)}

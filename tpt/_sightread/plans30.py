@@ -29,6 +29,11 @@ TRIO = build({"Flute": ["mel", "h1"], "Oboe": ["mel", "h1"], "Bassoon": ["h2", "
               "Trombone": ["ctr", "h2", "bass"]},
              dict(Tenor="h2", Bari="bass", Euph="ctr", EuphTC="ctr", Tuba="bass", Bass="bass", Mallets="mel", **{"Bass Clarinet": "h2"}))
 
+# Level 1.5 to about 2.25: the first-year oboe range (C4 to E5) is too narrow for the tune, so the oboes play the inner lines
+def _oboe_inner(plan):
+    d = dict(plan); d["Oboe 1"] = "h1"; d["Oboe 2"] = "h2"; return d
+FULL_L1, SOFT_L1 = _oboe_inner(FULL), _oboe_inner(SOFT)
+
 ROTATABLE = ("Flute", "Oboe", "Clarinet", "Trumpet", "Alto", "Horn")
 def rotated(plan, k=1):
     """roles rotate inside each upper family (the 2nd and 3rd players get the tune): number n takes the role of number n+k"""
