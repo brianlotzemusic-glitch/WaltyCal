@@ -2311,10 +2311,10 @@ def preview2_2(slides):
     cols = ""
     for i, (n, t, img, cap) in enumerate(steps):
         x = 36 + i * 322
-        cols += (f'<div style="position:absolute;left:{x}px;top:218px;width:296px">'
+        cols += (f'<div style="position:absolute;left:{x}px;top:262px;width:296px">'
                  f'<div style="display:flex;gap:12px;align-items:center;height:84px"><div class="stepn">{n}</div><div class="hd" style="font-size:27px;text-align:left;white-space:normal;line-height:1.02">{t}</div></div>'
-                 f'<div class="shot" style="margin-top:12px;margin-right:10px"><img src="{img}"><div class="swm" style="font-size:40px">PREVIEW</div></div>'
-                 f'<div class="sub" style="font-size:21px;margin-top:16px;line-height:1.15;white-space:normal;font-weight:400">{cap}</div></div>')
+                 f'<div class="shot" style="margin-top:20px;margin-right:10px"><img src="{img}"><div class="swm" style="font-size:40px">PREVIEW</div></div>'
+                 f'<div class="sub" style="font-size:25px;margin-top:26px;line-height:1.15;white-space:normal;font-weight:400">{cap}</div></div>')
     inner = f'<div style="position:absolute;left:0;right:0;top:64px;text-align:center">{D.sq_head(2)}</div>' + cols
     return _sq2(inner, SQ_BANDS[2])
 
