@@ -1,0 +1,27 @@
+{
+  "at": "2026-12-05T12:18:09.284Z",
+  "outcome": "created",
+  "id": "18640265",
+  "ids": [
+    "18640265"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Rhythm-Reading-Worksheets-Level-1-Quarter-Eighth-Half-Notes-Gr-1-3-18640265",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+6.9s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.1s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.0s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.0s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.0s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.9s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+11.2s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Rhythm-Reading-Worksheets-Level-1-Quarter-Eighth-Half-Notes-Gr-1-3-18640265"
+  ]
+}

@@ -1,91 +1,18 @@
 {
-  "at": "2026-12-04T21:48:05.523Z",
+  "at": "2026-12-05T12:23:39.658Z",
   "tool": "tools/tpt.js reupload",
   "url": "https://www.teacherspayteachers.com/Product/Winter-Treble-Clef-Note-Names-Task-Cards-Lines-Spaces-Ledger-Lines-Gr-2-5-17910898",
-  "marker_sha256": "b50df1e237655e344b15bfa9e5fa345914ea53b32f280f4ade9f51c9d23aa550",
-  "files": [
-    {
-      "slot": "product",
-      "file": "winter-treble-clef-task-cards.pdf",
-      "bytes": 267514,
-      "sha256": "1e4384eecd3eed108b5df36d1f206668fab75a10b5ecdf0cc48e230190c378d0"
-    },
-    {
-      "slot": "preview",
-      "file": "winter-treble-clef-task-cards-PREVIEW.pdf",
-      "bytes": 80685,
-      "sha256": "5e31e8d8bc68f4ff850b94bbbb19d5ec5a188cc7aff05d6143fed5ae5d5ea899"
-    },
-    {
-      "slot": "thumb1",
-      "file": "cover.png",
-      "bytes": 214131,
-      "sha256": "94fb1ded5acdc49777daf5775a4f3ddc6cc40b55d39b7eec5a9e23630bcd8676"
-    },
-    {
-      "slot": "thumb2",
-      "file": "preview-1.png",
-      "bytes": 270728,
-      "sha256": "02d1ec84f0a7b16e340cacd933798dc89488d182dca8d93c185f53971647f040"
-    },
-    {
-      "slot": "thumb3",
-      "file": "preview-2.png",
-      "bytes": 348906,
-      "sha256": "07a555c4f34653081519ea24fb738d9af7b76c65c87c5e719d8a47db1b23f090"
-    },
-    {
-      "slot": "thumb4",
-      "file": "preview-3.png",
-      "bytes": 379395,
-      "sha256": "070f893946df6b29d092339a84f0401a4af56e0b74c5a8b941769f1ce20517c7"
-    }
+  "marker_sha256": "8587844e5699491ec50f00d92e84c47506f8fc4f1785de2c177fa38ec3fd29ff",
+  "files": [],
+  "fix": [
+    "description"
   ],
-  "fix": [],
+  "fix_verified": {
+    "description_chars": 1997,
+    "description_sha256": "07a23dc404ded8785348e2fc11f24a6d9679a07861434655eb486d5b856073e7",
+    "verified_on_public_page": true
+  },
   "verified_by": "file cards on the edit page",
-  "verdicts": [
-    {
-      "slot": "product",
-      "file": "winter-treble-clef-task-cards.pdf",
-      "verdict": "match",
-      "before": "WinterTrebleClefNoteNamesTaskCardsLinesSpacesLedgerLinesGr25.pdf Last updated: Oct 10, 2026 at 8:25 PM EST See Revision History 287.22 kB",
-      "after": "wintertreblecleftaskcards.pdf Last updated: Oct 10, 2026 at 8:25 PM EST See Revision History 261.24 kB"
-    },
-    {
-      "slot": "preview",
-      "file": "winter-treble-clef-task-cards-PREVIEW.pdf",
-      "verdict": "match",
-      "before": "Preview demoWinterTrebleClefNoteNamesTaskCardsLinesSpacesLedgerLinesGr2517910898.pdf (93.66 kB) Last updated: Oct 10, 2026 at 8:25 PM EST See Revision History",
-      "after": "Preview wintertreblecleftaskcardsPREVIEW.pdf (78.79 kB) Last updated: Dec 4, 2026 at 4:47 PM EST See Revision History"
-    },
-    {
-      "slot": "thumb1",
-      "file": "cover.png",
-      "verdict": "match",
-      "before": "Main Cover cover.png (29.31 kB) Last updated: Oct 10, 2026 at 8:25 PM EST",
-      "after": "Cancel Main Cover cover.png (29.31 kB) Last updated: Dec 4, 2026 at 5:47 PM EST"
-    },
-    {
-      "slot": "thumb2",
-      "file": "preview-1.png",
-      "verdict": "match",
-      "before": "Thumbnail (Optional) preview1.png (33.27 kB) Last updated: Oct 10, 2026 at 8:25 PM EST",
-      "after": "Cancel Thumbnail (Optional) preview1.png (33.27 kB) Last updated: Dec 4, 2026 at 5:47 PM EST"
-    },
-    {
-      "slot": "thumb3",
-      "file": "preview-2.png",
-      "verdict": "match",
-      "before": "Thumbnail (Optional) preview2.png (38.55 kB) Last updated: Oct 10, 2026 at 8:25 PM EST",
-      "after": "Cancel Thumbnail (Optional) preview2.png (38.55 kB) Last updated: Dec 4, 2026 at 5:47 PM EST"
-    },
-    {
-      "slot": "thumb4",
-      "file": "preview-3.png",
-      "verdict": "match",
-      "before": "Thumbnail (Optional) preview3.png (39.7 kB) Last updated: Oct 10, 2026 at 8:25 PM EST",
-      "after": "Cancel Thumbnail (Optional) preview3.png (39.7 kB) Last updated: Dec 4, 2026 at 5:47 PM EST"
-    }
-  ],
+  "verdicts": [],
   "save": "TpT answered the save (POST 302 https://www.teacherspayteachers.com/itemsDigital/editNext/17910898)"
 }

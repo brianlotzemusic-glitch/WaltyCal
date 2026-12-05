@@ -1,3 +1,6 @@
 2026-11-16 fix: cover snowflake off clipboard clip, preview-2 cut label and sheet layout
 2026-11-17 13:45 ET re-armed after fix 5 (94c74b9): the uploader now waits for TpT's real save (the 302 after the thumbnail converter); the earlier save was cut off. Owner standing instruction: do all fixes and re-uploads.
 2026-12-04 reupload: AI-disclosure line removed from the terms page (owner decision 4 Dec 2026); page text otherwise identical
+2026-12-05 reupload: AI-disclosure line removed (owner decision 4 Dec 2026); page text otherwise identical
+files: none
+fix: description
