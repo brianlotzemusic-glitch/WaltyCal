@@ -19,3 +19,11 @@ def _p(piece, book, n):
 PILOT2 = [_p(FIRST_LIGHT, "Foundation", 1), _p(LATIN, "Foundation", 100),
           _p(BLUE, "Book 1", 1), _p(CROSSROADS, "Book 1", 100), _p(ROCK, "Book 2", 50)]
 SETS = {"pilot1": (PILOT1, "109-band-sight-reading-pilot"), "pilot2": (PILOT2, "110-band-sight-reading-pilot-2")}
+
+SETS["foundation"] = (None, "111-band-sight-reading-foundation-draft")     # composed on demand by foundation.py
+def get_set(name):
+    pieces, folder = SETS[name]
+    if pieces is None:
+        from foundation import step1
+        pieces = step1()
+    return pieces, folder

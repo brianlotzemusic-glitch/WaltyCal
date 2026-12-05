@@ -54,4 +54,5 @@ KEY = {"Snare Drum / Aux": "snd", "Bass Drum / Aux": "snd", "Timpani": "timp", "
 TITLE_KEY = {"First Light": (1, 1), "Harvest Waltz": (1, 25), "Parade Ground": (1, 50), "Blue Lantern": (1, 75), "Harbor Lights": (1, 100),
              "Latin groove": (2, 60), "Pop-rock anthem": (3, 80), "Crossroads": (4, 100)}
 def note_for(piece, part_name, default):
-    return NOTES.get(TITLE_KEY.get(piece.title), {}).get(KEY.get(part_name), default)
+    key = TITLE_KEY.get(piece.title) or ((1, 1) if piece.title.startswith('Foundation') else None)
+    return NOTES.get(key, {}).get(KEY.get(part_name), default)

@@ -5,10 +5,10 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from build import *
 from checks import *
 from plans30 import FULL_L1 as FULL, SOFT_L1 as SOFT, rotated
-from motif import compose, harmonize, bar_text, DUR
+from motif import compose, harmonize, bar_text, DUR, tune_score
 
 # per key: (concert pitch of scale step 1, lo, hi, T): the tune stays inside the first-year trumpet, flute and clarinet range at Level 1.5 (C4 to Eb5 concert) and closes on the tonic step T
-KEYS = {"Bb": (58, 2, 11, 8), "Eb": (63, -1, 8, 1), "F": (65, -2, 6, 1)}
+KEYS = {"Bb": (58, 2, 11), "Eb": (63, -1, 8), "F": (65, -2, 6)}
 TEMPI = [("Andante", 72), ("Moderato", 88), ("Adagio", 60), ("Andante", 80), ("Moderato", 92), ("Andante", 76), ("Adagio", 66), ("Moderato", 84), ("Andante", 84), ("Moderato", 96)]
 PLANS = {"full": FULL, "soft": SOFT, "full_r": rotated(FULL, 1), "soft_r": rotated(SOFT, 1)}
 
@@ -22,35 +22,43 @@ def focus(M, key, n):
            "Notice how the tune turns upside down in the second phrase, then returns; keep your tone even through the change."][n % 4]
     return f"{lead} {arc}"
 
-def make_piece(n, key, tempo, seed0, level_book="Foundation"):
-    for seed in range(seed0, seed0 + 400):
-        reg, lo, hi, T = KEYS[key]
-        try: bars, M = compose(seed, lo, hi, T)
-        except Exception: continue
+def make_piece(n, key, tempo, seed0, level_book="Foundation", why=None, want=14):
+    from collections import Counter
+    why = Counter() if why is None else why
+    found = []
+    for seed in range(seed0, seed0 + 600):
+        reg, lo, hi = KEYS[key]
+        try: bars, M = compose(seed, lo, hi)
+        except Exception: why['compose'] += 1; continue
         if any(sum(b for _, b in bar) != 4 for bar in bars): continue
         chords, cost = harmonize(bars)
-        if cost >= 100: continue
-        if len({tuple(bar_text(b) for b in bars[i:i + 2]) for i in range(0, 32, 2)}) < 8: continue        # too many identical 2-bar units
+        if cost >= 100: why['harmony'] += 1; continue
+        if len({tuple(bar_text(b) for b in bars[i:i + 2]) for i in range(0, 32, 2)}) < 8: why['dup'] += 1; continue        # too many identical 2-bar units
         secs = []
         for p in range(4):
             mel = " | ".join(bar_text(b) for b in bars[p * 8:(p + 1) * 8]); ch = " | ".join(chords[p * 8:(p + 1) * 8])
-            perc = [dict(tp=True), dict(tp=True, sdp=True), dict(tp=True, sdp=True, bdp=True, crash=[1]), dict(tp=True, sdp=True, bdp=True, crash=[8])][p]
+            perc = [dict(tp=True), dict(tp=True, sdp=True, bdp=True), dict(tp=True, sdp=True, bdp=True, crash=[1]), dict(tp=True, sdp=True, bdp=True, crash=[8])][p]
             dyn = [{1: "mp"}, {1: "mp"}, {1: "f"}, {1: "f", 8: "mp"}][p]; hp = [[], [(5, 8, "cresc")], [], [(5, 8, "dim")]][p]
-            secs.append(Section("ABCD"[p], key, "4/4", 8, reg, mel, ch, style="homo", plan=["soft", "soft_r", "full", "full_r"][p],
+            secs.append(Section("ABCD"[p], key, "4/4", 8, reg, mel, ch, style="homo", plan=["full", "full_r", "full", "full_r"][p],
                                 tempo=(tempo[0], tempo[1], "q") if p == 0 else None, dyn=dyn, hairpins=hp, perc=perc, text={7: "rit."} if p == 3 else {}))
         piece = Piece(n, 1, f"Foundation {n}", "Chorale", secs, PLANS, blurb=focus(M, key, n), level=level_of(level_book, n), book=level_book)
         try:
             b = build(piece); asg, errs = assign_all(b)
-            if errs or any(bad for _, bad in run_all(b, asg)): continue
-        except Exception: continue
-        return piece, seed
-    raise RuntimeError(f"no passing seed for example {n}")
+            if errs: why['assign:' + errs[0][:80]] += 1; continue
+            bads = [(nm, x[:1]) for nm, x in run_all(b, asg) if x]
+            if bads: why['check:' + bads[0][0] + ' ' + str(bads[0][1])[:90]] += 1; continue
+        except Exception as e: why['build:' + str(e)[:60]] += 1; continue
+        found.append((tune_score(bars), seed, piece))
+        if len(found) >= want: break
+    if found:
+        found.sort(key=lambda x: x[0]); return found[0][2], found[0][1]
+    raise RuntimeError(f"no passing seed for example {n}: {dict(why.most_common(8))}")
 
 def step1():
     order = ["Bb", "Eb", "F", "Bb", "Eb", "F", "Bb", "F", "Eb", "Bb"]; out = []; used = set(); seed0 = 0
     for n in range(1, 11):
         piece, seed = make_piece(n, order[n - 1], TEMPI[n - 1], seed0)
-        out.append(piece); seed0 = seed + 1
+        out.append(piece); seed0 = seed0 + 120
     return out
 
 if __name__ == "__main__":

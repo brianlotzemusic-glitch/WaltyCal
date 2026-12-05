@@ -3,9 +3,9 @@
 import sys, os, shutil, glob, subprocess, datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from checks import *
-from sets import SETS
+from sets import get_set
 _SET = sys.argv[1] if len(sys.argv) > 1 else 'pilot2'
-PIECES, _FOLDER = SETS[_SET]
+PIECES, _FOLDER = get_set(_SET)
 import numpy as np
 from PIL import Image
 

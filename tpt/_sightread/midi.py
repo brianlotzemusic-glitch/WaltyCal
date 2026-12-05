@@ -4,9 +4,9 @@ import sys, os, struct, math
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from engrave import *
 from engrave import _dyn_plan
-from sets import SETS
+from sets import get_set
 _SET = sys.argv[1] if len(sys.argv) > 1 else 'pilot2'
-PIECES, _FOLDER = SETS[_SET]
+PIECES, _FOLDER = get_set(_SET)
 
 PPQ = 48; K = 4                     # engine ticks (12 per quarter) -> midi ticks
 PROG = {"Flute": 73, "Oboe": 68, "Bassoon": 70, "Clarinet": 71, "Bass Clarinet": 71, "Alto Saxophone": 65, "Tenor Saxophone": 66,

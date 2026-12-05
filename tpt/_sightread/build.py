@@ -4,7 +4,7 @@ from dataclasses import dataclass, field
 from core import *
 from compose import *
 
-DEFAULT_WIN = {1: dict(bass=(37, 46), h2=(52, 60), h1=(57, 66)), 2: dict(bass=(36, 49), h2=(45, 59), h1=(52, 68)),
+DEFAULT_WIN = {1: dict(bass=(37, 46), h2=(53, 60), h1=(60, 67)), 2: dict(bass=(36, 49), h2=(45, 59), h1=(52, 68)),
                3: dict(bass=(31, 52), h2=(43, 60), h1=(50, 70)), 4: dict(bass=(29, 52), h2=(41, 62), h1=(48, 72))}
 
 _WRITABLE = (72, 48, 36, 24, 18, 12, 9, 6, 3)
