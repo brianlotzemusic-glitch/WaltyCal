@@ -1,46 +1,31 @@
 {
-  "ran_at": "2026-12-05T12:16:02.787Z",
-  "published": [
-    {
-      "item": "112-rhythm-reading-worksheets-level-1",
-      "url": "https://www.teacherspayteachers.com/Product/Rhythm-Reading-Worksheets-Level-1-Quarter-Eighth-Half-Notes-Gr-1-3-18640265"
-    },
-    {
-      "item": "113-treble-clef-note-reading-worksheets",
-      "url": "https://www.teacherspayteachers.com/Product/Treble-Clef-Note-Reading-Worksheets-Lines-And-Spaces-Ledger-Lines-Gr-2-5-18640277"
-    }
-  ],
+  "ran_at": "2026-12-05T14:46:01.953Z",
+  "published": [],
   "failed": [],
   "needs_login": false,
   "paused": false,
-  "pending_before": [
-    "112-rhythm-reading-worksheets-level-1",
-    "113-treble-clef-note-reading-worksheets"
-  ],
+  "pending_before": [],
   "reupload": {
-    "ran_at": "2026-12-05T12:20:32.930Z",
+    "ran_at": "2026-12-05T14:46:02.103Z",
     "replaced": [
       {
-        "item": "004-thanksgiving-rhythm-match",
-        "url": "https://www.teacherspayteachers.com/Product/Thanksgiving-Rhythm-Match-Echo-Cards-Ta-Ti-Ti-Rest-Half-Note-Grades-1-3-17900859",
-        "files": 0
+        "item": "007-music-sub-plans-k5",
+        "url": "https://www.teacherspayteachers.com/Product/Music-Sub-Plans-K-5-5-No-Prep-Emergency-Days-No-Tech-Worksheets-Games-17914739",
+        "files": 6
       },
       {
-        "item": "005-winter-concert-planner",
-        "url": "https://www.teacherspayteachers.com/Product/Winter-Concert-Planner-Program-Kit-Programs-Seating-Charts-Parent-Letter-17910885",
-        "files": 0
+        "item": "008-dmp1-beat-from-nothing",
+        "url": "https://www.teacherspayteachers.com/Product/Beat-From-Nothing-Logic-Pro-Drum-Programming-Unit-High-School-Music-Tech-17921029",
+        "files": 6
       },
       {
-        "item": "006-winter-treble-clef-task-cards",
-        "url": "https://www.teacherspayteachers.com/Product/Winter-Treble-Clef-Note-Names-Task-Cards-Lines-Spaces-Ledger-Lines-Gr-2-5-17910898",
+        "item": "074-winter-holiday-music-mega-bundle",
+        "url": "https://www.teacherspayteachers.com/Product/Music-Mega-Bundle-23-Resources-Rhythm-Color-by-Note-Games-Gr-K-6-18475132",
         "files": 0
       }
     ],
     "failed": [],
     "waiting": [
-      "007-music-sub-plans-k5",
-      "008-dmp1-beat-from-nothing",
-      "074-winter-holiday-music-mega-bundle",
       "077-february-music-sub-plans-k5",
       "081-may-music-sub-plans-k5",
       "091-year-long-music-sub-plans-bundle",
@@ -60,6 +45,5 @@
     ],
     "unverified": []
   },
-  "duplicate_check": "200 product links read, 0 duplicate title(s)",
   "ok": true
 }

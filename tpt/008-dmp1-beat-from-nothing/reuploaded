@@ -1,20 +1,21 @@
 {
-  "at": "2026-11-17T21:37:30.286Z",
+  "at": "2026-12-05T14:50:46.471Z",
   "tool": "tools/tpt.js reupload",
   "url": "https://www.teacherspayteachers.com/Product/Beat-From-Nothing-Logic-Pro-Drum-Programming-Unit-High-School-Music-Tech-17921029",
-  "marker_sha256": "c77893e8dd42e08484f865cea455a70befe7b241b5775fed6146f07425dc4f69",
+  "marker_sha256": "c41fd3a80bf7d002eafdd245aa0d686c17a4b5028fb9455f4e96d1f1805be571",
   "files": [
     {
       "slot": "product",
       "file": "beat-from-nothing.zip",
-      "bytes": 766939,
-      "sha256": "5e28f8495dc3c27a671b5e1515d73aa3a5d16365dd9c1f3c668ee84da7d64eec"
+      "bytes": 808952,
+      "sha256": "4fc673d9a59dd86d18960281eae1fd674e3200682ed5492aece4fe4c8d236d1b"
     },
     {
       "slot": "preview",
       "file": "beat-from-nothing-PREVIEW.pdf",
-      "bytes": 67270,
-      "sha256": "601a38850298ddcc8e20552dd08643f3d2b981e204a31e02cf351a9d5b0a6d69"
+      "bytes": 67267,
+      "sha256": "423fd2c58160643a607d79f830f9b8a218a0caa5f93cd21f4b027bb0ddbc0163",
+      "not_uploaded": "TpT already had a file of exactly this size"
     },
     {
       "slot": "thumb1",
@@ -41,50 +42,57 @@
       "sha256": "451d9192b3cac7e01a76c6326cda6b908a1a19592ee741a061044a9ba3664638"
     }
   ],
-  "fix": [],
+  "fix": [
+    "description"
+  ],
+  "fix_verified": {
+    "description_chars": 3087,
+    "description_sha256": "74e73162f4f44f3ec8476d59a14f84e836bdba1cf107bcb2dc60799b2071da80",
+    "verified_on_public_page": true
+  },
   "verified_by": "file cards on the edit page",
   "verdicts": [
     {
       "slot": "product",
       "file": "beat-from-nothing.zip",
       "verdict": "match",
-      "before": "BeatFromNothingLogicProDrumProgrammingUnitHighSchoolMusicTech.zip Last updated: Oct 11, 2026 at 8:31 PM EST See Revision History 769.12 kB",
-      "after": "beatfromnothing.zip Last updated: Nov 17, 2026 at 4:37 PM EST See Revision History 748.96 kB"
+      "before": "BeatFromNothingLogicProDrumProgrammingUnitHighSchoolMusicTech.zip Last updated: Nov 17, 2026 at 4:37 PM EST See Revision History 748.96 kB",
+      "after": "beatfromnothing.zip Last updated: Dec 5, 2026 at 9:50 AM EST See Revision History 789.99 kB"
     },
     {
       "slot": "preview",
       "file": "beat-from-nothing-PREVIEW.pdf",
       "verdict": "match",
-      "before": "Preview demoBeatFromNothingLogicProDrumProgrammingUnitHighSchoolMusicTech17921029.pdf (80.86 kB) Last updated: Oct 11, 2026 at 8:31 PM EST See Revision History",
-      "after": "Preview beatfromnothingPREVIEW.pdf (65.69 kB) Last updated: Nov 17, 2026 at 4:37 PM EST See Revision History"
+      "before": "Preview demoBeatFromNothingLogicProDrumProgrammingUnitHighSchoolMusicTech17921029.pdf (65.69 kB) Last updated: Nov 17, 2026 at 4:37 PM EST See Revision History",
+      "after": "Preview demoBeatFromNothingLogicProDrumProgrammingUnitHighSchoolMusicTech17921029.pdf (65.69 kB) Last updated: Nov 17, 2026 at 4:37 PM EST See Revision History"
     },
     {
       "slot": "thumb1",
       "file": "cover.png",
       "verdict": "match",
-      "before": "Main Cover cover.png (32.03 kB) Last updated: Oct 11, 2026 at 8:31 PM EST",
-      "after": "Cancel Main Cover cover.png (32.03 kB) Last updated: Nov 17, 2026 at 5:37 PM EST"
+      "before": "Main Cover cover.png (32.03 kB) Last updated: Nov 17, 2026 at 5:37 PM EST",
+      "after": "Cancel Main Cover cover.png (32.03 kB) Last updated: Dec 5, 2026 at 10:50 AM EST"
     },
     {
       "slot": "thumb2",
       "file": "preview-1.png",
       "verdict": "match",
-      "before": "Thumbnail (Optional) preview1.png (32.83 kB) Last updated: Oct 11, 2026 at 8:31 PM EST",
-      "after": "Cancel Thumbnail (Optional) preview1.png (34.41 kB) Last updated: Nov 17, 2026 at 5:37 PM EST"
+      "before": "Thumbnail (Optional) preview1.png (34.41 kB) Last updated: Nov 17, 2026 at 5:37 PM EST",
+      "after": "Cancel Thumbnail (Optional) preview1.png (34.41 kB) Last updated: Dec 5, 2026 at 10:50 AM EST"
     },
     {
       "slot": "thumb3",
       "file": "preview-2.png",
       "verdict": "match",
-      "before": "Thumbnail (Optional) preview2.png (33.56 kB) Last updated: Oct 11, 2026 at 8:31 PM EST",
-      "after": "Cancel Thumbnail (Optional) preview2.png (33.56 kB) Last updated: Nov 17, 2026 at 5:37 PM EST"
+      "before": "Thumbnail (Optional) preview2.png (33.56 kB) Last updated: Nov 17, 2026 at 5:37 PM EST",
+      "after": "Cancel Thumbnail (Optional) preview2.png (33.56 kB) Last updated: Dec 5, 2026 at 10:50 AM EST"
     },
     {
       "slot": "thumb4",
       "file": "preview-3.png",
       "verdict": "match",
-      "before": "Thumbnail (Optional) preview3.png (38.95 kB) Last updated: Oct 11, 2026 at 8:31 PM EST",
-      "after": "Cancel Thumbnail (Optional) preview3.png (38.95 kB) Last updated: Nov 17, 2026 at 5:37 PM EST"
+      "before": "Thumbnail (Optional) preview3.png (38.95 kB) Last updated: Nov 17, 2026 at 5:37 PM EST",
+      "after": "Cancel Thumbnail (Optional) preview3.png (38.95 kB) Last updated: Dec 5, 2026 at 10:50 AM EST"
     }
   ],
   "save": "TpT answered the save (POST 302 https://www.teacherspayteachers.com/itemsDigital/editNext/17921029)"
