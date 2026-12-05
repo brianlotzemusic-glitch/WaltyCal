@@ -341,8 +341,8 @@ def _drum_pair_staff(built, sd_part, bd_part, asg, name="", with_marks=True):
         ups.append(u); bars2.append(d)
     up = merge_mm(ups); bars2 = merge_mm(bars2)
     w = f"\\override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table {PAIRSTYLE})" + ((f' instrumentName = {name}' if name.startswith("\\markup") else f' instrumentName = "{name}"') if name else "")
-    return (f"\\new DrumStaff \\with {{ {w} }} << \\new DrumVoice {{ \\voiceOne \\override Rest.staff-position = #2 \\override MultiMeasureRest.staff-position = #2 \\override DynamicLineSpanner.direction = #DOWN \\drummode {{ \\compressMMRests {{ " + "\n  ".join(up) + "\n \\bar \"|.\" } } } "
-            f"\\new DrumVoice {{ \\voiceTwo \\override Rest.staff-position = #-2 \\override MultiMeasureRest.staff-position = #-2 \\drummode {{ " + "\n  ".join(bars2) + "\n \\bar \"|.\" } } >>")
+    return (f"\\new DrumStaff \\with {{ {w} }} << \\new DrumVoice {{ \\voiceOne \\override Rest.staff-position = #3 \\override MultiMeasureRest.staff-position = #2 \\override DynamicLineSpanner.direction = #DOWN \\drummode {{ \\compressMMRests {{ " + "\n  ".join(up) + "\n \\bar \"|.\" } } } "
+            f"\\new DrumVoice {{ \\voiceTwo \\override Rest.staff-position = #-3 \\override MultiMeasureRest.staff-position = #-2 \\drummode {{ " + "\n  ".join(bars2) + "\n \\bar \"|.\" } } >>")
 
 AXSTYLE = "'((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))"
 AUXNAME = "Auxiliary Percussion"
