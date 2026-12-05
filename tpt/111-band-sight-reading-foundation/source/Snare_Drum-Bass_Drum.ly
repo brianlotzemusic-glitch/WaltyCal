@@ -8,12 +8,12 @@
   markup-system-spacing = #'((basic-distance . 6) (minimum-distance . 4) (padding . 1) (stretchability . 0))
   score-markup-spacing = #'((basic-distance . 9) (minimum-distance . 6) (padding . 1) (stretchability . 0))
   scoreTitleMarkup = \markup { \column { \vspace #1.6
-       \override #'(baseline-skip . 2.4) \line {
-         \override #'(font-name . "TeX Gyre Schola Bold") \fontsize #10 \fromproperty #'header:number
-         \hspace #1.2 \with-color #(x11-color 'grey55) \override #'(thickness . 1.6) \draw-line #'(0 . 4.6) \hspace #1.4
-         \column { \vspace #0.15
+       \line {
+         \vcenter \override #'(font-name . "TeX Gyre Schola Bold") \fontsize #10 \fromproperty #'header:number
+         \hspace #1.4 \vcenter \with-color #(x11-color 'grey55) \override #'(thickness . 1.6) \draw-line #'(0 . 5.2) \hspace #1.6
+         \vcenter \column {
            \with-color #(x11-color 'grey35) \fontsize #-1 \bold "FOCUS"
-           \vspace #0.25
+           \vspace #0.2
            \override #'(line-width . 112) \fontsize #-0.5 \wordwrap-field #'header:opus } }
        \vspace #0.5 \with-color #(x11-color 'grey70) \draw-hline \vspace #0.4 } }
   bookTitleMarkup = ##f
@@ -4400,7 +4400,7 @@
   s1\!\mp } } >>
  } }
 
-\bookpart { \paper { system-system-spacing = #'((basic-distance . 11.5) (minimum-distance . 8) (padding . 1.5) (stretchability . 1)) } \header { title = "No. 43" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\bookpart {  \header { title = "No. 43" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
 \score { \header { piece = "No. 43" number = "43" opus = "Snare: quiet, long strokes under the melody. This example features a 5-stroke roll: two double strokes and an accented final note, written as four sixteenths and an accent. It also uses a drag and a flam. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 3/4 \tempo "Andante" 4 = 76 \mark \default R1*3/4 | % 1
   R1*3/4 | % 2
   R1*3/4 | % 3
@@ -4608,7 +4608,7 @@
   s1\!\mp } } >>
  } }
 
-\bookpart { \paper { system-system-spacing = #'((basic-distance . 11.5) (minimum-distance . 8) (padding . 1.5) (stretchability . 1)) } \header { title = "No. 45" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\bookpart {  \header { title = "No. 45" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
 \score { \header { piece = "No. 45" number = "45" opus = "Snare: quiet, long strokes under the melody. This example features a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. It also uses a drag. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "Moderato" 4 = 98 \mark \default R1*2/2 | % 1
   R1*2/2 | % 2
   R1*2/2 | % 3
@@ -5856,7 +5856,7 @@
   s1\!\mp } } >>
  } }
 
-\bookpart { \paper { system-system-spacing = #'((basic-distance . 11.5) (minimum-distance . 8) (padding . 1.5) (stretchability . 1)) } \header { title = "No. 57" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\bookpart {  \header { title = "No. 57" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
 \score { \header { piece = "No. 57" number = "57" opus = "Snare: a steady two-step pulse. This example features a drag: two quick grace notes before the main note; keep the two small notes soft and close, then play the main note strongly. It also uses a smooth, closed (buzz) roll. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "March" 4 = 114 \mark \default sn8-> sn8 sn8 sn8 sn8-> sn8 sn8 sn8 | % 1
   sn4-> r4 sn8 sn8 sn4-> | % 2
   sn4-> r4 sn4 sn4 | % 3
@@ -6480,7 +6480,7 @@
   s2.\!\mp } } >>
  } }
 
-\bookpart { \paper { system-system-spacing = #'((basic-distance . 11.5) (minimum-distance . 8) (padding . 1.5) (stretchability . 1)) } \header { title = "No. 63" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\bookpart {  \header { title = "No. 63" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
 \score { \header { piece = "No. 63" number = "63" opus = "Snare: quiet, long strokes under the melody. This example features a 5-stroke roll: two double strokes and an accented final note, written as four sixteenths and an accent. It also uses a smooth, closed (buzz) roll and flam taps. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 3/4 \tempo "Adagio" 4 = 60 \mark \default R1*3/4 | % 1
   R1*3/4 | % 2
   R1*3/4 | % 3
@@ -6896,7 +6896,7 @@
   s1\!\mp } } >>
  } }
 
-\bookpart { \paper { system-system-spacing = #'((basic-distance . 11.5) (minimum-distance . 8) (padding . 1.5) (stretchability . 1)) } \header { title = "No. 67" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\bookpart {  \header { title = "No. 67" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
 \score { \header { piece = "No. 67" number = "67" opus = "Snare: a steady two-step pulse. This example features flam taps: a flam, then a single tap, with hands alternating; keep the taps lighter than the flams. It also uses a 5-stroke roll and a smooth, closed (buzz) roll. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/4 \tempo "Alla marcia" 4 = 100 \mark \default sn8 sn8 sn4-> | % 1
   r4 sn4 | % 2
   sn4-> sn8 sn8 | % 3
@@ -7312,7 +7312,7 @@
   s2.\!\mp } } >>
  } }
 
-\bookpart { \paper { system-system-spacing = #'((basic-distance . 11.5) (minimum-distance . 8) (padding . 1.5) (stretchability . 1)) } \header { title = "No. 71" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\bookpart {  \header { title = "No. 71" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
 \score { \header { piece = "No. 71" number = "71" opus = "Snare: a light, even, off-beat dance. This example features flam taps: a flam, then a single tap, with hands alternating; keep the taps lighter than the flams. It also uses a flam and a smooth, closed (buzz) roll. Bass drum: lock with the bass line, soft and short." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Rhumba" 4 = 102 \mark \default ss4 r8 ss8 r4 ss4 | % 1
   r4 ss4 ss4 r4 | % 2
   ss4 r8 ss8 r4 ss4 | % 3
@@ -7728,7 +7728,7 @@
   s1\!\mp } } >>
  } }
 
-\bookpart { \paper { system-system-spacing = #'((basic-distance . 11.5) (minimum-distance . 8) (padding . 1.5) (stretchability . 1)) } \header { title = "No. 75" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\bookpart {  \header { title = "No. 75" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
 \score { \header { piece = "No. 75" number = "75" opus = "Snare: quiet, long strokes under the melody. This example features a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. It also uses a smooth, closed (buzz) roll and a paradiddle (R L R R, L R L L). Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 4 = 88 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -8352,7 +8352,7 @@
   s1\!\mp } } >>
  } }
 
-\bookpart { \paper { system-system-spacing = #'((basic-distance . 11.5) (minimum-distance . 8) (padding . 1.5) (stretchability . 1)) } \header { title = "No. 81" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\bookpart {  \header { title = "No. 81" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
 \score { \header { piece = "No. 81" number = "81" opus = "Snare: a steady two-step pulse. This example features a 7-stroke roll: three double strokes and an accented final note. It also uses a smooth, closed (buzz) roll and a drag. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "March" 4 = 108 \mark \default r4 sn4 sn8 sn8 sn8 sn8 | % 1
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 2
   sn4-> r8 sn8 sn4-> sn4 | % 3
@@ -8560,7 +8560,7 @@
   s1\!\mp } } >>
  } }
 
-\bookpart { \paper { system-system-spacing = #'((basic-distance . 11.5) (minimum-distance . 8) (padding . 1.5) (stretchability . 1)) } \header { title = "No. 83" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\bookpart {  \header { title = "No. 83" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
 \score { \header { piece = "No. 83" number = "83" opus = "Snare: quiet, long strokes under the melody. This example features a drag: two quick grace notes before the main note; keep the two small notes soft and close, then play the main note strongly. It also uses a smooth, closed (buzz) roll and a 7-stroke roll. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 3/4 \tempo "Moderato" 4 = 60 \mark \default R1*3/4 | % 1
   R1*3/4 | % 2
   R1*3/4 | % 3
@@ -9392,7 +9392,7 @@
   s1\!\mp } } >>
  } }
 
-\bookpart { \paper { system-system-spacing = #'((basic-distance . 11.5) (minimum-distance . 8) (padding . 1.5) (stretchability . 1)) } \header { title = "No. 91" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\bookpart {  \header { title = "No. 91" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
 \score { \header { piece = "No. 91" number = "91" opus = "Snare: a steady two-step pulse. This example features a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. It also uses a drag. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/4 \tempo "Alla marcia" 4 = 106 \mark \default r4 sn8 sn8 | % 1
   sn4-> sn8 sn8 | % 2
   sn4 sn4 | % 3
@@ -10224,7 +10224,7 @@
   s2.\!\mp } } >>
  } }
 
-\bookpart { \paper { system-system-spacing = #'((basic-distance . 11.5) (minimum-distance . 8) (padding . 1.5) (stretchability . 1)) } \header { title = "No. 99" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\bookpart {  \header { title = "No. 99" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
 \score { \header { piece = "No. 99" number = "99" opus = "Snare: quiet, long strokes under the melody. This example features a 5-stroke roll: two double strokes and an accented final note, written as four sixteenths and an accent. It also uses a smooth, closed (buzz) roll and a 9-stroke roll. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 4 = 88 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3

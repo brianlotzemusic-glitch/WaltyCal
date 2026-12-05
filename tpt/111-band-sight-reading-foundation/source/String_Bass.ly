@@ -8,12 +8,12 @@
   markup-system-spacing = #'((basic-distance . 6) (minimum-distance . 4) (padding . 1) (stretchability . 0))
   score-markup-spacing = #'((basic-distance . 9) (minimum-distance . 6) (padding . 1) (stretchability . 0))
   scoreTitleMarkup = \markup { \column { \vspace #1.6
-       \override #'(baseline-skip . 2.4) \line {
-         \override #'(font-name . "TeX Gyre Schola Bold") \fontsize #10 \fromproperty #'header:number
-         \hspace #1.2 \with-color #(x11-color 'grey55) \override #'(thickness . 1.6) \draw-line #'(0 . 4.6) \hspace #1.4
-         \column { \vspace #0.15
+       \line {
+         \vcenter \override #'(font-name . "TeX Gyre Schola Bold") \fontsize #10 \fromproperty #'header:number
+         \hspace #1.4 \vcenter \with-color #(x11-color 'grey55) \override #'(thickness . 1.6) \draw-line #'(0 . 5.2) \hspace #1.6
+         \vcenter \column {
            \with-color #(x11-color 'grey35) \fontsize #-1 \bold "FOCUS"
-           \vspace #0.25
+           \vspace #0.2
            \override #'(line-width . 112) \fontsize #-0.5 \wordwrap-field #'header:opus } }
        \vspace #0.5 \with-color #(x11-color 'grey70) \draw-hline \vspace #0.4 } }
   bookTitleMarkup = ##f
@@ -2692,7 +2692,7 @@
  \bar "|." } }
  } }
 
-\bookpart { \paper { system-system-spacing = #'((basic-distance . 11.5) (minimum-distance . 8) (padding . 1.5) (stretchability . 1)) } \header { title = "No. 71" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\bookpart {  \header { title = "No. 71" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
 \score { \header { piece = "No. 71" number = "71" opus = "Lock your notes to the rhythm section and keep the anticipations on the 'and' of 2 and 4 light and short.  Watch for the key change in the second phrase." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key g \major \tempo "Rhumba" 4 = 102 \mark \default g4.--\mf d8-. g4.-- a8-. | % 1
   c'4.-- g8-. c'4-- c'4-- | % 2
   c'4.-- e8-. c'4.-- c'8-. | % 3
@@ -2996,7 +2996,7 @@
  \bar "|." } }
  } }
 
-\bookpart { \paper { system-system-spacing = #'((basic-distance . 11.5) (minimum-distance . 8) (padding . 1.5) (stretchability . 1)) } \header { title = "No. 79" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\bookpart {  \header { title = "No. 79" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
 \score { \header { piece = "No. 79" number = "79" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key c \minor \tempo "Allegro" 4 = 90 \mark \default c'1--\mp | % 1
   aes1-- | % 2
   aes1-- \breathe | % 3
@@ -3300,7 +3300,7 @@
  \bar "|." } }
  } }
 
-\bookpart { \paper { system-system-spacing = #'((basic-distance . 11.5) (minimum-distance . 8) (padding . 1.5) (stretchability . 1)) } \header { title = "No. 87" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\bookpart {  \header { title = "No. 87" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
 \score { \header { piece = "No. 87" number = "87" opus = "Keep the eighth notes straight and drive with the drums' backbeat on 2 and 4; make the loud sections bigger than the soft ones.  Watch for the key change in the second phrase." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key c \major \tempo "Driving rock" 4 = 112 \mark \default c'8->\mf c'8-. c'8-. c'8-. c'8-> c'8-. g8-. c'8-. | % 1
   f8-> f8-. f8-. f8-. f8-> c'8-. f8-. g8-. | % 2
   d8-> d8-. d8-. d8-. d8-> d8-. a8-. e8-. | % 3
