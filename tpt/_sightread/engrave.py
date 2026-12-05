@@ -1,0 +1,284 @@
+"""Engraving: concert-pitch data -> 19 part books + conductor score (LilyPond). Parts and score both read the SAME built data."""
+import os, re, subprocess, shutil, concurrent.futures as cf
+from dataclasses import dataclass
+from core import *
+from build import *
+
+@dataclass
+class PE:                      # one engraved event of a part (written pitch)
+    t: int; dur: int; w: int = None; letter: int = 0; alter: int = 0
+    tie: bool = False; art: str = ""; slur: str = ""; breath: bool = False; drum: str = ""; roll: bool = False; concert: int = None
+
+SHIFTS = (-36, -24, -12, 0, 12, 24, 36)
+
+def assign_all(built):
+    """-> ({(part, section_index): (voice, shift) or None}, [problems]). Pitched parts get a voice from the section's plan and an octave
+    shift that keeps every note of that voice inside the part's range for the piece's year, nearest to the instrument's comfortable centre."""
+    year = built.piece.year; out = {}; errs = []
+    for si, (sec, b0, b1, win) in enumerate(built.secs):
+        plan = built.piece.plans[sec.plan]
+        for p in PARTS:
+            if p.name in ("Snare Drum / Aux", "Bass Drum / Cymbals"): out[(p.name, si)] = ("sd" if p.name.startswith("Snare") else "bd", 0); continue
+            if p.name == "Timpani": out[(p.name, si)] = ("tp", 0); continue
+            role = plan.get(p.name, "-")
+            if role == "-": out[(p.name, si)] = None; continue
+            notes = [e.midi for bar in built.voices[role][b0 - 1:b1] for e in bar if e.midi is not None]
+            if not notes: out[(p.name, si)] = None; continue
+            lo, hi = p.ranges[year]; ok = [k for k in SHIFTS if min(notes) + p.semis + k >= lo and max(notes) + p.semis + k <= hi]
+            if not ok:
+                errs.append(f"#{built.piece.num} section {sec.label}: {p.name} cannot play '{role}' ({midi_name(min(notes))}-{midi_name(max(notes))} concert) inside its Year {year} range {midi_name(lo)}-{midi_name(hi)} written")
+                out[(p.name, si)] = None; continue
+            mean = sum(notes) / len(notes)
+            out[(p.name, si)] = (role, min(ok, key=lambda k: abs(p.center - (mean + k))))
+    return out, errs
+
+def part_bars(built, part, asg, concert_view=False):
+    """list of bars (list of PE) for one part. concert_view: sounding pitch (for the score) instead of written."""
+    bars = []
+    for bi, cx in enumerate(built.bars):
+        a = asg.get((part.name, cx.sec))
+        if a is None: bars.append([PE(0, cx.meter.ticks)]); continue
+        voice, shift = a; out = []
+        for e in built.voices[voice][bi]:
+            if e.drum:
+                out.append(PE(e.t, e.dur, drum=e.drum, art=e.art, roll=e.roll)); continue
+            if e.midi is None: out.append(PE(e.t, e.dur)); continue
+            if concert_view or not part.keysig:
+                key = cx.key; w = e.midi + shift + (0 if (concert_view or part.semis == 0) else part.semis)
+            else:
+                key = transpose_key(cx.key, part.steps, part.semis); w = e.midi + shift + part.semis
+            L, al = spelled(key, e.s, e.a)
+            if (BASE_PC[L] + al) % 12 != w % 12: raise AssertionError(f"spelling mismatch {part.name} bar {cx.n}: {midi_name(w)} vs {LET[L]}{al}")
+            out.append(PE(e.t, e.dur, w, L, al, e.tie, e.art, e.slur, e.breath, concert=e.midi + shift))
+        bars.append(out)
+    return bars
+
+def plan_breaths(built, asg):
+    """winds get a breath mark where they have played longer than a comfortable time without a rest. Mutates the Ev flags of the source voices
+    per part would be wrong (voices are shared), so breath marks are returned as {part: {(bar_index, event_index)}}."""
+    out = {}; y = built.piece.year; limit = {1: 8.0, 2: 10.0, 3: 12.0, 4: 14.0}[y]
+    tempo = 60.0; per_bar_bpm = []
+    unit = 12
+    for cx in built.bars:
+        if cx.tempo:
+            _, bpm, u = cx.tempo; unit = {"q": 12, "q.": 18, "h": 24, "e": 6}[u]; tempo = bpm * unit / 12.0   # quarter-notes per minute
+        per_bar_bpm.append(tempo)
+    for p in PARTS:
+        if p.kind not in ("w", "b"): continue
+        bars = part_bars(built, p, asg); marks = set(); elapsed = 0.0
+        flat = [(bi, ei, e) for bi, b in enumerate(bars) for ei, e in enumerate(b)]
+        for k, (bi, ei, e) in enumerate(flat):
+            sec = e.dur / 12.0 * 60.0 / per_bar_bpm[bi]
+            if e.w is None:
+                if e.dur >= 12: elapsed = 0.0
+                else: elapsed += sec
+                continue
+            elapsed += sec
+            nxt = flat[k + 1][2] if k + 1 < len(flat) else None
+            at_bar_end = (e.t + e.dur == built.bars[bi].meter.ticks)
+            if elapsed >= limit * 0.75 and (at_bar_end or e.dur >= 24) and nxt is not None and nxt.w is not None and not e.tie:
+                marks.add((bi, ei)); elapsed = 0.0
+        out[p.name] = marks
+    return out
+
+
+# ------------------------------------------------------------------ LilyPond text
+DUR = {72: "1.", 48: "1", 36: "2.", 24: "2", 18: "4.", 12: "4", 9: "8.", 6: "8", 3: "16"}
+TDUR = {8: "4", 4: "8"}
+ART = {">": "->", "!": "-.", "-": "--", "^": "-^"}
+
+def _dur(d, trip):
+    if trip: return TDUR[d]
+    if d not in DUR: raise ValueError(f"cannot write a duration of {d} ticks")
+    return DUR[d]
+
+def _tempo_ly(t):
+    text, bpm, unit = t
+    u = {"q": "4", "q.": "4.", "h": "2", "e": "8", "e.": "8."}[unit]
+    return f'\\tempo "{text}" {u} = {bpm}'
+
+def ly_events(evs, cx, drum_staff, dyn_pending, extra):
+    """events of one bar -> LilyPond text. dyn_pending: list [dynamic, hairpin-start, hairpin-end, text] to attach to the first sounding event."""
+    if all(e.w is None and not e.drum for e in evs) and (len(evs) == 1):
+        return f"R1*{cx.meter.num}/{cx.meter.den}", False
+    toks, i, first_done = [], 0, False
+    def attach():
+        nonlocal first_done
+        s = ""
+        if not first_done:
+            first_done = True
+            dyn, hs, he, txt = dyn_pending
+            if he: s += "\\!"
+            if dyn: s += f"\\{dyn}"
+            if hs: s += "\\<" if hs == "cresc" else "\\>"
+            if txt: s += f'^\\markup {{ \\italic "{txt}" }}'
+        return s
+    def one(e, trip):
+        d = _dur(e.dur, trip)
+        if drum_staff:
+            if e.w is None and not e.drum: return f"r{d}"
+            name = {"sn": "sn", "bd": "bd", "cym": "cymc", "bd+cym": "<bd cymc>"}[e.drum]
+            s = f"{name}{d}" + (":32" if e.roll else "") + (ART[e.art] if e.art else "") + attach()
+            return s
+        if e.w is None: return f"r{d}"
+        s = lily_pitch(e.letter, e.alter, e.w) + d
+        if e.tie: s += "~"
+        if e.art: s += "".join(ART[c] for c in e.art)
+        if e.slur: s += e.slur
+        s += attach()
+        if e.breath: s += " \\breathe"
+        return s
+    while i < len(evs):
+        e = evs[i]
+        if e.dur in (4, 8):
+            grp, tot = [], 0
+            while i < len(evs) and tot < 24 and evs[i].dur in (4, 8):
+                grp.append(evs[i]); tot += evs[i].dur; i += 1
+                if tot == 12 or (tot == 24 and all(g.dur == 8 for g in grp)): break
+            if tot not in (12, 24): raise ValueError(f"bar {cx.n}: unfinished triplet group ({tot} ticks)")
+            toks.append("\\tuplet 3/2 { " + " ".join(one(g, True) for g in grp) + " }")
+        else:
+            toks.append(one(e, False)); i += 1
+    return " ".join(toks), True
+
+def _dyn_plan(built):
+    """per bar: dynamic, hairpin start/end, text. Hairpins are attached per part only where the part has notes (see part_ly)."""
+    plan = {}
+    for sec, b0, b1, win in built.secs:
+        for (f, t, kind) in sec.hairpins:
+            plan.setdefault(b0 + f - 1, {})["hs"] = kind; plan.setdefault(b0 + t - 1, {})["he"] = True
+        for b, txt in sec.text.items(): plan.setdefault(b0 + b - 1, {})["txt"] = txt
+    for cx in built.bars:
+        if cx.dyn: plan.setdefault(cx.n, {})["dyn"] = cx.dyn
+    return plan
+
+BDSTYLE = "#'((bassdrum default #f -1) (crashcymbal cross #f 1))"
+SDSTYLE = "#'((snare default #f 0))"
+
+def apply_breaths(bars, marks):
+    for (bi, ei) in marks: bars[bi][ei].breath = True
+
+def staff_music(built, part, bars, concert_view, with_marks, compress, drum_kind=None):
+    """the LilyPond music of one staff for one example (all bars)."""
+    plan = _dyn_plan(built); out = []; cur_dyn = None; pend_end = False
+    hs_open = False
+    sig = None
+    for bi, (evs, cx) in enumerate(zip(bars, built.bars)):
+        pre = []
+        key = cx.key if (concert_view or not part.keysig) else transpose_key(cx.key, part.steps, part.semis)
+        if bi == 0 or cx.new_meter: pre.append(cx.meter.lily)
+        if part.keysig and (bi == 0 or cx.new_key): pre.append(key.lily)
+        if with_marks and cx.tempo: pre.append(_tempo_ly(cx.tempo))
+        if cx.mark and (with_marks or True): pre.append("\\mark \\default")
+        p = plan.get(cx.n, {})
+        sounding = any(e.w is not None or e.drum for e in evs)
+        dyn = p.get("dyn") if p.get("dyn") != cur_dyn else None
+        hs = p.get("hs") if (sounding and p.get("hs")) else None
+        he = bool(p.get("he")) and sounding and hs_open
+        txt = p.get("txt") if sounding else None
+        if sounding and p.get("dyn"): cur_dyn = p["dyn"]
+        if dyn is None and sounding and cur_dyn and cx.n == 1: dyn = cur_dyn
+        if hs: hs_open = True
+        if he: hs_open = False
+        body, _ = ly_events(evs, cx, drum_kind is not None, [dyn if sounding else None, hs, he, txt], None)
+        out.append((" ".join(pre) + " " + body + f" | % {cx.n}").strip())
+        if (bi + 1) % 8 == 0 and bi + 1 < len(bars): out[-1] += "\n  \\break"
+    return "\n  ".join(out)
+
+HEADER_FONT = ""
+def esc(s): return s.replace('"', "'")
+
+PARTS_PAPER = r"""
+\paper { paper-width = 8.5\in paper-height = 11\in left-margin = 0.6\in right-margin = 0.6\in top-margin = 0.55\in bottom-margin = 0.6\in
+  indent = 0 ragged-right = ##f ragged-bottom = ##f ragged-last-bottom = ##f page-breaking = #ly:minimal-breaking
+  system-system-spacing = #'((basic-distance . 34) (minimum-distance . 24) (padding . 6) (stretchability . 400))
+  scoreTitleMarkup = ##f
+  bookTitleMarkup = \markup { \column { \fill-line { \fontsize #3 \bold \fromproperty #'header:title }
+       \fill-line { \italic \fromproperty #'header:subtitle } \fill-line { \bold \fromproperty #'header:instrument \null } \vspace #0.3 } }
+  oddFooterMarkup = \markup { \fill-line { \fontsize #-2 \fromproperty #'header:footer } }
+  evenFooterMarkup = \markup { \fill-line { \fontsize #-2 \fromproperty #'header:footer } } }
+\layout { \context { \Score \override BarNumber.break-visibility = #end-of-line-invisible barNumberVisibility = #all-bar-numbers-visible
+    \override BarNumber.font-size = #-3 \override RehearsalMark.stencil = #(make-stencil-boxer 0.1 0.8 ly:text-interface::print)
+    \override RehearsalMark.font-size = #1 \override MultiMeasureRest.expand-limit = #1 \override MetronomeMark.padding = #1.2
+    \override RehearsalMark.padding = #0.8 }
+  \context { \Staff \override TimeSignature.break-align-anchor-alignment = #CENTER } }
+"""
+
+def _bookpart_header(built, part_title, footer):
+    p = built.piece
+    return (f'\\header {{ title = "{p.num:03d}  {esc(p.title)}" subtitle = "Year {p.year} · {esc(p.style)}" '
+            f'instrument = \\markup {{ {part_title} }} footer = "{esc(footer)}" }}')
+
+FOOTER = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music"
+
+def instrument_markup(name):
+    return name.replace(" in Bb", " in B\\flat").replace(", Bb)", ", B\\flat)").replace("(", " (").replace("  ", " ")
+
+def part_ly(builts, assigns, part, year_staff=19):
+    """one LilyPond file: the part book (one example per page)."""
+    s = ['\\version "2.24.3"', f"#(set-global-staff-size {year_staff})", PARTS_PAPER, "\\header { tagline = ##f }", ""]
+    for built, asg in zip(builts, assigns):
+        bars = part_bars(built, part, asg); apply_breaths(bars, plan_breaths(built, asg).get(part.name, set()))
+        if part.name.startswith("Snare"): kind, clef = "sd", ""
+        elif part.name.startswith("Bass Drum"): kind, clef = "bd", ""
+        else: kind, clef = None, f"\\clef {part.clef}"
+        music = staff_music(built, part, bars, False, True, True, kind)
+        if kind == "sd":
+            staff = f"\\new DrumStaff \\with {{ \\override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table {SDSTYLE}) \\override Clef.stencil = ##f }} \\drummode {{ \\compressMMRests {music}\n \\bar \"|.\" }}"
+        elif kind == "bd":
+            staff = f"\\new DrumStaff \\with {{ \\override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table {BDSTYLE}) \\override Clef.stencil = ##f }} \\drummode {{ \\compressMMRests {music}\n \\bar \"|.\" }}"
+        else:
+            staff = f"\\new Staff {{ {clef} \\compressMMRests {music}\n \\bar \"|.\" }}"
+        s.append(f"\\bookpart {{ {_bookpart_header(built, instrument_markup(part.name), FOOTER)}\n \\score {{ {staff}\n }} }}\n")
+    return "\n".join(s)
+
+SCORE_PAPER = r"""
+\paper { paper-width = 17\in paper-height = 11\in left-margin = 0.7\in right-margin = 0.6\in top-margin = 0.45\in bottom-margin = 0.5\in
+  indent = 2.6\cm short-indent = 0 ragged-right = ##f ragged-bottom = ##f systems-per-page = 1 page-breaking = #ly:minimal-breaking
+  scoreTitleMarkup = ##f
+  bookTitleMarkup = \markup { \column { \fill-line { \fontsize #3 \bold \fromproperty #'header:title }
+       \fill-line { \italic \fromproperty #'header:subtitle } \vspace #0.2 } }
+  oddFooterMarkup = \markup { \fill-line { \fontsize #-2 \fromproperty #'header:footer } }
+  evenFooterMarkup = \markup { \fill-line { \fontsize #-2 \fromproperty #'header:footer } } }
+\layout { \context { \Score \override BarNumber.break-visibility = #end-of-line-invisible barNumberVisibility = #all-bar-numbers-visible
+    \override BarNumber.font-size = #-3 \override RehearsalMark.stencil = #(make-stencil-boxer 0.1 0.8 ly:text-interface::print)
+    \override RehearsalMark.font-size = #1 \override MetronomeMark.padding = #1.0 \override StaffGrouper.staff-staff-spacing.basic-distance = #7.5
+    \override StaffGrouper.staff-staff-spacing.minimum-distance = #6 \override StaffGrouper.staff-staff-spacing.padding = #0.5 }
+  \context { \Staff \override TimeSignature.break-align-anchor-alignment = #CENTER } }
+"""
+
+SCORE_CLEF = {"Bass Clarinet": "bass", "Baritone Saxophone": "bass", "Euphonium (treble clef, Bb)": "bass", "String Bass": "bass", "Tenor Saxophone": "treble_8"}
+
+def score_ly(builts, assigns, staff_size=11.5):
+    s = ['\\version "2.24.3"', f"#(set-global-staff-size {staff_size})", SCORE_PAPER, "\\header { tagline = ##f }", ""]
+    for built, asg in zip(builts, assigns):
+        groups = []
+        first = True
+        for grp in SCORE_ORDER:
+            staves = []
+            for nm in grp:
+                part = PART[nm]; bars = part_bars(built, part, asg, concert_view=True)
+                kind = "sd" if nm.startswith("Snare") else "bd" if nm.startswith("Bass Drum") else None
+                music = staff_music(built, part, bars, True, first, False, kind)
+                name = f'instrumentName = "{part.name if len(part.name) < 22 else part.short}" shortInstrumentName = "{part.short}"'
+                name = f'instrumentName = "{part.short}"'
+                if kind == "sd": st = f"\\new DrumStaff \\with {{ {name} \\override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table {SDSTYLE}) \\override Clef.stencil = ##f }} \\drummode {{ {music}\n \\bar \"|.\" }}"
+                elif kind == "bd": st = f"\\new DrumStaff \\with {{ {name} \\override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table {BDSTYLE}) \\override Clef.stencil = ##f }} \\drummode {{ {music}\n \\bar \"|.\" }}"
+                else: st = f"\\new Staff \\with {{ {name} }} {{ \\clef \"{SCORE_CLEF.get(nm, part.clef)}\" {music}\n \\bar \"|.\" }}"
+                staves.append(st); first = False
+            groups.append("\\new StaffGroup << " + "\n".join(staves) + " >>")
+        s.append(f"\\bookpart {{ {_bookpart_header(built, '', FOOTER).replace('instrument = ' + chr(92) + 'markup {  }', '')}\n \\score {{ << " + "\n".join(groups) + " >> } }\n")
+    return "\n".join(s)
+
+# ------------------------------------------------------------------ compile
+def compile_ly(path, outdir):
+    r = subprocess.run(["lilypond", "-dno-point-and-click", "-o", os.path.join(outdir, os.path.splitext(os.path.basename(path))[0]), path],
+                       capture_output=True, text=True)
+    log = (r.stdout + r.stderr)
+    return r.returncode, log
+
+def compile_all(jobs, outdir, workers=4):
+    """jobs: list of .ly paths -> {path: (rc, log)}"""
+    with cf.ThreadPoolExecutor(workers) as ex:
+        futs = {ex.submit(compile_ly, j, outdir): j for j in jobs}
+        return {futs[f]: f.result() for f in cf.as_completed(futs)}

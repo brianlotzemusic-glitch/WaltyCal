@@ -1,0 +1,191 @@
+"""Band sight-reading engine, core: pitch spelling, keys, transposition, the 19-part table, ranges, rhythm tokens.
+One source of truth: every note is stored ONCE in concert pitch as (midi, s, a): s = scale-step offset from the key's tonic letter,
+a = accidental relative to the key signature. Every part (and the score) spells it from that, so score and parts cannot disagree."""
+import re
+from dataclasses import dataclass, field
+
+TPQ = 12                                   # ticks per quarter note
+BASE_PC = [0, 2, 4, 5, 7, 9, 11]           # C D E F G A B
+LET = "cdefgab"
+MAJ = [0, 2, 4, 5, 7, 9, 11]
+MIN = [0, 2, 3, 5, 7, 8, 10]               # natural minor; raised notes are written with a = +1
+SHARPS = [3, 0, 4, 1, 5, 2, 6]             # F C G D A E B
+FLATS = [6, 2, 5, 1, 4, 0, 3]              # B E A D G C F
+_F5 = [0, 2, 4, -1, 1, 3, 5]               # fifths of C D E F G A B major
+
+@dataclass(frozen=True)
+class Key:
+    letter: int; alter: int; mode: str     # mode 'major' | 'minor'
+    @property
+    def fifths(self): return _F5[self.letter] + 7 * self.alter - (3 if self.mode == "minor" else 0)
+    @property
+    def tonic_pc(self): return (BASE_PC[self.letter] + self.alter) % 12
+    @property
+    def scale(self): return MIN if self.mode == "minor" else MAJ
+    @property
+    def sig(self):
+        f, d = self.fifths, {}
+        for i in range(abs(f)):
+            d[(SHARPS if f > 0 else FLATS)[i]] = 1 if f > 0 else -1
+        return d
+    @property
+    def n_acc(self): return abs(self.fifths)
+    @property
+    def lily(self):
+        n = LET[self.letter] + ("is" * self.alter if self.alter > 0 else "es" * -self.alter)
+        return f"\\key {n} \\{self.mode}"
+    @property
+    def name(self):
+        return "CDEFGAB"[self.letter] + ("#" * self.alter if self.alter > 0 else "b" * -self.alter) + ("m" if self.mode == "minor" else "")
+
+def key_of(name):
+    """'Bb' -> B-flat major; 'Gm' -> G minor; 'F#m'."""
+    m = re.fullmatch(r"([A-G])(#|b)?(m?)", name)
+    if not m: raise ValueError(f"bad key {name!r}")
+    return Key("CDEFGAB".index(m[1]), {"#": 1, "b": -1, None: 0}[m[2]], "minor" if m[3] else "major")
+
+def transpose_key(key, steps, semis):
+    """Key of a transposed part: tonic moved by (diatonic steps, semitones); respelled enharmonically if it would need > 7 accidentals."""
+    pc = (key.tonic_pc + semis) % 12
+    letter = (key.letter + steps) % 7
+    k = Key(letter, (pc - BASE_PC[letter] + 6) % 12 - 6, key.mode)
+    if abs(k.alter) <= 1 and k.n_acc <= 7: return k
+    best = None
+    for L in range(7):
+        for al in (-1, 0, 1):
+            if (BASE_PC[L] + al) % 12 == pc:
+                kk = Key(L, al, key.mode)
+                if kk.n_acc <= 7 and (best is None or kk.n_acc < best.n_acc): best = kk
+    return best
+
+def spelled(key, s, a):
+    """(letter, alter) of the note with step offset s and accidental a in this key."""
+    L = (key.letter + s) % 7
+    return L, key.sig.get(L, 0) + a
+
+def lily_pitch(letter, alter, written_midi):
+    octave = (written_midi - alter - BASE_PC[letter]) // 12 - 1
+    name = LET[letter] + ("is" * alter if alter > 0 else "es" * -alter)
+    n = octave - 3
+    return name + ("'" * n if n > 0 else "," * -n)
+
+def midi_of(name):                           # "Bb3" -> 58
+    m = re.fullmatch(r"([A-G])(#|b)?(-?\d)", name)
+    return 12 * (int(m[3]) + 1) + BASE_PC["CDEFGAB".index(m[1])] + {"#": 1, "b": -1, None: 0}[m[2]]
+
+def midi_name(m): return "C C# D Eb E F F# G Ab A Bb B".split()[m % 12] + str(m // 12 - 1)
+
+# ------------------------------------------------------------------ meters
+@dataclass(frozen=True)
+class Meter:
+    num: int; den: int; groups: tuple
+    @property
+    def ticks(self): return self.num * 48 // self.den
+    @property
+    def lily(self):
+        g = ",".join(map(str, self.groups)) + " " if self.groups else ""
+        return f"\\time {g}{self.num}/{self.den}"
+    @property
+    def beats(self):                         # beat lengths in ticks (what a conductor would beat)
+        u = 48 // self.den
+        if self.groups: return [g * u for g in self.groups]
+        if self.den == 8 and self.num % 3 == 0: return [18] * (self.num // 3)
+        if self.den == 2: return [24] * self.num
+        return [u] * self.num
+    @property
+    def text(self): return f"{self.num}/{self.den}"
+
+def meter_of(s):
+    """'4/4', '2/2', '6/8', '7/8:2+2+3', '5/4:3+2'"""
+    m = re.fullmatch(r"(\d+)/(\d+)(?::([\d+]+))?", s)
+    g = tuple(int(x) for x in m[3].split("+")) if m[3] else ()
+    return Meter(int(m[1]), int(m[2]), g)
+
+# ------------------------------------------------------------------ events
+@dataclass
+class Ev:
+    t: int; dur: int; midi: int = None       # midi None = rest
+    s: int = 0; a: int = 0
+    tie: bool = False; art: str = ""; slur: str = ""; breath: bool = False
+    drum: str = ""; roll: bool = False; tag: str = ""    # drum: 'sn','bd','cym' ; tag: 'strong' etc. for checks
+
+@dataclass
+class BarCtx:
+    n: int; key: Key; meter: Meter; sec: int
+    tempo: tuple = None; mark: str = ""; dyn: str = ""; sec_label: str = ""
+    new_key: bool = False; new_meter: bool = False
+
+# ------------------------------------------------------------------ the 19 parts
+PL = {"Flute": None}
+@dataclass(frozen=True)
+class Part:
+    name: str; short: str; clef: str; steps: int; semis: int; kind: str; center: int; ranges: dict   # ranges: year -> (lo, hi) WRITTEN midi
+    keysig: bool = True
+
+def _r(**kw): return {int(k[1]): (midi_of(v[0]), midi_of(v[1])) for k, v in kw.items()}
+PARTS = [
+ Part("Flute", "Fl.", "treble", 0, 0, "w", 79, _r(y1=("C4", "A5"), y2=("C4", "C6"), y3=("C4", "D6"), y4=("C4", "F6"))),
+ Part("Oboe", "Ob.", "treble", 0, 0, "w", 72, _r(y1=("C4", "E5"), y2=("Bb3", "G5"), y3=("Bb3", "A5"), y4=("Bb3", "C6"))),
+ Part("Bassoon", "Bsn.", "bass", 0, 0, "w", 50, _r(y1=("C2", "C4"), y2=("Bb1", "D4"), y3=("Bb1", "F4"), y4=("Bb1", "A4"))),
+ Part("Clarinet in Bb", "Cl.", "treble", 1, 2, "w", 70, _r(y1=("E3", "G5"), y2=("E3", "C6"), y3=("E3", "E6"), y4=("E3", "G6"))),
+ Part("Bass Clarinet", "B. Cl.", "treble", 8, 14, "w", 55, _r(y1=("E3", "C5"), y2=("E3", "E5"), y3=("E3", "G5"), y4=("E3", "C6"))),
+ Part("Alto Saxophone", "A. Sx.", "treble", 5, 9, "w", 66, _r(y1=("C4", "G5"), y2=("Bb3", "A5"), y3=("Bb3", "C6"), y4=("Bb3", "E6"))),
+ Part("Tenor Saxophone", "T. Sx.", "treble", 8, 14, "w", 58, _r(y1=("C4", "F5"), y2=("Bb3", "A5"), y3=("Bb3", "C6"), y4=("Bb3", "E6"))),
+ Part("Baritone Saxophone", "B. Sx.", "treble", 12, 21, "w", 45, _r(y1=("Bb3", "F5"), y2=("Bb3", "A5"), y3=("Bb3", "C6"), y4=("Bb3", "D6"))),
+ Part("Trumpet in Bb", "Tpt.", "treble", 1, 2, "b", 72, _r(y1=("C4", "F5"), y2=("C4", "G5"), y3=("A3", "Bb5"), y4=("F#3", "C6"))),
+ Part("Horn in F", "Hn.", "treble", 4, 7, "b", 62, _r(y1=("C4", "D5"), y2=("A3", "E5"), y3=("F#3", "F5"), y4=("C3", "G5"))),
+ Part("Trombone", "Tbn.", "bass", 0, 0, "b", 52, _r(y1=("F2", "Bb3"), y2=("E2", "C4"), y3=("E2", "Eb4"), y4=("E2", "F4"))),
+ Part("Euphonium (bass clef)", "Euph.", "bass", 0, 0, "b", 52, _r(y1=("F2", "Bb3"), y2=("Bb1", "C4"), y3=("Bb1", "Eb4"), y4=("E1", "F4"))),
+ Part("Euphonium (treble clef, Bb)", "Euph. TC", "treble", 8, 14, "b", 52, _r(y1=("F3", "Bb4"), y2=("Bb2", "C5"), y3=("Bb2", "Eb5"), y4=("E2", "F5"))),
+ Part("Tuba", "Tuba", "bass", 0, 0, "b", 40, _r(y1=("Bb1", "F3"), y2=("F1", "G3"), y3=("Eb1", "Bb3"), y4=("D1", "C4"))),
+ Part("String Bass", "Bass", "bass", 7, 12, "w", 40, _r(y1=("E2", "C4"), y2=("E2", "D4"), y3=("E2", "F4"), y4=("E2", "A4"))),
+ Part("Snare Drum / Aux", "S.D.", "perc", 0, 0, "p", 0, {}, keysig=False),
+ Part("Bass Drum / Cymbals", "B.D./Cym.", "perc", 0, 0, "p", 0, {}, keysig=False),
+ Part("Timpani", "Timp.", "bass", 0, 0, "p", 46, _r(y1=("F2", "F3"), y2=("D2", "A3"), y3=("D2", "A3"), y4=("D2", "A3")), keysig=False),
+ Part("Mallets (bells / xylophone)", "Mal.", "treble", 0, 0, "p", 79, _r(y1=("C4", "A5"), y2=("C4", "C6"), y3=("C4", "C6"), y4=("C4", "C6"))),
+]
+_bc = next(p for p in PARTS if p.name == "Euphonium (bass clef)")
+PARTS = [Part(p.name, p.short, p.clef, p.steps, p.semis, p.kind, p.center, {y: (lo + 14, hi + 14) for y, (lo, hi) in _bc.ranges.items()}, p.keysig)
+         if p.name == "Euphonium (treble clef, Bb)" else p for p in PARTS]
+PART = {p.name: p for p in PARTS}
+PITCHED = [p for p in PARTS if p.kind != "p" or p.name in ("Timpani", "Mallets (bells / xylophone)")]
+# conductor-score order and groups
+SCORE_ORDER = [["Flute", "Oboe", "Bassoon", "Clarinet in Bb", "Bass Clarinet", "Alto Saxophone", "Tenor Saxophone", "Baritone Saxophone"],
+               ["Trumpet in Bb", "Horn in F", "Trombone", "Euphonium (bass clef)", "Euphonium (treble clef, Bb)", "Tuba", "String Bass"],
+               ["Timpani", "Mallets (bells / xylophone)", "Snare Drum / Aux", "Bass Drum / Cymbals"]]
+
+# ------------------------------------------------------------------ rhythm / pitch tokens
+_D = {"w": 48, "h": 24, "q": 12, "e": 6, "s": 3, "t": 4, "T": 8}
+def dur_of(tok):
+    m = re.fullmatch(r"([whqestT])(\.?)", tok)
+    if not m: raise ValueError(f"bad duration {tok!r}")
+    d = _D[m[1]]
+    return d * 3 // 2 if m[2] else d
+
+def pitch_of(key, spec, reg):
+    """degree spec: '5' '#4' 'b7' with ' (octave up) or , (down). reg = midi of the tonic '1' of the reference octave. -> (midi, s, a)"""
+    m = re.fullmatch(r"([#b]*)([1-7])([',]*)", spec)
+    if not m: raise ValueError(f"bad pitch {spec!r}")
+    a = m[1].count("#") - m[1].count("b"); s = int(m[2]) - 1
+    o = m[3].count("'") - m[3].count(",")
+    return reg + key.scale[s] + a + 12 * o, s, a
+
+def parse_bars(text, ctxs, reg, who=""):
+    """melody text 'deg:dur flags ... | ...' -> list of bars (lists of Ev). Flags: > accent, ! staccato, - tenuto, ^ marcato, ~ tie, ( ) slur, B breath after."""
+    out = []
+    bars = [b.strip() for b in text.split("|")]
+    if len(bars) != len(ctxs): raise ValueError(f"{who}: {len(bars)} bars written, {len(ctxs)} expected")
+    for bi, (btxt, cx) in enumerate(zip(bars, ctxs)):
+        evs, t = [], 0
+        for tok in btxt.split():
+            m = re.fullmatch(r"([#b]*[1-7][',]*|r):([whqestT]\.?)([>!\-^~()B*]*)", tok)
+            if not m: raise ValueError(f"{who} bar {cx.n}: bad token {tok!r}")
+            d = dur_of(m[2]); fl = m[3]
+            e = Ev(t, d)
+            if m[1] != "r": e.midi, e.s, e.a = pitch_of(cx.key, m[1], reg)
+            e.art = "".join(c for c in fl if c in ">!-^"); e.tie = "~" in fl
+            e.slur = "(" if "(" in fl else (")" if ")" in fl else ""); e.breath = "B" in fl; e.tag = "nct" if "*" in fl else ""
+            evs.append(e); t += d
+        if t != cx.meter.ticks: raise ValueError(f"{who} bar {cx.n}: rhythm adds to {t} ticks, the {cx.meter.text} bar needs {cx.meter.ticks}")
+        out.append(evs)
+    return out

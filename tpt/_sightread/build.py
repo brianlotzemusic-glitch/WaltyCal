@@ -1,0 +1,82 @@
+"""Piece = sections (each with key, meter, tune, chords, style, plan). build() turns it into ONE concert-pitch data set (voices x bars)."""
+from dataclasses import dataclass, field
+from core import *
+from compose import *
+
+DEFAULT_WIN = {1: dict(bass=(37, 48), h2=(46, 58), h1=(53, 66)), 2: dict(bass=(36, 49), h2=(45, 59), h1=(52, 68)),
+               3: dict(bass=(31, 52), h2=(43, 60), h1=(50, 70)), 4: dict(bass=(29, 52), h2=(41, 62), h1=(48, 72))}
+
+@dataclass
+class Section:
+    label: str; key: str; meter: str; bars: int; reg: int
+    melody: str; chords: str
+    style: str = "homo"; plan: str = "tutti"
+    tempo: tuple = None                    # (text, bpm, unit) unit 'q' or 'q.' or 'h'
+    dyn: dict = field(default_factory=dict)        # {bar_in_section: 'mf'}
+    hairpins: list = field(default_factory=list)   # [(from_bar, to_bar, 'cresc'|'dim')] bar numbers inside the section
+    ctr: str = None; bass: str = None; h1: str = None; h2: str = None
+    regs: dict = field(default_factory=dict)
+    perc: dict = field(default_factory=dict)       # bars inside the section: crash, roll, fill, rest ; tp: bool
+    win: dict = field(default_factory=dict)
+    mark: bool = True
+    comp: str = "alt"
+    text: dict = field(default_factory=dict)       # {bar_in_section: 'dolce'} expression text above the staff
+
+@dataclass
+class Piece:
+    num: int; year: int; title: str; style: str; sections: list; plans: dict = field(default_factory=dict); blurb: str = ""
+
+@dataclass
+class Built:
+    piece: Piece; bars: list; slots: list; voices: dict; secs: list; nct: set = field(default_factory=set)
+
+VOICES = ["mel", "ctr", "h1", "h2", "bass", "sd", "bd", "tp"]
+
+def build(piece):
+    bars, slots, secs = [], [], []
+    voices = {v: [] for v in VOICES}
+    n = 0; prev_key = prev_meter = None; letter = 0
+    for si, sec in enumerate(piece.sections):
+        key, meter = key_of(sec.key), meter_of(sec.meter)
+        cxs = []
+        for i in range(sec.bars):
+            n += 1
+            cx = BarCtx(n, key, meter, si, sec_label=sec.label)
+            cx.new_key = (key != prev_key); cx.new_meter = (meter != prev_meter); prev_key, prev_meter = key, meter
+            if i == 0:
+                cx.tempo = sec.tempo
+                if sec.mark: cx.mark = chr(ord("A") + letter); letter += 1
+            if (i + 1) in sec.dyn: cx.dyn = sec.dyn[i + 1]
+            cxs.append(cx)
+        bars += cxs
+        win = dict(DEFAULT_WIN[piece.year]); win.update(sec.win); win["timp"] = PART["Timpani"].ranges[piece.year]
+        who = f"#{piece.num} section {sec.label}"
+        mel = parse_bars(sec.melody, cxs, sec.reg, who + " melody")
+        ssl = parse_chords(sec.chords, cxs)
+        def mel_at(bn, t, _mel=mel, _cx0=cxs[0].n, _ssl=ssl):
+            for e in _mel[bn - _cx0]:
+                if e.midi is not None and e.t <= t < e.t + e.dur:
+                    sl = next(x for x in _ssl if x.bar == bn and x.t0 <= t < x.t0 + x.dur)
+                    return (e.midi, e.midi % 12 in sl.chord.pcs)
+            return None
+        voice_lead(ssl, mel_at, win, None, inversions=(sec.style == 'homo'))
+        slots += ssl
+        gen = {v: [] for v in VOICES}
+        for i, cx in enumerate(cxs):
+            bs = [s for s in ssl if s.bar == cx.n]
+            c = Ctx(cx, bs, win, {"comp": sec.comp}, i, sec.bars)
+            acc = STYLES[sec.style](c, mel[i])
+            pspec = {k: ([x + cxs[0].n - 1 for x in v] if isinstance(v, list) else v) for k, v in sec.perc.items()}
+            pb = perc_bar(c, sec.style, pspec)
+            for v in ("h1", "h2", "bass"): gen[v].append(fill(acc.get(v, []), cx.meter.ticks, f"{who} {v} bar {cx.n}"))
+            for v in ("sd", "bd", "tp"): gen[v].append(fill(pb.get(v, []), cx.meter.ticks, f"{who} {v} bar {cx.n}"))
+        for v in ("h1", "h2", "bass"):
+            txt = getattr(sec, v)
+            gen[v] = parse_bars(txt, cxs, sec.regs.get(v, sec.reg), f"{who} {v}") if txt else gen[v]
+        gen["mel"] = mel
+        gen["ctr"] = parse_bars(sec.ctr, cxs, sec.regs.get("ctr", sec.reg), who + " ctr") if sec.ctr else [[Ev(0, cx.meter.ticks)] for cx in cxs]
+        for v in VOICES: voices[v] += gen[v]
+        secs.append((sec, cxs[0].n, cxs[-1].n, win))
+    b = Built(piece, bars, slots, voices, secs)
+    b.nct = {(cx.n, e.t) for bi, cx in enumerate(bars) for e in voices['mel'][bi] if e.tag == 'nct'}
+    return b
