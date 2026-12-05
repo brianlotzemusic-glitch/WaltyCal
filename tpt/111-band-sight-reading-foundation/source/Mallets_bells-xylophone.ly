@@ -8,12 +8,12 @@
   markup-system-spacing = #'((basic-distance . 6) (minimum-distance . 4) (padding . 1) (stretchability . 0))
   score-markup-spacing = #'((basic-distance . 9) (minimum-distance . 6) (padding . 1) (stretchability . 0))
   scoreTitleMarkup = \markup { \column { \vspace #1.6
-       \override #'(baseline-skip . 2.4) \line {
-         \override #'(font-name . "TeX Gyre Schola Bold") \fontsize #10 \fromproperty #'header:number
-         \hspace #1.2 \with-color #(x11-color 'grey55) \override #'(thickness . 1.6) \draw-line #'(0 . 4.6) \hspace #1.4
-         \column { \vspace #0.15
+       \line {
+         \vcenter \override #'(font-name . "TeX Gyre Schola Bold") \fontsize #10 \fromproperty #'header:number
+         \hspace #1.4 \vcenter \with-color #(x11-color 'grey55) \override #'(thickness . 1.6) \draw-line #'(0 . 5.2) \hspace #1.6
+         \vcenter \column {
            \with-color #(x11-color 'grey35) \fontsize #-1 \bold "FOCUS"
-           \vspace #0.25
+           \vspace #0.2
            \override #'(line-width . 112) \fontsize #-0.5 \wordwrap-field #'header:opus } }
        \vspace #0.5 \with-color #(x11-color 'grey70) \draw-hline \vspace #0.4 } }
   bookTitleMarkup = ##f
@@ -2692,7 +2692,7 @@
  \bar "|." } }
  } }
 
-\bookpart { \paper { system-system-spacing = #'((basic-distance . 11.5) (minimum-distance . 8) (padding . 1.5) (stretchability . 1)) } \header { title = "No. 71" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\bookpart {  \header { title = "No. 71" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
 \score { \header { piece = "No. 71" number = "71" opus = "Your part is the shimmer above the chorale: single bell-like tones on chord tones, one or two per chord. Strike each note cleanly and let it ring; never play louder than the winds, and listen so your notes land exactly with the chord changes." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key g \major \tempo "Rhumba" 4 = 102 \mark \default r8 b'8-.\mf r8 d''8-. r8 b'8-. r8 g''8-. | % 1
   r8 e''8-. r8 c''8-. r4 g''8-. e''8-. | % 2
   r8 c''8-. r8 e''8-. r8 c''8-. r8 a''8-. | % 3
@@ -3300,7 +3300,7 @@
  \bar "|." } }
  } }
 
-\bookpart { \paper { system-system-spacing = #'((basic-distance . 11.5) (minimum-distance . 8) (padding . 1.5) (stretchability . 1)) } \header { title = "No. 87" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\bookpart {  \header { title = "No. 87" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
 \score { \header { piece = "No. 87" number = "87" opus = "Your part is the shimmer above the chorale: single bell-like tones on chord tones, one or two per chord. Strike each note cleanly and let it ring; never play louder than the winds, and listen so your notes land exactly with the chord changes." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key c \major \tempo "Driving rock" 4 = 112 \mark \default g'8->\mf e''8-. g'8-> e''8-. g'8-> e''8-. c''8-> e''8-. | % 1
   a'8-> f''8-. a'8-> f''8-. a'8-> f''8-. c''8-> f''8-. | % 2
   f'8-> d''8-. f'8-> d''8-. f'8-> d''8-. a'8-> d''8-. | % 3

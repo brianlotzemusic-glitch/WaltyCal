@@ -8,12 +8,12 @@
   markup-system-spacing = #'((basic-distance . 6) (minimum-distance . 4) (padding . 1) (stretchability . 0))
   score-markup-spacing = #'((basic-distance . 9) (minimum-distance . 6) (padding . 1) (stretchability . 0))
   scoreTitleMarkup = \markup { \column { \vspace #1.6
-       \override #'(baseline-skip . 2.4) \line {
-         \override #'(font-name . "TeX Gyre Schola Bold") \fontsize #10 \fromproperty #'header:number
-         \hspace #1.2 \with-color #(x11-color 'grey55) \override #'(thickness . 1.6) \draw-line #'(0 . 4.6) \hspace #1.4
-         \column { \vspace #0.15
+       \line {
+         \vcenter \override #'(font-name . "TeX Gyre Schola Bold") \fontsize #10 \fromproperty #'header:number
+         \hspace #1.4 \vcenter \with-color #(x11-color 'grey55) \override #'(thickness . 1.6) \draw-line #'(0 . 5.2) \hspace #1.6
+         \vcenter \column {
            \with-color #(x11-color 'grey35) \fontsize #-1 \bold "FOCUS"
-           \vspace #0.25
+           \vspace #0.2
            \override #'(line-width . 112) \fontsize #-0.5 \wordwrap-field #'header:opus } }
        \vspace #0.5 \with-color #(x11-color 'grey70) \draw-hline \vspace #0.4 } }
   bookTitleMarkup = ##f

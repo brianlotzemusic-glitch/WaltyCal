@@ -8,12 +8,12 @@
   markup-system-spacing = #'((basic-distance . 6) (minimum-distance . 4) (padding . 1) (stretchability . 0))
   score-markup-spacing = #'((basic-distance . 9) (minimum-distance . 6) (padding . 1) (stretchability . 0))
   scoreTitleMarkup = \markup { \column { \vspace #1.6
-       \override #'(baseline-skip . 2.4) \line {
-         \override #'(font-name . "TeX Gyre Schola Bold") \fontsize #10 \fromproperty #'header:number
-         \hspace #1.2 \with-color #(x11-color 'grey55) \override #'(thickness . 1.6) \draw-line #'(0 . 4.6) \hspace #1.4
-         \column { \vspace #0.15
+       \line {
+         \vcenter \override #'(font-name . "TeX Gyre Schola Bold") \fontsize #10 \fromproperty #'header:number
+         \hspace #1.4 \vcenter \with-color #(x11-color 'grey55) \override #'(thickness . 1.6) \draw-line #'(0 . 5.2) \hspace #1.6
+         \vcenter \column {
            \with-color #(x11-color 'grey35) \fontsize #-1 \bold "FOCUS"
-           \vspace #0.25
+           \vspace #0.2
            \override #'(line-width . 112) \fontsize #-0.5 \wordwrap-field #'header:opus } }
        \vspace #0.5 \with-color #(x11-color 'grey70) \draw-hline \vspace #0.4 } }
   bookTitleMarkup = ##f
@@ -2692,7 +2692,7 @@
  \bar "|." } }
  } }
 
-\bookpart { \paper { system-system-spacing = #'((basic-distance . 11.5) (minimum-distance . 8) (padding . 1.5) (stretchability . 1)) } \header { title = "No. 71" instrument = \markup { Bassoon 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\bookpart {  \header { title = "No. 71" instrument = \markup { Bassoon 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
 \score { \header { piece = "No. 71" number = "71" opus = "Lock your notes to the rhythm section and keep the anticipations on the 'and' of 2 and 4 light and short.  Watch for the key change in the second phrase." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key g \major \tempo "Rhumba" 4 = 102 \mark \default g,4.--\mf d,8-. g,4.-- a,8-. | % 1
   c4.-- g,8-. c4-- c4-- | % 2
   c4.-- e,8-. c4.-- c8-. | % 3

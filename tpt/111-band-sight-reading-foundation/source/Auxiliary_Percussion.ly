@@ -8,12 +8,12 @@
   markup-system-spacing = #'((basic-distance . 6) (minimum-distance . 4) (padding . 1) (stretchability . 0))
   score-markup-spacing = #'((basic-distance . 9) (minimum-distance . 6) (padding . 1) (stretchability . 0))
   scoreTitleMarkup = \markup { \column { \vspace #1.6
-       \override #'(baseline-skip . 2.4) \line {
-         \override #'(font-name . "TeX Gyre Schola Bold") \fontsize #10 \fromproperty #'header:number
-         \hspace #1.2 \with-color #(x11-color 'grey55) \override #'(thickness . 1.6) \draw-line #'(0 . 4.6) \hspace #1.4
-         \column { \vspace #0.15
+       \line {
+         \vcenter \override #'(font-name . "TeX Gyre Schola Bold") \fontsize #10 \fromproperty #'header:number
+         \hspace #1.4 \vcenter \with-color #(x11-color 'grey55) \override #'(thickness . 1.6) \draw-line #'(0 . 5.2) \hspace #1.6
+         \vcenter \column {
            \with-color #(x11-color 'grey35) \fontsize #-1 \bold "FOCUS"
-           \vspace #0.25
+           \vspace #0.2
            \override #'(line-width . 112) \fontsize #-0.5 \wordwrap-field #'header:opus } }
        \vspace #0.5 \with-color #(x11-color 'grey70) \draw-hline \vspace #0.4 } }
   bookTitleMarkup = ##f
@@ -2008,7 +2008,7 @@
  \bar "|." } }
  } }
 
-\bookpart { \paper { system-system-spacing = #'((basic-distance . 11.5) (minimum-distance . 8) (padding . 1.5) (stretchability . 1)) } \header { title = "No. 53" instrument = \markup { Auxiliary Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\bookpart {  \header { title = "No. 53" instrument = \markup { Auxiliary Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
 \score { \header { piece = "No. 53" number = "53" opus = "Triangle and Suspended cymbal. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 4 = 72 \mark \default tri4->^\markup { \tiny \bold "Triangle" }\p tri4 tri4 tri4 | % 1
   r4 tri4 r4 tri4 | % 2
   tri4-> tri4 tri4 tri4 | % 3
@@ -2312,7 +2312,7 @@
  \bar "|." } }
  } }
 
-\bookpart { \paper { system-system-spacing = #'((basic-distance . 11.5) (minimum-distance . 8) (padding . 1.5) (stretchability . 1)) } \header { title = "No. 61" instrument = \markup { Auxiliary Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\bookpart {  \header { title = "No. 61" instrument = \markup { Auxiliary Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
 \score { \header { piece = "No. 61" number = "61" opus = "Crash cymbals and Suspended cymbal. Hold the cymbals loosely, let them ring, and stop the sound on the rests; play the marked beats only. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Play a bouncy, dancing pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 6/8 \tempo "Allegro" 4. = 70 \mark \default cymc4.->^\markup { \tiny \bold "Crash cymbals" }\mf r4. | % 1
   cymc4. r4. | % 2
   cymc4. r4. | % 3
@@ -2768,7 +2768,7 @@
  \bar "|." } }
  } }
 
-\bookpart { \paper { system-system-spacing = #'((basic-distance . 11.5) (minimum-distance . 8) (padding . 1.5) (stretchability . 1)) } \header { title = "No. 73" instrument = \markup { Auxiliary Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\bookpart {  \header { title = "No. 73" instrument = \markup { Auxiliary Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
 \score { \header { piece = "No. 73" number = "73" opus = "Triangle and Shaker. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Andante" 4 = 62 \mark \default tri4->^\markup { \tiny \bold "Triangle" }\p r4 r2 | % 1
   r4 tri4 r4 tri4 | % 2
   tri4-> r4 r2 | % 3
@@ -2996,7 +2996,7 @@
  \bar "|." } }
  } }
 
-\bookpart { \paper { system-system-spacing = #'((basic-distance . 11.5) (minimum-distance . 8) (padding . 1.5) (stretchability . 1)) } \header { title = "No. 79" instrument = \markup { Auxiliary Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\bookpart {  \header { title = "No. 79" instrument = \markup { Auxiliary Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
 \score { \header { piece = "No. 79" number = "79" opus = "Suspended cymbal and Tambourine. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Allegro" 4 = 90 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\mp | % 1
   cymr4 r4 r2 | % 2
   cymr4 r4 r2 | % 3
@@ -3072,7 +3072,7 @@
  \bar "|." } }
  } }
 
-\bookpart { \paper { system-system-spacing = #'((basic-distance . 11.5) (minimum-distance . 8) (padding . 1.5) (stretchability . 1)) } \header { title = "No. 81" instrument = \markup { Auxiliary Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\bookpart {  \header { title = "No. 81" instrument = \markup { Auxiliary Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
 \score { \header { piece = "No. 81" number = "81" opus = "Tambourine and Triangle. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Play a steady two-step pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/2 \tempo "March" 4 = 108 \mark \default tamb8->^\markup { \tiny \bold "Tambourine" }\mf r8 r4 tamb8 r8 r4 | % 1
   tamb8-> r8 r4 tamb8 r8 r4 | % 2
   tamb8-> r8 r4 tamb8 r8 r4 | % 3
@@ -3300,7 +3300,7 @@
  \bar "|." } }
  } }
 
-\bookpart { \paper { system-system-spacing = #'((basic-distance . 11.5) (minimum-distance . 8) (padding . 1.5) (stretchability . 1)) } \header { title = "No. 87" instrument = \markup { Auxiliary Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\bookpart {  \header { title = "No. 87" instrument = \markup { Auxiliary Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
 \score { \header { piece = "No. 87" number = "87" opus = "Shaker and Suspended cymbal. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Play a steady backbeat, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Driving rock" 4 = 112 \mark \default mar8->^\markup { \tiny \bold "Shaker" }\mf mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 1
   mar8-> mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 2
   mar8-> mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 3
@@ -3376,7 +3376,7 @@
  \bar "|." } }
  } }
 
-\bookpart { \paper { system-system-spacing = #'((basic-distance . 11.5) (minimum-distance . 8) (padding . 1.5) (stretchability . 1)) } \header { title = "No. 89" instrument = \markup { Auxiliary Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\bookpart {  \header { title = "No. 89" instrument = \markup { Auxiliary Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
 \score { \header { piece = "No. 89" number = "89" opus = "Triangle and Shaker. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/2 \tempo "Allegretto" 4 = 86 \mark \default tri2->^\markup { \tiny \bold "Triangle" }\mp tri2 | % 1
   r2 tri2 | % 2
   tri2-> tri2 | % 3
@@ -3528,7 +3528,7 @@
  \bar "|." } }
  } }
 
-\bookpart { \paper { system-system-spacing = #'((basic-distance . 11.5) (minimum-distance . 8) (padding . 1.5) (stretchability . 1)) } \header { title = "No. 93" instrument = \markup { Auxiliary Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
+\bookpart {  \header { title = "No. 93" instrument = \markup { Auxiliary Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read" }
 \score { \header { piece = "No. 93" number = "93" opus = "Suspended cymbal and Triangle. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Adagio" 4 = 62 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\p | % 1
   cymr4 r4 r2 | % 2
   cymr4 r4 r2 | % 3
