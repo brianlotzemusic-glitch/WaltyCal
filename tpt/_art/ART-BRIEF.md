@@ -16,17 +16,18 @@ It only makes art. It never builds, QAs, releases or touches markers. Never touc
    does not want a library of what-ifs.
 4. For each item write a one-line CONCEPT: one scene or object group that says what the product is, friendly and classroom-safe
    (Logic kits: studio gear, headphones, a laptop with an abstract waveform, no readable screen text). One subject, centred.
+   KEEP IT SIMPLE (owner, 5 Dec 2026: "they tend to get a little crowded"): at most ONE main object plus at most TWO small supporting objects (never a pile of 4 to 6 items), nothing overlapping or touching another object, big empty space around everything. A single clear object beats a scene. Logic kits: one piece of gear (a laptop with a waveform, or headphones), not a whole studio.
    Not music notation, no staff, no note symbols, no text, no numbers, no brand or character names, no real people.
 5. Generate with `generate_image_batch` (jobs_wait, groups of at most 12), model `gpt_image_2_5` (owner's choice, 5 Dec 2026; leave `variant` at its default, flare; about 0.75 credit an image), aspect_ratio `1:1`, quality `medium`,
    resolution `2k`, background `transparent`. Per item: 3 variants of the HERO concept (about 2.25 credits). FALLBACK (owner: "if it fails qc too many times, use 2.6"): if all 3 variants of an item fail step 6 and the one regeneration also fails, make that item's last 3 variants with `gpt_image_2_6` (same settings, about 1.75 credit an image) and note in NOTES.md that 2.5 failed QC; if 2.6 is needed for most items in a run, say so in the LOG line. A SPOT image only when a builder wrote
    `needs art: <subject>` in LOG. Prompt = the STYLE line below + the concept.
    STYLE: "Clean black ink line art illustration in a flat sticker style, uniform bold black outline, <concept>; mostly black outlines with
    white fills, and exactly one accent colour, icy blue (#4FA3D9), on a few shapes; no shading, no gradients, no textures; no text, no
-   letters, no numbers, no musical notation, no staff, no musical note symbols; single centered subject with generous empty margin;
+   letters, no numbers, no musical notation, no staff, no musical note symbols; single centered subject, few simple shapes, nothing overlapping, wide empty margin on all four sides (at least 15% of the image);
    transparent background". Other seasons: change only the accent colour and name the hex (Thanksgiving rust #B5522B, Halloween
    orange #E8731A); winter and everything else icy blue.
 6. Download each result (`curl` the result_url), view EVERY image at full size with the Read tool on a mid-pink background
-   (`convert in.png -background '#f4d9d9' -flatten out.png`) so transparency and edges show. Reject any image with: text or numbers or
+   (`convert in.png -background '#f4d9d9' -flatten out.png`) so transparency and edges show. Reject any image with: more than three objects or any objects overlapping (crowded), text or numbers or
    notation anywhere, a malformed or wrong object (extra limbs or fingers, an instrument that is the wrong shape, fused shapes), art cut
    off by the image edge, a second accent colour, shading or gradients. Pick the best hero. If all three are bad, regenerate once
    (max 3 more); if still bad, record `no usable hero` and move on. Total cap 40 credits per run.
