@@ -226,7 +226,7 @@ def _score_header(built, part=None):
     txt = note_for(built.piece, part.name, built.piece.blurb) if part else built.piece.blurb
     return f'\\header {{ piece = "No. {built.piece.num}" opus = "{esc(txt)}" }}'
 
-FOOTER = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music"
+FOOTER = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music"
 
 def instrument_markup(name):
     return name.replace(" in Bb", " in B\\flat").replace(", Bb)", ", B\\flat)").replace("(", " (").replace("  ", " ")
@@ -305,7 +305,7 @@ def part_ly(builts, assigns, part, year_staff=14.5, per_page=2):
                     staff = f"\\new Staff {{ \\clef {part.clef} \\compressMMRests {music}\n \\bar \"|.\" }}"
             scores.append(f"\\score {{ {_score_header(built, part)} {staff}\n }}")
         y = pg[0][0].piece.book or ('Year ' + str(pg[0][0].piece.year))
-        s.append(f"\\bookpart {{ {_bookpart_header(pg[0][0], title + ' — Band Sight-Reading: ' + str(y), FOOTER)}\n" + "\n".join(scores) + " }\n")
+        s.append(f"\\bookpart {{ {_bookpart_header(pg[0][0], title + ' — The Daily Read: ' + str(y), FOOTER)}\n" + "\n".join(scores) + " }\n")
     return "\n".join(s)
 
 SCORE_PAPER = r"""

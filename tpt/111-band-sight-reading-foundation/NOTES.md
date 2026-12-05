@@ -1,4 +1,4 @@
-# Band Sight-Reading: Foundation — build notes
+# The Daily Read: Foundation — build notes
 
 100 numbered examples, 32 bars each, two per page. Level 1.5 (No. 1) rising to 3.0 (No. 100).
 29 part books x 50 pages + a 400-page conductor score (30 staves; snare and bass drum/aux share one book).
@@ -14,3 +14,6 @@ Measure sums, ranges at each level, transposition re-read from engraved pitches,
 - `audio-samples/` holds only examples 1, 25, 50, 75, 100; full MIDI for all 100 is in `midi/`.
 - Melodies are original; other scores were used for forms and textures only.
 - Not built: call-and-response/imitation inside phrases, passing tones in counter-melodies.
+
+## Covers
+Title "The Daily Read" (subtitle "Band Sight-Reading"); cover page is page 1 of every part book (51 pages) and of the score (401). Covers for all five books are in `../covers-daily-read/`; `_sightread/add_covers.py` prepends them after `gen.py` (gen.py rebuilds PDFs without covers and expects 50 pages).

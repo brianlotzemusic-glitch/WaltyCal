@@ -37,7 +37,7 @@ def B(book, inst, kind):  # full-bleed rising bars behind; text stacked at top; 
 .foot{{position:absolute;left:.7in;bottom:.45in;font-weight:300;font-size:10pt;letter-spacing:2pt}}</style>
 <div class="bars">{bars}</div><div class="top">100 examples · Full concert band</div>
 <div class="t"><em>The</em>Daily<small>Read</small></div><div class="sub">Band Sight-Reading</div><div class="book">{h}</div><div class="lvl">{lvl}</div>
-<div class="inst">{inst}</div><div class="foot">&copy; 2026 Brian Lotze</div>"""
+<div class="inst" style="{'font-size:26pt;white-space:nowrap;' if len(inst) > 17 else ''}">{inst}</div><div class="foot">&copy; 2026 Brian Lotze</div>"""
 
 def C(book, inst, kind):  # centred inside a white keyline frame, bars along the bottom of the frame
     h, lvl, col, dark = BOOKS[book]; bars = "".join(f'<i style="height:{b}%"></i>' for b in BARS)
@@ -63,3 +63,20 @@ if __name__ == "__main__":
             jobs.append({"html": h, "pdf": os.path.join(out, f"{nm}-cover-{v}.pdf")})
     open(os.path.join(tmp, "jobs.json"), "w").write(json.dumps(jobs))
     subprocess.run(["node", os.path.join(HERE, "render_covers.js"), os.path.join(tmp, "jobs.json")], check=True, cwd=HERE)
+
+def all_books(outdir):
+    """The chosen design (B) for every book: Score-cover.pdf and one cover per part book -> <outdir>/<Book>/..."""
+    from covers import instrument_text
+    from core import PARTS
+    out = os.path.abspath(outdir); tmp = tempfile.mkdtemp(); jobs = []
+    for book in BOOKS:
+        d = os.path.join(out, book.replace(" ", "_")); os.makedirs(os.path.join(d, "parts"), exist_ok=True)
+        h = os.path.join(tmp, f"{len(jobs)}.html"); open(h, "w").write(B(book, "Conductor score", "")); jobs.append({"html": h, "pdf": os.path.join(d, "Score-cover.pdf")})
+        for p in PARTS:
+            if p.name.startswith("Bass Drum"): continue
+            nm = "Snare Drum, Bass Drum &amp; Aux" if p.name.startswith("Snare") else instrument_text(p.name)
+            import re; fn = ("Snare_Drum_Aux" if p.name.startswith("Snare") else re.sub(r"[^A-Za-z0-9]+", "_", nm.replace("♭", "b")).strip("_")) + ".pdf"
+            h = os.path.join(tmp, f"{len(jobs)}.html"); open(h, "w").write(B(book, nm, "")); jobs.append({"html": h, "pdf": os.path.join(d, "parts", fn)})
+    open(os.path.join(tmp, "jobs.json"), "w").write(json.dumps(jobs))
+    subprocess.run(["node", os.path.join(HERE, "render_covers.js"), os.path.join(tmp, "jobs.json")], check=True, cwd=HERE)
+    print(len(jobs), "covers in", out)
