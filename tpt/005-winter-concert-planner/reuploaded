@@ -1,92 +1,18 @@
 {
-  "at": "2026-12-04T21:44:58.369Z",
+  "at": "2026-12-05T12:22:17.081Z",
   "tool": "tools/tpt.js reupload",
   "url": "https://www.teacherspayteachers.com/Product/Winter-Concert-Planner-Program-Kit-Programs-Seating-Charts-Parent-Letter-17910885",
-  "marker_sha256": "0fb55211f308ef2e5722bdf997b0c7cd9a32b5f320da24edd2d79d79dff410df",
-  "files": [
-    {
-      "slot": "product",
-      "file": "winter-concert-planner.pdf",
-      "bytes": 272054,
-      "sha256": "4fd66dc22ed9b2cbdfe4e8864f624040c607a13fe02a55d248dae804426ad596"
-    },
-    {
-      "slot": "preview",
-      "file": "winter-concert-planner-PREVIEW.pdf",
-      "bytes": 88751,
-      "sha256": "a8bba3fd6e3b4be344287128fab4618e8a4fa69731769d1622b21ed3ef24c955",
-      "not_uploaded": "TpT already had a file of exactly this size"
-    },
-    {
-      "slot": "thumb1",
-      "file": "cover.png",
-      "bytes": 261509,
-      "sha256": "020fa84db86b53fad2b9457a71282830a6c03320a0b49f15dff148d02ecd31d1"
-    },
-    {
-      "slot": "thumb2",
-      "file": "preview-1.png",
-      "bytes": 241517,
-      "sha256": "a8da29c02d2b712ec3cf8f6677f27ec91b64198bdefddf3bc9de45916f9576ef"
-    },
-    {
-      "slot": "thumb3",
-      "file": "preview-2.png",
-      "bytes": 289273,
-      "sha256": "5b1fc364acfb9cfc8886ca5fa941941a18aa90f8f228879e5f83dc30ddedf86e"
-    },
-    {
-      "slot": "thumb4",
-      "file": "preview-3.png",
-      "bytes": 323938,
-      "sha256": "380d804a61e65ab6b3492be4cd3ea2a3add32d4f36ae126b5d8a42e20a334d45"
-    }
+  "marker_sha256": "c41ecbaf264040baf14c8307ac1daf979d056c47c0d7bac55953a5e1d24ed0cd",
+  "files": [],
+  "fix": [
+    "description"
   ],
-  "fix": [],
+  "fix_verified": {
+    "description_chars": 2164,
+    "description_sha256": "c4e882c1c234eb19f581c5affc4590ee54c5dce92b735a32340b0103c7996c4c",
+    "verified_on_public_page": true
+  },
   "verified_by": "file cards on the edit page",
-  "verdicts": [
-    {
-      "slot": "product",
-      "file": "winter-concert-planner.pdf",
-      "verdict": "match",
-      "before": "WinterConcertPlannerProgramKitProgramsSeatingChartsParentLetter.pdf Last updated: Nov 17, 2026 at 3:51 PM EST See Revision History 265.96 kB",
-      "after": "winterconcertplanner.pdf Last updated: Nov 17, 2026 at 3:51 PM EST See Revision History 265.68 kB"
-    },
-    {
-      "slot": "preview",
-      "file": "winter-concert-planner-PREVIEW.pdf",
-      "verdict": "match",
-      "before": "Preview demoWinterConcertPlannerProgramKitProgramsSeatingChartsParentLetter17910885.pdf (86.67 kB) Last updated: Nov 17, 2026 at 3:50 PM EST See Revision Histor",
-      "after": "Preview demoWinterConcertPlannerProgramKitProgramsSeatingChartsParentLetter17910885.pdf (86.67 kB) Last updated: Nov 17, 2026 at 3:50 PM EST See Revision Histor"
-    },
-    {
-      "slot": "thumb1",
-      "file": "cover.png",
-      "verdict": "match",
-      "before": "Main Cover cover.png (35.05 kB) Last updated: Nov 17, 2026 at 4:50 PM EST",
-      "after": "Cancel Main Cover cover.png (35.05 kB) Last updated: Dec 4, 2026 at 5:44 PM EST"
-    },
-    {
-      "slot": "thumb2",
-      "file": "preview-1.png",
-      "verdict": "match",
-      "before": "Thumbnail (Optional) preview1.png (27.6 kB) Last updated: Nov 17, 2026 at 4:50 PM EST",
-      "after": "Cancel Thumbnail (Optional) preview1.png (27.6 kB) Last updated: Dec 4, 2026 at 5:44 PM EST"
-    },
-    {
-      "slot": "thumb3",
-      "file": "preview-2.png",
-      "verdict": "match",
-      "before": "Thumbnail (Optional) preview2.png (30.74 kB) Last updated: Nov 17, 2026 at 4:50 PM EST",
-      "after": "Cancel Thumbnail (Optional) preview2.png (30.74 kB) Last updated: Dec 4, 2026 at 5:44 PM EST"
-    },
-    {
-      "slot": "thumb4",
-      "file": "preview-3.png",
-      "verdict": "match",
-      "before": "Thumbnail (Optional) preview3.png (33.19 kB) Last updated: Nov 17, 2026 at 4:50 PM EST",
-      "after": "Cancel Thumbnail (Optional) preview3.png (33.19 kB) Last updated: Dec 4, 2026 at 5:44 PM EST"
-    }
-  ],
+  "verdicts": [],
   "save": "TpT answered the save (POST 302 https://www.teacherspayteachers.com/itemsDigital/editNext/17910885)"
 }
