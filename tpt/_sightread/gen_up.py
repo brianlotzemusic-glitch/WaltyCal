@@ -326,7 +326,7 @@ STEPS = {  # step: (feature set, meters allowed, keys, families, modulation, met
  7: (F0 | {"triplets", "sevenths", "runs16", "secdom"}, ALLM + ["12/8", "5/4"], ["Gb", "Db", "Ab", "Ebm", "Bbm", "Cm", "G", "Eb", "Bb", "Em"], FAMS_A, True, True, True),
  8: (F0 | {"triplets", "sevenths", "runs16", "secdom"}, ALLM + ["12/8", "5/4"], ["Gb", "Db", "Ab", "Ebm", "Gm", "D", "Bb", "Eb", "Bm", "F"], FAMS_A, True, True, True),
  9: (F0 | {"triplets", "sevenths", "runs16", "secdom"}, ALLM + ["12/8", "5/4"], ["Gb", "Db", "A", "E", "F#m", "Ebm", "Bb", "Eb", "G", "Dm"], FAMS_A, True, True, True),
- 10: (F0 | {"triplets", "sevenths", "runs16", "secdom"}, ALLM + ["12/8", "5/4"], ["B", "E", "A", "C#m", "Gb", "Db", "Ebm", "Bbm", "Ab", "Eb"], FAMS_A, True, True, True),
+ 10: (F0 | {"triplets", "sevenths", "runs16", "secdom"}, ALLM + ["12/8", "5/4"], ["B", "E", "A", "C#m", "Gb", "Db", "Ebm", "Bbm", "G#m", "Eb"], FAMS_A, True, True, True),
 }
 FORM_AT = ["motif", "motif", "chaconne", "motif", "round", "motif", "motif", "chaconne", "round", "motif"]
 ORCH = [[("woods", 0), ("brass", 1), ("tutti", 1), ("tutti_r", 1)], [("brass", 0), ("woods_r", 1), ("tutti", 1), ("tutti_r", 1)], [("tutti", 0), ("woods", 1), ("brass_r", 1), ("tutti", 1)],
