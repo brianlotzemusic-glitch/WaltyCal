@@ -12,7 +12,7 @@
          \override #'(font-name . "TeX Gyre Schola Bold") \fontsize #10 \fromproperty #'header:number
          \hspace #1.2 \with-color #(x11-color 'grey55) \override #'(thickness . 1.6) \draw-line #'(0 . 4.6) \hspace #1.4
          \column { \vspace #0.15
-           \with-color #(x11-color 'grey35) \fontsize #-3 \bold \caps "Focus"
+           \with-color #(x11-color 'grey35) \fontsize #-1 \bold "FOCUS"
            \vspace #0.25
            \override #'(line-width . 112) \fontsize #-0.5 \wordwrap-field #'header:opus } }
        \vspace #0.5 \with-color #(x11-color 'grey70) \draw-hline \vspace #0.4 } }
