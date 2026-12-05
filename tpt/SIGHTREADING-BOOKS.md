@@ -28,7 +28,7 @@ bring the band eventually through all 12 keys, tons of key signatures and genuin
 Flute, Oboe, Bassoon, Clarinet in Bb, Bass Clarinet, Alto Sax, Tenor Sax, Bari Sax, Trumpet in Bb, Horn in F, Trombone,
 Euphonium BC (concert), Euphonium TC (Bb treble, sounds a 9th lower), Tuba, Bass (bass clef; string bass sounds an octave below
 written), Percussion: Snare Drum / Aux, Bass Drum / Cymbals, Timpani (tuned to the key where it can), Mallets (bells and xylophone).
-That is 21 parts. (Assumed: "bass" = string bass, "full percussion" = those four. The owner can change these at the pilot.)
+That is 19 parts. (Assumed: "bass" = string bass, "full percussion" = those four. The owner can change these at the pilot.)
 Transposed parts use their own key signatures; where a transposed part would need more than 7 accidentals, respell it
 enharmonically as real band parts do (for example concert B major: alto sax reads Ab, not G# major).
 
@@ -54,7 +54,7 @@ enharmonically as real band parts do (for example concert B major: alto sax read
   symbols. The music is composed by rule-based generators with hand-written templates per style, so every measure's rhythm adds up
   to the time signature, every note is in range, every transposition is computed, and the score and the parts come from ONE data
   source (the same notes everywhere).
-- Automatic checks on every example: measure sums, ranges per instrument and year, transposition tables for all 21 parts, chord
+- Automatic checks on every example: measure sums, ranges per instrument and year, transposition tables for all 19 parts, chord
   and voice-leading rules, key-signature spelling limits, no collisions, page layout (nothing clipped), and that the 4 systems of
   the part page match the score.
 - QA for the pilot is shown to the owner; for the rest, the usual visual inspector looks at every 10th example at full size plus

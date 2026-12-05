@@ -157,7 +157,7 @@ Format: `- [ ] title (grades; what's in it; price; season)`. Tick when released.
 
 ## Band Sight-Reading Books (owner order, 4 Dec 2026; spec `tpt/SIGHTREADING-BOOKS.md`)
 Not for the shift dispatcher: the engineer session builds the engraving pipeline and the PILOT (6 examples), the owner approves, then the books are generated in batches. Do not start these items from a shift.
-- [ ] PILOT: Year 1 #1, #25, #50, #75, #100 and Year 4 #100 (full score + all 21 parts), shown to the owner for approval
+- [ ] PILOT: Year 1 #1, #25, #50, #75, #100 and Year 4 #100 (full score + all 19 parts), shown to the owner for approval
 - [ ] Book 1: Year 1 Band Sight-Reading, 100 full-band examples (Grade 2 to 2.5)
 - [ ] Book 2: Year 2 Band Sight-Reading (Grade 2.5 to 3)
 - [ ] Book 3: Year 3 Band Sight-Reading (Grade 3 to 3.5)
