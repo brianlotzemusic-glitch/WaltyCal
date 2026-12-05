@@ -195,6 +195,7 @@ def apply_breaths(bars, marks):
 _RB = re.compile(r"^(?P<pre>.*?)(?P<t>[Rs])1\*(?P<f>\d+/\d+) \| % (?P<n>\d+)(?P<brk>\n  \\break)?$", re.S)
 
 def merge_mm(bars):
+    return bars          # DISABLED: with LilyPond 2.24 a rehearsal mark plus skipped bars stretches whole systems (page counts explode); bars stay as single whole-bar rests with their bar numbers
     """two or more empty bars in a row (inside a section, no new key / meter / mark / tempo) become one multi-measure rest with its bar count"""
     out = []; i = 0
     while i < len(bars):
@@ -206,10 +207,13 @@ def merge_mm(bars):
             if not mj or mj["pre"].strip() or mj["f"] != m["f"]: break
             j += 1
             if mj["brk"]: break
+        if m["pre"].strip():                 # a mark / tempo / meter on the first bar stays on a bar of its own (LilyPond stretches a line wrongly when a mark sits on a multi-measure rest)
+            out.append(bars[i]); i += 1; m = _RB.match(bars[i]) if i < j else None
+            if i >= j: continue
         if j - i >= 2:
             last = _RB.match(bars[j - 1])
             out.append(f'{m["pre"]}{m["t"]}1*{m["f"]}*{j - i} | % {m["n"]}-{last["n"]}' + (last["brk"] or ""))
-        else: out.append(bars[i])
+        else: out.extend(bars[i:j])
         i = j
     return out
 
