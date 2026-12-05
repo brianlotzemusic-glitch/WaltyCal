@@ -17,8 +17,8 @@ It only makes art. It never builds, QAs, releases or touches markers. Never touc
 4. For each item write a one-line CONCEPT: one scene or object group that says what the product is, friendly and classroom-safe
    (Logic kits: studio gear, headphones, a laptop with an abstract waveform, no readable screen text). One subject, centred.
    Not music notation, no staff, no note symbols, no text, no numbers, no brand or character names, no real people.
-5. Generate with `generate_image_batch` (jobs_wait, groups of at most 12), model `gpt_image_2_6`, aspect_ratio `1:1`, quality `medium`,
-   resolution `2k`, background `transparent`. Per item: 3 variants of the HERO concept (about 3 credits). A SPOT image only when a builder wrote
+5. Generate with `generate_image_batch` (jobs_wait, groups of at most 12), model `gpt_image_2_5` (owner's choice, 5 Dec 2026; leave `variant` at its default, flare; about 0.75 credit an image), aspect_ratio `1:1`, quality `medium`,
+   resolution `2k`, background `transparent`. Per item: 3 variants of the HERO concept (about 2.25 credits). FALLBACK (owner: "if it fails qc too many times, use 2.6"): if all 3 variants of an item fail step 6 and the one regeneration also fails, make that item's last 3 variants with `gpt_image_2_6` (same settings, about 1.75 credit an image) and note in NOTES.md that 2.5 failed QC; if 2.6 is needed for most items in a run, say so in the LOG line. A SPOT image only when a builder wrote
    `needs art: <subject>` in LOG. Prompt = the STYLE line below + the concept.
    STYLE: "Clean black ink line art illustration in a flat sticker style, uniform bold black outline, <concept>; mostly black outlines with
    white fills, and exactly one accent colour, icy blue (#4FA3D9), on a few shapes; no shading, no gradients, no textures; no text, no
