@@ -24,6 +24,7 @@ bring the band eventually through all 12 keys, tons of key signatures and genuin
 - **Pricing and listing**: decided after the pilot. Plan: four single-year listings plus a Four-Year Bundle. No AI-disclosure line
   (owner decision, 4 Dec 2026). Titles <= 80 characters, Hudson Beat cover (STYLE.md 3b), no drawn instruments on covers.
 
+- **Percussion books (owner, 5 Dec 2026)**: snare drum and bass drum share ONE book (two voices on one staff); the "cymbals" line is generic aux percussion (any suitable instrument). Timpani and mallets keep their own books.
 - **Page layout (owner, 5 Dec 2026)**: examples are numbered only (no titles), each with a one- or two-sentence focus note on execution and musicality. 32 bars each, TWO examples per student page, so a 100-example book is about 50 pages. (Reference: Jerry West, The Sight-Reading Book for Band.)
 
 ## Parts (concert band, ONE part per instrument so every student reads on their own)

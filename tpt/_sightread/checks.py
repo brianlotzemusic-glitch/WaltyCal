@@ -150,7 +150,7 @@ def c_playing(built, asg):
 def c_percussion(built, asg):
     """the drum parts must not be one bar repeated: enough different bar patterns, and never more than 3 identical bars in a row (drums that play 12+ bars)"""
     bad = []
-    for nm in ("Snare Drum / Aux", "Bass Drum / Cymbals"):
+    for nm in ("Snare Drum / Aux", "Bass Drum / Aux"):
         bars = part_bars(built, PART[nm], asg); pats = [tuple((e.t, e.dur, e.drum, e.art, e.roll) for e in b if e.drum) for b in bars]
         play = [p for p in pats if p]
         if len(play) < 12: continue

@@ -109,6 +109,5 @@ Every check below ran on the data model before and after engraving. gen.py refus
 - PASS: Tuba: 6 pages (expected 6), lilypond warnings 0, margin problems 0
 - PASS: String_Bass: 6 pages (expected 6), lilypond warnings 0, margin problems 0
 - PASS: Snare_Drum-Aux: 6 pages (expected 6), lilypond warnings 0, margin problems 0
-- PASS: Bass_Drum-Cymbals: 6 pages (expected 6), lilypond warnings 0, margin problems 0
 - PASS: Timpani: 6 pages (expected 6), lilypond warnings 0, margin problems 0
 - PASS: Mallets_bells-xylophone: 6 pages (expected 6), lilypond warnings 0, margin problems 0

@@ -665,7 +665,7 @@
   sn4^\markup { \italic "rit." } sn4 sn2 | % 31
   sn1:32\mf | % 32
  \bar "|." }
-\new DrumStaff \with { instrumentName = "B.D./Cym." \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \time 4/4 \mark \default R1*4/4 | % 1
+\new DrumStaff \with { instrumentName = "B.D./Aux" \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \time 4/4 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -1351,7 +1351,7 @@
   r4 sn4-.\! sn4-> | % 31
   r4 sn4-.\f sn8-> sn8-> | % 32
  \bar "|." }
-\new DrumStaff \with { instrumentName = "B.D./Cym." \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \time 3/4 \mark \default bd4\mf r2 | % 1
+\new DrumStaff \with { instrumentName = "B.D./Aux" \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \time 3/4 \mark \default bd4\mf r2 | % 1
   bd4 r4 bd4-- | % 2
   bd4 r2 | % 3
   bd4 r4 bd4-- | % 4
@@ -2037,7 +2037,7 @@
   sn8-> sn8 sn8 sn8-> | % 31
   sn8 sn8 sn8-> sn8-> | % 32
  \bar "|." }
-\new DrumStaff \with { instrumentName = "B.D./Cym." \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \time 2/4 \mark \default bd4\f bd4 | % 1
+\new DrumStaff \with { instrumentName = "B.D./Aux" \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \time 2/4 \mark \default bd4\f bd4 | % 1
   bd2 | % 2
   bd4 bd4 | % 3
   bd4 bd8 bd8 | % 4
@@ -2723,7 +2723,7 @@
   r8 sn8-.^\markup { \italic "rit." } r8 sn8-. r4 sn8-> r8 | % 31
   r2 \tuplet 3/2 { sn4\mf sn4 sn4-> } | % 32
  \bar "|." }
-\new DrumStaff \with { instrumentName = "B.D./Cym." \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \time 4/4 \mark \default <bd cymr>4\mf^\markup { \italic "swing eighths" } cymr8 cymr8 <bd cymr>4 cymr8 cymr8 | % 1
+\new DrumStaff \with { instrumentName = "B.D./Aux" \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \time 4/4 \mark \default <bd cymr>4\mf^\markup { \italic "swing eighths" } cymr8 cymr8 <bd cymr>4 cymr8 cymr8 | % 1
   <bd cymr>4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 2
   <bd cymr>4 cymr8 cymr8 <bd cymr>4 <bd cymr>4 | % 3
   <bd cymr>4 cymr8 cymr8 <bd cymr>4 r4 | % 4
@@ -3409,7 +3409,7 @@
   sn8->\! sn8 sn16 sn16 sn16 sn16 sn16 sn16 sn16 sn16 | % 31
   sn4.->\ff sn8 sn8 sn8-> | % 32
  \bar "|." }
-\new DrumStaff \with { instrumentName = "B.D./Cym." \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \time 6/8 \mark \default bd4.\mf^\markup { \italic "dancing" } bd4. | % 1
+\new DrumStaff \with { instrumentName = "B.D./Aux" \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \time 6/8 \mark \default bd4.\mf^\markup { \italic "dancing" } bd4. | % 1
   bd4. bd8 r8 bd8 | % 2
   bd4. bd4. | % 3
   bd4. bd8 bd8 r8 | % 4
@@ -4095,7 +4095,7 @@
   ss8 r4 ss8 r4 ss8 r8 | % 31
   r4 ss8\ff r8 ss8 r4 sn16 sn16-> | % 32
  \bar "|." }
-\new DrumStaff \with { instrumentName = "B.D./Cym." \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \time 4/4 \mark \default bd4\mf^\markup { \italic "light and bouncy" } r8 <bd cymr>8-- bd4 r8 <bd cymr>8-- | % 1
+\new DrumStaff \with { instrumentName = "B.D./Aux" \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \time 4/4 \mark \default bd4\mf^\markup { \italic "light and bouncy" } r8 <bd cymr>8-- bd4 r8 <bd cymr>8-- | % 1
   bd4 r8 <bd cymr>8-- bd4 bd8 cymr8-- | % 2
   bd4 r8 <bd cymr>8-- bd4 r8 <bd cymr>8-- | % 3
   bd4 r8 <bd cymr>8-- bd4 bd8 cymr8-- | % 4
@@ -4781,7 +4781,7 @@
   r8 sn8-. sn4-> sn8-. r8 sn4-> | % 31
   r4 sn4-> r4 sn16 sn16 sn16 sn16-> | % 32
  \bar "|." }
-\new DrumStaff \with { instrumentName = "B.D./Cym." \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \time 4/4 \mark \default <bd cymr>4\mf^\markup { \italic "straight eighths" } cymr4 <bd cymr>4 cymr4 | % 1
+\new DrumStaff \with { instrumentName = "B.D./Aux" \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \time 4/4 \mark \default <bd cymr>4\mf^\markup { \italic "straight eighths" } cymr4 <bd cymr>4 cymr4 | % 1
   <bd cymr>4 cymr8 bd8 <bd cymr>4 cymr4 | % 2
   <bd cymr>8 bd8 cymr4 <bd cymr>4 <bd cymr>4 | % 3
   <bd cymr>4 cymr4 <bd cymr>8 bd8 cymr4 | % 4
@@ -5467,7 +5467,7 @@
   sn4-> sn8 sn8 sn4-> sn8 sn8 | % 31
   sn4->\!\ff sn4 sn8 sn8 sn8 sn8 | % 32
  \bar "|." }
-\new DrumStaff \with { instrumentName = "B.D./Cym." \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \time 2,2,3 7/8 \mark \default bd4->\mf^\markup { \italic "2 + 2 + 3" } bd4-> bd4-> r8 | % 1
+\new DrumStaff \with { instrumentName = "B.D./Aux" \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \time 2,2,3 7/8 \mark \default bd4->\mf^\markup { \italic "2 + 2 + 3" } bd4-> bd4-> r8 | % 1
   bd4-> bd4-> bd4-> r8 | % 2
   bd4-> <bd cymr>8-> r8 bd4-> r8 | % 3
   bd4-> bd4-> bd4-> r8 | % 4

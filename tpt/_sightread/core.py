@@ -140,7 +140,7 @@ PARTS = [
  Part("Tuba", "Tuba", "bass", 0, 0, "b", 40, _r(y1=("Bb1", "F3"), y2=("F1", "G3"), y3=("Eb1", "Bb3"), y4=("D1", "C4"))),
  Part("String Bass", "Bass", "bass", 7, 12, "w", 40, _r(y1=("E2", "C4"), y2=("E2", "D4"), y3=("E2", "F4"), y4=("E2", "A4"))),
  Part("Snare Drum / Aux", "S.D.", "perc", 0, 0, "p", 0, {}, keysig=False),
- Part("Bass Drum / Cymbals", "B.D./Cym.", "perc", 0, 0, "p", 0, {}, keysig=False),
+ Part("Bass Drum / Aux", "B.D./Aux", "perc", 0, 0, "p", 0, {}, keysig=False),
  Part("Timpani", "Timp.", "bass", 0, 0, "p", 46, _r(y1=("F2", "F3"), y2=("D2", "A3"), y3=("D2", "A3"), y4=("D2", "A3")), keysig=False),
  Part("Mallets (bells / xylophone)", "Mal.", "treble", 0, 0, "p", 79, _r(y1=("C4", "A5"), y2=("C4", "C6"), y3=("C4", "C6"), y4=("C4", "C6"))),
 ]
@@ -152,7 +152,7 @@ PITCHED = [p for p in PARTS if p.kind != "p" or p.name in ("Timpani", "Mallets (
 # conductor-score order and groups
 SCORE_ORDER = [["Flute", "Oboe", "Bassoon", "Clarinet in Bb", "Bass Clarinet", "Alto Saxophone", "Tenor Saxophone", "Baritone Saxophone"],
                ["Trumpet in Bb", "Horn in F", "Trombone", "Euphonium (bass clef)", "Euphonium (treble clef, Bb)", "Tuba", "String Bass"],
-               ["Timpani", "Mallets (bells / xylophone)", "Snare Drum / Aux", "Bass Drum / Cymbals"]]
+               ["Timpani", "Mallets (bells / xylophone)", "Snare Drum / Aux", "Bass Drum / Aux"]]
 
 # ------------------------------------------------------------------ rhythm / pitch tokens
 _D = {"w": 48, "h": 24, "q": 12, "e": 6, "s": 3, "t": 4, "T": 8}

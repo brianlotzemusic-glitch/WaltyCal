@@ -2,7 +2,7 @@
 
 ## Contents
 - `Score.pdf`: full score, 8 bars per page (4 pages per example, 24 pages): Year 1 #1, #25, #50, #75, #100 and Year 4 #100. Concert pitch, all 19 parts.
-- `parts/*.pdf`: one PDF per part, **two examples per page** (as in the reference sight-reading book), 4 systems of 8 bars each, rehearsal marks, a bar number on every bar. Examples are numbered only ("No. 25") with a one- or two-sentence focus note; no titles. The pilot has 6 examples, so 4 pages (Year 1: 3, Year 4: 1); a full book of 100 would be 50 pages.
+- `parts/*.pdf`: one PDF per player (18 books: the snare drum and the bass drum / aux percussion share one book, written as two voices on one staff like a school snare & bass drum book), **two examples per page** (as in the reference sight-reading book), 4 systems of 8 bars each, rehearsal marks, a bar number on every bar. Examples are numbered only ("No. 25") with a one- or two-sentence focus note; no titles. The pilot has 6 examples, so 4 pages (Year 1: 3, Year 4: 1); a full book of 100 would be 50 pages.
 - `midi/` and `audio/`: General MIDI and MP3 renderings of each example (generic synthesized sounds).
 - `RANGES.md`: draft written-range table per instrument per year, plus draft Year 1 and Year 4 rhythm / meter / key ladders.
 - `CHECKS.md`: the automatic check report for these six examples (generated).
@@ -50,4 +50,6 @@ runs from the same data, so they cannot disagree.
 
 - **Styles after famous band repertoire**: the tunes are original and written in the manner of the genres (Sousa-style march, folk-song suite, big-band swing, Latin dance, pop-rock anthem, odd-meter contemporary band music). No melody is quoted from any existing piece, so nothing needs a licence.
 
-- **Percussion focus notes**: the snare, bass drum/cymbals, timpani and mallets books print their own focus note for each example (what that player is for, not how to phrase half notes). The texts are in `tpt/_sightread/perc_notes.py`.
+- **Percussion focus notes**: the snare, bass drum/aux percussion, timpani and mallets books print their own focus note for each example (what that player is for, not how to phrase half notes). The texts are in `tpt/_sightread/perc_notes.py`.
+
+- **Aux percussion**: the cymbal line of the bass drum voice is notated as generic aux percussion; the focus notes suggest crash or suspended cymbal, tambourine, triangle, shaker, etc. as fits the example. The conductor score still shows snare and bass drum/aux as two staves.

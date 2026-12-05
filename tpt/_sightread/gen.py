@@ -43,6 +43,7 @@ def main():
     jobs = []
     open(f"{WORK}/Score.ly", "w").write(score_ly(builts, asgs)); jobs.append(f"{WORK}/Score.ly")
     for p in PARTS:
+        if p.name.startswith("Bass Drum"): continue          # engraved together with the snare
         fn = f"{WORK}/{p.name.replace(' / ', '-').replace(' ', '_').replace('(', '').replace(')', '').replace(',', '')}.ly"
         open(fn, "w").write(part_ly(builts, asgs, p)); jobs.append(fn)
     res = compile_all(jobs, WORK); layout = []; bad_n = 0

@@ -18,7 +18,7 @@ def assign_all(built):
     for si, (sec, b0, b1, win) in enumerate(built.secs):
         plan = built.piece.plans[sec.plan]
         for p in PARTS:
-            if p.name in ("Snare Drum / Aux", "Bass Drum / Cymbals"): out[(p.name, si)] = ("sd" if p.name.startswith("Snare") else "bd", 0); continue
+            if p.name in ("Snare Drum / Aux", "Bass Drum / Aux"): out[(p.name, si)] = ("sd" if p.name.startswith("Snare") else "bd", 0); continue
             if p.name == "Timpani": out[(p.name, si)] = ("tp", 0); continue
             role = plan.get(p.name, "-")
             if role == "-": out[(p.name, si)] = None; continue
@@ -159,7 +159,7 @@ SDSTYLE = "#'((snare default #f 0) (sidestick cross #f 0))"
 def apply_breaths(bars, marks):
     for (bi, ei) in marks: bars[bi][ei].breath = True
 
-def staff_music(built, part, bars, concert_view, with_marks, compress, drum_kind=None):
+def staff_music(built, part, bars, concert_view, with_marks, compress, drum_kind=None, quiet=False, as_list=False):
     """the LilyPond music of one staff for one example (all bars)."""
     plan = _dyn_plan(built); out = []; cur_dyn = None; pend_end = False
     hs_open = False
@@ -169,8 +169,8 @@ def staff_music(built, part, bars, concert_view, with_marks, compress, drum_kind
         key = cx.key if (concert_view or not part.keysig) else transpose_key(cx.key, part.steps, part.semis)
         if bi == 0 or cx.new_meter: pre.append(cx.meter.lily)
         if part.keysig and (bi == 0 or cx.new_key): pre.append(key.lily)
-        if with_marks and cx.tempo: pre.append(_tempo_ly(cx.tempo))
-        if cx.mark and (with_marks or True): pre.append("\\mark \\default")
+        if with_marks and cx.tempo and not quiet: pre.append(_tempo_ly(cx.tempo))
+        if cx.mark and not quiet: pre.append("\\mark \\default")
         p = plan.get(cx.n, {})
         sounding = any(e.w is not None or e.drum for e in evs)
         dyn = p.get("dyn") if p.get("dyn") != cur_dyn else None
@@ -181,10 +181,11 @@ def staff_music(built, part, bars, concert_view, with_marks, compress, drum_kind
         if dyn is None and sounding and cur_dyn and cx.n == 1: dyn = cur_dyn
         if hs: hs_open = True
         if he: hs_open = False
+        if quiet: dyn = hs = txt = None; he = False
         body, _ = ly_events(evs, cx, drum_kind is not None, [dyn if sounding else None, hs, he, txt], None)
         out.append((" ".join(pre) + " " + body + f" | % {cx.n}").strip())
         if (bi + 1) % 8 == 0 and bi + 1 < len(bars): out[-1] += "\n  \\break"
-    return "\n  ".join(out)
+    return out if as_list else "\n  ".join(out)
 
 HEADER_FONT = ""
 def esc(s): return s.replace('"', "'")
@@ -208,7 +209,7 @@ PARTS_PAPER = r"""
 \layout { \context { \Score \override BarNumber.break-visibility = #end-of-line-invisible barNumberVisibility = #all-bar-numbers-visible
     \override BarNumber.font-size = #-3 \override RehearsalMark.stencil = #(make-stencil-boxer 0.1 0.8 ly:text-interface::print)
     \override RehearsalMark.font-size = #1 \override MultiMeasureRest.expand-limit = #1 \override MetronomeMark.padding = #1.2
-    \override RehearsalMark.padding = #0.8 }
+    \override RehearsalMark.padding = #0.8 \override StaffGrouper.staff-staff-spacing.basic-distance = #7 \override StaffGrouper.staff-staff-spacing.minimum-distance = #5 \override StaffGrouper.staff-staff-spacing.padding = #0.5 }
   \context { \Staff \override TimeSignature.break-align-anchor-alignment = #CENTER } }
 """
 
@@ -230,31 +231,49 @@ FOOTER = "Hudson Beat · Band Sight-Reading · licensed for one director's own e
 def instrument_markup(name):
     return name.replace(" in Bb", " in B\\flat").replace(", Bb)", ", B\\flat)").replace("(", " (").replace("  ", " ")
 
+PAIRSTYLE = "#'((snare default #f 2) (sidestick cross #f 2) (bassdrum default #f -2) (crashcymbal cross #f 0) (ridecymbal cross #f 0))"
+
+def _drum_pair_staff(built, sd_part, bd_part, asg):
+    """snare (stems up, top line) and bass drum / aux (stems down, bottom line / middle line) as two voices of ONE staff, like a school snare & bass drum book"""
+    up = staff_music(built, sd_part, part_bars(built, sd_part, asg), False, True, True, "sd", False, True)
+    dn = staff_music(built, bd_part, part_bars(built, bd_part, asg), False, False, True, "bd", True, True)
+    bars2 = []
+    for u, d in zip(up, dn):
+        d = d.replace("\\break", "")
+        if "R1*" in u.split("|")[0] and "R1*" in d.split("|")[0]:           # both voices rest the whole bar: one multi-measure rest, the lower voice spaces
+            import re
+            d = re.sub(r"R1\*(\d+/\d+)", r"s1*\1", d)
+        bars2.append(d)
+    return ("\\new DrumStaff \\with {{ \\override StaffSymbol.line-positions = #'(-2 0 2) drumStyleTable = #(alist->hash-table {PAIRSTYLE}) \\override Clef.stencil = ##f }} << "
+            "\\new DrumVoice {{ \\voiceOne \\drummode {{ \\compressMMRests {up}\n \\bar \"|.\" }} }} "
+            "\\new DrumVoice {{ \\voiceTwo \\drummode {{ {down}\n \\bar \"|.\" }} }} >>").format(PAIRSTYLE=PAIRSTYLE, up="\n  ".join(up), down="\n  ".join(bars2))
+
+COMBINED = "Snare Drum / Aux"        # the snare and bass drum/cymbals are one player's book: two staves in one system
+
 def part_ly(builts, assigns, part, year_staff=16, per_page=2):
-    """one LilyPond file: the part book. Each page holds `per_page` examples (one bookpart per page); a new school year starts a new page."""
+    """one LilyPond file: the part book. Each page holds `per_page` examples (one bookpart per page); a new school year starts a new page.
+    The snare part is engraved together with the bass drum / cymbals part as one two-staff book."""
+    if part.name == COMBINED: year_staff = 14
     s = ['\\version "2.24.3"', f"#(set-global-staff-size {year_staff})", PARTS_PAPER, "\\header { tagline = ##f }", ""]
     pages, cur = [], []
     for built, asg in zip(builts, assigns):
         if cur and (len(cur) == per_page or cur[0][0].piece.year != built.piece.year): pages.append(cur); cur = []
         cur.append((built, asg))
     if cur: pages.append(cur)
+    title = "Snare Drum, Bass Drum & Aux Percussion" if part.name == COMBINED else instrument_markup(part.name)
     for pg in pages:
         scores = []
         for built, asg in pg:
-            bars = part_bars(built, part, asg); apply_breaths(bars, plan_breaths(built, asg).get(part.name, set()))
-            if part.name.startswith("Snare"): kind, clef = "sd", ""
-            elif part.name.startswith("Bass Drum"): kind, clef = "bd", ""
-            else: kind, clef = None, f"\\clef {part.clef}"
-            music = staff_music(built, part, bars, False, True, True, kind)
-            if kind == "sd":
-                staff = f"\\new DrumStaff \\with {{ \\override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table {SDSTYLE}) \\override Clef.stencil = ##f }} \\drummode {{ \\compressMMRests {music}\n \\bar \"|.\" }}"
-            elif kind == "bd":
-                staff = f"\\new DrumStaff \\with {{ \\override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table {BDSTYLE}) \\override Clef.stencil = ##f }} \\drummode {{ \\compressMMRests {music}\n \\bar \"|.\" }}"
+            if part.name == COMBINED:
+                staff = _drum_pair_staff(built, part, PART["Bass Drum / Aux"], asg)
             else:
-                staff = f"\\new Staff {{ {clef} \\compressMMRests {music}\n \\bar \"|.\" }}"
+                bars = part_bars(built, part, asg); apply_breaths(bars, plan_breaths(built, asg).get(part.name, set()))
+                if part.name == "Timpani" or part.kind != "p" or part.name.startswith("Mallets"):
+                    music = staff_music(built, part, bars, False, True, True, None)
+                    staff = f"\\new Staff {{ \\clef {part.clef} \\compressMMRests {music}\n \\bar \"|.\" }}"
             scores.append(f"\\score {{ {_score_header(built, part)} {staff}\n }}")
         y = pg[0][0].piece.year
-        s.append(f"\\bookpart {{ {_bookpart_header(pg[0][0], instrument_markup(part.name) + ' — Year ' + str(y), FOOTER)}\n" + "\n".join(scores) + " }\n")
+        s.append(f"\\bookpart {{ {_bookpart_header(pg[0][0], title + ' — Year ' + str(y), FOOTER)}\n" + "\n".join(scores) + " }\n")
     return "\n".join(s)
 
 SCORE_PAPER = r"""
