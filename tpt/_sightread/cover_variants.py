@@ -74,8 +74,8 @@ def all_books(outdir):
         h = os.path.join(tmp, f"{len(jobs)}.html"); open(h, "w").write(B(book, "Conductor score", "")); jobs.append({"html": h, "pdf": os.path.join(d, "Score-cover.pdf")})
         for p in PARTS:
             if p.name.startswith("Bass Drum"): continue
-            nm = "Snare Drum, Bass Drum &amp; Aux" if p.name.startswith("Snare") else instrument_text(p.name)
-            import re; fn = ("Snare_Drum_Aux" if p.name.startswith("Snare") else re.sub(r"[^A-Za-z0-9]+", "_", nm.replace("♭", "b")).strip("_")) + ".pdf"
+            nm = "Snare Drum &amp; Bass Drum" if p.name.startswith("Snare") else instrument_text(p.name)
+            import re; fn = ("Snare_Drum_Bass_Drum" if p.name.startswith("Snare") else re.sub(r"[^A-Za-z0-9]+", "_", nm.replace("♭", "b")).strip("_")) + ".pdf"
             h = os.path.join(tmp, f"{len(jobs)}.html"); open(h, "w").write(B(book, nm, "")); jobs.append({"html": h, "pdf": os.path.join(d, "parts", fn)})
     open(os.path.join(tmp, "jobs.json"), "w").write(json.dumps(jobs))
     subprocess.run(["node", os.path.join(HERE, "render_covers.js"), os.path.join(tmp, "jobs.json")], check=True, cwd=HERE)

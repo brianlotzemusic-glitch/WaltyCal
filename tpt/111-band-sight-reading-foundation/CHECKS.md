@@ -1240,6 +1240,7 @@ Every check below ran on the data model before and after engraving. gen.py refus
 - PASS: Euphonium_treble_clef_Bb: 50 pages (expected 50), lilypond warnings 0, margin problems 0
 - PASS: Tuba: 50 pages (expected 50), lilypond warnings 0, margin problems 0
 - PASS: String_Bass: 50 pages (expected 50), lilypond warnings 0, margin problems 0
-- PASS: Snare_Drum-Aux: 50 pages (expected 50), lilypond warnings 0, margin problems 0
+- PASS: Snare_Drum-Bass_Drum: 50 pages (expected 50), lilypond warnings 0, margin problems 0
+- PASS: Auxiliary_Percussion: 50 pages (expected 50), lilypond warnings 0, margin problems 0
 - PASS: Timpani: 50 pages (expected 50), lilypond warnings 0, margin problems 0
 - PASS: Mallets_bells-xylophone: 50 pages (expected 50), lilypond warnings 0, margin problems 0

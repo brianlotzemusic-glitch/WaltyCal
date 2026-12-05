@@ -3,7 +3,7 @@
 
 \paper { paper-width = 8.5\in paper-height = 11\in left-margin = 0.55\in right-margin = 0.55\in top-margin = 0.45\in bottom-margin = 0.5\in
   indent = 0 ragged-right = ##f ragged-bottom = ##t ragged-last-bottom = ##t page-breaking = #ly:minimal-breaking
-  system-system-spacing = #'((basic-distance . 13.5) (minimum-distance . 9) (padding . 2) (stretchability . 3))
+  system-system-spacing = #'((basic-distance . 16) (minimum-distance . 11) (padding . 3) (stretchability . 3))
   score-system-spacing = #'((basic-distance . 12) (minimum-distance . 9) (padding . 2) (stretchability . 0))
   markup-system-spacing = #'((basic-distance . 6) (minimum-distance . 4) (padding . 1) (stretchability . 0))
   score-markup-spacing = #'((basic-distance . 9) (minimum-distance . 6) (padding . 1) (stretchability . 0))
@@ -17,14 +17,17 @@
   oddFooterMarkup = \markup { \fill-line { \fontsize #-3 \fromproperty #'header:footer } }
   evenFooterMarkup = \markup { \fill-line { \fontsize #-3 \fromproperty #'header:footer } } }
 \layout { \context { \Score \override BarNumber.break-visibility = #end-of-line-invisible barNumberVisibility = #all-bar-numbers-visible
-    \override BarNumber.font-size = #-3 \override RehearsalMark.stencil = #(make-stencil-boxer 0.1 0.8 ly:text-interface::print)
-    \override RehearsalMark.font-size = #1 \override MultiMeasureRest.expand-limit = #1 \override MetronomeMark.padding = #1.2
-    \override RehearsalMark.padding = #0.8 \override StaffGrouper.staff-staff-spacing.basic-distance = #7 \override StaffGrouper.staff-staff-spacing.minimum-distance = #5 \override StaffGrouper.staff-staff-spacing.padding = #0.5 }
+    \override BarNumber.font-size = #-3 \override BarNumber.padding = #1.4 \override RehearsalMark.stencil = #(make-stencil-boxer 0.1 0.8 ly:text-interface::print)
+    \override RehearsalMark.font-size = #1 \override MultiMeasureRest.expand-limit = #2 \override MetronomeMark.padding = #1.8 \override MetronomeMark.outside-staff-padding = #1.2
+    \override RehearsalMark.padding = #2.0 \override RehearsalMark.outside-staff-padding = #1.4 \override TextScript.padding = #1.4 \override TextScript.outside-staff-padding = #1.0
+    \override Script.padding = #0.9
+    \override StaffGrouper.staff-staff-spacing.basic-distance = #7 \override StaffGrouper.staff-staff-spacing.minimum-distance = #5 \override StaffGrouper.staff-staff-spacing.padding = #0.5 }
+  \context { \Voice \override DynamicLineSpanner.staff-padding = #3.2 \override DynamicLineSpanner.outside-staff-padding = #1.0 }
   \context { \Staff \override TimeSignature.break-align-anchor-alignment = #CENTER } }
 
 \header { tagline = ##f }
 
-\bookpart { \header { title = "No. 1" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 1" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 1" opus = "Tune to the tonic and the dominant of each key. Play long, warm notes on the first beat of a phrase and let them ring: you are the root of the chord, so match the low brass in pitch and length." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Andante" 4 = 66 \mark \default bes,1--\p | % 1
   R1*4/4 | % 2
   bes,1-- | % 3
@@ -100,7 +103,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 3" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 3" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 3" opus = "Support the bass line with tonic and dominant notes on the strong beats; keep the sound clear so the tune entries are heard." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Moderato" 4 = 84 \mark \default f,1--\mp | % 1
   R1*4/4 | % 2
   f,1-- | % 3
@@ -176,7 +179,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 5" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 5" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 5" opus = "Play the ground bass with the tuba and basses: tonic and dominant, even and warm. You are part of the foundation." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Andante" 4 = 76 \mark \default f,1--\p | % 1
   R1*4/4 | % 2
   f,1-- | % 3
@@ -252,7 +255,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 7" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 7" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 7" opus = "Long, soft, warm notes on the tonic or dominant, like a heartbeat; let them ring." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Lento" 4 = 54 \mark \default f,1--\pp | % 1
   R1*4/4 | % 2
   f,1-- | % 3
@@ -328,7 +331,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 9" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 9" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 9" opus = "Support the bass line with tonic and dominant notes on the strong beats; keep the sound clear so the tune entries are heard." } \new Staff { \clef bass \compressMMRests \time 2/2 \tempo "Allegro" 2 = 58 \mark \default bes,1--\mf | % 1
   R1*2/2 | % 2
   bes,1-- | % 3
@@ -404,7 +407,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 11" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 11" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 11" opus = "Tune to the tonic and the dominant of each key. Play long, warm notes on the first beat of a phrase and let them ring: you are the root of the chord, so match the low brass in pitch and length." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Moderato" 4 = 64 \mark \default c1--\p | % 1
   R1*4/4 | % 2
   c1-- | % 3
@@ -480,7 +483,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 13" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 13" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 13" opus = "Play the ground bass with the tuba and basses: tonic and dominant, even and warm. You are part of the foundation." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Andante" 4 = 74 \mark \default c1--\p | % 1
   R1*4/4 | % 2
   c1-- | % 3
@@ -556,7 +559,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 15" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 15" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 15" opus = "Support the bass line with tonic and dominant notes on the strong beats; keep the sound clear so the tune entries are heard." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Moderato" 4 = 82 \mark \default c1--\mp | % 1
   R1*4/4 | % 2
   c1-- | % 3
@@ -632,7 +635,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 17" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 17" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 17" opus = "Tune to the tonic and the dominant of each key. Play long, warm notes on the first beat of a phrase and let them ring: you are the root of the chord, so match the low brass in pitch and length." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Moderato" 4 = 66 \mark \default c1--\p | % 1
   R1*4/4 | % 2
   c1-- | % 3
@@ -708,7 +711,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 19" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 19" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 19" opus = "Support the bass line with tonic and dominant notes on the strong beats; keep the sound clear so the tune entries are heard." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Allegro" 4 = 80 \mark \default c1--\mp | % 1
   R1*4/4 | % 2
   c1-- | % 3
@@ -784,7 +787,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 21" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 21" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 21" opus = "Light, short strokes locked with the bass line; the off-beats belong to the others." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Allegretto" 4 = 108 \mark \default c1--\mf | % 1
   R1*4/4 | % 2
   c1-- | % 3
@@ -860,7 +863,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 23" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 23" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 23" opus = "Play the ground bass with the tuba and basses: tonic and dominant, even and warm. You are part of the foundation." } \new Staff { \clef bass \compressMMRests \time 3/4 \tempo "Moderato" 4 = 66 \mark \default f,2.--\p | % 1
   R1*3/4 | % 2
   f,2.-- | % 3
@@ -936,7 +939,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 25" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 25" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 25" opus = "Support the bass line with tonic and dominant notes on the strong beats; keep the sound clear so the tune entries are heard." } \new Staff { \clef bass \compressMMRests \time 2/2 \tempo "Allegro" 4 = 84 \mark \default a,1--\mp | % 1
   R1*2/2 | % 2
   a,1-- | % 3
@@ -1012,7 +1015,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 27" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 27" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 27" opus = "Light, short strokes locked with the bass line; the off-beats belong to the others." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Allegretto" 4 = 96 \mark \default aes,1--\mf | % 1
   R1*4/4 | % 2
   ees1-- | % 3
@@ -1088,7 +1091,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 29" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 29" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 29" opus = "Support the bass line with tonic and dominant notes on the strong beats; keep the sound clear so the tune entries are heard." } \new Staff { \clef bass \compressMMRests \time 2/2 \tempo "Allegretto" 4 = 92 \mark \default bes,1--\mp | % 1
   R1*2/2 | % 2
   bes,1-- | % 3
@@ -1164,7 +1167,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 31" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 31" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 31" opus = "Tune to the tonic and the dominant of each key. Play long, warm notes on the first beat of a phrase and let them ring: you are the root of the chord, so match the low brass in pitch and length." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Andante" 4 = 98 \mark \default a,1--\mf | % 1
   R1*4/4 | % 2
   a,1-- | % 3
@@ -1240,7 +1243,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 33" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 33" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 33" opus = "Play the ground bass with the tuba and basses: tonic and dominant, even and warm. You are part of the foundation." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Adagio" 4 = 76 \mark \default aes,1--\p | % 1
   R1*4/4 | % 2
   aes,1-- | % 3
@@ -1316,7 +1319,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 35" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 35" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 35" opus = "Support the bass line with tonic and dominant notes on the strong beats; keep the sound clear so the tune entries are heard." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Allegretto" 4 = 96 \mark \default bes,1--\mp | % 1
   R1*4/4 | % 2
   bes,1-- | % 3
@@ -1392,7 +1395,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 37" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 37" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 37" opus = "Long, soft, warm notes on the tonic or dominant, like a heartbeat; let them ring." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Adagio" 4 = 50 \mark \default c1--\pp | % 1
   R1*4/4 | % 2
   c1-- | % 3
@@ -1468,7 +1471,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 39" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 39" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 39" opus = "Support the bass line with tonic and dominant notes on the strong beats; keep the sound clear so the tune entries are heard." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Moderato" 4 = 94 \mark \default f,1--\mp | % 1
   R1*4/4 | % 2
   f,1-- | % 3
@@ -1544,7 +1547,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 41" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 41" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 41" opus = "Strong strokes on the first note of each bar and a rolled-sounding build into the finish, tonic or dominant. Play with the brass." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Moderato" 2 = 50 \mark \default bes,1--\f | % 1
   R1*4/4 | % 2
   f,1-- | % 3
@@ -1620,7 +1623,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 43" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 43" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 43" opus = "Play the ground bass with the tuba and basses: tonic and dominant, even and warm. You are part of the foundation." } \new Staff { \clef bass \compressMMRests \time 3/4 \tempo "Andante" 4 = 76 \mark \default c2.--\p | % 1
   R1*3/4 | % 2
   c2.-- | % 3
@@ -1696,7 +1699,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 45" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 45" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 45" opus = "Support the bass line with tonic and dominant notes on the strong beats; keep the sound clear so the tune entries are heard." } \new Staff { \clef bass \compressMMRests \time 2/2 \tempo "Moderato" 4 = 98 \mark \default f,1--\mp | % 1
   R1*2/2 | % 2
   f,1-- | % 3
@@ -1772,7 +1775,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 47" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 47" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 47" opus = "Tune to the tonic and the dominant of each key. Play long, warm notes on the first beat of a phrase and let them ring: you are the root of the chord, so match the low brass in pitch and length." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Swing" 4 = 102 \mark \default a,4-.\mf r4 a,4-. r4 | % 1
   a,4-. r8 a,4-. r4. | % 2
   e,4-. r4 e,4-. r4 | % 3
@@ -1848,7 +1851,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 49" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 49" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 49" opus = "Support the bass line with tonic and dominant notes on the strong beats; keep the sound clear so the tune entries are heard." } \new Staff { \clef bass \compressMMRests \time 2/2 \tempo "Allegro" 4 = 100 \mark \default aes,1--\mp | % 1
   R1*2/2 | % 2
   aes,1-- | % 3
@@ -1924,7 +1927,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 51" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 51" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 51" opus = "Tune to the tonic and the dominant of each key. Play long, warm notes on the first beat of a phrase and let them ring: you are the root of the chord, so match the low brass in pitch and length." } \new Staff { \clef bass \compressMMRests \time 6/8 \tempo "Jig tempo" 4. = 60 \mark \default f,4.--\mf r4. | % 1
   f,4.-- r4. | % 2
   f,4.-- f,4.-- | % 3
@@ -2000,7 +2003,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 53" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 53" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 53" opus = "Play the ground bass with the tuba and basses: tonic and dominant, even and warm. You are part of the foundation." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Moderato" 4 = 72 \mark \default a,1--\p | % 1
   R1*4/4 | % 2
   a,1-- | % 3
@@ -2076,7 +2079,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 55" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 55" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 55" opus = "Support the bass line with tonic and dominant notes on the strong beats; keep the sound clear so the tune entries are heard." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Allegro" 4 = 82 \mark \default aes,1--\mp | % 1
   R1*4/4 | % 2
   ees,1-- | % 3
@@ -2152,7 +2155,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 57" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 57" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 57" opus = "Short, dry strokes on the beat, tonic or dominant, doubling the bass line. Damp each note so it does not blur." } \new Staff { \clef bass \compressMMRests \time 2/2 \tempo "March" 4 = 114 \mark \default bes,2-.\mf bes,2-. | % 1
   f,2.-. f,4-. | % 2
   f,2-. f,2-. | % 3
@@ -2228,7 +2231,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 59" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 59" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 59" opus = "Support the bass line with tonic and dominant notes on the strong beats; keep the sound clear so the tune entries are heard." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Allegretto" 4 = 80 \mark \default c1--\mp | % 1
   R1*4/4 | % 2
   c1-- | % 3
@@ -2304,7 +2307,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 61" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 61" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 61" opus = "Tune to the tonic and the dominant of each key. Play long, warm notes on the first beat of a phrase and let them ring: you are the root of the chord, so match the low brass in pitch and length." } \new Staff { \clef bass \compressMMRests \time 6/8 \tempo "Allegro" 4. = 70 \mark \default aes,4.--\mf r4. | % 1
   ees,4.-- r4. | % 2
   aes,4.-- aes,4.-- | % 3
@@ -2380,7 +2383,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 63" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 63" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 63" opus = "Play the ground bass with the tuba and basses: tonic and dominant, even and warm. You are part of the foundation." } \new Staff { \clef bass \compressMMRests \time 3/4 \tempo "Adagio" 4 = 60 \mark \default bes,2.--\p | % 1
   R1*3/4 | % 2
   bes,2.-- | % 3
@@ -2456,7 +2459,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 65" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 65" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 65" opus = "Support the bass line with tonic and dominant notes on the strong beats; keep the sound clear so the tune entries are heard." } \new Staff { \clef bass \compressMMRests \time 2/2 \tempo "Allegretto" 4 = 98 \mark \default g,1--\mp | % 1
   R1*2/2 | % 2
   g,1-- | % 3
@@ -2532,7 +2535,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 67" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 67" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 67" opus = "Short, dry strokes on the beat, tonic or dominant, doubling the bass line. Damp each note so it does not blur." } \new Staff { \clef bass \compressMMRests \time 2/4 \tempo "Alla marcia" 4 = 100 \mark \default f,4-.\mf f,4-. | % 1
   f,4.-. f,8-. | % 2
   c4-. c4-. | % 3
@@ -2608,7 +2611,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 69" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 69" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 69" opus = "Support the bass line with tonic and dominant notes on the strong beats; keep the sound clear so the tune entries are heard." } \new Staff { \clef bass \compressMMRests \time 2/2 \tempo "Moderato" 4 = 100 \mark \default e,1--\mp | % 1
   R1*2/2 | % 2
   e,1-- | % 3
@@ -2684,7 +2687,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 71" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 71" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 71" opus = "Tune to the tonic and the dominant of each key. Play long, warm notes on the first beat of a phrase and let them ring: you are the root of the chord, so match the low brass in pitch and length." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Rhumba" 4 = 102 \mark \default g,4.--\mf g,8-. r2 | % 1
   g,4.-- g,8-. g,4.-- r8 | % 2
   g,4.-- g,8-. r2 | % 3
@@ -2760,7 +2763,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 73" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 73" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 73" opus = "Play the ground bass with the tuba and basses: tonic and dominant, even and warm. You are part of the foundation." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Andante" 4 = 62 \mark \default bes,1--\p | % 1
   R1*4/4 | % 2
   bes,1-- | % 3
@@ -2836,7 +2839,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 75" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 75" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 75" opus = "Support the bass line with tonic and dominant notes on the strong beats; keep the sound clear so the tune entries are heard." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Moderato" 4 = 88 \mark \default g,1--\mp | % 1
   R1*4/4 | % 2
   g,1-- | % 3
@@ -2912,7 +2915,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 77" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 77" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 77" opus = "Strong strokes on the first note of each bar and a rolled-sounding build into the finish, tonic or dominant. Play with the brass." } \new Staff { \clef bass \compressMMRests \time 2/2 \tempo "Moderato" 2 = 52 \mark \default ees,1--\f | % 1
   R1*2/2 | % 2
   ees,1-- | % 3
@@ -2988,7 +2991,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 79" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 79" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 79" opus = "Support the bass line with tonic and dominant notes on the strong beats; keep the sound clear so the tune entries are heard." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Allegro" 4 = 90 \mark \default c1--\mp | % 1
   R1*4/4 | % 2
   c1-- | % 3
@@ -3064,7 +3067,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 81" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 81" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 81" opus = "Short, dry strokes on the beat, tonic or dominant, doubling the bass line. Damp each note so it does not blur." } \new Staff { \clef bass \compressMMRests \time 2/2 \tempo "March" 4 = 108 \mark \default c2-.\mf c2-. | % 1
   c2.-. c4-. | % 2
   c2-. c2-. | % 3
@@ -3140,7 +3143,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 83" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 83" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 83" opus = "Play the ground bass with the tuba and basses: tonic and dominant, even and warm. You are part of the foundation." } \new Staff { \clef bass \compressMMRests \time 3/4 \tempo "Moderato" 4 = 60 \mark \default f,2.--\p | % 1
   R1*3/4 | % 2
   f,2.-- | % 3
@@ -3216,7 +3219,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 85" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 85" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 85" opus = "Support the bass line with tonic and dominant notes on the strong beats; keep the sound clear so the tune entries are heard." } \new Staff { \clef bass \compressMMRests \time 2/2 \tempo "Allegro" 4 = 92 \mark \default e,1--\mp | % 1
   R1*2/2 | % 2
   e,1-- | % 3
@@ -3292,7 +3295,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 87" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 87" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 87" opus = "Tune to the tonic and the dominant of each key. Play long, warm notes on the first beat of a phrase and let them ring: you are the root of the chord, so match the low brass in pitch and length." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Driving rock" 4 = 112 \mark \default c4-.\mf r4 c4-. r4 | % 1
   c4-. r4 c4-. r4 | % 2
   c4-. r4 c4-. r4 | % 3
@@ -3368,7 +3371,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 89" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 89" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 89" opus = "Support the bass line with tonic and dominant notes on the strong beats; keep the sound clear so the tune entries are heard." } \new Staff { \clef bass \compressMMRests \time 2/2 \tempo "Allegretto" 4 = 86 \mark \default b,1--\mp | % 1
   R1*2/2 | % 2
   b,1-- | % 3
@@ -3444,7 +3447,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 91" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 91" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 91" opus = "Short, dry strokes on the beat, tonic or dominant, doubling the bass line. Damp each note so it does not blur." } \new Staff { \clef bass \compressMMRests \time 2/4 \tempo "Alla marcia" 4 = 106 \mark \default e,4-.\mf e,4-. | % 1
   e,4.-. e,8-. | % 2
   e,4-. e,4-. | % 3
@@ -3520,7 +3523,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 93" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 93" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 93" opus = "Play the ground bass with the tuba and basses: tonic and dominant, even and warm. You are part of the foundation." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Adagio" 4 = 62 \mark \default f,1--\p | % 1
   R1*4/4 | % 2
   f,1-- | % 3
@@ -3596,7 +3599,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 95" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 95" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 95" opus = "Support the bass line with tonic and dominant notes on the strong beats; keep the sound clear so the tune entries are heard." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Allegretto" 4 = 84 \mark \default e,1--\mp | % 1
   R1*4/4 | % 2
   e,1-- | % 3
@@ -3672,7 +3675,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 97" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 97" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 97" opus = "Tune to the tonic and the dominant of each key. Play long, warm notes on the first beat of a phrase and let them ring: you are the root of the chord, so match the low brass in pitch and length." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Bossa nova" 4 = 108 \mark \default f,4.--\mf f,8-. r2 | % 1
   f,4.-- f,8-. f,4.-- r8 | % 2
   f,4.-- f,8-. r2 | % 3
@@ -3748,7 +3751,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 99" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
+\bookpart {  \header { title = "No. 99" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 99" opus = "Support the bass line with tonic and dominant notes on the strong beats; keep the sound clear so the tune entries are heard." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Moderato" 4 = 88 \mark \default e,1--\mp | % 1
   R1*4/4 | % 2
   e,1-- | % 3
