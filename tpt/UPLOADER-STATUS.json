@@ -1,35 +1,31 @@
 {
-  "ran_at": "2026-12-05T17:15:43.671Z",
+  "ran_at": "2026-12-05T18:23:33.952Z",
   "published": [],
   "failed": [],
   "needs_login": false,
   "paused": false,
   "pending_before": [],
   "reupload": {
-    "ran_at": "2026-12-05T17:15:43.938Z",
+    "ran_at": "2026-12-05T18:23:34.372Z",
     "replaced": [
       {
-        "item": "077-february-music-sub-plans-k5",
-        "url": "https://www.teacherspayteachers.com/Product/February-Music-Sub-Plans-K-5-Black-History-Month-Musicians-No-Prep-No-Tech-18490935",
-        "files": 6
+        "item": "093-color-by-note-growing-bundle",
+        "url": "https://www.teacherspayteachers.com/Product/Color-By-Note-Growing-Bundle-6-Music-Coloring-Sets-Rhythm-Notes-Gr-1-6-18628333",
+        "files": 0
       },
       {
-        "item": "081-may-music-sub-plans-k5",
-        "url": "https://www.teacherspayteachers.com/Product/May-Music-Sub-Plans-K-5-AAPI-Heritage-Instruments-Spring-No-Prep-No-Tech-18518940",
-        "files": 6
+        "item": "096-dmp2-projects-bundle",
+        "url": "https://www.teacherspayteachers.com/Product/Logic-Pro-Projects-Bundle-13-Music-Production-Projects-High-School-18559312",
+        "files": 0
       },
       {
-        "item": "091-year-long-music-sub-plans-bundle",
-        "url": "https://www.teacherspayteachers.com/Product/Year-Long-Music-Sub-Plans-K-5-Bundle-12-Months-96-Days-No-Prep-No-Tech-18533603",
+        "item": "099-holiday-logic-pro-project-pack-vol1",
+        "url": "https://www.teacherspayteachers.com/Product/Logic-Pro-Project-Pack-Volume-1-8-Music-Production-Projects-High-School-18568638",
         "files": 0
       }
     ],
     "failed": [],
-    "waiting": [
-      "093-color-by-note-growing-bundle",
-      "096-dmp2-projects-bundle",
-      "099-holiday-logic-pro-project-pack-vol1"
-    ],
+    "waiting": [],
     "skipped": [
       "030-dmp1-units-1-6-bundle: tpt-bundle"
     ],
