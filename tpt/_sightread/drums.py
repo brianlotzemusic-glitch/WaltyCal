@@ -226,6 +226,10 @@ def perc_bar2(c, style, spec):
         if (style in VARY_BD or hl) and out["bd"] and T in BD and not crash:
             cb = ph.sample(BD[T], 3); sel = [cb[0], cb[1], cb[0], cb[2]][pos]
             out["bd"] = [mkev(t, d, None, drum="bd") for (t, d, *a) in sel]
+    # swing: the snare simply plays the backbeat, beats 2 and 4 (beat 2 and 3 in 3/4)
+    if style == "swing" and out["sd"] and not spec.get("roll") and not any(e.roll for e in out["sd"]):
+        bk = {48: [12, 36], 36: [12, 24], 24: [12]}.get(T)
+        if bk: out["sd"] = [mkev(t, 12, None, drum="sn") for t in bk]
     # 3. rudiments: phrase-end fills, cadence rolls
     fillbar = (pos == 3 and not hl and c.nb >= 8 and not (c.i == 3 and spec.get("si", 0) == 0 and lv < 2.0)) or (endsec and not c.last_of_piece) or (hl and c.i % 8 == 7 and not c.last_of_piece)
     if fillbar and out["sd"] is not None:
