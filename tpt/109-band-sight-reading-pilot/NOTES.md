@@ -9,7 +9,7 @@
 - `source/`: the LilyPond files the PDFs came from. `tpt/_sightread/gen.py` rebuilds everything (about 25 s); it refuses to engrave if any check fails.
 - No `release` file: nothing here is queued for TpT.
 
-## The six examples (the printed focus note is in the part books)
+## The eight examples (the printed focus note is in the part books)
 | # | What it shows |
 |---|---|
 | Y1 No. 1 | slow chorale, four independent voices, whole/half/quarter notes only |
@@ -17,6 +17,8 @@
 | Y1 No. 50 | march, 5 sections, trio with trombone/euphonium countermelody, snare and bass drum pattern |
 | Y1 No. 75 | medium swing in C minor, walking-style bass, relative-major bridge |
 | Y1 No. 100 | jig (6/8), hymn, maestoso in 2/2, four keys and four tempi |
+| Y2 No. 60 | Latin groove (bossa/son-clave feel): tumbao bass, off-beat stabs, cross-stick clave, minor to relative major to a bright major tag |
+| Y3 No. 80 | pop-rock anthem: eighth-note bass, backbeat, drum fills, chorus, key change up a step |
 | Y4 No. 100 | 7/8 (2+2+3), 5/4 (3+2), concert B major finale (alto and baritone sax read it respelled in Ab, 4 flats, not G# with 8 sharps) |
 
 ## Engraver: LilyPond 2.24 (installed from apt, runs offline)
@@ -34,7 +36,8 @@ runs from the same data, so they cannot disagree.
 - No semitone/major-7th clashes between any two parts at chord changes unless both are chord tones.
 - Playing time: every part plays at least 50% of the bars in Year 1 and never rests longer than 8 bars.
 - Layout: page counts, no LilyPond warnings, nothing printed within 9 mm of a page edge (so no clipping).
-- Rule-based accompaniments: waltz, march, swing, jig, 7/8 drive, chorale; bass lines from chord tones; snare/bass drum/timpani patterns; breath marks for winds.
+- Percussion is phrase-aware, not one bar repeated: each style has several bar patterns by place in the 4-bar phrase, a fill at the end of each section, a crash at each new section, a cadence at the end; Year 1 uses eighths only, later years add sixteenths and syncopation. Check "percussion variety" fails the build if the snare or bass drum/cymbal part has fewer than 4 different bar patterns or more than 3 identical bars in a row.
+- Rule-based accompaniments: waltz, march, swing, jig, 7/8 drive, chorale, rock, Latin; bass lines from chord tones; snare/bass drum/timpani patterns; breath marks for winds.
 
 ## Not automated yet (honest list)
 - **The tunes.** All six melodies, their chord plans and their dynamics are hand-written for this pilot. The 400-example melody generator (rhythm and meter ladders, rotating styles,
@@ -44,3 +47,5 @@ runs from the same data, so they cannot disagree.
 - No audio and no human playthrough. The checks catch notation and harmony errors, not whether a tune is interesting; someone should sight-read them.
 - The `drive` style repeats chord tones in the inner voices (accents on every note), which is rhythmic but plain.
 - The spec says 21 parts but lists 19 (14 winds/brass, string bass, 4 percussion). I built the 19 listed; the part table is data-driven, so adding two more is a table edit.
+
+- **Styles after famous band repertoire**: the tunes are original and written in the manner of the genres (Sousa-style march, folk-song suite, big-band swing, Latin dance, pop-rock anthem, odd-meter contemporary band music). No melody is quoted from any existing piece, so nothing needs a licence.

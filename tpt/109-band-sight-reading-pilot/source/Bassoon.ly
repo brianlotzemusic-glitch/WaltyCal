@@ -215,6 +215,84 @@
  \bar "|." }
  } }
 
+\bookpart { \header { title = "No. 60" instrument = \markup { Bassoon — Year 2 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\score { \header { piece = "No. 60" opus = "Lock your eighth notes to the rhythm section and keep the anticipations (the 'and' of 2 and 4) light and short. The last section turns to major, so let it shine." } \new Staff { \clef bass \compressMMRests \time 4/4 \key d \minor \tempo "Latin groove" 4 = 112 \mark \default d4.--\mf^\markup { \italic "light and bouncy" } a8-. d4.-- e8-. | % 1
+  d4.-- a8-. d4-- e4-- | % 2
+  g4.-- d8-. g4.-- a8-. | % 3
+  a4.-- e8-. a4-- bes4-- \breathe | % 4
+  d4.-- a8-. d4.-- e8-. | % 5
+  bes4.-- f8-. bes4-- c'4-- | % 6
+  g4.-- d8-. g4.-- a8-. | % 7
+  a4.-- e8-. a4-- bes4-- \breathe | % 8
+  \break
+  \key f \major \mark \default f4.--\mp^\markup { \italic "sing" } c8-. f4.-- g8-. | % 9
+  bes4.-- f8-. bes4-- c'4-- | % 10
+  c4.-- g8-. c4.-- d8-. | % 11
+  f4.-- c8-. f4-- g4-- \breathe | % 12
+  d4.--\< a8-. d4.-- e8-. | % 13
+  g4.-- d8-. g4-- a4-- | % 14
+  c'4.-- g8-. c'4.-- c'8-. | % 15
+  f4.--\! c8-. f4-- g4-- \breathe | % 16
+  \break
+  \key d \minor \mark \default d4.--\f a8-. d4.-- e8-. | % 17
+  d4.-- a8-. d4-- e4-- | % 18
+  g4.-- d8-. g4.-- a8-. | % 19
+  a4.-- e8-. a4-- bes4-- \breathe | % 20
+  d4.-- a8-. d4.-- e8-. | % 21
+  bes4.-- f8-. bes4-- c'4-- | % 22
+  g4.-- d8-. g4.-- a8-. | % 23
+  a4.-- e8-. a4-- bes4-- \breathe | % 24
+  \break
+  \key d \major \mark \default d4.--^\markup { \italic "brighter" } a8-. d4.-- e8-. | % 25
+  b4.-- fis8-. b4-- cis'4-- | % 26
+  g4.-- d8-. g4.-- a8-. | % 27
+  a4.-- e8-. a4-- b4-- \breathe | % 28
+  d4.-- a8-. d4.-- e8-. | % 29
+  e4.-- b8-. e4-- fis4-- | % 30
+  a4.-- e8-. a4.-- b8-. | % 31
+  d4.--\ff a8-. d4-- e4-- | % 32
+ \bar "|." }
+ } }
+
+\bookpart { \header { title = "No. 80" instrument = \markup { Bassoon — Year 3 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\score { \header { piece = "No. 80" opus = "Keep the eighth notes straight and drive with the drums' backbeat on 2 and 4. Play the accents sharply, make the chorus bigger than the verse, and let the key change lift the whole band." } \new Staff { \clef bass \compressMMRests \time 4/4 \key e \minor \tempo "Driving rock" 4 = 126 \mark \default e8->\mf^\markup { \italic "straight eighths" } e8-. e8-. e8-. e8-> e8-. b8-. fis8-. | % 1
+  c8-> c8-. c8-. c'8-. c8-> g8-. c8-. d8-. | % 2
+  g8-> g8-. g8-. g8-. g8-> g8-. d8-. a8-. | % 3
+  d8-> d8-. d8-. d'8-. d8-> a8-. d8-. e8-. | % 4
+  e8-> e8-. e8-. e8-. e8-> e8-. b8-. fis8-. \breathe | % 5
+  c'8-> c'8-. c'8-. c'8-. c'8-> g8-. c'8-. d'8-. | % 6
+  a8-> a8-. a8-. a8-. a8-> a8-. e8-. b8-. | % 7
+  b8-> b8-. b8-. b8-. b8-> fis8-. b8-. c'8-. | % 8
+  \break
+  \key g \major \mark \default g8->\f^\markup { \italic "chorus: open up" } g8-. g8-. g8-. g8-> g8-. d8-. a8-. | % 9
+  d8-> d8-. d8-. d'8-. d8-> a8-. d8-. e8-. \breathe | % 10
+  e8-> e8-. e8-. e8-. e8-> e8-. b8-. fis8-. | % 11
+  c8-> c8-. c8-. c'8-. c8-> g8-. c8-. d8-. | % 12
+  g8->\< g8-. g8-. g8-. g8-> g8-. d8-. a8-. | % 13
+  d'8-> d'8-. d'8-. d'8-. d'8-> a8-. d'8-. d'8-. | % 14
+  c'8-> c'8-. c'8-. c'8-. c'8-> c'8-. g8-. d'8-. \breathe | % 15
+  d8->\! d8-. d8-. d'8-. d8-> a8-. d8-. e8-. | % 16
+  \break
+  \key e \minor \mark \default e8->\mp e8-. e8-. e8-. e8-> e8-. b8-. fis8-. | % 17
+  c8-> c8-. c8-. c'8-. c8-> g8-. c8-. d8-. | % 18
+  g8-> g8-. g8-. g8-. g8-> g8-. d8-. a8-. | % 19
+  d8-> d8-. d8-. d'8-. d8-> a8-. d8-. e8-. \breathe | % 20
+  e8->\< e8-. e8-. e8-. e8-> e8-. b8-. fis8-. | % 21
+  c'8-> c'8-. c'8-. c'8-. c'8-> g8-. c'8-. d'8-. | % 22
+  a8-> a8-. a8-. a8-. a8-> a8-. e8-. b8-. | % 23
+  e8->\! e8-. e8-. e8-. e8-> b8-. e8-. fis8-. | % 24
+  \break
+  \key a \major \mark \default a8->\ff^\markup { \italic "key change: lift" } a8-. a8-. a8-. a8-> a8-. e8-. b8-. \breathe | % 25
+  e8-> e8-. e8-. e8-. e8-> b8-. e8-. fis8-. | % 26
+  fis8-> fis8-. fis8-. fis8-. fis8-> fis8-. cis8-. gis8-. | % 27
+  d8-> d8-. d8-. d'8-. d8-> a8-. d8-. e8-. | % 28
+  a8-> a8-. a8-. a8-. a8-> a8-. e8-. b8-. | % 29
+  e8-> e8-. e8-. e8-. e8-> b8-. e8-. fis8-. \breathe | % 30
+  d'8-> d'8-. d'8-. d'8-. d'8-> d'8-. a8-. d'8-. | % 31
+  e8-> e8-. e8-. e8-. e8-> b8-. e8-. fis8-. | % 32
+ \bar "|." }
+ } }
+
 \bookpart { \header { title = "No. 100" instrument = \markup { Bassoon — Year 4 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 100" opus = "Count 7/8 as 2+2+3 and 5/4 as 3+2, keeping the eighth note constant. Read the new key signature at the finale before you play it." } \new Staff { \clef bass \compressMMRests \time 2,2,3 7/8 \key c \minor \tempo "Driving" 4 = 96 \mark \default c8->\mf^\markup { \italic "2 + 2 + 3" } c8-. c8-> c8-. c8-> c8-. g,8-. | % 1
   c8-> c8-. c8-> c8-. c8-> c8-. g,8-. | % 2

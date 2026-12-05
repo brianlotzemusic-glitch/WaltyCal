@@ -215,6 +215,84 @@
  \bar "|." }
  } }
 
+\bookpart { \header { title = "No. 60" instrument = \markup { Bass Clarinet — Year 2 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\score { \header { piece = "No. 60" opus = "Lock your eighth notes to the rhythm section and keep the anticipations (the 'and' of 2 and 4) light and short. The last section turns to major, so let it shine." } \new Staff { \clef treble \compressMMRests \time 4/4 \key e \minor \tempo "Latin groove" 4 = 112 \mark \default r8 g'8-.\mf^\markup { \italic "light and bouncy" } r8 g'8-. r8 g'8-. r8 g'8-. | % 1
+  r8 g'8-. r8 g'8-. r4 g'4-. | % 2
+  r8 a'8-. r8 a'8-. r8 a'8-. r8 a'8-. | % 3
+  r8 a'8-. r8 a'8-. r4 a'4-. | % 4
+  r8 g'8-. r8 g'8-. r8 g'8-. r8 g'8-. | % 5
+  r8 g'8-. r8 g'8-. r4 g'4-. | % 6
+  r8 a'8-. r8 a'8-. r8 a'8-. r8 a'8-. | % 7
+  r8 a'8-. r8 a'8-. r4 a'4-. | % 8
+  \break
+  \key g \major \mark \default r8 d'8-.\mp^\markup { \italic "sing" } r8 d'8-. r8 d'8-. r8 d'8-. | % 9
+  r8 e'8-. r8 e'8-. r4 e'4-. | % 10
+  r8 fis'8-. r8 fis'8-. r8 fis'8-. r8 fis'8-. | % 11
+  r8 g'8-. r8 g'8-. r4 g'4-. | % 12
+  r8 g'8-.\< r8 g'8-. r8 g'8-. r8 g'8-. | % 13
+  r8 a'8-. r8 a'8-. r4 a'4-. | % 14
+  r8 fis'8-. r8 fis'8-. r8 fis'8-. r8 fis'8-. | % 15
+  r8 g'8-.\! r8 g'8-. r4 g'4-. | % 16
+  \break
+  \key e \minor \mark \default r8 g'8-.\f r8 g'8-. r8 g'8-. r8 g'8-. | % 17
+  r8 g'8-. r8 g'8-. r4 g'4-. | % 18
+  r8 a'8-. r8 a'8-. r8 a'8-. r8 a'8-. | % 19
+  r8 a'8-. r8 a'8-. r4 a'4-. | % 20
+  r8 g'8-. r8 g'8-. r8 g'8-. r8 g'8-. | % 21
+  r8 g'8-. r8 g'8-. r4 g'4-. | % 22
+  r8 a'8-. r8 a'8-. r8 a'8-. r8 a'8-. | % 23
+  r8 a'8-. r8 a'8-. r4 a'4-. | % 24
+  \break
+  \key e \major \mark \default r8 gis'8-.^\markup { \italic "brighter" } r8 gis'8-. r8 gis'8-. r8 gis'8-. | % 25
+  r8 gis'8-. r8 gis'8-. r4 gis'4-. | % 26
+  r8 a'8-. r8 a'8-. r8 a'8-. r8 a'8-. | % 27
+  r8 a'8-. r8 a'8-. r4 a'4-. | % 28
+  r8 gis'8-. r8 gis'8-. r8 gis'8-. r8 gis'8-. | % 29
+  r8 a'8-. r8 a'8-. r4 a'4-. | % 30
+  r8 a'8-. r8 a'8-. r8 a'8-. r8 a'8-. | % 31
+  r8 gis'8-.\ff r8 gis'8-. r4 gis'4-. | % 32
+ \bar "|." }
+ } }
+
+\bookpart { \header { title = "No. 80" instrument = \markup { Bass Clarinet — Year 3 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\score { \header { piece = "No. 80" opus = "Keep the eighth notes straight and drive with the drums' backbeat on 2 and 4. Play the accents sharply, make the chorus bigger than the verse, and let the key change lift the whole band." } \new Staff { \clef treble \compressMMRests \time 4/4 \key fis \minor \tempo "Driving rock" 4 = 126 \mark \default r4 a'4->\mf^\markup { \italic "straight eighths" } r4 a'4-> | % 1
+  r4 a'4-> r4 a'4-> | % 2
+  r4 a'4-> r4 a'4-> | % 3
+  r4 gis'4-> r4 gis'8-> gis'8-> | % 4
+  r4 fis'4-> r4 fis'4-> | % 5
+  r4 fis'4-> r4 fis'4-> | % 6
+  r4 fis'4-> r4 fis'4-> | % 7
+  r4 eis'4-> r4 eis'8-> eis'8-> | % 8
+  \break
+  \key a \major \mark \default r4 cis''4->\f^\markup { \italic "chorus: open up" } r4 cis''4-> | % 9
+  r4 b'4-> r4 b'4-> | % 10
+  r4 a'4-> r4 a'4-> | % 11
+  r4 a'4-> r4 a'8-> a'8-> | % 12
+  r4 a'4->\< r4 a'4-> | % 13
+  r4 gis'4-> r4 gis'4-> | % 14
+  r4 a'4-> r4 a'4-> | % 15
+  r4 gis'4->\! r4 gis'8-> gis'8-> | % 16
+  \break
+  \key fis \minor \mark \default r4 a'4->\mp r4 a'4-> | % 17
+  r4 a'4-> r4 a'4-> | % 18
+  r4 a'4-> r4 a'4-> | % 19
+  r4 gis'4-> r4 gis'8-> gis'8-> | % 20
+  r4 fis'4->\< r4 fis'4-> | % 21
+  r4 fis'4-> r4 fis'4-> | % 22
+  r4 d'4-> r4 d'4-> | % 23
+  r4 cis'4->\! r4 cis'8-> cis'8-> | % 24
+  \break
+  \key b \major \mark \default r4 b'4->\ff^\markup { \italic "key change: lift" } r4 b'4-> | % 25
+  r4 ais'4-> r4 ais'4-> | % 26
+  r4 gis'4-> r4 gis'4-> | % 27
+  r4 gis'4-> r4 gis'8-> gis'8-> | % 28
+  r4 dis'4-> r4 dis'4-> | % 29
+  r4 fis'4-> r4 fis'4-> | % 30
+  r4 gis'4-> r4 gis'4-> | % 31
+  r4 fis'4-> r4 fis'8-> fis'8-> | % 32
+ \bar "|." }
+ } }
+
 \bookpart { \header { title = "No. 100" instrument = \markup { Bass Clarinet — Year 4 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 100" opus = "Count 7/8 as 2+2+3 and 5/4 as 3+2, keeping the eighth note constant. Read the new key signature at the finale before you play it." } \new Staff { \clef treble \compressMMRests \time 2,2,3 7/8 \key d \minor \tempo "Driving" 4 = 96 \mark \default a'4->\mf^\markup { \italic "2 + 2 + 3" } a'4-> a'4.-> | % 1
   a'4-> a'4-> a'4.-> | % 2

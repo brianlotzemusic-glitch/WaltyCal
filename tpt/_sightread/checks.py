@@ -147,9 +147,23 @@ def c_playing(built, asg):
         if best > max_rest: bad.append(f"{p.name}: rests {best} bars in a row (maximum {max_rest})")
     return bad
 
+def c_percussion(built, asg):
+    """the drum parts must not be one bar repeated: enough different bar patterns, and never more than 3 identical bars in a row (drums that play 12+ bars)"""
+    bad = []
+    for nm in ("Snare Drum / Aux", "Bass Drum / Cymbals"):
+        bars = part_bars(built, PART[nm], asg); pats = [tuple((e.t, e.dur, e.drum, e.art, e.roll) for e in b if e.drum) for b in bars]
+        play = [p for p in pats if p]
+        if len(play) < 12: continue
+        if len(set(play)) < 4: bad.append(f"{nm}: only {len(set(play))} different bar patterns in {len(play)} playing bars (minimum 4)")
+        run = best = 1
+        for a, b in zip(pats, pats[1:]):
+            run = run + 1 if (a == b and a) else 1; best = max(best, run)
+        if best > 3: bad.append(f"{nm}: the same bar {best} times in a row (maximum 3)")
+    return bad
+
 ALL = [("measure sums", c_measures), ("ranges per instrument and year", c_ranges), ("transposition and key signatures (re-read from the engraved pitches)", c_transposition),
        ("notation (writable durations)", c_notation), ("chord tones, voice leading, parallels", c_harmony), ("tune on chord tones at the beat", c_melody_chords),
-       ("clashes between all parts at chord changes", c_clashes), ("playing time and rests", c_playing)]
+       ("clashes between all parts at chord changes", c_clashes), ("playing time and rests", c_playing), ("percussion variety", c_percussion)]
 
 def run_all(built, asg):
     res = []

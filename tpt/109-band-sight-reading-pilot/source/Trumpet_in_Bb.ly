@@ -215,6 +215,84 @@
  \bar "|." }
  } }
 
+\bookpart { \header { title = "No. 60" instrument = \markup { Trumpet in B\flat — Year 2 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\score { \header { piece = "No. 60" opus = "Lock your eighth notes to the rhythm section and keep the anticipations (the 'and' of 2 and 4) light and short. The last section turns to major, so let it shine." } \new Staff { \clef treble \compressMMRests \time 4/4 \key e \minor \tempo "Latin groove" 4 = 112 \mark \default e'4.\mf^\markup { \italic "light and bouncy" } g'8 b'4 g'4 | % 1
+  b'4. c''8 b'4 g'4 | % 2
+  a'4. c''8 e''4 c''4 | % 3
+  b'4. dis''8 b'2 \breathe | % 4
+  e'4. g'8 b'4 e''4 | % 5
+  c''4. b'8 g'4 e'4 | % 6
+  a'4. fis'8 a'4 b'4 | % 7
+  b'2 \breathe dis''4 b'4 | % 8
+  \break
+  \key g \major \mark \default R1*4/4 | % 9
+  R1*4/4 | % 10
+  R1*4/4 | % 11
+  R1*4/4 | % 12
+  R1*4/4 | % 13
+  R1*4/4 | % 14
+  R1*4/4 | % 15
+  R1*4/4 | % 16
+  \break
+  \key e \minor \mark \default e'4.\f g'8 b'4 g'4 | % 17
+  b'4. c''8 b'4 g'4 | % 18
+  a'4. c''8 e''4 c''4 | % 19
+  b'4. dis''8 b'2 \breathe | % 20
+  e'4. g'8 b'4 e''4 | % 21
+  c''4. b'8 g'4 e'4 | % 22
+  a'4. fis'8 a'4 b'4 | % 23
+  b'2 \breathe dis''4 b'4 | % 24
+  \break
+  \key e \major \mark \default e'4.^\markup { \italic "brighter" } gis'8 b'4 e''4 | % 25
+  cis''4. b'8 gis'4 e'4 | % 26
+  a'4. cis''8 e''4 a'4 \breathe | % 27
+  b'4. dis''8 b'2 | % 28
+  e'4. gis'8 b'4 e''4 | % 29
+  fis''4. e''8 cis''4 a'4 | % 30
+  b'4. dis''8 b'4 fis'4 \breathe | % 31
+  e''1\ff | % 32
+ \bar "|." }
+ } }
+
+\bookpart { \header { title = "No. 80" instrument = \markup { Trumpet in B\flat — Year 3 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\score { \header { piece = "No. 80" opus = "Keep the eighth notes straight and drive with the drums' backbeat on 2 and 4. Play the accents sharply, make the chorus bigger than the verse, and let the key change lift the whole band." } \new Staff { \clef treble \compressMMRests \time 4/4 \key fis \minor \tempo "Driving rock" 4 = 126 \mark \default cis''4.\mf^\markup { \italic "straight eighths" } a'8 fis'4 a'4 | % 1
+  d''4. cis''8 a'4 fis'4 | % 2
+  a'4. cis''8 e''4 cis''4 | % 3
+  e''4. cis''8 gis'4 b'4 | % 4
+  fis''4. e''8 cis''4 a'4 \breathe | % 5
+  d''4. cis''8 a'4 cis''4 | % 6
+  b'4. d''8 fis''4 d''4 | % 7
+  cis''2 eis''4 cis''4 | % 8
+  \break
+  \key a \major \mark \default a4.\f^\markup { \italic "chorus: open up" } cis'8 e'2 | % 9
+  e'4. gis'8 e'4 b4 \breathe | % 10
+  fis'4. e'8 cis'4 a4 | % 11
+  d'4. fis'8 a'4 fis'4 | % 12
+  a4.\< cis'8 e'4 a'4 | % 13
+  b'4. a'8 gis'4 e'4 | % 14
+  d'4. cis'8 d'4 fis'4 \breathe | % 15
+  e'1\! | % 16
+  \break
+  \key fis \minor \mark \default R1*4/4 | % 17
+  R1*4/4 | % 18
+  R1*4/4 | % 19
+  R1*4/4 | % 20
+  R1*4/4 | % 21
+  R1*4/4 | % 22
+  R1*4/4 | % 23
+  R1*4/4 | % 24
+  \break
+  \key b \major \mark \default b4.\ff^\markup { \italic "key change: lift" } dis'8 fis'2 | % 25
+  fis'4. ais'8 fis'4 cis'4 | % 26
+  gis'4. fis'8 dis'4 b4 | % 27
+  e'4. gis'8 b'4 gis'4 | % 28
+  b4. dis'8 fis'4 b'4 \breathe | % 29
+  fis'4. b'8 ais'4 fis'4 | % 30
+  e'4. dis'8 e'4 gis'4 | % 31
+  fis'1 | % 32
+ \bar "|." }
+ } }
+
 \bookpart { \header { title = "No. 100" instrument = \markup { Trumpet in B\flat — Year 4 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 100" opus = "Count 7/8 as 2+2+3 and 5/4 as 3+2, keeping the eighth note constant. Read the new key signature at the finale before you play it." } \new Staff { \clef treble \compressMMRests \time 2,2,3 7/8 \key d \minor \tempo "Driving" 4 = 96 \mark \default d'4\mf^\markup { \italic "2 + 2 + 3" } f'4 a'4. | % 1
   a'4 g'4 f'4. | % 2

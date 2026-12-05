@@ -117,7 +117,8 @@ def ly_events(evs, cx, drum_staff, dyn_pending, extra):
         d = _dur(e.dur, trip)
         if drum_staff:
             if e.w is None and not e.drum: return f"r{d}"
-            name = {"sn": "sn", "bd": "bd", "cym": "cymc", "bd+cym": "<bd cymc>"}[e.drum]
+            _m = {"sn": "sn", "rim": "ss", "bd": "bd", "cym": "cymc", "cymr": "cymr"}; _n = [_m[x] for x in e.drum.split("+")]
+            name = _n[0] if len(_n) == 1 else "<" + " ".join(_n) + ">"
             s = f"{name}{d}" + (":32" if e.roll else "") + ("~" if e.tie else "") + (ART[e.art] if e.art else "") + attach()
             return s
         if e.w is None: return f"r{d}"
@@ -152,8 +153,8 @@ def _dyn_plan(built):
         if cx.dyn: plan.setdefault(cx.n, {})["dyn"] = cx.dyn
     return plan
 
-BDSTYLE = "#'((bassdrum default #f -1) (crashcymbal cross #f 1))"
-SDSTYLE = "#'((snare default #f 0))"
+BDSTYLE = "#'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))"
+SDSTYLE = "#'((snare default #f 0) (sidestick cross #f 0))"
 
 def apply_breaths(bars, marks):
     for (bi, ei) in marks: bars[bi][ei].breath = True

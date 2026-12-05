@@ -215,6 +215,84 @@
  \bar "|." }
  } }
 
+\bookpart { \header { title = "No. 60" instrument = \markup { Baritone Saxophone — Year 2 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\score { \header { piece = "No. 60" opus = "Lock your eighth notes to the rhythm section and keep the anticipations (the 'and' of 2 and 4) light and short. The last section turns to major, so let it shine." } \new Staff { \clef treble \compressMMRests \time 4/4 \key b \minor \tempo "Latin groove" 4 = 112 \mark \default b4.--\mf^\markup { \italic "light and bouncy" } fis'8-. b4.-- cis'8-. | % 1
+  b4.-- fis'8-. b4-- cis'4-- | % 2
+  e'4.-- b8-. e'4.-- fis'8-. | % 3
+  fis'4.-- cis'8-. fis'4-- g'4-- \breathe | % 4
+  b4.-- fis'8-. b4.-- cis'8-. | % 5
+  g'4.-- d'8-. g'4-- a'4-- | % 6
+  e'4.-- b8-. e'4.-- fis'8-. | % 7
+  fis'4.-- cis'8-. fis'4-- g'4-- \breathe | % 8
+  \break
+  \key d \major \mark \default d''4.--\mp^\markup { \italic "sing" } a'8-. d''4.-- e''8-. | % 9
+  g''4.-- d''8-. g''4-- a''4-- | % 10
+  a'4.-- e''8-. a'4.-- b'8-. | % 11
+  d''4.-- a'8-. d''4-- e''4-- \breathe | % 12
+  b'4.--\< fis''8-. b'4.-- cis''8-. | % 13
+  e''4.-- b'8-. e''4-- fis''4-- | % 14
+  a''4.-- e''8-. a''4.-- a''8-. | % 15
+  d''4.--\! a'8-. d''4-- e''4-- \breathe | % 16
+  \break
+  \key b \minor \mark \default b4.--\f fis'8-. b4.-- cis'8-. | % 17
+  b4.-- fis'8-. b4-- cis'4-- | % 18
+  e'4.-- b8-. e'4.-- fis'8-. | % 19
+  fis'4.-- cis'8-. fis'4-- g'4-- \breathe | % 20
+  b4.-- fis'8-. b4.-- cis'8-. | % 21
+  g'4.-- d'8-. g'4-- a'4-- | % 22
+  e'4.-- b8-. e'4.-- fis'8-. | % 23
+  fis'4.-- cis'8-. fis'4-- g'4-- \breathe | % 24
+  \break
+  \key b \major \mark \default b4.--^\markup { \italic "brighter" } fis'8-. b4.-- cis'8-. | % 25
+  gis'4.-- dis'8-. gis'4-- ais'4-- | % 26
+  e'4.-- b8-. e'4.-- fis'8-. | % 27
+  fis'4.-- cis'8-. fis'4-- gis'4-- \breathe | % 28
+  b4.-- fis'8-. b4.-- cis'8-. | % 29
+  cis'4.-- gis'8-. cis'4-- dis'4-- | % 30
+  fis'4.-- cis'8-. fis'4.-- gis'8-. | % 31
+  b4.--\ff fis'8-. b4-- cis'4-- | % 32
+ \bar "|." }
+ } }
+
+\bookpart { \header { title = "No. 80" instrument = \markup { Baritone Saxophone — Year 3 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\score { \header { piece = "No. 80" opus = "Keep the eighth notes straight and drive with the drums' backbeat on 2 and 4. Play the accents sharply, make the chorus bigger than the verse, and let the key change lift the whole band." } \new Staff { \clef treble \compressMMRests \time 4/4 \key cis \minor \tempo "Driving rock" 4 = 126 \mark \default cis''8->\mf^\markup { \italic "straight eighths" } cis''8-. cis''8-. cis''8-. cis''8-> cis''8-. gis''8-. dis''8-. | % 1
+  a'8-> a'8-. a'8-. a''8-. a'8-> e''8-. a'8-. b'8-. | % 2
+  e''8-> e''8-. e''8-. e''8-. e''8-> e''8-. b'8-. fis''8-. | % 3
+  b'8-> b'8-. b'8-. b''8-. b'8-> fis''8-. b'8-. cis''8-. | % 4
+  cis''8-> cis''8-. cis''8-. cis''8-. cis''8-> cis''8-. gis''8-. dis''8-. \breathe | % 5
+  a''8-> a''8-. a''8-. a''8-. a''8-> e''8-. a''8-. b''8-. | % 6
+  fis''8-> fis''8-. fis''8-. fis''8-. fis''8-> fis''8-. cis''8-. gis''8-. | % 7
+  gis''8-> gis''8-. gis''8-. gis''8-. gis''8-> dis''8-. gis''8-. a''8-. | % 8
+  \break
+  \key e \major \mark \default e''8->\f^\markup { \italic "chorus: open up" } e''8-. e''8-. e''8-. e''8-> e''8-. b'8-. fis''8-. | % 9
+  b'8-> b'8-. b'8-. b''8-. b'8-> fis''8-. b'8-. cis''8-. \breathe | % 10
+  cis''8-> cis''8-. cis''8-. cis''8-. cis''8-> cis''8-. gis''8-. dis''8-. | % 11
+  a'8-> a'8-. a'8-. a''8-. a'8-> e''8-. a'8-. b'8-. | % 12
+  e''8->\< e''8-. e''8-. e''8-. e''8-> e''8-. b'8-. fis''8-. | % 13
+  b''8-> b''8-. b''8-. b''8-. b''8-> fis''8-. b''8-. b''8-. | % 14
+  a''8-> a''8-. a''8-. a''8-. a''8-> a''8-. e''8-. b''8-. \breathe | % 15
+  b'8->\! b'8-. b'8-. b''8-. b'8-> fis''8-. b'8-. cis''8-. | % 16
+  \break
+  \key cis \minor \mark \default cis''8->\mp cis''8-. cis''8-. cis''8-. cis''8-> cis''8-. gis''8-. dis''8-. | % 17
+  a'8-> a'8-. a'8-. a''8-. a'8-> e''8-. a'8-. b'8-. | % 18
+  e''8-> e''8-. e''8-. e''8-. e''8-> e''8-. b'8-. fis''8-. | % 19
+  b'8-> b'8-. b'8-. b''8-. b'8-> fis''8-. b'8-. cis''8-. \breathe | % 20
+  cis''8->\< cis''8-. cis''8-. cis''8-. cis''8-> cis''8-. gis''8-. dis''8-. | % 21
+  a''8-> a''8-. a''8-. a''8-. a''8-> e''8-. a''8-. b''8-. | % 22
+  fis''8-> fis''8-. fis''8-. fis''8-. fis''8-> fis''8-. cis''8-. gis''8-. | % 23
+  cis''8->\! cis''8-. cis''8-. cis''8-. cis''8-> gis''8-. cis''8-. dis''8-. | % 24
+  \break
+  \key fis \major \mark \default fis'8->\ff^\markup { \italic "key change: lift" } fis'8-. fis'8-. fis'8-. fis'8-> fis'8-. cis'8-. gis'8-. \breathe | % 25
+  cis'8-> cis'8-. cis'8-. cis'8-. cis'8-> gis'8-. cis'8-. dis'8-. | % 26
+  dis'8-> dis'8-. dis'8-. dis'8-. dis'8-> dis'8-. ais8-. eis'8-. | % 27
+  b8-> b8-. b8-. b'8-. b8-> fis'8-. b8-. cis'8-. | % 28
+  fis'8-> fis'8-. fis'8-. fis'8-. fis'8-> fis'8-. cis'8-. gis'8-. | % 29
+  cis'8-> cis'8-. cis'8-. cis'8-. cis'8-> gis'8-. cis'8-. dis'8-. \breathe | % 30
+  b'8-> b'8-. b'8-. b'8-. b'8-> b'8-. fis'8-. b'8-. | % 31
+  cis'8-> cis'8-. cis'8-. cis'8-. cis'8-> gis'8-. cis'8-. dis'8-. | % 32
+ \bar "|." }
+ } }
+
 \bookpart { \header { title = "No. 100" instrument = \markup { Baritone Saxophone — Year 4 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 100" opus = "Count 7/8 as 2+2+3 and 5/4 as 3+2, keeping the eighth note constant. Read the new key signature at the finale before you play it." } \new Staff { \clef treble \compressMMRests \time 2,2,3 7/8 \key a \minor \tempo "Driving" 4 = 96 \mark \default a'8->\mf^\markup { \italic "2 + 2 + 3" } a'8-. a'8-> a'8-. a'8-> a'8-. e'8-. | % 1
   a'8-> a'8-. a'8-> a'8-. a'8-> a'8-. e'8-. | % 2

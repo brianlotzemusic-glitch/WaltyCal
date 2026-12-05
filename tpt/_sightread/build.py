@@ -65,7 +65,7 @@ def build(piece):
             if (i + 1) in sec.dyn: cx.dyn = sec.dyn[i + 1]
             cxs.append(cx)
         bars += cxs
-        win = dict(DEFAULT_WIN[piece.year]); win.update(sec.win); win["timp"] = PART["Timpani"].ranges[piece.year]
+        win = dict(DEFAULT_WIN[piece.year]); win.update(sec.win); win["timp"] = PART["Timpani"].ranges[piece.year]; win["year"] = piece.year
         who = f"#{piece.num} section {sec.label}"
         mel = parse_bars(sec.melody, cxs, sec.reg, who + " melody")
         ssl = parse_chords(sec.chords, cxs)
@@ -80,7 +80,7 @@ def build(piece):
         gen = {v: [] for v in VOICES}
         for i, cx in enumerate(cxs):
             bs = [s for s in ssl if s.bar == cx.n]
-            c = Ctx(cx, bs, win, {"comp": sec.comp}, i, sec.bars)
+            c = Ctx(cx, bs, win, {"comp": sec.comp, "first": si == 0}, i, sec.bars); c.last_of_piece = (si == len(piece.sections) - 1 and i == sec.bars - 1)
             acc = STYLES[sec.style](c, mel[i])
             pspec = {k: ([x + cxs[0].n - 1 for x in v] if isinstance(v, list) else v) for k, v in sec.perc.items()}
             pb = perc_bar(c, sec.style, pspec)

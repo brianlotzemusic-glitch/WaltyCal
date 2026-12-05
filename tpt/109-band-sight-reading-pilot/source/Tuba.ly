@@ -215,6 +215,84 @@
  \bar "|." }
  } }
 
+\bookpart { \header { title = "No. 60" instrument = \markup { Tuba — Year 2 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\score { \header { piece = "No. 60" opus = "Lock your eighth notes to the rhythm section and keep the anticipations (the 'and' of 2 and 4) light and short. The last section turns to major, so let it shine." } \new Staff { \clef bass \compressMMRests \time 4/4 \key d \minor \tempo "Latin groove" 4 = 112 \mark \default d,4.--\mf^\markup { \italic "light and bouncy" } a,8-. d,4.-- e,8-. | % 1
+  d,4.-- a,8-. d,4-- e,4-- | % 2
+  g,4.-- d,8-. g,4.-- a,8-. | % 3
+  a,4.-- e,8-. a,4-- bes,4-- \breathe | % 4
+  d,4.-- a,8-. d,4.-- e,8-. | % 5
+  bes,4.-- f,8-. bes,4-- c4-- | % 6
+  g,4.-- d,8-. g,4.-- a,8-. | % 7
+  a,4.-- e,8-. a,4-- bes,4-- | % 8
+  \break
+  \key f \major \mark \default R1*4/4 | % 9
+  R1*4/4 | % 10
+  R1*4/4 | % 11
+  R1*4/4 | % 12
+  R1*4/4 | % 13
+  R1*4/4 | % 14
+  R1*4/4 | % 15
+  R1*4/4 | % 16
+  \break
+  \key d \minor \mark \default d,4.--\f a,8-. d,4.-- e,8-. | % 17
+  d,4.-- a,8-. d,4-- e,4-- | % 18
+  g,4.-- d,8-. g,4.-- a,8-. | % 19
+  a,4.-- e,8-. a,4-- bes,4-- \breathe | % 20
+  d,4.-- a,8-. d,4.-- e,8-. | % 21
+  bes,4.-- f,8-. bes,4-- c4-- | % 22
+  g,4.-- d,8-. g,4.-- a,8-. | % 23
+  a,4.-- e,8-. a,4-- bes,4-- \breathe | % 24
+  \break
+  \key d \major \mark \default d,4.--^\markup { \italic "brighter" } a,8-. d,4.-- e,8-. | % 25
+  b,4.-- fis,8-. b,4-- cis4-- | % 26
+  g,4.-- d,8-. g,4.-- a,8-. | % 27
+  a,4.-- e,8-. a,4-- b,4-- \breathe | % 28
+  d,4.-- a,8-. d,4.-- e,8-. | % 29
+  e,4.-- b,8-. e,4-- fis,4-- | % 30
+  a,4.-- e,8-. a,4.-- b,8-. | % 31
+  d,4.--\ff a,8-. d,4-- e,4-- | % 32
+ \bar "|." }
+ } }
+
+\bookpart { \header { title = "No. 80" instrument = \markup { Tuba — Year 3 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\score { \header { piece = "No. 80" opus = "Keep the eighth notes straight and drive with the drums' backbeat on 2 and 4. Play the accents sharply, make the chorus bigger than the verse, and let the key change lift the whole band." } \new Staff { \clef bass \compressMMRests \time 4/4 \key e \minor \tempo "Driving rock" 4 = 126 \mark \default e,8->\mf^\markup { \italic "straight eighths" } e,8-. e,8-. e,8-. e,8-> e,8-. b,8-. fis,8-. | % 1
+  c,8-> c,8-. c,8-. c8-. c,8-> g,8-. c,8-. d,8-. | % 2
+  g,8-> g,8-. g,8-. g,8-. g,8-> g,8-. d,8-. a,8-. | % 3
+  d,8-> d,8-. d,8-. d8-. d,8-> a,8-. d,8-. e,8-. | % 4
+  e,8-> e,8-. e,8-. e,8-. e,8-> e,8-. b,8-. fis,8-. \breathe | % 5
+  c8-> c8-. c8-. c8-. c8-> g,8-. c8-. d8-. | % 6
+  a,8-> a,8-. a,8-. a,8-. a,8-> a,8-. e,8-. b,8-. | % 7
+  b,8-> b,8-. b,8-. b,8-. b,8-> fis,8-. b,8-. c8-. | % 8
+  \break
+  \key g \major \mark \default g,8->\f^\markup { \italic "chorus: open up" } g,8-. g,8-. g,8-. g,8-> g,8-. d,8-. a,8-. | % 9
+  d,8-> d,8-. d,8-. d8-. d,8-> a,8-. d,8-. e,8-. \breathe | % 10
+  e,8-> e,8-. e,8-. e,8-. e,8-> e,8-. b,8-. fis,8-. | % 11
+  c,8-> c,8-. c,8-. c8-. c,8-> g,8-. c,8-. d,8-. | % 12
+  g,8->\< g,8-. g,8-. g,8-. g,8-> g,8-. d,8-. a,8-. | % 13
+  d8-> d8-. d8-. d8-. d8-> a,8-. d8-. d8-. | % 14
+  c8-> c8-. c8-. c8-. c8-> c8-. g,8-. d8-. \breathe | % 15
+  d,8->\! d,8-. d,8-. d8-. d,8-> a,8-. d,8-. e,8-. | % 16
+  \break
+  \key e \minor \mark \default R1*4/4 | % 17
+  R1*4/4 | % 18
+  R1*4/4 | % 19
+  R1*4/4 | % 20
+  R1*4/4 | % 21
+  R1*4/4 | % 22
+  R1*4/4 | % 23
+  R1*4/4 | % 24
+  \break
+  \key a \major \mark \default a,8->\ff^\markup { \italic "key change: lift" } a,8-. a,8-. a,8-. a,8-> a,8-. e,8-. b,8-. | % 25
+  e,8-> e,8-. e,8-. e,8-. e,8-> b,8-. e,8-. fis,8-. | % 26
+  fis,8-> fis,8-. fis,8-. fis,8-. fis,8-> fis,8-. cis,8-. gis,8-. | % 27
+  d,8-> d,8-. d,8-. d8-. d,8-> a,8-. d,8-. e,8-. | % 28
+  a,8-> a,8-. a,8-. a,8-. a,8-> a,8-. e,8-. b,8-. \breathe | % 29
+  e,8-> e,8-. e,8-. e,8-. e,8-> b,8-. e,8-. fis,8-. | % 30
+  d8-> d8-. d8-. d8-. d8-> d8-. a,8-. d8-. | % 31
+  e,8-> e,8-. e,8-. e,8-. e,8-> b,8-. e,8-. fis,8-. | % 32
+ \bar "|." }
+ } }
+
 \bookpart { \header { title = "No. 100" instrument = \markup { Tuba — Year 4 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 100" opus = "Count 7/8 as 2+2+3 and 5/4 as 3+2, keeping the eighth note constant. Read the new key signature at the finale before you play it." } \new Staff { \clef bass \compressMMRests \time 2,2,3 7/8 \key c \minor \tempo "Driving" 4 = 96 \mark \default c,8->\mf^\markup { \italic "2 + 2 + 3" } c,8-. c,8-> c,8-. c,8-> c,8-. g,,8-. | % 1
   c,8-> c,8-. c,8-> c,8-. c,8-> c,8-. g,,8-. | % 2

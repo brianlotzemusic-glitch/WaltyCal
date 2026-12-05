@@ -261,7 +261,37 @@ def st_drive(c, mel_bar):
         t += g
     return out
 
-STYLES = {"homo": st_homo, "waltz": st_waltz, "march": st_march, "swing": st_swing, "jig": st_jig, "drive": st_drive}
+def st_rock(c, mel_bar):
+    """eighth-note bass with an octave lift, backbeat chord stabs on 2 and 4 and a push into the next chord"""
+    out = {"h1": [], "h2": [], "bass": []}; pat = ["root", "root", "oct", "root", "root", "root", "fifth", "app"] if c.i % 2 == 0 else ["root", "root", "root", "oct", "root", "fifth", "root", "app"]
+    for k in range(c.ticks // 6):
+        t = k * 6; sl = c.slot(t); nxt = None
+        for s2 in c.slots:
+            if s2.t0 > sl.t0: nxt = s2; break
+        nxt = nxt or c.slot(0)
+        role = "root" if t == sl.t0 else pat[k % 8]
+        out["bass"].append(mkev(t, 6, bass_pitch(role, sl, nxt, c.win["bass"]), art=">" if k % 4 == 0 else "!"))
+    for t in range(12, c.ticks, 24):
+        sl = c.slot(t); d = 6 if (c.i % 4 == 3 and c.ticks >= 48 and t == 36) else 12
+        out["h1"].append(mkev(t, d, sl.h1, art=">")); out["h2"].append(mkev(t, d, sl.h2, art=">"))
+    if c.i % 4 == 3 and c.ticks >= 48:                     # a pushed chord on the "and" of 4
+        sl = c.slot(42); out["h1"].append(mkev(42, 6, sl.h1, art=">")); out["h2"].append(mkev(42, 6, sl.h2, art=">"))
+    return out
+
+def st_latin(c, mel_bar):
+    """tumbao-style bass (long-short, anticipating beat 3 and the next bar) and off-beat chord stabs"""
+    out = {"h1": [], "h2": [], "bass": []}
+    for (t, d, role) in ([(0, 18, "root"), (18, 6, "fifth"), (24, 18, "root"), (42, 6, "app")] if c.i % 2 == 0 else [(0, 18, "root"), (18, 6, "fifth"), (24, 12, "oct"), (36, 12, "app")]):
+        sl = c.slot(t); nxt = None
+        for s2 in c.slots:
+            if s2.t0 > sl.t0: nxt = s2; break
+        nxt = nxt or c.slot(0)
+        out["bass"].append(mkev(t, d, bass_pitch("root" if t == sl.t0 else role, sl, nxt, c.win["bass"]), art="-" if d > 6 else "!"))
+    for (t, d) in ([(6, 6), (18, 6), (30, 6), (42, 6)] if c.i % 2 == 0 else [(6, 6), (18, 6), (36, 12)]):
+        sl = c.slot(t); out["h1"].append(mkev(t, d, sl.h1, art="!")); out["h2"].append(mkev(t, d, sl.h2, art="!"))
+    return out
+
+STYLES = {"homo": st_homo, "waltz": st_waltz, "march": st_march, "swing": st_swing, "jig": st_jig, "drive": st_drive, "rock": st_rock, "latin": st_latin}
 
 # ------------------------------------------------------------------ percussion (concert; timpani is pitched)
 def _timp_pitch(sl, win):
@@ -274,55 +304,116 @@ def _timp_pitch(sl, win):
     s = pick[1]; return (m, s, 0)
 
 def perc_bar(c, style, spec):
-    """spec: dict(crash=[bars], roll=[bars], fill=[bars], rest=[bars], sd=bool, bd=bool, tp=bool) bars are absolute bar numbers"""
-    n = c.cx.n; T = c.ticks; out = {"sd": [], "bd": [], "tp": []}
+    """Phrase-aware percussion. Every style has several bar patterns (chosen by the bar's place in its 4-bar phrase), a fill at the end of each
+    phrase, a crash where a new section starts, and a cadence at the end. Year 1 uses eighth notes only; later years add sixteenths and syncopation.
+    spec (author, absolute bar numbers): crash, roll, fill, rest = [bars]; tp=False silences the timpani."""
+    n = c.cx.n; T = c.ticks; lv = c.win.get("year", 1); pos = c.i % 4; out = {"sd": [], "bd": [], "tp": []}
     rest = n in spec.get("rest", []); crash = n in spec.get("crash", []); roll = n in spec.get("roll", []); fl = n in spec.get("fill", [])
-    tw = c.win["timp"]
+    tw = c.win["timp"]; sec = c.sec; newsec = c.i == 0 and not sec.get("first"); endsec = c.i == c.nb - 1
+    bd_hits, sn_hits = {}, []                              # bd_hits: t -> [dur, {names}, art]
     def tp(t, d, art=""):
         p = _timp_pitch(c.slot(t), tw)
         if p: out["tp"].append(mkev(t, d, p, art=art))
-    def sd(t, d, art="", r=False): out["sd"].append(mkev(t, d, None, drum="sn", art=art, roll=r))
-    def bd(t, d, art=""): out["bd"].append(mkev(t, d, None, drum="bd", art=art))
-    def cy(t, d, art=""): out["bd"].append(mkev(t, d, None, drum="cym", art=art))
+    def sd(t, d, art="", r=False, name="sn"): sn_hits.append(mkev(t, d, None, drum=name, art=art, roll=r))
+    def low(t, d, name, art=""):                            # bass drum / cymbals share one staff: hits at one time merge into a chord
+        if t in bd_hits: bd_hits[t][1].add(name); bd_hits[t][0] = min(bd_hits[t][0], d)
+        else: bd_hits[t] = [d, {name}, art]
+    def P(lst, f):                                          # a list of (t, dur[, art]) into a voice function
+        for h in lst: f(h[0], h[1], h[2] if len(h) > 2 else "")
+    last_t = T - 12
     if rest: pass
+    elif style == "march":
+        sc = T // 24; h = lambda *l: [(t * sc, d * sc, *a) for (t, d, *a) in l]
+        if lv == 1: snares = [h((0,6,">"),(6,6),(12,6,">"),(18,6)), h((0,6),(6,6),(12,12,">")), h((0,6,">"),(6,6),(12,6),(18,6,">")), h((0,6),(6,6),(12,6,">"),(18,6,">"))]
+        else:       snares = [h((0,6,">"),(6,6),(12,6,">"),(18,6)), h((0,9,">"),(9,3),(12,6,">"),(18,6)), h((0,6,">"),(6,3),(9,3),(12,6,">"),(18,3),(21,3)), h((0,6,">"),(6,6),(12,3),(15,3),(18,3),(21,3))]
+        P(snares[pos], sd)
+        bdp = [[(0, 12), (12, 12)], [(0, 24)] if lv == 1 else [(0, 12), (12, 6), (18, 6)], [(0, 12), (12, 12)], [(0, 12), (12, 6), (18, 6)]][pos]
+        P([(t * sc, d * sc) for (t, d) in bdp], lambda t, d, a: low(t, d, "bd"))
+        P([(0, 12 * sc, "!"), (12 * sc, 12 * sc, "!")] if pos != 1 else [(0, 18 * sc, "!"), (18 * sc, 6 * sc, "!")], tp)
+        if pos == 2 and lv >= 2: low(12 * sc, 12 * sc, "cymr", "-")
+    elif style == "waltz":
+        low(0, 12, "bd")
+        sn = [[(12, 12, "!"), (24, 12, "!")], [(12, 6, "!"), (18, 6), (24, 12, "!")], [(12, 12, "!"), (24, 6), (30, 6)] if lv >= 2 else [(12, 12, "!"), (24, 12, ">")],
+              [(12, 12, "!"), (24, 3), (27, 3), (30, 3), (33, 3)] if lv >= 2 else [(12, 12, "!"), (24, 6, ">"), (30, 6, ">")]][pos]
+        P(sn, sd)
+        if pos in (1, 3): low(24, 12, "bd", "-")
+        tp(0, 12, "!")
+        if pos == 2: tp(24, 12, "!")
+    elif style == "swing":
+        ride = [[(0, 12), (12, 6), (18, 6), (24, 12), (36, 6), (42, 6)], [(0, 12), (12, 6), (18, 6), (24, 12), (36, 6), (42, 6)],
+                [(0, 12), (12, 6), (18, 6), (24, 12), (36, 12)], [(0, 12), (12, 6), (18, 6), (24, 12)]][pos]
+        for (t, d) in ride: low(t, d, "cymr")
+        bdt = [(0, 24), (0,), (0, 24, 36), (0, 24)][pos] if lv == 1 else (0, 12, 24, 36)
+        for t in bdt: low(t, 12 if (lv == 1 or t in (0, 24)) else 6, "bd", "-")
+        sn = [[(18, 6, "!"), (42, 6, "!")], [(18, 6, "!"), (30, 6, "!"), (42, 6, "!")], [(6, 6, "!"), (18, 6, "!"), (36, 6, ">")], [(24, 8), (32, 8), (40, 8, ">")]][pos]
+        P(sn, sd); tp(0, 12, "!"); tp(24, 12, "!") if pos != 1 else tp(18, 12, "!")
+    elif style == "jig":
+        sn = [[(0, 6, ">"), (6, 6), (12, 6), (18, 6, ">"), (24, 6), (30, 6)], [(0, 18, ">"), (18, 6), (24, 6), (30, 6)], [(0, 6, ">"), (6, 6), (12, 6), (18, 18, ">")],
+              [(0, 18, ">")] + ([(18 + 3 * k, 3) for k in range(6)] if lv >= 2 else [(18, 6), (24, 6), (30, 6, ">")])][pos]
+        P(sn, sd); low(0, 18, "bd"); low(18, 18 if pos in (0, 2) else 6, "bd")
+        if pos in (1, 3): low(30 if pos == 1 else 24, 6, "bd")
+        tp(0, 18, "-"); tp(18, 18, "-") if pos == 2 else None
+    elif style in ("rock", "latin"):
+        if style == "rock": pass
+        else:
+            for k in ((18, 42) if T == 48 else (18,)): low(k, 6, "cymr", "-")       # light cymbal on the "and" of 2 and 4
+        if style == "rock":
+            bds = [[0, 24], [0, 18, 24], [0, 6, 24, 36] if lv >= 2 else [0, 24], [0, 24, 30] if lv >= 2 else [0, 24]][pos]
+            for t in bds: low(t, 6 if t % 12 else (6 if (t + 6) in bds else 12), "bd")
+            for k in range(0, T, 12): low(k, 6 if (k + 6) in bds else 12, "cymr", "")     # suspended-cymbal / ride quarters
+            for t in range(12, T, 24): sd(t, 12, ">")
+            if T == 48:
+                if pos == 1: sd(30, 6, "!")
+                if pos == 2: sd(6, 6, "!"); sd(24, 6, "!") if lv >= 2 else None
+            if pos == 3: sn_hits[:] = [e for e in sn_hits if e.t < 36] + ([mkev(36 + 3 * k, 3, None, drum="sn", art=">" if k == 3 else "") for k in range(4)] if lv >= 2 else [mkev(36, 6, None, drum="sn", art=">"), mkev(42, 6, None, drum="sn", art=">")])
+            for t in range(0, T, 24): tp(t, 12, "!")
+        else:
+            claves = [[0, 18, 36], [12, 24]]
+            for t in claves[c.i % 2]: sd(t, 6, "", False, "rim")
+            for t in ([0, 18, 24, 42] if c.i % 2 == 0 else [0, 18, 24, 36]): low(t, 12 if t in (0, 24) else 6, "bd")
+            if pos == 3 and lv >= 2: sn_hits.extend([mkev(42, 3, None, drum="sn"), mkev(45, 3, None, drum="sn", art=">")])
+            tp(0, 18, "-"); tp(18, 6, "!"); tp(24, 18, "-") if c.i % 2 else None
+    elif style == "drive":
+        t = 0; gs = c.cx.meter.beats
+        for gi, g in enumerate(gs):
+            low(t, 12 if g > 12 else g, "bd", ">"); tp(t, min(g, 12), ">")
+            if pos in (0, 2) and gi % 2 == 1: sd(t, 6, ">")
+            if pos == 1 and gi > 0: sd(t, 6, ">"); sd(t + 6, 6) if g > 12 else None
+            if pos == 3 and gi == len(gs) - 1: [sd(t + 3 * k, 3, ">" if k == g // 3 - 1 else "") for k in range(g // 3)]
+            elif pos == 3 and gi == 0 and len(gs) > 2: sd(t, 6, ">")
+            t += g
+        if pos == 2 and lv >= 2: low(gs[0], 6, "cymr", "-")
     elif style == "homo":
         if spec.get("tp", True):
             for sl in c.slots:
                 if sl.t0 == 0 and (c.i % 2 == 0 or c.last): tp(sl.t0, min(sl.dur, 48), "-")
         if roll: sd(0, T, "", True)
         elif spec.get("sdp"):
-            for t in range(0, T, 12): sd(t, 12, "")
-        if spec.get("bdp") and not crash: bd(0, 24); bd(24, 24)
-    elif style == "waltz":
-        bd(0, 12);
-        for t in (12, 24): sd(t, 12, "!")
-        for sl in c.slots:
-            if sl.t0 == 0: tp(0, 12, "!")
-    elif style == "march":
-        sc = T // 24
-        sd(0, 6 * sc, ">"); sd(6 * sc, 6 * sc); sd(12 * sc, 6 * sc, ">"); sd(18 * sc, 6 * sc)
-        bd(0, 12 * sc); bd(12 * sc, 12 * sc)
-        tp(0, 12 * sc, "!"); tp(12 * sc, 12 * sc, "!")
-    elif style == "swing":
-        bd(0, 12, "-"); bd(24, 12, "-"); sd(12, 12, "!"); sd(36, 12, "!")
-        tp(0, 12, "!"); tp(24, 12, "!")
-    elif style == "jig":
-        for b in range(2):
-            sd(b * 18, 6, ">"); sd(b * 18 + 6, 6); sd(b * 18 + 12, 6)
-            bd(b * 18, 18); tp(b * 18, 18, "-")
-    elif style == "drive":
-        t = 0
-        for gi, g in enumerate(c.cx.meter.beats):
-            bd(t, 6 if gi else 12, ">"); tp(t, min(g, 12), ">")
-            if gi % 2 == 1 or len(c.cx.meter.beats) == 1: sd(t, 6, ">")
-            t += g
-    # explicit extras (the author lists the bars)
+            if T == 48:
+                P([[(12, 12), (36, 12)], [(0, 12), (12, 12), (24, 12), (36, 12)], [(0, 12), (12, 12), (24, 24)], [(24, 6), (30, 6), (36, 6), (42, 6, ">")]][pos], sd)
+            else:
+                for t in range(0, T, 12): sd(t, 12, "")
+        if spec.get("bdp") and not crash:
+            if T == 48: P([[(0, 24), (24, 24)], [(0, 12), (24, 12)], [(0, 24), (24, 12), (36, 12)], [(0, 48)]][pos], lambda t, d, a: low(t, d, "bd"))
+            else: low(0, 24, "bd"); low(24, 24, "bd")
+    # a crash where each new section begins, a fill at the end of each section (the author may add more)
+    if not rest and style != "homo":
+        if newsec: crash = True
+        if endsec and not c.last_of_piece and style in ("march", "rock", "latin", "swing", "jig", "waltz", "drive") and c.nb >= 8: fl = fl or pos == 3
+    for t in sorted(bd_hits):
+        d, names, art = bd_hits[t]; nm = "+".join(sorted(names, key=lambda x: {"bd": 0, "cymr": 1, "cym": 2}[x]))
+        out["bd"].append(mkev(t, d, None, drum=nm, art=art))
+    out["sd"] = list(sn_hits)
     if crash and not rest:
-        has_bd = any(e.t == 0 and e.drum == "bd" for e in out["bd"])
+        # a ride pattern is dropped for the bar's first beat; bass drum + crash on the downbeat
+        has_bd = any(e.t == 0 and "bd" in e.drum for e in out["bd"]); first = next((e for e in out["bd"] if e.t == 0), None)
+        d0 = first.dur if first else 12
         out["bd"] = [e for e in out["bd"] if e.t != 0]
-        out["bd"].append(mkev(0, 24 if style == "homo" else 12, None, drum="bd+cym" if has_bd else "cym", art=">"))
+        out["bd"].append(mkev(0, d0 if style != "homo" else 24, None, drum="bd+cym" if has_bd or style in ("march", "waltz", "rock", "latin", "jig", "drive", "swing") else "cym", art=">"))
+        out["bd"].sort(key=lambda e: e.t)
     if fl and not rest:
         k = max(0, T - 24)
-        out["sd"] = [e for e in out["sd"] if e.t + e.dur <= k]
-        for u in range(k, T, 6): sd(u, 3); sd(u + 3, 3)
+        kept = [e for e in out["sd"] if e.t + e.dur <= k]
+        for u in range(k, T, 6): kept.append(mkev(u, 3, None, drum="sn")); kept.append(mkev(u + 3, 3, None, drum="sn"))
+        out["sd"] = kept
     return out

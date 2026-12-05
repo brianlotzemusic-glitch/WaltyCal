@@ -13,7 +13,7 @@ PROG = {"Flute": 73, "Oboe": 68, "Bassoon": 70, "Clarinet in Bb": 71, "Bass Clar
 SKIP = {"Euphonium (treble clef, Bb)"}                 # same player and same sound as the bass-clef part
 CHAN = {}                                               # channel per program (clarinet and bass clarinet share one)
 VEL = {"pp": 45, "p": 58, "mp": 70, "mf": 82, "f": 96, "ff": 112}
-DRUM = {"sn": 38, "bd": 36, "cym": 49}
+DRUM = {"sn": 38, "rim": 37, "bd": 36, "cym": 49, "cymr": 51}
 
 def vlq(n):
     b = [n & 0x7F]; n >>= 7
