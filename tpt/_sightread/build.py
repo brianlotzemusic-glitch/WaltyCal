@@ -41,6 +41,10 @@ class Section:
 @dataclass
 class Piece:
     num: int; year: int; title: str; style: str; sections: list; plans: dict = field(default_factory=dict); blurb: str = ""
+    level: float = None; book: str = ""            # level: difficulty 1.5-5; year is the coarse tier derived from it
+    def __post_init__(self):
+        if self.level is None: self.level = LEVEL_OF_TIER[self.year]
+        else: self.year = tier_of(self.level)
 
 @dataclass
 class Built:
@@ -65,7 +69,7 @@ def build(piece):
             if (i + 1) in sec.dyn: cx.dyn = sec.dyn[i + 1]
             cxs.append(cx)
         bars += cxs
-        win = dict(DEFAULT_WIN[piece.year]); win.update(sec.win); win["timp"] = PART["Timpani"].ranges[piece.year]; win["year"] = piece.year
+        win = dict(DEFAULT_WIN[piece.year]); win.update(sec.win); win["timp"] = range_at(PART["Timpani"], piece.level); win["year"] = piece.year
         who = f"#{piece.num} section {sec.label}"
         mel = parse_bars(sec.melody, cxs, sec.reg, who + " melody")
         ssl = parse_chords(sec.chords, cxs)

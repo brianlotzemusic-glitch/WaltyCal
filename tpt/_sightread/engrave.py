@@ -24,9 +24,9 @@ def assign_all(built):
             if role == "-": out[(p.name, si)] = None; continue
             notes = [e.midi for bar in built.voices[role][b0 - 1:b1] for e in bar if e.midi is not None]
             if not notes: out[(p.name, si)] = None; continue
-            lo, hi = p.ranges[year]; ok = [k for k in SHIFTS if min(notes) + p.semis + k >= lo and max(notes) + p.semis + k <= hi]
+            lo, hi = range_at(p, built.piece.level); ok = [k for k in SHIFTS if min(notes) + p.semis + k >= lo and max(notes) + p.semis + k <= hi]
             if not ok:
-                errs.append(f"#{built.piece.num} section {sec.label}: {p.name} cannot play '{role}' ({midi_name(min(notes))}-{midi_name(max(notes))} concert) inside its Year {year} range {midi_name(lo)}-{midi_name(hi)} written")
+                errs.append(f"#{built.piece.num} section {sec.label}: {p.name} cannot play '{role}' ({midi_name(min(notes))}-{midi_name(max(notes))} concert) inside its Level {built.piece.level} range {midi_name(lo)}-{midi_name(hi)} written")
                 out[(p.name, si)] = None; continue
             mean = sum(notes) / len(notes)
             out[(p.name, si)] = (role, min(ok, key=lambda k: abs(p.center - (mean + k))))
@@ -223,7 +223,7 @@ def _bookpart_header(built, part_title, footer, year=None):
 
 def _score_header(built, part=None):
     from perc_notes import note_for
-    txt = note_for(built.piece.year, built.piece.num, part.name, built.piece.blurb) if part else built.piece.blurb
+    txt = note_for(built.piece, part.name, built.piece.blurb) if part else built.piece.blurb
     return f'\\header {{ piece = "No. {built.piece.num}" opus = "{esc(txt)}" }}'
 
 FOOTER = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music"
@@ -250,14 +250,14 @@ def _drum_pair_staff(built, sd_part, bd_part, asg):
 
 COMBINED = "Snare Drum / Aux"        # the snare and bass drum/cymbals are one player's book: two staves in one system
 
-def part_ly(builts, assigns, part, year_staff=16, per_page=2):
+def part_ly(builts, assigns, part, year_staff=15.5, per_page=2):
     """one LilyPond file: the part book. Each page holds `per_page` examples (one bookpart per page); a new school year starts a new page.
     The snare part is engraved together with the bass drum / cymbals part as one two-staff book."""
     if part.name == COMBINED: year_staff = 14
     s = ['\\version "2.24.3"', f"#(set-global-staff-size {year_staff})", PARTS_PAPER, "\\header { tagline = ##f }", ""]
     pages, cur = [], []
     for built, asg in zip(builts, assigns):
-        if cur and (len(cur) == per_page or cur[0][0].piece.year != built.piece.year): pages.append(cur); cur = []
+        if cur and (len(cur) == per_page or cur[0][0].piece.book != built.piece.book): pages.append(cur); cur = []
         cur.append((built, asg))
     if cur: pages.append(cur)
     title = "Snare Drum, Bass Drum & Aux Percussion" if part.name == COMBINED else instrument_markup(part.name)
@@ -272,8 +272,8 @@ def part_ly(builts, assigns, part, year_staff=16, per_page=2):
                     music = staff_music(built, part, bars, False, True, True, None)
                     staff = f"\\new Staff {{ \\clef {part.clef} \\compressMMRests {music}\n \\bar \"|.\" }}"
             scores.append(f"\\score {{ {_score_header(built, part)} {staff}\n }}")
-        y = pg[0][0].piece.year
-        s.append(f"\\bookpart {{ {_bookpart_header(pg[0][0], title + ' — Year ' + str(y), FOOTER)}\n" + "\n".join(scores) + " }\n")
+        y = pg[0][0].piece.book or ('Year ' + str(pg[0][0].piece.year))
+        s.append(f"\\bookpart {{ {_bookpart_header(pg[0][0], title + ' — Band Sight-Reading: ' + str(y), FOOTER)}\n" + "\n".join(scores) + " }\n")
     return "\n".join(s)
 
 SCORE_PAPER = r"""

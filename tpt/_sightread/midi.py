@@ -4,7 +4,9 @@ import sys, os, struct, math
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from engrave import *
 from engrave import _dyn_plan
-from gen_pieces import PIECES
+from sets import SETS
+_SET = sys.argv[1] if len(sys.argv) > 1 else 'pilot2'
+PIECES, _FOLDER = SETS[_SET]
 
 PPQ = 48; K = 4                     # engine ticks (12 per quarter) -> midi ticks
 PROG = {"Flute": 73, "Oboe": 68, "Bassoon": 70, "Clarinet in Bb": 71, "Bass Clarinet": 71, "Alto Saxophone": 65, "Tenor Saxophone": 66,
@@ -97,8 +99,8 @@ def render(built, asg, path):
     with open(path, "wb") as f: f.write(b"MThd" + struct.pack(">IHHH", 6, 1, len(chunks), PPQ) + b"".join(chunks))
 
 def main():
-    out = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "109-band-sight-reading-pilot", "midi")); os.makedirs(out, exist_ok=True)
+    out = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", _FOLDER, "midi")); os.makedirs(out, exist_ok=True)
     for P in PIECES:
         CHAN.clear(); b = build(P); asg, errs = assign_all(b); assert not errs, errs
-        name = f"Y{P.year}-{P.num:03d}.mid"; render(b, asg, os.path.join(out, name)); print(name)
+        name = f"{(P.book or 'Y' + str(P.year)).replace(' ', '')}-{P.num:03d}.mid"; render(b, asg, os.path.join(out, name)); print(name)
 main()

@@ -40,14 +40,14 @@ enharmonically as real band parts do (for example concert B major: alto sax read
 
 ## Musical rules (the point of the product)
 1. Original music only. No existing tunes, no quotations, no lyrics. Styles to rotate: chorale, march, folk-song style, waltz,
-   swing, Latin, rock, fanfare, lyrical ballad, fugato, hymn-like, dance. Every example has a title and reads as real music,
+   swing, Latin, rock, fanfare, lyrical ballad, fugato, hymn-like, dance. Examples are numbered, not titled (owner, 5 Dec), and read as real music,
    not a drill: a tune a player can shape, a bass line with a function, harmony that moves.
 2. About 32 measures (30 to 36 is fine when the form needs it). Tempo, dynamics, articulations and a few expression marks that
    grow with the year. A rehearsal letter at each section start.
-3. Range tables per instrument and per year are drafted by the engineer and shown to the owner at the pilot (a Year 1 trumpet
+3. [Superseded by the five-book plan: ranges are per difficulty LEVEL, see `tpt/110-band-sight-reading-pilot-2/RANGES.md`.] Range tables per instrument and per year are drafted by the engineer and shown to the owner at the pilot (a Year 1 trumpet
    stays in a safe written range; Year 4 reaches farther). No part ever leaves its year's range; breath marks for winds; long notes
    are playable; rests for brass and winds where players need them.
-4. Rhythm and meter ladder: Year 1 whole to eighth notes, dotted quarter, ties, light syncopation, 4/4, 3/4, 2/4, cut time, easy
+4. [Superseded: Foundation and Upper ladders by Level are in `tpt/110-band-sight-reading-pilot-2/RANGES.md`.] Old rhythm and meter ladder: Year 1 whole to eighth notes, dotted quarter, ties, light syncopation, 4/4, 3/4, 2/4, cut time, easy
    6/8. Year 2 sixteenths, dotted eighth + sixteenth, triplets, more syncopation, 12/8, 3/8, 2/2. Year 3 mixed subdivisions,
    5/4, 7/8, meter changes, hemiola. Year 4 complex syncopation, cross-rhythms between sections, frequent meter and tempo changes.
 5. Pitch ladder: accidentals, chromatic lines, modulations, minor modes (natural, harmonic, melodic) and key-signature changes all

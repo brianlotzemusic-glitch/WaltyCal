@@ -26,11 +26,11 @@ def c_ranges(built, asg):
     bad = []; y = built.piece.year
     for p in PARTS:
         if not p.ranges: continue
-        lo, hi = p.ranges[y]
+        lo, hi = range_at(p, built.piece.level)
         for bi, evs in enumerate(part_bars(built, p, asg)):
             for e in evs:
                 if e.w is not None and not (lo <= e.w <= hi):
-                    bad.append(f"{p.name} bar {bi+1}: written {midi_name(e.w)} outside Year {y} range {midi_name(lo)}-{midi_name(hi)}")
+                    bad.append(f"{p.name} bar {bi+1}: written {midi_name(e.w)} outside the Level {built.piece.level} range {midi_name(lo)}-{midi_name(hi)}")
     return bad
 
 def c_transposition(built, asg):
@@ -161,7 +161,7 @@ def c_percussion(built, asg):
         if best > 3: bad.append(f"{nm}: the same bar {best} times in a row (maximum 3)")
     return bad
 
-ALL = [("measure sums", c_measures), ("ranges per instrument and year", c_ranges), ("transposition and key signatures (re-read from the engraved pitches)", c_transposition),
+ALL = [("measure sums", c_measures), ("ranges per instrument and level", c_ranges), ("transposition and key signatures (re-read from the engraved pitches)", c_transposition),
        ("notation (writable durations)", c_notation), ("chord tones, voice leading, parallels", c_harmony), ("tune on chord tones at the beat", c_melody_chords),
        ("clashes between all parts at chord changes", c_clashes), ("playing time and rests", c_playing), ("percussion variety", c_percussion)]
 

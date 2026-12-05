@@ -148,6 +148,30 @@ _bc = next(p for p in PARTS if p.name == "Euphonium (bass clef)")
 PARTS = [Part(p.name, p.short, p.clef, p.steps, p.semis, p.kind, p.center, {y: (lo + 14, hi + 14) for y, (lo, hi) in _bc.ranges.items()}, p.keysig)
          if p.name == "Euphonium (treble clef, Bb)" else p for p in PARTS]
 PART = {p.name: p for p in PARTS}
+# ---- Difficulty LEVELS (band grade scale) replace the old Year 1-4 ladder. Written ranges are defined at three anchor levels, 1.5, 3 and 5; any level in
+# between is interpolated, so a Foundation example at Level 2.2 or an Upper example at Level 4 gets its own range automatically.
+#   level 1.5 = first-year range (the old Year 1 table), level 3 = a solid middle-school / easy high-school range (old Year 3),
+#   level 5 = a strong high-school band (old Year 4 extended: +2 semitones on top, +1-2 semitones lower for the low instruments).
+_LOW = {"Bassoon", "Bass Clarinet", "Baritone Saxophone", "Trombone", "Euphonium (bass clef)", "Euphonium (treble clef, Bb)", "Tuba", "String Bass"}
+for _p in PARTS:
+    if _p.ranges:
+        _lo, _hi = _p.ranges[4]
+        _p.ranges[5] = (_lo - (1 if _p.name in _LOW else 0), _hi + (3 if _p.name.startswith("Mallets") else 0 if _p.name == "Timpani" else 2))
+LEVEL_ANCHORS = ((1.5, 1), (3.0, 3), (5.0, 5))          # level -> key in Part.ranges
+def range_at(part, level):
+    """written (lo, hi) of a pitched part at a difficulty level (1.5 to 5), interpolated between the three anchors"""
+    a = LEVEL_ANCHORS; level = min(max(level, a[0][0]), a[-1][0])
+    for (l0, k0), (l1, k1) in zip(a, a[1:]):
+        if level <= l1:
+            f = (level - l0) / (l1 - l0); (lo0, hi0), (lo1, hi1) = part.ranges[k0], part.ranges[k1]
+            return (round(lo0 + (lo1 - lo0) * f), round(hi0 + (hi1 - hi0) * f))
+def tier_of(level):
+    """coarse 1-4 tier used for texture, percussion and register choices"""
+    return 1 if level < 2.25 else 2 if level < 3.25 else 3 if level < 4.25 else 4
+LEVEL_OF_TIER = {1: 1.5, 2: 2.25, 3: 3.5, 4: 5.0}
+def level_of(book, n):
+    """difficulty of example n (1-100): Foundation runs 1.5 to 3, each Upper book 3 to 5"""
+    return round(1.5 + 1.5 * (n - 1) / 99, 2) if book == "Foundation" else round(3.0 + 2.0 * (n - 1) / 99, 2)
 PITCHED = [p for p in PARTS if p.kind != "p" or p.name in ("Timpani", "Mallets (bells / xylophone)")]
 # conductor-score order and groups
 SCORE_ORDER = [["Flute", "Oboe", "Bassoon", "Clarinet in Bb", "Bass Clarinet", "Alto Saxophone", "Tenor Saxophone", "Baritone Saxophone"],

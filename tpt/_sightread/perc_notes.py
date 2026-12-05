@@ -51,5 +51,7 @@ NOTES = {
   mal="You outline the groups of the odd meters with a broken-chord ostinato: strong on the first note of each group in 7/8 (2+2+3) and 5/4 (3+2), softer between. In the finale the pattern becomes a bright, steady march sparkle."),
 }
 KEY = {"Snare Drum / Aux": "snd", "Bass Drum / Aux": "snd", "Timpani": "timp", "Mallets (bells / xylophone)": "mal"}
-def note_for(year, num, part_name, default):
-    return NOTES.get((year, num), {}).get(KEY.get(part_name), default)
+TITLE_KEY = {"First Light": (1, 1), "Harvest Waltz": (1, 25), "Parade Ground": (1, 50), "Blue Lantern": (1, 75), "Harbor Lights": (1, 100),
+             "Latin groove": (2, 60), "Pop-rock anthem": (3, 80), "Crossroads": (4, 100)}
+def note_for(piece, part_name, default):
+    return NOTES.get(TITLE_KEY.get(piece.title), {}).get(KEY.get(part_name), default)

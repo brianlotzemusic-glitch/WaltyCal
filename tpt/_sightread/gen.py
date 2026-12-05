@@ -3,11 +3,13 @@
 import sys, os, shutil, glob, subprocess, datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from checks import *
-from gen_pieces import PIECES
+from sets import SETS
+_SET = sys.argv[1] if len(sys.argv) > 1 else 'pilot2'
+PIECES, _FOLDER = SETS[_SET]
 import numpy as np
 from PIL import Image
 
-OUT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "109-band-sight-reading-pilot"))
+OUT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", _FOLDER))
 WORK = "/tmp/sr_gen"
 
 def pdf_pages(p): return int(next(l.split()[1] for l in subprocess.run(["pdfinfo", p], capture_output=True, text=True).stdout.splitlines() if l.startswith("Pages:")))
@@ -26,14 +28,16 @@ def margin_problems(pdf, min_mm=9):
     return bad
 
 PER_PAGE = 2
-PART_PAGES = sum(-(-sum(1 for P in PIECES if P.year == y) // PER_PAGE) for y in sorted({P.year for P in PIECES}))
+PART_PAGES = sum(-(-sum(1 for P in PIECES if P.book == y) // PER_PAGE) for y in sorted({P.book for P in PIECES}))
+
+os.makedirs(OUT, exist_ok=True)
 
 def main():
     shutil.rmtree(WORK, ignore_errors=True); os.makedirs(WORK)
     report = []; builts = []; asgs = []; fails = 0
     for P in PIECES:
         b = build(P); asg, errs = assign_all(b); res = run_all(b, asg)
-        report.append(f"## #{P.num} {P.title}  (Year {P.year}, {len(b.bars)} bars)")
+        report.append(f"## #{P.num} {P.title}  ({P.book}, Level {P.level}, {len(b.bars)} bars)")
         for e in errs: report.append(f"- ASSIGN PROBLEM: {e}"); fails += 1
         for nm, bad in res:
             report.append(f"- {'PASS' if not bad else 'FAIL'}: {nm}")
