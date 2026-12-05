@@ -46,3 +46,5 @@ When one voice (snare or bass drum) is silent for a whole bar, its rest is omitt
 Bass drum hits on beat 1 (or 3) followed by silent beats are written as half, dotted-half or whole notes instead of a quarter plus quarter rests (snare hits keep quarter notes and rests, because a long snare note would read as a roll).
 
 In the snare/bass drum book the dynamics, hairpins and text sit in a voice of their own, written below the first hit of the bar whichever drum plays it, so one dynamic serves both instruments.
+
+Flams are slashed grace notes slurred to the main note and drags are two small slurred grace notes, both with the slur below the heads as in published band method books; the slur is kept shallow and the bass-drum rests sit far enough below it that nothing touches (the collision checker covers slurs too). Rolls are three-slash tremolos on the note; nothing in the drum books needs a tie (no roll or hit crosses a barline).

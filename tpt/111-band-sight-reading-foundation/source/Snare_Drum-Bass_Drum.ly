@@ -28,7 +28,7 @@
 \header { tagline = ##f }
 
 \bookpart {  \header { title = "No. 1" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 1" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Andante" 4 = 66 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 1" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Andante" 4 = 66 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -63,7 +63,7 @@
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 30
   sn4 sn4 sn4 sn4 | % 31
   sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -131,7 +131,7 @@
   s1^\markup { \italic "rit." }
   s1\!\mp } } >>
  }
-\score { \header { piece = "No. 2" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Adagio" 4 = 58 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 2" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Adagio" 4 = 58 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -166,7 +166,7 @@
   r4 sn4 r4 sn4 | % 30
   sn4 r8 sn8 sn4 sn4 | % 31
   sn1:32-> | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -236,7 +236,7 @@
  } }
 
 \bookpart {  \header { title = "No. 3" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 3" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 4 = 84 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 3" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 4 = 84 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -271,7 +271,7 @@
   r4 sn4 r4 sn4 | % 30
   sn4 sn4 sn4 sn4 | % 31
   sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -339,7 +339,7 @@
   s1^\markup { \italic "rit." }
   s1\!\mp } } >>
  }
-\score { \header { piece = "No. 4" opus = "Snare: a steady two-step pulse. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "March" 2 = 54 \mark \default r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 1
+\score { \header { piece = "No. 4" opus = "Snare: a steady two-step pulse. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "March" 2 = 54 \mark \default r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 1
   sn4 sn4 sn4 sn4 | % 2
   r4 sn4-> r4 sn4-> | % 3
   sn4 sn4 sn4 sn4 | % 4
@@ -374,7 +374,7 @@
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 30
   sn8-> sn8 sn8 sn8 sn8-> sn8 sn8 sn8 | % 31
   sn1:32-> | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 bd2 bd2 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 bd2 bd2 | % 1
   bd1 | % 2
   bd2 bd2 | % 3
   bd2 bd4 bd4 | % 4
@@ -444,7 +444,7 @@
  } }
 
 \bookpart {  \header { title = "No. 5" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 5" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Andante" 4 = 76 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 5" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Andante" 4 = 76 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -479,7 +479,7 @@
   r4 sn4 sn8 sn8 sn8 sn8 | % 30
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 31
   sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -547,7 +547,7 @@
   s1^\markup { \italic "rit." }
   s1\!\mp } } >>
  }
-\score { \header { piece = "No. 6" opus = "Snare: a syncopated, offbeat pulse. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Allegretto" 4 = 104 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 6" opus = "Snare: a syncopated, offbeat pulse. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Allegretto" 4 = 104 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -582,7 +582,7 @@
   sn4 sn4 sn4 sn4 | % 30
   sn4 r4 sn8 sn8 sn4 | % 31
   sn1:32-> | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -652,7 +652,7 @@
  } }
 
 \bookpart {  \header { title = "No. 7" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 7" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Lento" 4 = 54 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 7" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Lento" 4 = 54 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -687,7 +687,7 @@
   r4 sn4 sn8 sn8 sn8 sn8 | % 30
   sn4 sn4 sn4 sn4 | % 31
   sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -755,7 +755,7 @@
   s1^\markup { \italic "rit." }
   s1\!\mp } } >>
  }
-\score { \header { piece = "No. 8" opus = "Snare: a steady two-step pulse. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "Maestoso" 2 = 50 \mark \default R1*2/2 | % 1
+\score { \header { piece = "No. 8" opus = "Snare: a steady two-step pulse. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "Maestoso" 2 = 50 \mark \default R1*2/2 | % 1
   R1*2/2 | % 2
   R1*2/2 | % 3
   R1*2/2 | % 4
@@ -790,7 +790,7 @@
   r4 sn4 sn8 sn8 sn8 sn8 | % 30
   sn4-> r4 sn8 sn8 sn4-> | % 31
   sn1:32-> | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
   s1*2/2 | % 2
   s1*2/2 | % 3
   s1*2/2 | % 4
@@ -860,7 +860,7 @@
  } }
 
 \bookpart {  \header { title = "No. 9" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 9" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "Allegro" 2 = 58 \mark \default R1*2/2 | % 1
+\score { \header { piece = "No. 9" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "Allegro" 2 = 58 \mark \default R1*2/2 | % 1
   R1*2/2 | % 2
   R1*2/2 | % 3
   R1*2/2 | % 4
@@ -895,7 +895,7 @@
   sn4 r4 sn4 sn4 | % 30
   r4 sn4 sn8 sn8 sn8 sn8 | % 31
   sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
   s1*2/2 | % 2
   s1*2/2 | % 3
   s1*2/2 | % 4
@@ -963,7 +963,7 @@
   s1^\markup { \italic "rit." }
   s1\!\mp } } >>
  }
-\score { \header { piece = "No. 10" opus = "Snare: a steady two-step pulse. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 4 = 92 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 10" opus = "Snare: a steady two-step pulse. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 4 = 92 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -998,7 +998,7 @@
   r4 sn4 sn8 sn8 sn8 sn8 | % 30
   sn4 r4 sn8 sn8 sn4 | % 31
   sn1:32-> | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -1068,7 +1068,7 @@
  } }
 
 \bookpart {  \header { title = "No. 11" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 11" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 4 = 64 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 11" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 4 = 64 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -1103,7 +1103,7 @@
   r4 sn4 r4 sn4 | % 30
   sn4 sn4 sn4 sn4 | % 31
   sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -1171,7 +1171,7 @@
   s1^\markup { \italic "rit." }
   s1\!\mp } } >>
  }
-\score { \header { piece = "No. 12" opus = "Snare: a gentle lilt on beats 2 and 3. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: soft and round on beat 1 of every bar." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 3/4 \tempo "Waltz" 4 = 116 \mark \default r4 sn4 sn4 | % 1
+\score { \header { piece = "No. 12" opus = "Snare: a gentle lilt on beats 2 and 3. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: soft and round on beat 1 of every bar." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 3/4 \tempo "Waltz" 4 = 116 \mark \default r4 sn4 sn4 | % 1
   sn4 sn4 sn4 | % 2
   r4 sn8 sn8 sn4-> | % 3
   r4 sn4 sn4 | % 4
@@ -1206,7 +1206,7 @@
   r4 sn8 sn8 sn4 | % 30
   sn8 sn8 sn4 sn4 | % 31
   sn2.:32-> | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 bd2. | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 bd2. | % 1
   bd4 bd4 r4 | % 2
   bd2. | % 3
   bd2. | % 4
@@ -1276,7 +1276,7 @@
  } }
 
 \bookpart {  \header { title = "No. 13" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 13" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Andante" 4 = 74 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 13" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Andante" 4 = 74 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -1311,7 +1311,7 @@
   sn4 sn4 sn4 sn4 | % 30
   r4 sn4 r4 sn4 | % 31
   sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -1379,7 +1379,7 @@
   s1^\markup { \italic "rit." }
   s1\!\mp } } >>
  }
-\score { \header { piece = "No. 14" opus = "Snare: a syncopated, offbeat pulse. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Vivace" 4 = 108 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 14" opus = "Snare: a syncopated, offbeat pulse. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Vivace" 4 = 108 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -1414,7 +1414,7 @@
   sn4 r4 sn4 sn4 | % 30
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 31
   sn1:32-> | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -1484,7 +1484,7 @@
  } }
 
 \bookpart {  \header { title = "No. 15" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 15" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 4 = 82 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 15" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 4 = 82 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -1519,7 +1519,7 @@
   sn4 r8 sn8 sn4 sn4 | % 30
   sn4 r4 sn8 sn8 sn4 | % 31
   sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -1587,7 +1587,7 @@
   s1^\markup { \italic "rit." }
   s1\!\mp } } >>
  }
-\score { \header { piece = "No. 16" opus = "Snare: an even pulse that never rushes. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Andante" 4 = 92 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 16" opus = "Snare: an even pulse that never rushes. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Andante" 4 = 92 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -1622,7 +1622,7 @@
   sn4 r4 sn8 sn8 sn4 | % 30
   sn4 r8 sn8 sn4 sn4 | % 31
   sn1:32-> | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -1692,7 +1692,7 @@
  } }
 
 \bookpart {  \header { title = "No. 17" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 17" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 4 = 66 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 17" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 4 = 66 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -1727,7 +1727,7 @@
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 30
   sn4 sn4 sn4 sn4 | % 31
   sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -1795,7 +1795,7 @@
   s1^\markup { \italic "rit." }
   s1\!\mp } } >>
  }
-\score { \header { piece = "No. 18" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 3/4 \tempo "Adagio" 4 = 64 \mark \default R1*3/4 | % 1
+\score { \header { piece = "No. 18" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 3/4 \tempo "Adagio" 4 = 64 \mark \default R1*3/4 | % 1
   R1*3/4 | % 2
   R1*3/4 | % 3
   R1*3/4 | % 4
@@ -1830,7 +1830,7 @@
   r4 sn8 sn8 sn4 | % 30
   sn8 sn8 sn4 sn4 | % 31
   sn2.:32-> | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 s1*3/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 s1*3/4 | % 1
   s1*3/4 | % 2
   s1*3/4 | % 3
   s1*3/4 | % 4
@@ -1900,7 +1900,7 @@
  } }
 
 \bookpart {  \header { title = "No. 19" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 19" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Allegro" 4 = 80 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 19" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Allegro" 4 = 80 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -1935,7 +1935,7 @@
   sn4 sn4 sn4 sn4 | % 30
   sn4 r8 sn8 sn4 sn4 | % 31
   sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -2003,7 +2003,7 @@
   s1^\markup { \italic "rit." }
   s1\!\mp } } >>
  }
-\score { \header { piece = "No. 20" opus = "Snare: a syncopated, offbeat pulse. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Vivace" 4 = 98 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 20" opus = "Snare: a syncopated, offbeat pulse. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Vivace" 4 = 98 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -2038,7 +2038,7 @@
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 30
   sn4 r8 sn8 sn4 sn4 | % 31
   sn1:32-> | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -2108,7 +2108,7 @@
  } }
 
 \bookpart {  \header { title = "No. 21" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 21" opus = "Snare: a syncopated, offbeat pulse. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Also in this example: a flam. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Allegretto" 4 = 108 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 21" opus = "Snare: a syncopated, offbeat pulse. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Also in this example: a flam. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Allegretto" 4 = 108 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -2124,7 +2124,7 @@
   r4 sn4 sn8 sn8 sn8 sn8 | % 13
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 14
   sn4 r8 sn8 sn4 sn4 | % 15
-  r4 sn4 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 16
+  r4 sn4 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 16
   \break
   \mark \default r4 sn4 r4 sn4 | % 17
   sn4 sn4 sn4 sn4 | % 18
@@ -2143,7 +2143,7 @@
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 30
   sn4 r8 sn8 sn4 sn4 | % 31
   sn1:32-> | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -2211,7 +2211,7 @@
   s1^\markup { \italic "rit." }
   s1\!\mp } } >>
  }
-\score { \header { piece = "No. 22" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Also in this example: a flam. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Adagio" 4 = 50 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 22" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Also in this example: a flam. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Adagio" 4 = 50 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -2227,7 +2227,7 @@
   sn4 r8 sn8 sn4 sn4 | % 13
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 14
   r4 sn4 sn8 sn8 sn8 sn8 | % 15
-  sn4 r8 sn8 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 16
+  sn4 r8 sn8 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 16
   \break
   \mark \default r4 sn4 r4 sn4 | % 17
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 18
@@ -2245,8 +2245,8 @@
   sn4 r4 sn4 sn4 | % 29
   sn4 r8 sn8 sn4 sn4 | % 30
   sn4 r4 sn8 sn8 sn4 | % 31
-  \slashedGrace sn8 sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+  \acciaccatura sn8 sn4-> r4 r2 | % 32
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -2316,7 +2316,7 @@
  } }
 
 \bookpart {  \header { title = "No. 23" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 23" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Also in this example: a flam. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 3/4 \tempo "Moderato" 4 = 66 \mark \default R1*3/4 | % 1
+\score { \header { piece = "No. 23" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Also in this example: a flam. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 3/4 \tempo "Moderato" 4 = 66 \mark \default R1*3/4 | % 1
   R1*3/4 | % 2
   R1*3/4 | % 3
   R1*3/4 | % 4
@@ -2332,7 +2332,7 @@
   sn4 sn4 sn4 | % 13
   sn8 sn8 sn4 sn4 | % 14
   sn4 r4 sn8 sn8 | % 15
-  sn4 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 16
+  sn4 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 16
   \break
   \mark \default r4 sn4 sn4 | % 17
   r4 sn4 sn4 | % 18
@@ -2351,7 +2351,7 @@
   r4 sn4 sn4 | % 30
   sn4 sn4 sn4 | % 31
   sn4-> r4 r4 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 s1*3/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 s1*3/4 | % 1
   s1*3/4 | % 2
   s1*3/4 | % 3
   s1*3/4 | % 4
@@ -2419,7 +2419,7 @@
   s2.^\markup { \italic "rit." }
   s2.\!\mp } } >>
  }
-\score { \header { piece = "No. 24" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Also in this example: a flam. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Andante" 4 = 72 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 24" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Also in this example: a flam. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Andante" 4 = 72 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -2435,7 +2435,7 @@
   sn4 r4 sn8 sn8 sn4 | % 13
   r4 sn4 r4 sn4 | % 14
   r4 sn4 sn8 sn8 sn8 sn8 | % 15
-  sn4 r4 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 16
+  sn4 r4 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 16
   \break
   \mark \default r4 sn4 r4 sn4 | % 17
   sn4 r4 sn8 sn8 sn4 | % 18
@@ -2454,7 +2454,7 @@
   sn4 r4 sn4 sn4 | % 30
   sn4 sn4 sn4 sn4 | % 31
   sn1:32-> | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -2524,7 +2524,7 @@
  } }
 
 \bookpart {  \header { title = "No. 25" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 25" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Also in this example: a flam. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "Allegro" 4 = 84 \mark \default R1*2/2 | % 1
+\score { \header { piece = "No. 25" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Also in this example: a flam. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "Allegro" 4 = 84 \mark \default R1*2/2 | % 1
   R1*2/2 | % 2
   R1*2/2 | % 3
   R1*2/2 | % 4
@@ -2540,7 +2540,7 @@
   sn4 r4 sn8 sn8 sn4 | % 13
   sn4 sn4 sn4 sn4 | % 14
   sn4 r4 sn4 sn4 | % 15
-  sn4 r4 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 16
+  sn4 r4 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 16
   \break
   \mark \default r4 sn4 r4 sn4 | % 17
   r4 sn4 r4 sn4 | % 18
@@ -2558,8 +2558,8 @@
   sn4 r4 sn8 sn8 sn4 | % 29
   sn4 sn4 sn4 sn4 | % 30
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 31
-  \slashedGrace sn8 sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
+  \acciaccatura sn8 sn4-> r4 r2 | % 32
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
   s1*2/2 | % 2
   s1*2/2 | % 3
   s1*2/2 | % 4
@@ -2627,7 +2627,7 @@
   s1^\markup { \italic "rit." }
   s1\!\mp } } >>
  }
-\score { \header { piece = "No. 26" opus = "Snare: a steady two-step pulse. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Also in this example: a flam. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Tempo di marcia" 4 = 100 \mark \default sn4-> r4 sn4 sn4 | % 1
+\score { \header { piece = "No. 26" opus = "Snare: a steady two-step pulse. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Also in this example: a flam. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Tempo di marcia" 4 = 100 \mark \default sn4-> r4 sn4 sn4 | % 1
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 2
   r4 sn4-> r4 sn4-> | % 3
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 4
@@ -2643,12 +2643,12 @@
   sn8 sn8 sn4-> sn8 sn8 sn4-> | % 13
   sn4 sn4 sn4 sn4 | % 14
   sn8-> sn8 sn8 sn8 sn8-> sn8 sn8 sn8 | % 15
-  sn4 sn4 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 16
+  sn4 sn4 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 16
   \break
   \mark \default sn4-> sn4 sn4-> sn4 | % 17
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 18
   sn4-> r4 sn8 sn8 sn4-> | % 19
-  r8 sn8 r8 sn8 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 20
+  r8 sn8 r8 sn8 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 20
   sn4-> r4 sn4 sn4 | % 21
   r4 sn4 sn8 sn8 sn8 sn8 | % 22
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 23
@@ -2662,7 +2662,7 @@
   sn4-> r4 sn8 sn8 sn4-> | % 30
   sn8 sn8 sn4-> sn8 sn8 sn4-> | % 31
   sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd2 bd4 bd4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd2 bd4 bd4 | % 1
   bd4 bd4 bd2 | % 2
   bd2 bd4 bd4 | % 3
   bd2. bd4 | % 4
@@ -2732,7 +2732,7 @@
  } }
 
 \bookpart {  \header { title = "No. 27" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 27" opus = "Snare: a syncopated, offbeat pulse. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Also in this example: a flam. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Allegretto" 4 = 96 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 27" opus = "Snare: a syncopated, offbeat pulse. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Also in this example: a flam. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Allegretto" 4 = 96 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -2748,7 +2748,7 @@
   r4 sn4 r4 sn4 | % 13
   sn4 r4 sn4 sn4 | % 14
   sn4 r8 sn8 sn4 sn4 | % 15
-  r4 sn4 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 16
+  r4 sn4 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 16
   \break
   \mark \default r4 sn4 r4 sn4 | % 17
   sn4 r8 sn8 sn4 sn4 | % 18
@@ -2767,7 +2767,7 @@
   r4 sn4 r4 sn4 | % 30
   sn4 sn4 sn4 sn4 | % 31
   sn1:32-> | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -2835,14 +2835,14 @@
   s1^\markup { \italic "rit." }
   s1\!\mp } } >>
  }
-\score { \header { piece = "No. 28" opus = "Snare: quiet, long strokes under the melody. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Andante" 4 = 66 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 28" opus = "Snare: quiet, long strokes under the melody. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Andante" 4 = 66 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
   R1*4/4 | % 5
   R1*4/4 | % 6
   R1*4/4 | % 7
-  r2 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 8
+  r2 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 8
   \break
   \mark \default sn4 r4 sn8 sn8 sn4 | % 9
   r4 sn4 sn8 sn8 sn8 sn8 | % 10
@@ -2851,7 +2851,7 @@
   r4 sn4 sn8 sn8 sn8 sn8 | % 13
   sn4 r8 sn8 sn4 sn4 | % 14
   r4 sn4 r4 sn4 | % 15
-  r4 sn4 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 16
+  r4 sn4 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 16
   \break
   \mark \default r4 sn4 r4 sn4 | % 17
   sn4 r8 sn8 sn4 sn4 | % 18
@@ -2860,7 +2860,7 @@
   sn4 r4 sn8 sn8 sn4 | % 21
   sn4 sn4 sn4 sn4 | % 22
   r4 sn4 r4 sn4 | % 23
-  sn4 r4 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 24
+  sn4 r4 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 24
   \break
   \mark \default r4 sn4 sn8 sn8 sn8 sn8 | % 25
   sn4 sn4 sn4 sn4 | % 26
@@ -2869,8 +2869,8 @@
   r4 sn4 r4 sn4 | % 29
   r4 sn4 sn8 sn8 sn8 sn8 | % 30
   sn4 r8 sn8 sn4 sn4 | % 31
-  \slashedGrace sn8 sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+  \acciaccatura sn8 sn4-> r4 r2 | % 32
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -2940,7 +2940,7 @@
  } }
 
 \bookpart {  \header { title = "No. 29" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 29" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Also in this example: a flam. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "Allegretto" 4 = 92 \mark \default R1*2/2 | % 1
+\score { \header { piece = "No. 29" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Also in this example: a flam. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "Allegretto" 4 = 92 \mark \default R1*2/2 | % 1
   R1*2/2 | % 2
   R1*2/2 | % 3
   R1*2/2 | % 4
@@ -2956,7 +2956,7 @@
   r4 sn4 sn8 sn8 sn8 sn8 | % 13
   r4 sn4 r4 sn4 | % 14
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 15
-  r4 sn4 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 16
+  r4 sn4 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 16
   \break
   \mark \default r4 sn4 r4 sn4 | % 17
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 18
@@ -2975,7 +2975,7 @@
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 30
   sn4 r4 sn4 sn4 | % 31
   sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
   s1*2/2 | % 2
   s1*2/2 | % 3
   s1*2/2 | % 4
@@ -3043,7 +3043,7 @@
   s1^\markup { \italic "rit." }
   s1\!\mp } } >>
  }
-\score { \header { piece = "No. 30" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Also in this example: a flam. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Andante" 4 = 76 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 30" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Also in this example: a flam. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Andante" 4 = 76 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -3059,7 +3059,7 @@
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 13
   sn4 r8 sn8 sn4 sn4 | % 14
   sn4 r4 sn4 sn4 | % 15
-  r8 sn8 r8 sn8 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 16
+  r8 sn8 r8 sn8 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 16
   \break
   \mark \default r4 sn4 r4 sn4 | % 17
   sn4 r4 sn8 sn8 sn4 | % 18
@@ -3078,7 +3078,7 @@
   sn4 r4 sn4 sn4 | % 30
   r4 sn4 sn8 sn8 sn8 sn8 | % 31
   sn1:32-> | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -3148,14 +3148,14 @@
  } }
 
 \bookpart {  \header { title = "No. 31" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 31" opus = "Snare: an even pulse that never rushes. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Andante" 4 = 98 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 31" opus = "Snare: an even pulse that never rushes. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Andante" 4 = 98 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
   R1*4/4 | % 5
   R1*4/4 | % 6
   R1*4/4 | % 7
-  r2 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 8
+  r2 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 8
   \break
   \mark \default sn4 r4 sn4 sn4 | % 9
   sn4 r8 sn8 sn4 sn4 | % 10
@@ -3164,7 +3164,7 @@
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 13
   sn4 r4 sn8 sn8 sn4 | % 14
   r4 sn4 sn8 sn8 sn8 sn8 | % 15
-  r8 sn8 r8 sn8 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 16
+  r8 sn8 r8 sn8 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 16
   \break
   \mark \default r4 sn4 r4 sn4 | % 17
   r4 sn4 r4 sn4 | % 18
@@ -3173,7 +3173,7 @@
   sn4 r4 sn4 sn4 | % 21
   sn4 sn4 sn4 sn4 | % 22
   sn4 r8 sn8 sn4 sn4 | % 23
-  sn4 r4 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 24
+  sn4 r4 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 24
   \break
   \mark \default sn4 r4 sn8 sn8 sn4 | % 25
   sn4 r8 sn8 sn4 sn4 | % 26
@@ -3182,8 +3182,8 @@
   r4 sn4 sn8 sn8 sn8 sn8 | % 29
   sn4 r4 sn4 sn4 | % 30
   sn4 r4 sn8 sn8 sn4 | % 31
-  \slashedGrace sn8 sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+  \acciaccatura sn8 sn4-> r4 r2 | % 32
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -3251,7 +3251,7 @@
   s1^\markup { \italic "rit." }
   s1\!\mp } } >>
  }
-\score { \header { piece = "No. 32" opus = "Snare: a steady two-step pulse. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Also in this example: a flam. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 2 = 50 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 32" opus = "Snare: a steady two-step pulse. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Also in this example: a flam. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 2 = 50 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -3267,7 +3267,7 @@
   sn4 r4 sn4 sn4 | % 13
   r4 sn4 r4 sn4 | % 14
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 15
-  sn4 r4 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 16
+  sn4 r4 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 16
   \break
   \mark \default r4 sn4 r4 sn4 | % 17
   sn4 sn4 sn4 sn4 | % 18
@@ -3286,7 +3286,7 @@
   sn4 sn4 sn4 sn4 | % 30
   r4 sn4-> r4 sn4-> | % 31
   sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -3356,7 +3356,7 @@
  } }
 
 \bookpart {  \header { title = "No. 33" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 33" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Also in this example: a flam. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Adagio" 4 = 76 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 33" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Also in this example: a flam. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Adagio" 4 = 76 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -3372,7 +3372,7 @@
   r4 sn4 sn8 sn8 sn8 sn8 | % 13
   sn4 r4 sn4 sn4 | % 14
   sn4 r4 sn8 sn8 sn4 | % 15
-  r4 sn4 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 16
+  r4 sn4 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 16
   \break
   \mark \default r4 sn4 r4 sn4 | % 17
   r4 sn4 sn8 sn8 sn8 sn8 | % 18
@@ -3391,7 +3391,7 @@
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 30
   r4 sn4 r4 sn4 | % 31
   sn1:32-> | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -3459,32 +3459,32 @@
   s1^\markup { \italic "rit." }
   s1\!\mp } } >>
  }
-\score { \header { piece = "No. 34" opus = "Snare: a gentle lilt on beats 2 and 3. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Bass drum: soft and round on beat 1 of every bar." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 3/4 \tempo "Moderato waltz" 4 = 132 \mark \default r4 sn4 sn4 | % 1
+\score { \header { piece = "No. 34" opus = "Snare: a gentle lilt on beats 2 and 3. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Bass drum: soft and round on beat 1 of every bar." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 3/4 \tempo "Moderato waltz" 4 = 132 \mark \default r4 sn4 sn4 | % 1
   sn8 sn8 sn4 sn4-> | % 2
   r4 sn4-> sn8 sn8 | % 3
-  r4 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 4
+  r4 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 4
   r4 sn4 sn4 | % 5
   r4 sn8 sn8 sn4-> | % 6
   sn8 sn8 sn4 sn4-> | % 7
-  r4 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 8
+  r4 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 8
   \break
   \mark \default r4 sn4 sn4 | % 9
   sn8 sn8 sn4 sn4-> | % 10
   r4 sn8 sn8 sn4-> | % 11
-  r4 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 12
+  r4 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 12
   r4 sn4 sn4 | % 13
   r4 sn8 sn8 sn4-> | % 14
   sn4 sn4 sn4 | % 15
-  r4 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 16
+  r4 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 16
   \break
   \mark \default r4 sn4 sn4 | % 17
   sn4 sn4 sn4 | % 18
   sn8 sn8 sn4 sn4-> | % 19
-  sn4-> \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 20
+  sn4-> \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 20
   r4 sn8 sn8 sn4-> | % 21
   sn4-> r4 sn8 sn8 | % 22
   sn4 sn4 sn4 | % 23
-  r4 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 24
+  r4 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 24
   \break
   \mark \default sn4 r4 sn8 sn8 | % 25
   sn4 sn4 sn4 | % 26
@@ -3493,8 +3493,8 @@
   r4 sn8 sn8 sn4 | % 29
   r4 sn4 sn4 | % 30
   sn4 sn4 sn4 | % 31
-  \slashedGrace sn8 sn4-> r4 r4 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 bd4 bd4 r4 | % 1
+  \acciaccatura sn8 sn4-> r4 r4 | % 32
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 bd4 bd4 r4 | % 1
   bd4 r8 bd8 r4 | % 2
   bd4 bd4 r4 | % 3
   bd2. | % 4
@@ -3564,14 +3564,14 @@
  } }
 
 \bookpart {  \header { title = "No. 35" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 35" opus = "Snare: quiet, long strokes under the melody. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Allegretto" 4 = 96 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 35" opus = "Snare: quiet, long strokes under the melody. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Allegretto" 4 = 96 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
   R1*4/4 | % 5
   R1*4/4 | % 6
   R1*4/4 | % 7
-  r2 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 8
+  r2 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 8
   \break
   \mark \default sn4 r4 sn8 sn8 sn4 | % 9
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 10
@@ -3580,7 +3580,7 @@
   sn4 r8 sn8 sn4 sn4 | % 13
   sn4 r4 sn8 sn8 sn4 | % 14
   r4 sn4 sn8 sn8 sn8 sn8 | % 15
-  sn4 r8 sn8 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 16
+  sn4 r8 sn8 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 16
   \break
   \mark \default r4 sn4 r4 sn4 | % 17
   r4 sn4 sn8 sn8 sn8 sn8 | % 18
@@ -3589,7 +3589,7 @@
   r4 sn4 r4 sn4 | % 21
   sn4 sn4 sn4 sn4 | % 22
   r4 sn4 sn8 sn8 sn8 sn8 | % 23
-  r4 sn4 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 24
+  r4 sn4 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 24
   \break
   \mark \default r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 25
   sn4 r8 sn8 sn4 sn4 | % 26
@@ -3599,7 +3599,7 @@
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 30
   sn4 sn4 sn4 sn4 | % 31
   sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -3667,7 +3667,7 @@
   s1^\markup { \italic "rit." }
   s1\!\mp } } >>
  }
-\score { \header { piece = "No. 36" opus = "Snare: a syncopated, offbeat pulse. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Also in this example: a flam. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Allegretto" 4 = 106 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 36" opus = "Snare: a syncopated, offbeat pulse. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Also in this example: a flam. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Allegretto" 4 = 106 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -3683,7 +3683,7 @@
   r4 sn4 r4 sn4 | % 13
   sn4 r4 sn8 sn8 sn4 | % 14
   sn4 r8 sn8 sn4 sn4 | % 15
-  r4 sn4 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 16
+  r4 sn4 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 16
   \break
   \mark \default r4 sn4 r4 sn4 | % 17
   sn4 r4 sn4 sn4 | % 18
@@ -3702,7 +3702,7 @@
   r4 sn4 sn8 sn8 sn8 sn8 | % 30
   sn4 r4 sn8 sn8 sn4 | % 31
   sn1:32-> | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -3772,14 +3772,14 @@
  } }
 
 \bookpart {  \header { title = "No. 37" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 37" opus = "Snare: quiet, long strokes under the melody. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Adagio" 4 = 50 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 37" opus = "Snare: quiet, long strokes under the melody. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Adagio" 4 = 50 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
   R1*4/4 | % 5
   R1*4/4 | % 6
   R1*4/4 | % 7
-  r2 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 8
+  r2 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 8
   \break
   \mark \default sn4 r4 sn8 sn8 sn4 | % 9
   r4 sn4 sn8 sn8 sn8 sn8 | % 10
@@ -3788,7 +3788,7 @@
   sn4 sn4 sn4 sn4 | % 13
   sn4 r4 sn8 sn8 sn4 | % 14
   r4 sn4 sn8 sn8 sn8 sn8 | % 15
-  sn4 sn4 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 16
+  sn4 sn4 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 16
   \break
   \mark \default r4 sn4 r4 sn4 | % 17
   sn4 r4 sn4 sn4 | % 18
@@ -3797,7 +3797,7 @@
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 21
   r4 sn4 sn8 sn8 sn8 sn8 | % 22
   r4 sn4 r4 sn4 | % 23
-  r8 sn8 r8 sn8 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 24
+  r8 sn8 r8 sn8 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 24
   \break
   \mark \default sn4 r4 sn8 sn8 sn4 | % 25
   r4 sn4 r4 sn4 | % 26
@@ -3806,8 +3806,8 @@
   sn4 r4 sn4 sn4 | % 29
   sn4 r4 sn8 sn8 sn4 | % 30
   r4 sn4 r4 sn4 | % 31
-  \slashedGrace sn8 sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+  \acciaccatura sn8 sn4-> r4 r2 | % 32
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -3875,7 +3875,7 @@
   s1^\markup { \italic "rit." }
   s1\!\mp } } >>
  }
-\score { \header { piece = "No. 38" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Also in this example: a flam. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 3/4 \tempo "Moderato" 4 = 58 \mark \default R1*3/4 | % 1
+\score { \header { piece = "No. 38" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Also in this example: a flam. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 3/4 \tempo "Moderato" 4 = 58 \mark \default R1*3/4 | % 1
   R1*3/4 | % 2
   R1*3/4 | % 3
   R1*3/4 | % 4
@@ -3891,7 +3891,7 @@
   r4 sn8 sn8 sn4 | % 13
   r4 sn4 sn4 | % 14
   sn8 sn8 sn4 sn4 | % 15
-  r4 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 16
+  r4 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 16
   \break
   \mark \default r4 sn4 sn4 | % 17
   r4 sn4 sn8 sn8 | % 18
@@ -3910,7 +3910,7 @@
   sn8 sn8 sn4 sn4 | % 30
   r4 sn4 sn8 sn8 | % 31
   sn4-> r4 r4 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 s1*3/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 s1*3/4 | % 1
   s1*3/4 | % 2
   s1*3/4 | % 3
   s1*3/4 | % 4
@@ -3980,14 +3980,14 @@
  } }
 
 \bookpart {  \header { title = "No. 39" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 39" opus = "Snare: quiet, long strokes under the melody. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Also in this example: a smooth, closed (buzz) roll. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 4 = 94 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 39" opus = "Snare: quiet, long strokes under the melody. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Also in this example: a smooth, closed (buzz) roll. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 4 = 94 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
   R1*4/4 | % 5
   R1*4/4 | % 6
   R1*4/4 | % 7
-  r2 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 8
+  r2 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 8
   \break
   \mark \default sn4 r4 sn8 sn8 sn4 | % 9
   r4 sn4 sn8 sn8 sn8 sn8 | % 10
@@ -3996,7 +3996,7 @@
   r4 sn4 r4 sn4 | % 13
   sn4 sn4 sn4 sn4 | % 14
   sn4 r4 sn8 sn8 sn4 | % 15
-  r4 sn4 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 16
+  r4 sn4 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 16
   \break
   \mark \default r4 sn4 r4 sn4 | % 17
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 18
@@ -4005,7 +4005,7 @@
   r4 sn4 r4 sn4 | % 21
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 22
   sn4 sn4 sn4 sn4 | % 23
-  r4 sn4 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 24
+  r4 sn4 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 24
   \break
   \mark \default sn4 r4 sn8 sn8 sn4 | % 25
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 26
@@ -4015,7 +4015,7 @@
   sn4 r8 sn8 sn4 sn4 | % 30
   sn4 r4 sn8 sn8 sn4 | % 31
   sn1:32-> | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -4083,14 +4083,14 @@
   s1^\markup { \italic "rit." }
   s1\!\mp } } >>
  }
-\score { \header { piece = "No. 40" opus = "Snare: quiet, long strokes under the melody. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "Adagio" 4 = 64 \mark \default R1*2/2 | % 1
+\score { \header { piece = "No. 40" opus = "Snare: quiet, long strokes under the melody. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "Adagio" 4 = 64 \mark \default R1*2/2 | % 1
   R1*2/2 | % 2
   R1*2/2 | % 3
   R1*2/2 | % 4
   R1*2/2 | % 5
   R1*2/2 | % 6
   R1*2/2 | % 7
-  r2 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 8
+  r2 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 8
   \break
   \mark \default sn4 r4 sn4 sn4 | % 9
   r4 sn4 sn8 sn8 sn8 sn8 | % 10
@@ -4099,7 +4099,7 @@
   sn4 r4 sn8 sn8 sn4 | % 13
   sn4 r4 sn4 sn4 | % 14
   r4 sn4 sn8 sn8 sn8 sn8 | % 15
-  sn4 r4 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 16
+  sn4 r4 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 16
   \break
   \mark \default r4 sn4 r4 sn4 | % 17
   sn4 r8 sn8 sn4 sn4 | % 18
@@ -4108,7 +4108,7 @@
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 21
   sn4 sn4 sn4 sn4 | % 22
   sn4 r8 sn8 sn4 sn4 | % 23
-  r8 sn8 r8 sn8 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 24
+  r8 sn8 r8 sn8 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 24
   \break
   \mark \default r4 sn4 r4 sn4 | % 25
   sn4 r4 sn4 sn4 | % 26
@@ -4117,8 +4117,8 @@
   sn4 sn4 sn4 sn4 | % 29
   sn4 r4 sn4 sn4 | % 30
   sn4 r8 sn8 sn4 sn4 | % 31
-  \slashedGrace sn8 sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
+  \acciaccatura sn8 sn4-> r4 r2 | % 32
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
   s1*2/2 | % 2
   s1*2/2 | % 3
   s1*2/2 | % 4
@@ -4188,14 +4188,14 @@
  } }
 
 \bookpart {  \header { title = "No. 41" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 41" opus = "Snare: a steady two-step pulse. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Also in this example: a drag. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 2 = 50 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 41" opus = "Snare: a steady two-step pulse. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Also in this example: a drag. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 2 = 50 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
   R1*4/4 | % 5
   R1*4/4 | % 6
   R1*4/4 | % 7
-  r2 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 8
+  r2 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 8
   \break
   \mark \default r4 sn4 r4 sn4 | % 9
   sn4 r4 sn4 sn4 | % 10
@@ -4204,7 +4204,7 @@
   r4 sn4 sn8 sn8 sn8 sn8 | % 13
   sn4 r4 sn8 sn8 sn4 | % 14
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 15
-  r4 sn4 sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 16
+  r4 sn4 sn4^\markup { \tiny "R" } \appoggiatura { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 16
   \break
   \mark \default r4 sn4 r4 sn4 | % 17
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 18
@@ -4213,17 +4213,17 @@
   sn4 r8 sn8 sn4 sn4 | % 21
   r4 sn4 sn8 sn8 sn8 sn8 | % 22
   r4 sn4 r4 sn4 | % 23
-  sn4 r8 sn8 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 24
+  sn4 r8 sn8 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 24
   \break
   \mark \default sn4-> sn4 sn4-> sn4 | % 25
   sn4-> r4 sn8 sn8 sn4-> | % 26
   sn8 sn8 sn4-> sn8 sn8 sn4-> | % 27
-  sn4-> r4 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 28
+  sn4-> r4 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 28
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 29
   sn8-> sn8 sn8 sn8 sn8-> sn8 sn8 sn8 | % 30
   r4 sn4-> r4 sn4-> | % 31
   sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -4291,7 +4291,7 @@
   s1^\markup { \italic "rit." }
   s1\!\mp } } >>
  }
-\score { \header { piece = "No. 42" opus = "Snare: quiet, long strokes under the melody. Focus: a 5-stroke roll: two double strokes and an accented final note, written as four sixteenths and an accent. Also in this example: a smooth, closed (buzz) roll, a drag. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Andante" 4 = 62 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 42" opus = "Snare: quiet, long strokes under the melody. Focus: a 5-stroke roll: two double strokes and an accented final note, written as four sixteenths and an accent. Also in this example: a smooth, closed (buzz) roll, a drag. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Andante" 4 = 62 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -4316,7 +4316,7 @@
   sn4 r4 sn8 sn8 sn4 | % 21
   r4 sn4 sn8 sn8 sn8 sn8 | % 22
   sn4 r8 sn8 sn4 sn4 | % 23
-  sn4 r4 sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 24
+  sn4 r4 sn4^\markup { \tiny "R" } \appoggiatura { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 24
   \break
   \mark \default r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 25
   sn4 r8 sn8 sn4 sn4 | % 26
@@ -4326,7 +4326,7 @@
   r4 sn4 sn8 sn8 sn8 sn8 | % 30
   sn4 r4 sn4 sn4 | % 31
   sn1:32-> | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -4396,7 +4396,7 @@
  } }
 
 \bookpart {  \header { title = "No. 43" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 43" opus = "Snare: quiet, long strokes under the melody. Focus: a 5-stroke roll: two double strokes and an accented final note, written as four sixteenths and an accent. Also in this example: a drag, a flam. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 3/4 \tempo "Andante" 4 = 76 \mark \default R1*3/4 | % 1
+\score { \header { piece = "No. 43" opus = "Snare: quiet, long strokes under the melody. Focus: a 5-stroke roll: two double strokes and an accented final note, written as four sixteenths and an accent. Also in this example: a drag, a flam. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 3/4 \tempo "Andante" 4 = 76 \mark \default R1*3/4 | % 1
   R1*3/4 | % 2
   R1*3/4 | % 3
   R1*3/4 | % 4
@@ -4412,7 +4412,7 @@
   sn4 r4 sn8 sn8 | % 13
   r4 sn4 sn8 sn8 | % 14
   r4 sn8 sn8 sn4 | % 15
-  sn4 sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 16
+  sn4 sn4^\markup { \tiny "R" } \appoggiatura { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 16
   \break
   \mark \default r4 sn4 sn4 | % 17
   sn4 sn4 sn4 | % 18
@@ -4430,8 +4430,8 @@
   sn8 sn8 sn4 sn4 | % 29
   sn4 sn4 sn4 | % 30
   r4 sn8 sn8 sn4 | % 31
-  \slashedGrace sn8 sn4-> r4 r4 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 s1*3/4 | % 1
+  \acciaccatura sn8 sn4-> r4 r4 | % 32
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 s1*3/4 | % 1
   s1*3/4 | % 2
   s1*3/4 | % 3
   s1*3/4 | % 4
@@ -4499,10 +4499,10 @@
   s2.^\markup { \italic "rit." }
   s2.\!\mp } } >>
  }
-\score { \header { piece = "No. 44" opus = "Snare: a steady two-step pulse. Focus: a drag: two quick grace notes before the main note; keep the two small notes soft and close, then play the main note strongly. Also in this example: a 5-stroke roll. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Tempo di marcia" 4 = 112 \mark \default sn8 sn8 sn4-> sn8 sn8 sn4-> | % 1
+\score { \header { piece = "No. 44" opus = "Snare: a steady two-step pulse. Focus: a drag: two quick grace notes before the main note; keep the two small notes soft and close, then play the main note strongly. Also in this example: a 5-stroke roll. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Tempo di marcia" 4 = 112 \mark \default sn8 sn8 sn4-> sn8 sn8 sn4-> | % 1
   sn4-> r8 sn8 sn4-> sn4 | % 2
   sn8-> sn8 sn8 sn8 sn8-> sn8 sn8 sn8 | % 3
-  sn4-> r8 sn8 sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 4
+  sn4-> r8 sn8 sn4^\markup { \tiny "R" } \appoggiatura { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 4
   sn4-> r4 sn4 sn4 | % 5
   sn4-> r8 sn8 sn4-> sn4 | % 6
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 7
@@ -4515,12 +4515,12 @@
   sn4 sn4 sn4 sn4 | % 13
   sn4-> r4 sn8 sn8 sn4-> | % 14
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 15
-  sn4-> r4 sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 16
+  sn4-> r4 sn4^\markup { \tiny "R" } \appoggiatura { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 16
   \break
   \mark \default sn4-> sn4 sn4-> sn4 | % 17
   sn4-> r8 sn8 sn4-> sn4 | % 18
   sn8 sn8 sn4-> sn8 sn8 sn4-> | % 19
-  sn4-> r8 sn8 sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 20
+  sn4-> r8 sn8 sn4^\markup { \tiny "R" } \appoggiatura { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 20
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 21
   sn4-> r4 sn8 sn8 sn4-> | % 22
   sn4-> r8 sn8 sn4-> sn4 | % 23
@@ -4534,7 +4534,7 @@
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 30
   sn4-> r4 sn8 sn8 sn4-> | % 31
   sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd4 bd4 bd2 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd4 bd4 bd2 | % 1
   bd2 bd4 bd4 | % 2
   bd4 bd4 bd2 | % 3
   bd1 | % 4
@@ -4604,7 +4604,7 @@
  } }
 
 \bookpart {  \header { title = "No. 45" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 45" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Also in this example: a drag. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "Moderato" 4 = 98 \mark \default R1*2/2 | % 1
+\score { \header { piece = "No. 45" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Also in this example: a drag. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "Moderato" 4 = 98 \mark \default R1*2/2 | % 1
   R1*2/2 | % 2
   R1*2/2 | % 3
   R1*2/2 | % 4
@@ -4620,7 +4620,7 @@
   sn4 r8 sn8 sn4 sn4 | % 13
   sn4 sn4 sn4 sn4 | % 14
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 15
-  sn4 r8 sn8 sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 16
+  sn4 r8 sn8 sn4^\markup { \tiny "R" } \appoggiatura { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 16
   \break
   \mark \default r4 sn4 r4 sn4 | % 17
   sn4 r4 sn4 sn4 | % 18
@@ -4639,7 +4639,7 @@
   r4 sn4 r4 sn4 | % 30
   r4 sn4 sn8 sn8 sn8 sn8 | % 31
   sn1:32-> | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
   s1*2/2 | % 2
   s1*2/2 | % 3
   s1*2/2 | % 4
@@ -4707,10 +4707,10 @@
   s1^\markup { \italic "rit." }
   s1\!\mp } } >>
  }
-\score { \header { piece = "No. 46" opus = "Snare: a bouncy, dancing pulse. Focus: a drag: two quick grace notes before the main note; keep the two small notes soft and close, then play the main note strongly. Also in this example: a 5-stroke roll, a flam. Bass drum: the first beat of each group." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 6/8 \tempo "Allegro" 4. = 68 \mark \default sn8-> sn8 sn8 sn8-> sn8 sn8 | % 1
+\score { \header { piece = "No. 46" opus = "Snare: a bouncy, dancing pulse. Focus: a drag: two quick grace notes before the main note; keep the two small notes soft and close, then play the main note strongly. Also in this example: a 5-stroke roll, a flam. Bass drum: the first beat of each group." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 6/8 \tempo "Allegro" 4. = 68 \mark \default sn8-> sn8 sn8 sn8-> sn8 sn8 | % 1
   sn4.-> sn8 sn8 sn8 | % 2
   sn8-> sn8 sn8 sn4.-> | % 3
-  sn4.-> sn8^\markup { \tiny "R" } sn8^\markup { \tiny "L" } \grace { sn32[ sn32] } sn8->^\markup { \tiny "llR" } | % 4
+  sn4.-> sn8^\markup { \tiny "R" } sn8^\markup { \tiny "L" } \appoggiatura { sn32[ sn32] } sn8->^\markup { \tiny "llR" } | % 4
   sn8-> sn8 sn8 sn8-> sn8 sn8 | % 5
   sn4.-> sn8 sn8 sn8 | % 6
   sn8-> sn8 sn8 sn4.-> | % 7
@@ -4723,12 +4723,12 @@
   r4. sn4. | % 13
   sn4. sn4. | % 14
   sn4. sn8 sn8 sn8 | % 15
-  r4. sn8^\markup { \tiny "R" } sn8^\markup { \tiny "L" } \grace { sn32[ sn32] } sn8->^\markup { \tiny "llR" } | % 16
+  r4. sn8^\markup { \tiny "R" } sn8^\markup { \tiny "L" } \appoggiatura { sn32[ sn32] } sn8->^\markup { \tiny "llR" } | % 16
   \break
   \mark \default sn8-> sn8 sn8 sn8-> sn8 sn8 | % 17
   sn4.-> sn8 sn8 sn8 | % 18
   sn8-> sn8 sn8 sn4.-> | % 19
-  sn4.-> sn8^\markup { \tiny "R" } sn8^\markup { \tiny "L" } \grace { sn32[ sn32] } sn8->^\markup { \tiny "llR" } | % 20
+  sn4.-> sn8^\markup { \tiny "R" } sn8^\markup { \tiny "L" } \appoggiatura { sn32[ sn32] } sn8->^\markup { \tiny "llR" } | % 20
   sn8-> sn8 sn8 sn8-> sn8 sn8 | % 21
   sn4.-> sn8 sn8 sn8 | % 22
   sn8-> sn8 sn8 sn4.-> | % 23
@@ -4741,8 +4741,8 @@
   sn8-> sn8 sn8 sn8-> sn8 sn8 | % 29
   sn4.-> sn8 sn8 sn8 | % 30
   sn8-> sn8 sn8 sn4.-> | % 31
-  \slashedGrace sn8 sn4.-> r4. | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 6/8 bd4. bd4. | % 1
+  \acciaccatura sn8 sn4.-> r4. | % 32
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 6/8 bd4. bd4. | % 1
   bd4. bd4 bd8 | % 2
   bd4. bd4. | % 3
   bd4. bd8 bd8 r8 | % 4
@@ -4812,7 +4812,7 @@
  } }
 
 \bookpart {  \header { title = "No. 47" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 47" opus = "Snare: a light, rolling pulse (swing the eighth notes). Focus: even strokes, clear accents and clean entrances. Bass drum: feather the beats, very light." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo \markup { \bold "Swing!" \concat { "(" \note {8} #UP \note {8} #UP " = " \note {4} #UP \raise #1 \tiny "3" \note {8} #UP ")" } } 4 = 102 \mark \default r4 sn4 r4 sn4 | % 1
+\score { \header { piece = "No. 47" opus = "Snare: a light, rolling pulse (swing the eighth notes). Focus: even strokes, clear accents and clean entrances. Bass drum: feather the beats, very light." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo \markup { \bold "Swing!" \concat { "(" \note {8} #UP \note {8} #UP " = " \note {4} #UP \raise #1 \tiny "3" \note {8} #UP ")" } } 4 = 102 \mark \default r4 sn4 r4 sn4 | % 1
   r4 sn4 r4 sn4 | % 2
   r4 sn4 r4 sn4-> | % 3
   r4 sn4 r4 \tuplet 3/2 { sn8^\markup { \tiny "R" } sn8^\markup { \tiny "L" } sn8->^\markup { \tiny "R" } } | % 4
@@ -4847,7 +4847,7 @@
   r4 sn4 r4 sn4 | % 30
   r4 sn4 r4 sn4-> | % 31
   sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd4 bd4 bd4 bd4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd4 bd4 bd4 bd4 | % 1
   bd4 bd4 bd4 bd4 | % 2
   bd4 bd4 bd4 bd4 | % 3
   bd4 bd4 bd4 bd4 | % 4
@@ -4915,7 +4915,7 @@
   s1^\markup { \italic "rit." }
   s1\!\mp } } >>
  }
-\score { \header { piece = "No. 48" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Also in this example: a drag. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Adagio" 4 = 62 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 48" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Also in this example: a drag. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Adagio" 4 = 62 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -4931,7 +4931,7 @@
   sn4 r4 sn4 sn4 | % 13
   r4 sn4 sn8 sn8 sn8 sn8 | % 14
   r4 sn4 r4 sn4 | % 15
-  sn4 r4 sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 16
+  sn4 r4 sn4^\markup { \tiny "R" } \appoggiatura { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 16
   \break
   \mark \default r4 sn4 r4 sn4 | % 17
   r4 sn4 sn8 sn8 sn8 sn8 | % 18
@@ -4950,7 +4950,7 @@
   r4 sn4 sn8 sn8 sn8 sn8 | % 30
   sn4 r4 sn4 sn4 | % 31
   sn1:32-> | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -5020,7 +5020,7 @@
  } }
 
 \bookpart {  \header { title = "No. 49" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 49" opus = "Snare: quiet, long strokes under the melody. Focus: a 5-stroke roll: two double strokes and an accented final note, written as four sixteenths and an accent. Also in this example: a drag, a flam. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "Allegro" 4 = 100 \mark \default R1*2/2 | % 1
+\score { \header { piece = "No. 49" opus = "Snare: quiet, long strokes under the melody. Focus: a 5-stroke roll: two double strokes and an accented final note, written as four sixteenths and an accent. Also in this example: a drag, a flam. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "Allegro" 4 = 100 \mark \default R1*2/2 | % 1
   R1*2/2 | % 2
   R1*2/2 | % 3
   R1*2/2 | % 4
@@ -5036,7 +5036,7 @@
   sn4 r4 sn8 sn8 sn4 | % 13
   sn4 r8 sn8 sn4 sn4 | % 14
   sn4 r4 sn4 sn4 | % 15
-  sn4 r4 sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 16
+  sn4 r4 sn4^\markup { \tiny "R" } \appoggiatura { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 16
   \break
   \mark \default r4 sn4 r4 sn4 | % 17
   sn4 sn4 sn4 sn4 | % 18
@@ -5054,8 +5054,8 @@
   sn4 r8 sn8 sn4 sn4 | % 29
   sn4 r4 sn4 sn4 | % 30
   sn4 r4 sn8 sn8 sn4 | % 31
-  \slashedGrace sn8 sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
+  \acciaccatura sn8 sn4-> r4 r2 | % 32
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
   s1*2/2 | % 2
   s1*2/2 | % 3
   s1*2/2 | % 4
@@ -5123,14 +5123,14 @@
   s1^\markup { \italic "rit." }
   s1\!\mp } } >>
  }
-\score { \header { piece = "No. 50" opus = "Snare: quiet, long strokes under the melody. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Also in this example: a smooth, closed (buzz) roll, a drag. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 4 = 64 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 50" opus = "Snare: quiet, long strokes under the melody. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Also in this example: a smooth, closed (buzz) roll, a drag. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 4 = 64 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
   R1*4/4 | % 5
   R1*4/4 | % 6
   R1*4/4 | % 7
-  r2 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 8
+  r2 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 8
   \break
   \mark \default r4 sn4 r4 sn4 | % 9
   sn4 r8 sn8 sn4 sn4 | % 10
@@ -5148,7 +5148,7 @@
   sn4 r4 sn4 sn4 | % 21
   sn4 r8 sn8 sn4 sn4 | % 22
   sn4 r4 sn8 sn8 sn4 | % 23
-  sn4 r4 sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 24
+  sn4 r4 sn4^\markup { \tiny "R" } \appoggiatura { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 24
   \break
   \mark \default sn4 sn4 sn4 sn4 | % 25
   sn4 r4 sn4 sn4 | % 26
@@ -5158,7 +5158,7 @@
   sn4 r8 sn8 sn4 sn4 | % 30
   sn4 r4 sn4 sn4 | % 31
   sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -5228,14 +5228,14 @@
  } }
 
 \bookpart {  \header { title = "No. 51" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 51" opus = "Snare: a bouncy, dancing pulse. Focus: a drag: two quick grace notes before the main note; keep the two small notes soft and close, then play the main note strongly. Also in this example: a flam, a smooth, closed (buzz) roll. Bass drum: the first beat of each group." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 6/8 \tempo "Jig tempo" 4. = 60 \mark \default sn8-> sn8 sn8 sn8-> sn8 sn8 | % 1
+\score { \header { piece = "No. 51" opus = "Snare: a bouncy, dancing pulse. Focus: a drag: two quick grace notes before the main note; keep the two small notes soft and close, then play the main note strongly. Also in this example: a flam, a smooth, closed (buzz) roll. Bass drum: the first beat of each group." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 6/8 \tempo "Jig tempo" 4. = 60 \mark \default sn8-> sn8 sn8 sn8-> sn8 sn8 | % 1
   sn4.-> sn8 sn8 sn8 | % 2
   sn8-> sn8 sn8 sn4.-> | % 3
-  sn4.-> sn8^\markup { \tiny "R" } sn8^\markup { \tiny "L" } \grace { sn32[ sn32] } sn8->^\markup { \tiny "llR" } | % 4
+  sn4.-> sn8^\markup { \tiny "R" } sn8^\markup { \tiny "L" } \appoggiatura { sn32[ sn32] } sn8->^\markup { \tiny "llR" } | % 4
   sn8-> sn8 sn8 sn8-> sn8 sn8 | % 5
   sn4.-> sn8 sn8 sn8 | % 6
   sn8-> sn8 sn8 sn4.-> | % 7
-  r4 sn16 sn16 \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \slashedGrace sn8 sn8->^\markup { \tiny "lR" } | % 8
+  r4 sn16 sn16 \acciaccatura sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \acciaccatura sn8 sn8->^\markup { \tiny "lR" } | % 8
   \break
   \mark \default r4. sn4. | % 9
   sn4. sn4. | % 10
@@ -5244,26 +5244,26 @@
   r4. sn4. | % 13
   sn4. sn4. | % 14
   sn4. sn8 sn8 sn8 | % 15
-  r4. sn8^\markup { \tiny "R" } sn8^\markup { \tiny "L" } \grace { sn32[ sn32] } sn8->^\markup { \tiny "llR" } | % 16
+  r4. sn8^\markup { \tiny "R" } sn8^\markup { \tiny "L" } \appoggiatura { sn32[ sn32] } sn8->^\markup { \tiny "llR" } | % 16
   \break
   \mark \default sn8-> sn8 sn8 sn8-> sn8 sn8 | % 17
   sn4.-> sn8 sn8 sn8 | % 18
   sn8-> sn8 sn8 sn4.-> | % 19
-  sn4.-> sn8^\markup { \tiny "R" } sn8^\markup { \tiny "L" } \grace { sn32[ sn32] } sn8->^\markup { \tiny "llR" } | % 20
+  sn4.-> sn8^\markup { \tiny "R" } sn8^\markup { \tiny "L" } \appoggiatura { sn32[ sn32] } sn8->^\markup { \tiny "llR" } | % 20
   sn8-> sn8 sn8 sn8-> sn8 sn8 | % 21
   sn4.-> sn8 sn8 sn8 | % 22
   sn8-> sn8 sn8 sn4.-> | % 23
-  r4 sn16 sn16 \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \slashedGrace sn8 sn8->^\markup { \tiny "lR" } | % 24
+  r4 sn16 sn16 \acciaccatura sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \acciaccatura sn8 sn8->^\markup { \tiny "lR" } | % 24
   \break
   \mark \default sn8-> sn8 sn8 sn8-> sn8 sn8 | % 25
   sn4.-> sn8 sn8 sn8 | % 26
   sn8-> sn8 sn8 sn4.-> | % 27
-  sn4.-> \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \slashedGrace sn8 sn8->^\markup { \tiny "lR" } | % 28
+  sn4.-> \acciaccatura sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \acciaccatura sn8 sn8->^\markup { \tiny "lR" } | % 28
   sn8-> sn8 sn8 sn8-> sn8 sn8 | % 29
   sn4.-> sn8 sn8 sn8 | % 30
   sn8-> sn8 sn8 sn4.-> | % 31
   sn2.:32-> | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 6/8 bd4. bd4. | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 6/8 bd4. bd4. | % 1
   bd4. bd4 bd8 | % 2
   bd4. bd4. | % 3
   bd4. bd8 bd8 r8 | % 4
@@ -5331,7 +5331,7 @@
   s2.^\markup { \italic "rit." }
   s2.\!\mp } } >>
  }
-\score { \header { piece = "No. 52" opus = "Snare: a light, rolling pulse (swing the eighth notes). Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Bass drum: feather the beats, very light." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Easy swing" 4 = 124 \mark \default r4 sn4 r4 sn4 | % 1
+\score { \header { piece = "No. 52" opus = "Snare: a light, rolling pulse (swing the eighth notes). Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Bass drum: feather the beats, very light." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Easy swing" 4 = 124 \mark \default r4 sn4 r4 sn4 | % 1
   r4 sn4 r4 sn4 | % 2
   r4 sn4 r4 sn4-> | % 3
   r4 sn4 \tuplet 3/2 { sn4^\markup { \tiny "R" } sn4^\markup { \tiny "L" } sn4->^\markup { \tiny "R" } } | % 4
@@ -5365,8 +5365,8 @@
   r4 sn4 r4 sn4 | % 29
   r4 sn4 r4 sn4 | % 30
   r4 sn4 r4 sn4-> | % 31
-  \slashedGrace sn8 sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd4 bd4 bd4 bd4 | % 1
+  \acciaccatura sn8 sn4-> r4 r2 | % 32
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd4 bd4 bd4 bd4 | % 1
   bd4 bd4 bd4 bd4 | % 2
   bd4 bd4 bd4 bd4 | % 3
   bd4 bd4 bd4 bd4 | % 4
@@ -5436,7 +5436,7 @@
  } }
 
 \bookpart {  \header { title = "No. 53" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 53" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Also in this example: a drag. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 4 = 72 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 53" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Also in this example: a drag. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 4 = 72 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -5452,7 +5452,7 @@
   r4 sn4 r4 sn4 | % 13
   sn4 r8 sn8 sn4 sn4 | % 14
   r4 sn4 sn8 sn8 sn8 sn8 | % 15
-  r4 sn4 sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 16
+  r4 sn4 sn4^\markup { \tiny "R" } \appoggiatura { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 16
   \break
   \mark \default r4 sn4 r4 sn4 | % 17
   sn4 r4 sn4 sn4 | % 18
@@ -5471,7 +5471,7 @@
   r4 sn4 r4 sn4 | % 30
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 31
   sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -5539,7 +5539,7 @@
   s1^\markup { \italic "rit." }
   s1\!\mp } } >>
  }
-\score { \header { piece = "No. 54" opus = "Snare: an even pulse that never rushes. Focus: a 5-stroke roll: two double strokes and an accented final note, written as four sixteenths and an accent. Also in this example: a smooth, closed (buzz) roll, a drag. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/4 \tempo "Allegretto" 4 = 86 \mark \default R1*2/4 | % 1
+\score { \header { piece = "No. 54" opus = "Snare: an even pulse that never rushes. Focus: a 5-stroke roll: two double strokes and an accented final note, written as four sixteenths and an accent. Also in this example: a smooth, closed (buzz) roll, a drag. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/4 \tempo "Allegretto" 4 = 86 \mark \default R1*2/4 | % 1
   R1*2/4 | % 2
   R1*2/4 | % 3
   R1*2/4 | % 4
@@ -5564,7 +5564,7 @@
   sn4 sn8 sn8 | % 21
   r4 sn8 sn8 | % 22
   sn8 sn8 sn4 | % 23
-  sn4 \grace { sn32[ sn32] } sn4->^\markup { \tiny "llR" } | % 24
+  sn4 \appoggiatura { sn32[ sn32] } sn4->^\markup { \tiny "llR" } | % 24
   \break
   \mark \default r4 sn4 | % 25
   sn8 sn8 sn4 | % 26
@@ -5574,7 +5574,7 @@
   r4 sn8 sn8 | % 30
   sn4 sn4 | % 31
   sn2:32-> | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/4 s1*2/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/4 s1*2/4 | % 1
   s1*2/4 | % 2
   s1*2/4 | % 3
   s1*2/4 | % 4
@@ -5644,7 +5644,7 @@
  } }
 
 \bookpart {  \header { title = "No. 55" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 55" opus = "Snare: quiet, long strokes under the melody. Focus: a 5-stroke roll: two double strokes and an accented final note, written as four sixteenths and an accent. Also in this example: a drag, a flam. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Allegro" 4 = 82 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 55" opus = "Snare: quiet, long strokes under the melody. Focus: a 5-stroke roll: two double strokes and an accented final note, written as four sixteenths and an accent. Also in this example: a drag, a flam. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Allegro" 4 = 82 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -5660,7 +5660,7 @@
   r4 sn4 sn8 sn8 sn8 sn8 | % 13
   sn4 sn4 sn4 sn4 | % 14
   sn4 r8 sn8 sn4 sn4 | % 15
-  r4 sn4 sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 16
+  r4 sn4 sn4^\markup { \tiny "R" } \appoggiatura { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 16
   \break
   \mark \default r4 sn4 r4 sn4 | % 17
   r4 sn4 r4 sn4 | % 18
@@ -5678,8 +5678,8 @@
   r4 sn4 sn8 sn8 sn8 sn8 | % 29
   sn4 r4 sn8 sn8 sn4 | % 30
   r4 sn4 r4 sn4 | % 31
-  \slashedGrace sn8 sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+  \acciaccatura sn8 sn4-> r4 r2 | % 32
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -5747,7 +5747,7 @@
   s1^\markup { \italic "rit." }
   s1\!\mp } } >>
  }
-\score { \header { piece = "No. 56" opus = "Snare: quiet, long strokes under the melody. Focus: a 5-stroke roll: two double strokes and an accented final note, written as four sixteenths and an accent. Also in this example: a drag. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "Moderato" 4 = 60 \mark \default R1*2/2 | % 1
+\score { \header { piece = "No. 56" opus = "Snare: quiet, long strokes under the melody. Focus: a 5-stroke roll: two double strokes and an accented final note, written as four sixteenths and an accent. Also in this example: a drag. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "Moderato" 4 = 60 \mark \default R1*2/2 | % 1
   R1*2/2 | % 2
   R1*2/2 | % 3
   R1*2/2 | % 4
@@ -5763,7 +5763,7 @@
   sn4 r8 sn8 sn4 sn4 | % 13
   sn4 r4 sn8 sn8 sn4 | % 14
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 15
-  sn4 r8 sn8 sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 16
+  sn4 r8 sn8 sn4^\markup { \tiny "R" } \appoggiatura { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 16
   \break
   \tempo "Più mosso" 4 = 64 \mark \default r4 sn4 r4 sn4 | % 17
   r4 sn4 r4 sn4 | % 18
@@ -5782,7 +5782,7 @@
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 30
   sn4 r8 sn8 sn4 sn4 | % 31
   sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
   s1*2/2 | % 2
   s1*2/2 | % 3
   s1*2/2 | % 4
@@ -5852,10 +5852,10 @@
  } }
 
 \bookpart {  \header { title = "No. 57" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 57" opus = "Snare: a steady two-step pulse. Focus: a drag: two quick grace notes before the main note; keep the two small notes soft and close, then play the main note strongly. Also in this example: a smooth, closed (buzz) roll. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "March" 4 = 114 \mark \default sn8-> sn8 sn8 sn8 sn8-> sn8 sn8 sn8 | % 1
+\score { \header { piece = "No. 57" opus = "Snare: a steady two-step pulse. Focus: a drag: two quick grace notes before the main note; keep the two small notes soft and close, then play the main note strongly. Also in this example: a smooth, closed (buzz) roll. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "March" 4 = 114 \mark \default sn8-> sn8 sn8 sn8 sn8-> sn8 sn8 sn8 | % 1
   sn4-> r4 sn8 sn8 sn4-> | % 2
   sn4-> r4 sn4 sn4 | % 3
-  sn4-> r4 sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 4
+  sn4-> r4 sn4^\markup { \tiny "R" } \appoggiatura { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 4
   sn4 sn4 sn4 sn4 | % 5
   sn8 sn8 sn4-> sn8 sn8 sn4-> | % 6
   r4 sn4 sn8 sn8 sn8 sn8 | % 7
@@ -5868,12 +5868,12 @@
   r4 sn4 sn8 sn8 sn8 sn8 | % 13
   r4 sn4-> r4 sn4-> | % 14
   sn4 sn4 sn4 sn4 | % 15
-  r4 sn4-> sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 16
+  r4 sn4-> sn4^\markup { \tiny "R" } \appoggiatura { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 16
   \break
   \mark \default sn4-> sn4 sn4-> sn4 | % 17
   sn8 sn8 sn4-> sn8 sn8 sn4-> | % 18
   sn4-> r4 sn4 sn4 | % 19
-  sn8 sn8 sn4-> sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 20
+  sn8 sn8 sn4-> sn4^\markup { \tiny "R" } \appoggiatura { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 20
   sn4-> r4 sn4 sn4 | % 21
   r4 sn4-> r4 sn4-> | % 22
   sn4 sn4 sn4 sn4 | % 23
@@ -5887,7 +5887,7 @@
   sn8-> sn8 sn8 sn8 sn8-> sn8 sn8 sn8 | % 30
   sn4-> r4 sn4 sn4 | % 31
   sn1:32-> | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 bd2 bd4 bd4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 bd2 bd4 bd4 | % 1
   bd2. bd4 | % 2
   bd2 bd4 bd4 | % 3
   bd4 bd4 bd2 | % 4
@@ -5955,7 +5955,7 @@
   s1^\markup { \italic "rit." }
   s1\!\mp } } >>
  }
-\score { \header { piece = "No. 58" opus = "Snare: quiet, long strokes under the melody. Focus: a 5-stroke roll: two double strokes and an accented final note, written as four sixteenths and an accent. Also in this example: a smooth, closed (buzz) roll, a drag. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 3/4 \tempo "Andante" 4 = 62 \mark \default R1*3/4 | % 1
+\score { \header { piece = "No. 58" opus = "Snare: quiet, long strokes under the melody. Focus: a 5-stroke roll: two double strokes and an accented final note, written as four sixteenths and an accent. Also in this example: a smooth, closed (buzz) roll, a drag. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 3/4 \tempo "Andante" 4 = 62 \mark \default R1*3/4 | % 1
   R1*3/4 | % 2
   R1*3/4 | % 3
   R1*3/4 | % 4
@@ -5980,7 +5980,7 @@
   sn4 r4 sn8 sn8 | % 21
   sn4 sn4 sn4 | % 22
   sn8 sn8 sn4 sn4 | % 23
-  sn4 sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 24
+  sn4 sn4^\markup { \tiny "R" } \appoggiatura { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 24
   \break
   \mark \default sn4 r4 sn8 sn8 | % 25
   r4 sn8 sn8 sn4 | % 26
@@ -5989,8 +5989,8 @@
   sn4 sn4 sn4 | % 29
   sn4 r4 sn8 sn8 | % 30
   sn8 sn8 sn4 sn4 | % 31
-  \slashedGrace sn8 sn4-> r4 r4 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 s1*3/4 | % 1
+  \acciaccatura sn8 sn4-> r4 r4 | % 32
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 s1*3/4 | % 1
   s1*3/4 | % 2
   s1*3/4 | % 3
   s1*3/4 | % 4
@@ -6060,7 +6060,7 @@
  } }
 
 \bookpart {  \header { title = "No. 59" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 59" opus = "Snare: quiet, long strokes under the melody. Focus: a 5-stroke roll: two double strokes and an accented final note, written as four sixteenths and an accent. Also in this example: a smooth, closed (buzz) roll, a drag. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Allegretto" 4 = 80 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 59" opus = "Snare: quiet, long strokes under the melody. Focus: a 5-stroke roll: two double strokes and an accented final note, written as four sixteenths and an accent. Also in this example: a smooth, closed (buzz) roll, a drag. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Allegretto" 4 = 80 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -6085,7 +6085,7 @@
   sn4 r4 sn8 sn8 sn4 | % 21
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 22
   r4 sn4 r4 sn4 | % 23
-  sn4 r4 sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 24
+  sn4 r4 sn4^\markup { \tiny "R" } \appoggiatura { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 24
   \break
   \mark \default r4 sn4 sn8 sn8 sn8 sn8 | % 25
   r4 sn4 r4 sn4 | % 26
@@ -6095,7 +6095,7 @@
   r4 sn4 sn8 sn8 sn8 sn8 | % 30
   r4 sn4 r4 sn4 | % 31
   sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -6163,7 +6163,7 @@
   s1^\markup { \italic "rit." }
   s1\!\mp } } >>
  }
-\score { \header { piece = "No. 60" opus = "Snare: a light, rolling pulse (swing the eighth notes). Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: feather the beats, very light." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Medium swing" 4 = 106 \mark \default r4 sn4 r4 sn4 | % 1
+\score { \header { piece = "No. 60" opus = "Snare: a light, rolling pulse (swing the eighth notes). Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: feather the beats, very light." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Medium swing" 4 = 106 \mark \default r4 sn4 r4 sn4 | % 1
   r4 sn4 r4 sn4 | % 2
   r4 sn4 r4 sn4-> | % 3
   r4 sn4 \tuplet 3/2 { sn8^\markup { \tiny "R" } sn8^\markup { \tiny "L" } sn8^\markup { \tiny "R" } } sn4->^\markup { \tiny "L" } | % 4
@@ -6198,7 +6198,7 @@
   r4 sn4 r4 sn4 | % 30
   r4 sn4 r4 sn4-> | % 31
   sn1:32-> | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd4 bd4 bd4 bd4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd4 bd4 bd4 bd4 | % 1
   bd4 bd4 bd4 bd4 | % 2
   bd4 bd4 bd4 bd4 | % 3
   bd4 bd4 bd4 bd4 | % 4
@@ -6268,14 +6268,14 @@
  } }
 
 \bookpart {  \header { title = "No. 61" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 61" opus = "Snare: a bouncy, dancing pulse. Focus: flam taps: a flam, then a single tap, with hands alternating; keep the taps lighter than the flams. Also in this example: a drag, a smooth, closed (buzz) roll. Bass drum: the first beat of each group." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 6/8 \tempo "Allegro" 4. = 70 \mark \default sn8-> sn8 sn8 sn8-> sn8 sn8 | % 1
+\score { \header { piece = "No. 61" opus = "Snare: a bouncy, dancing pulse. Focus: flam taps: a flam, then a single tap, with hands alternating; keep the taps lighter than the flams. Also in this example: a drag, a smooth, closed (buzz) roll. Bass drum: the first beat of each group." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 6/8 \tempo "Allegro" 4. = 70 \mark \default sn8-> sn8 sn8 sn8-> sn8 sn8 | % 1
   sn4.-> sn8 sn8 sn8 | % 2
   sn8-> sn8 sn8 sn4.-> | % 3
-  sn4.-> \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \slashedGrace sn8 sn8^\markup { \tiny "rL" } | % 4
+  sn4.-> \acciaccatura sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \acciaccatura sn8 sn8^\markup { \tiny "rL" } | % 4
   sn8-> sn8 sn8 sn8-> sn8 sn8 | % 5
   sn4.-> sn8 sn8 sn8 | % 6
   sn8-> sn8 sn8 sn4.-> | % 7
-  r4 sn16 sn16 sn8^\markup { \tiny "R" } sn8^\markup { \tiny "L" } \grace { sn32[ sn32] } sn8->^\markup { \tiny "llR" } | % 8
+  r4 sn16 sn16 sn8^\markup { \tiny "R" } sn8^\markup { \tiny "L" } \appoggiatura { sn32[ sn32] } sn8->^\markup { \tiny "llR" } | % 8
   \break
   \mark \default r4. sn4. | % 9
   sn4. sn4. | % 10
@@ -6293,17 +6293,17 @@
   sn8-> sn8 sn8 sn8-> sn8 sn8 | % 21
   sn4.-> sn8 sn8 sn8 | % 22
   sn8-> sn8 sn8 sn4.-> | % 23
-  r4 sn16 sn16 \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \slashedGrace sn8 sn8^\markup { \tiny "rL" } | % 24
+  r4 sn16 sn16 \acciaccatura sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \acciaccatura sn8 sn8^\markup { \tiny "rL" } | % 24
   \break
   \mark \default sn8-> sn8 sn8 sn8-> sn8 sn8 | % 25
   sn4.-> sn8 sn8 sn8 | % 26
   sn8-> sn8 sn8 sn4.-> | % 27
-  sn4.-> \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \slashedGrace sn8 sn8^\markup { \tiny "rL" } | % 28
+  sn4.-> \acciaccatura sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \acciaccatura sn8 sn8^\markup { \tiny "rL" } | % 28
   sn8-> sn8 sn8 sn8-> sn8 sn8 | % 29
   sn4.-> sn8 sn8 sn8 | % 30
   sn8-> sn8 sn8 sn4.-> | % 31
-  \slashedGrace sn8 sn4.-> r4. | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 6/8 bd4. bd4. | % 1
+  \acciaccatura sn8 sn4.-> r4. | % 32
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 6/8 bd4. bd4. | % 1
   bd4. bd4 bd8 | % 2
   bd4. bd4. | % 3
   bd4. bd8 bd8 r8 | % 4
@@ -6371,19 +6371,19 @@
   s2.^\markup { \italic "rit." }
   s2.\!\mp } } >>
  }
-\score { \header { piece = "No. 62" opus = "Snare: a gentle lilt on beats 2 and 3. Focus: flam taps: a flam, then a single tap, with hands alternating; keep the taps lighter than the flams. Also in this example: a flam, a smooth, closed (buzz) roll. Bass drum: soft and round on beat 1 of every bar." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 3/4 \tempo "Tempo di valse" 4 = 108 \mark \default r4 sn4 sn4 | % 1
+\score { \header { piece = "No. 62" opus = "Snare: a gentle lilt on beats 2 and 3. Focus: flam taps: a flam, then a single tap, with hands alternating; keep the taps lighter than the flams. Also in this example: a flam, a smooth, closed (buzz) roll. Bass drum: soft and round on beat 1 of every bar." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 3/4 \tempo "Tempo di valse" 4 = 108 \mark \default r4 sn4 sn4 | % 1
   r4 sn4-> sn8 sn8 | % 2
   sn8 sn8 sn4 sn4-> | % 3
-  r4 \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \slashedGrace sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 4
+  r4 \acciaccatura sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \acciaccatura sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 4
   sn4-> r4 sn8 sn8 | % 5
   r4 sn8 sn8 sn4-> | % 6
   sn8 sn8 sn4 sn4-> | % 7
-  sn4-> \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 8
+  sn4-> \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 8
   \break
   \mark \default r4 sn4 sn4 | % 9
   r4 sn4 sn4 | % 10
   sn8 sn8 sn4 sn4-> | % 11
-  r4 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 12
+  r4 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 12
   sn4 sn4 sn4 | % 13
   sn8 sn8 sn4 sn4-> | % 14
   sn4-> r4 sn8 sn8 | % 15
@@ -6396,7 +6396,7 @@
   r4 sn4-> sn8 sn8 | % 21
   sn4-> r4 sn8 sn8 | % 22
   sn4 sn4 sn4 | % 23
-  r4 \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \slashedGrace sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 24
+  r4 \acciaccatura sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \acciaccatura sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 24
   \break
   \mark \default sn8 sn8 sn4 sn4 | % 25
   sn4 r4 sn8 sn8 | % 26
@@ -6406,7 +6406,7 @@
   r4 sn8 sn8 sn4 | % 30
   sn4 r4 sn8 sn8 | % 31
   sn4-> r4 r4 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 bd2. | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 bd2. | % 1
   bd2 bd4 | % 2
   bd2. | % 3
   bd4 r8 bd8 r4 | % 4
@@ -6476,7 +6476,7 @@
  } }
 
 \bookpart {  \header { title = "No. 63" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 63" opus = "Snare: quiet, long strokes under the melody. Focus: a 5-stroke roll: two double strokes and an accented final note, written as four sixteenths and an accent. Also in this example: a smooth, closed (buzz) roll, flam taps. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 3/4 \tempo "Adagio" 4 = 60 \mark \default R1*3/4 | % 1
+\score { \header { piece = "No. 63" opus = "Snare: quiet, long strokes under the melody. Focus: a 5-stroke roll: two double strokes and an accented final note, written as four sixteenths and an accent. Also in this example: a smooth, closed (buzz) roll, flam taps. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 3/4 \tempo "Adagio" 4 = 60 \mark \default R1*3/4 | % 1
   R1*3/4 | % 2
   R1*3/4 | % 3
   R1*3/4 | % 4
@@ -6501,7 +6501,7 @@
   sn8 sn8 sn4 sn4 | % 21
   r4 sn4 sn4 | % 22
   sn4 sn4 sn4 | % 23
-  sn8 sn8 \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \slashedGrace sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 24
+  sn8 sn8 \acciaccatura sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \acciaccatura sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 24
   \break
   \mark \default r4 sn4 sn4 | % 25
   sn4 sn4 sn4 | % 26
@@ -6511,7 +6511,7 @@
   r4 sn4 sn4 | % 30
   sn4 sn4 sn4 | % 31
   sn2.:32-> | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 s1*3/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 s1*3/4 | % 1
   s1*3/4 | % 2
   s1*3/4 | % 3
   s1*3/4 | % 4
@@ -6579,10 +6579,10 @@
   s2.^\markup { \italic "rit." }
   s2.\!\mp } } >>
  }
-\score { \header { piece = "No. 64" opus = "Snare: a light, even, off-beat dance. Focus: flam taps: a flam, then a single tap, with hands alternating; keep the taps lighter than the flams. Also in this example: a smooth, closed (buzz) roll, a flam. Bass drum: lock with the bass line, soft and short." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Bossa nova" 4 = 104 \mark \default ss4 r8 ss8 r4 ss4 | % 1
+\score { \header { piece = "No. 64" opus = "Snare: a light, even, off-beat dance. Focus: flam taps: a flam, then a single tap, with hands alternating; keep the taps lighter than the flams. Also in this example: a smooth, closed (buzz) roll, a flam. Bass drum: lock with the bass line, soft and short." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Bossa nova" 4 = 104 \mark \default ss4 r8 ss8 r4 ss4 | % 1
   r4 ss4 ss4 r4 | % 2
   ss4 r8 ss8 r4 ss4 | % 3
-  r4 ss4 \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \slashedGrace sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 4
+  r4 ss4 \acciaccatura sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \acciaccatura sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 4
   ss4 r8 ss8 r4 ss4 | % 5
   r4 ss4 ss4 r4 | % 6
   ss4 r8 ss8 r4 ss4 | % 7
@@ -6595,12 +6595,12 @@
   ss4 r8 ss8 r4 ss4 | % 13
   r4 ss4 ss4 r4 | % 14
   ss4 r8 ss8 r4 ss4 | % 15
-  r4 ss4 \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \slashedGrace sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 16
+  r4 ss4 \acciaccatura sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \acciaccatura sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 16
   \break
   \tempo "Più mosso" 4 = 112 \mark \default ss4 r8 ss8 r4 ss4 | % 17
   r4 ss4 ss4 r4 | % 18
   ss4 r8 ss8 r4 ss4 | % 19
-  r4 ss4 \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \slashedGrace sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 20
+  r4 ss4 \acciaccatura sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \acciaccatura sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 20
   ss4 r8 ss8 r4 ss4 | % 21
   r4 ss4 ss4 r4 | % 22
   ss4 r8 ss8 r4 ss4 | % 23
@@ -6613,8 +6613,8 @@
   ss4 r8 ss8 r4 ss4 | % 29
   r4 ss4 ss4 r4 | % 30
   ss4 r8 ss8 r4 ss4 | % 31
-  \slashedGrace sn8 sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd4 r8 bd8 bd4 r8 bd8 | % 1
+  \acciaccatura sn8 sn4-> r4 r2 | % 32
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd4 r8 bd8 bd4 r8 bd8 | % 1
   bd4 r8 bd8 bd4 bd4 | % 2
   bd4 r8 bd8 bd4 r8 bd8 | % 3
   bd4 r8 bd8 bd4 bd4 | % 4
@@ -6684,7 +6684,7 @@
  } }
 
 \bookpart {  \header { title = "No. 65" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 65" opus = "Snare: quiet, long strokes under the melody. Focus: a 5-stroke roll: two double strokes and an accented final note, written as four sixteenths and an accent. Also in this example: flam taps. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "Allegretto" 4 = 98 \mark \default R1*2/2 | % 1
+\score { \header { piece = "No. 65" opus = "Snare: quiet, long strokes under the melody. Focus: a 5-stroke roll: two double strokes and an accented final note, written as four sixteenths and an accent. Also in this example: flam taps. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "Allegretto" 4 = 98 \mark \default R1*2/2 | % 1
   R1*2/2 | % 2
   R1*2/2 | % 3
   R1*2/2 | % 4
@@ -6700,7 +6700,7 @@
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 13
   sn4 r4 sn4 sn4 | % 14
   r4 sn4 sn8 sn8 sn8 sn8 | % 15
-  r8 sn8 r8 sn8 \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \slashedGrace sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 16
+  r8 sn8 r8 sn8 \acciaccatura sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \acciaccatura sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 16
   \break
   \mark \default r4 sn4 r4 sn4 | % 17
   sn4 r4 sn4 sn4 | % 18
@@ -6719,7 +6719,7 @@
   r4 sn4 r4 sn4 | % 30
   sn4 r4 sn8 sn8 sn4 | % 31
   sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
   s1*2/2 | % 2
   s1*2/2 | % 3
   s1*2/2 | % 4
@@ -6787,7 +6787,7 @@
   s1^\markup { \italic "rit." }
   s1\!\mp } } >>
  }
-\score { \header { piece = "No. 66" opus = "Snare: a light, rolling pulse (swing the eighth notes). Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: feather the beats, very light." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Medium swing" 4 = 124 \mark \default r4 sn4 r4 sn4 | % 1
+\score { \header { piece = "No. 66" opus = "Snare: a light, rolling pulse (swing the eighth notes). Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: feather the beats, very light." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Medium swing" 4 = 124 \mark \default r4 sn4 r4 sn4 | % 1
   r4 sn4 r4 sn4 | % 2
   r4 sn4 r4 sn4-> | % 3
   r4 sn4 \tuplet 3/2 { sn8^\markup { \tiny "R" } sn8^\markup { \tiny "L" } sn8^\markup { \tiny "R" } } sn4->^\markup { \tiny "L" } | % 4
@@ -6822,7 +6822,7 @@
   r4 sn4 r4 sn4 | % 30
   r4 sn4 r4 sn4-> | % 31
   sn1:32-> | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd4 bd4 bd4 bd4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd4 bd4 bd4 bd4 | % 1
   bd4 bd4 bd4 bd4 | % 2
   bd4 bd4 bd4 bd4 | % 3
   bd4 bd4 bd4 bd4 | % 4
@@ -6892,10 +6892,10 @@
  } }
 
 \bookpart {  \header { title = "No. 67" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 67" opus = "Snare: a steady two-step pulse. Focus: flam taps: a flam, then a single tap, with hands alternating; keep the taps lighter than the flams. Also in this example: a 5-stroke roll, a smooth, closed (buzz) roll. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/4 \tempo "Alla marcia" 4 = 100 \mark \default sn8 sn8 sn4-> | % 1
+\score { \header { piece = "No. 67" opus = "Snare: a steady two-step pulse. Focus: flam taps: a flam, then a single tap, with hands alternating; keep the taps lighter than the flams. Also in this example: a 5-stroke roll, a smooth, closed (buzz) roll. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/4 \tempo "Alla marcia" 4 = 100 \mark \default sn8 sn8 sn4-> | % 1
   r4 sn4 | % 2
   sn4-> sn8 sn8 | % 3
-  r4 \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } | % 4
+  r4 \acciaccatura sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } | % 4
   r4 sn4 | % 5
   sn4-> sn8 sn8 | % 6
   sn4 sn4 | % 7
@@ -6917,17 +6917,17 @@
   r4 sn8 sn8 | % 21
   r4 sn4 | % 22
   sn4-> sn8 sn8 | % 23
-  r4 \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } | % 24
+  r4 \acciaccatura sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } | % 24
   \break
   \mark \default sn8-> sn8 sn8-> sn8 | % 25
   r4 sn8 sn8 | % 26
   r4 sn4 | % 27
-  r4 \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } | % 28
+  r4 \acciaccatura sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } | % 28
   r4 sn8 sn8 | % 29
   sn4-> sn8 sn8 | % 30
   sn4 sn4 | % 31
-  \slashedGrace sn8 sn4-> r4 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/4 bd2 | % 1
+  \acciaccatura sn8 sn4-> r4 | % 32
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/4 bd2 | % 1
   bd4 bd4 | % 2
   bd2 | % 3
   bd8 bd8 bd4 | % 4
@@ -6995,14 +6995,14 @@
   s2^\markup { \italic "rit." }
   s2\!\mp } } >>
  }
-\score { \header { piece = "No. 68" opus = "Snare: quiet, long strokes under the melody. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Also in this example: flam taps. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 4 = 64 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 68" opus = "Snare: quiet, long strokes under the melody. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Also in this example: flam taps. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 4 = 64 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
   R1*4/4 | % 5
   R1*4/4 | % 6
   R1*4/4 | % 7
-  r2 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 8
+  r2 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 8
   \break
   \mark \default sn4 r8 sn8 sn4 sn4 | % 9
   sn4 r4 sn4 sn4 | % 10
@@ -7011,7 +7011,7 @@
   sn4 r4 sn8 sn8 sn4 | % 13
   r4 sn4 sn8 sn8 sn8 sn8 | % 14
   sn4 sn4 sn4 sn4 | % 15
-  sn4 r4 \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \slashedGrace sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 16
+  sn4 r4 \acciaccatura sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \acciaccatura sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 16
   \break
   \tempo "Più mosso" 4 = 69 \mark \default r4 sn4 r4 sn4 | % 17
   sn4 sn4 sn4 sn4 | % 18
@@ -7020,7 +7020,7 @@
   r4 sn4 sn8 sn8 sn8 sn8 | % 21
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 22
   sn4 r4 sn4 sn4 | % 23
-  r4 sn4 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 24
+  r4 sn4 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 24
   \break
   \mark \default sn4 sn4 sn4 sn4 | % 25
   sn4 r8 sn8 sn4 sn4 | % 26
@@ -7030,7 +7030,7 @@
   r4 sn4 r4 sn4 | % 30
   sn4 r8 sn8 sn4 sn4 | % 31
   sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -7100,7 +7100,7 @@
  } }
 
 \bookpart {  \header { title = "No. 69" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 69" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Also in this example: flam taps. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "Moderato" 4 = 100 \mark \default R1*2/2 | % 1
+\score { \header { piece = "No. 69" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Also in this example: flam taps. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "Moderato" 4 = 100 \mark \default R1*2/2 | % 1
   R1*2/2 | % 2
   R1*2/2 | % 3
   R1*2/2 | % 4
@@ -7116,7 +7116,7 @@
   sn4 sn4 sn4 sn4 | % 13
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 14
   sn4 r8 sn8 sn4 sn4 | % 15
-  sn4 sn4 \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \slashedGrace sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 16
+  sn4 sn4 \acciaccatura sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \acciaccatura sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 16
   \break
   \mark \default r4 sn4 r4 sn4 | % 17
   sn4 sn4 sn4 sn4 | % 18
@@ -7135,7 +7135,7 @@
   r4 sn4 r4 sn4 | % 30
   sn4 r4 sn8 sn8 sn4 | % 31
   sn1:32-> | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
   s1*2/2 | % 2
   s1*2/2 | % 3
   s1*2/2 | % 4
@@ -7203,19 +7203,19 @@
   s1^\markup { \italic "rit." }
   s1\!\mp } } >>
  }
-\score { \header { piece = "No. 70" opus = "Snare: a gentle lilt on beats 2 and 3. Focus: flam taps: a flam, then a single tap, with hands alternating; keep the taps lighter than the flams. Also in this example: a drag, a smooth, closed (buzz) roll. Bass drum: soft and round on beat 1 of every bar." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 3/4 \tempo "Moderato waltz" 4 = 116 \mark \default sn4-> r4 sn8 sn8 | % 1
+\score { \header { piece = "No. 70" opus = "Snare: a gentle lilt on beats 2 and 3. Focus: flam taps: a flam, then a single tap, with hands alternating; keep the taps lighter than the flams. Also in this example: a drag, a smooth, closed (buzz) roll. Bass drum: soft and round on beat 1 of every bar." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 3/4 \tempo "Moderato waltz" 4 = 116 \mark \default sn4-> r4 sn8 sn8 | % 1
   r4 sn4 sn4 | % 2
   r4 sn8 sn8 sn4-> | % 3
-  sn4-> \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \slashedGrace sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 4
+  sn4-> \acciaccatura sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \acciaccatura sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 4
   sn4 sn4 sn4 | % 5
   sn4-> r4 sn8 sn8 | % 6
   r4 sn4-> sn8 sn8 | % 7
-  sn4 sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 8
+  sn4 sn4^\markup { \tiny "R" } \appoggiatura { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 8
   \break
   \mark \default r4 sn4 sn4 | % 9
   r4 sn8 sn8 sn4-> | % 10
   r4 sn4 sn4 | % 11
-  sn8 sn8 sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 12
+  sn8 sn8 sn4^\markup { \tiny "R" } \appoggiatura { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 12
   sn8 sn8 sn4 sn4-> | % 13
   sn4-> r4 sn8 sn8 | % 14
   r4 sn4 sn4 | % 15
@@ -7228,7 +7228,7 @@
   r4 sn8 sn8 sn4-> | % 21
   r4 sn4-> sn8 sn8 | % 22
   r4 sn4 sn4 | % 23
-  r4 \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \slashedGrace sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 24
+  r4 \acciaccatura sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \acciaccatura sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 24
   \break
   \mark \default sn4 sn4 sn4 | % 25
   r4 sn8 sn8 sn4 | % 26
@@ -7237,8 +7237,8 @@
   r4 sn8 sn8 sn4 | % 29
   r4 sn4 sn4 | % 30
   sn4 sn4 sn4 | % 31
-  \slashedGrace sn8 sn4-> r4 r4 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 bd2. | % 1
+  \acciaccatura sn8 sn4-> r4 r4 | % 32
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 bd2. | % 1
   bd2. | % 2
   bd2. | % 3
   bd2 bd4 | % 4
@@ -7308,19 +7308,19 @@
  } }
 
 \bookpart {  \header { title = "No. 71" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 71" opus = "Snare: a light, even, off-beat dance. Focus: flam taps: a flam, then a single tap, with hands alternating; keep the taps lighter than the flams. Also in this example: a flam, a smooth, closed (buzz) roll. Bass drum: lock with the bass line, soft and short." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Rhumba" 4 = 102 \mark \default ss4 r8 ss8 r4 ss4 | % 1
+\score { \header { piece = "No. 71" opus = "Snare: a light, even, off-beat dance. Focus: flam taps: a flam, then a single tap, with hands alternating; keep the taps lighter than the flams. Also in this example: a flam, a smooth, closed (buzz) roll. Bass drum: lock with the bass line, soft and short." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Rhumba" 4 = 102 \mark \default ss4 r8 ss8 r4 ss4 | % 1
   r4 ss4 ss4 r4 | % 2
   ss4 r8 ss8 r4 ss4 | % 3
-  r4 ss4 \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \slashedGrace sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 4
+  r4 ss4 \acciaccatura sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \acciaccatura sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 4
   ss4 r8 ss8 r4 ss4 | % 5
   r4 ss4 ss4 r4 | % 6
   ss4 r8 ss8 r4 ss4 | % 7
-  r4 ss4 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 8
+  r4 ss4 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 8
   \break
   \mark \default ss4 r8 ss8 r4 ss4 | % 9
   r4 ss4 ss4 r4 | % 10
   ss4 r8 ss8 r4 ss4 | % 11
-  r4 ss4 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 12
+  r4 ss4 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 12
   ss4 r8 ss8 r4 ss4 | % 13
   r4 ss4 ss4 r4 | % 14
   ss4 r8 ss8 r4 ss4 | % 15
@@ -7333,17 +7333,17 @@
   ss4 r8 ss8 r4 ss4 | % 21
   r4 ss4 ss4 r4 | % 22
   ss4 r8 ss8 r4 ss4 | % 23
-  r4 ss4 \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \slashedGrace sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 24
+  r4 ss4 \acciaccatura sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \acciaccatura sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 24
   \break
   \mark \default ss4 r8 ss8 r4 ss4 | % 25
   r4 ss4 ss4 r4 | % 26
   ss4 r8 ss8 r4 ss4 | % 27
-  r4 ss4 \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \slashedGrace sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 28
+  r4 ss4 \acciaccatura sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \acciaccatura sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 28
   ss4 r8 ss8 r4 ss4 | % 29
   r4 ss4 ss4 r4 | % 30
   ss4 r8 ss8 r4 ss4 | % 31
   sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd4 r8 bd8 bd4 r8 bd8 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd4 r8 bd8 bd4 r8 bd8 | % 1
   bd4 r8 bd8 bd4 bd4 | % 2
   bd4 r8 bd8 bd4 r8 bd8 | % 3
   bd4 r8 bd8 bd4 bd4 | % 4
@@ -7411,19 +7411,19 @@
   s1^\markup { \italic "rit." }
   s1\!\mp } } >>
  }
-\score { \header { piece = "No. 72" opus = "Snare: a steady backbeat. Focus: flam taps: a flam, then a single tap, with hands alternating; keep the taps lighter than the flams. Also in this example: a flam, a smooth, closed (buzz) roll. Bass drum: lock with the bass line." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Driving rock" 4 = 126 \mark \default r4 sn4-> r4 sn4-> | % 1
+\score { \header { piece = "No. 72" opus = "Snare: a steady backbeat. Focus: flam taps: a flam, then a single tap, with hands alternating; keep the taps lighter than the flams. Also in this example: a flam, a smooth, closed (buzz) roll. Bass drum: lock with the bass line." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Driving rock" 4 = 126 \mark \default r4 sn4-> r4 sn4-> | % 1
   r4 sn4-> r8 sn8 sn4-> | % 2
   r8 sn8 sn4-> sn4 sn4-> | % 3
-  r4 sn4-> \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \slashedGrace sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 4
+  r4 sn4-> \acciaccatura sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \acciaccatura sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 4
   r4 sn4-> r4 sn4-> | % 5
   r4 sn4-> r8 sn8 sn4-> | % 6
   r8 sn8 sn4-> sn4 sn4-> | % 7
-  r4 sn4-> \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 8
+  r4 sn4-> \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 8
   \break
   \time 3/4 \tempo "Tempo" 4 = 126 \mark \default r4 sn4 sn4 | % 9
   sn4 sn4 sn4 | % 10
   r4 sn4 sn4 | % 11
-  r4 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 12
+  r4 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 12
   r4 sn8 sn8 sn4-> | % 13
   r4 sn4-> sn8 sn8 | % 14
   sn8 sn8 sn4 sn4-> | % 15
@@ -7436,17 +7436,17 @@
   r4 sn4-> r4 sn4-> | % 21
   r4 sn4-> r8 sn8 sn4-> | % 22
   r8 sn8 sn4-> sn4 sn4-> | % 23
-  r4 sn4-> \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \slashedGrace sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 24
+  r4 sn4-> \acciaccatura sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \acciaccatura sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 24
   \break
   \mark \default r4 sn4-> r4 sn4-> | % 25
   r4 sn4-> r8 sn8 sn4-> | % 26
   r8 sn8 sn4-> sn4 sn4-> | % 27
-  r4 sn4-> \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \slashedGrace sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 28
+  r4 sn4-> \acciaccatura sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \acciaccatura sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 28
   r4 sn4-> r4 sn4-> | % 29
   r4 sn4-> r8 sn8 sn4-> | % 30
   r8 sn8 sn4-> sn4 sn4-> | % 31
   sn1:32-> | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd2 bd2 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd2 bd2 | % 1
   bd4 r8 bd8 bd2 | % 2
   bd8 bd8 r4 bd4 bd4 | % 3
   bd2 bd8 bd8 r4 | % 4
@@ -7516,14 +7516,14 @@
  } }
 
 \bookpart {  \header { title = "No. 73" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 73" opus = "Snare: quiet, long strokes under the melody. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Also in this example: flam taps. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Andante" 4 = 62 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 73" opus = "Snare: quiet, long strokes under the melody. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Also in this example: flam taps. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Andante" 4 = 62 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
   R1*4/4 | % 5
   R1*4/4 | % 6
   R1*4/4 | % 7
-  r2 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 8
+  r2 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 8
   \break
   \mark \default sn4 r8 sn8 sn4 sn4 | % 9
   sn4 r4 sn8 sn8 sn4 | % 10
@@ -7532,7 +7532,7 @@
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 13
   r4 sn4 sn8 sn8 sn8 sn8 | % 14
   sn4 r8 sn8 sn4 sn4 | % 15
-  r8 sn8 r8 sn8 \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \slashedGrace sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 16
+  r8 sn8 r8 sn8 \acciaccatura sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \acciaccatura sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 16
   \break
   \mark \default r4 sn4 r4 sn4 | % 17
   r4 sn4 r4 sn4 | % 18
@@ -7541,7 +7541,7 @@
   sn4 sn4 sn4 sn4 | % 21
   sn4 r4 sn4 sn4 | % 22
   r4 sn4 r4 sn4 | % 23
-  sn4 sn4 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 24
+  sn4 sn4 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 24
   \break
   \mark \default sn4 r8 sn8 sn4 sn4 | % 25
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 26
@@ -7550,8 +7550,8 @@
   r4 sn4 sn8 sn8 sn8 sn8 | % 29
   r4 sn4 r4 sn4 | % 30
   sn4 r8 sn8 sn4 sn4 | % 31
-  \slashedGrace sn8 sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+  \acciaccatura sn8 sn4-> r4 r2 | % 32
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -7619,19 +7619,19 @@
   s1^\markup { \italic "rit." }
   s1\!\mp } } >>
  }
-\score { \header { piece = "No. 74" opus = "Snare: a steady two-step pulse. Focus: a paradiddle (R L R R, L R L L): the accent falls on the first note of each group, and the hands alternate through it. Also in this example: a flam. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Tempo di marcia" 4 = 112 \mark \default sn4-> r8 sn8 sn4-> sn4 | % 1
+\score { \header { piece = "No. 74" opus = "Snare: a steady two-step pulse. Focus: a paradiddle (R L R R, L R L L): the accent falls on the first note of each group, and the hands alternate through it. Also in this example: a flam. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Tempo di marcia" 4 = 112 \mark \default sn4-> r8 sn8 sn4-> sn4 | % 1
   sn8-> sn8 sn8 sn8 sn8-> sn8 sn8 sn8 | % 2
   sn4-> r4 sn4 sn4 | % 3
   sn8-> sn8 sn8 sn8 sn16->^\markup { \tiny "R" } sn16^\markup { \tiny "L" } sn16^\markup { \tiny "R" } sn16^\markup { \tiny "R" } sn16->^\markup { \tiny "L" } sn16^\markup { \tiny "R" } sn16^\markup { \tiny "L" } sn16^\markup { \tiny "L" } | % 4
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 5
   sn8-> sn8 sn8 sn8 sn8-> sn8 sn8 sn8 | % 6
   r4 sn4 sn8 sn8 sn8 sn8 | % 7
-  sn8-> sn8 sn8 sn8 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 8
+  sn8-> sn8 sn8 sn8 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 8
   \break
   \mark \default sn4-> sn4 sn4-> sn4 | % 9
   sn4-> r4 sn4 sn4 | % 10
   sn4-> r8 sn8 sn4-> sn4 | % 11
-  sn4-> r4 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 12
+  sn4-> r4 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 12
   sn4 sn4 sn4 sn4 | % 13
   sn8 sn8 sn4-> sn8 sn8 sn4-> | % 14
   r4 sn4-> r4 sn4-> | % 15
@@ -7644,17 +7644,17 @@
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 21
   sn8 sn8 sn4-> sn8 sn8 sn4-> | % 22
   sn4-> r4 sn8 sn8 sn4-> | % 23
-  sn8 sn8 sn4-> \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 24
+  sn8 sn8 sn4-> \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 24
   \break
   \mark \default sn4-> sn4 sn4-> sn4 | % 25
   r4 sn4-> r4 sn4-> | % 26
   sn4-> r8 sn8 sn4-> sn4 | % 27
-  r4 sn4-> \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 28
+  r4 sn4-> \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 28
   sn4-> r4 sn4 sn4 | % 29
   sn8 sn8 sn4-> sn8 sn8 sn4-> | % 30
   sn8-> sn8 sn8 sn8 sn8-> sn8 sn8 sn8 | % 31
   sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd2 bd2 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd2 bd2 | % 1
   bd2 bd4 bd4 | % 2
   bd2 bd2 | % 3
   bd1 | % 4
@@ -7724,14 +7724,14 @@
  } }
 
 \bookpart {  \header { title = "No. 75" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 75" opus = "Snare: quiet, long strokes under the melody. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Also in this example: a smooth, closed (buzz) roll, a paradiddle (R L R R, L R L L). Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 4 = 88 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 75" opus = "Snare: quiet, long strokes under the melody. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Also in this example: a smooth, closed (buzz) roll, a paradiddle (R L R R, L R L L). Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 4 = 88 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
   R1*4/4 | % 5
   R1*4/4 | % 6
   R1*4/4 | % 7
-  r2 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 8
+  r2 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 8
   \break
   \mark \default sn4 sn4 sn4 sn4 | % 9
   sn4 r4 sn8 sn8 sn4 | % 10
@@ -7759,7 +7759,7 @@
   sn4 r8 sn8 sn4 sn4 | % 30
   sn4 r4 sn8 sn8 sn4 | % 31
   sn1:32-> | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -7827,19 +7827,19 @@
   s1^\markup { \italic "rit." }
   s1\!\mp } } >>
  }
-\score { \header { piece = "No. 76" opus = "Snare: a gentle lilt on beats 2 and 3. Focus: a paradiddle (R L R R, L R L L): the accent falls on the first note of each group, and the hands alternate through it. Also in this example: flam taps, a flam. Bass drum: soft and round on beat 1 of every bar." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 3/4 \tempo "Moderato waltz" 4 = 116 \mark \default sn4-> r4 sn8 sn8 | % 1
+\score { \header { piece = "No. 76" opus = "Snare: a gentle lilt on beats 2 and 3. Focus: a paradiddle (R L R R, L R L L): the accent falls on the first note of each group, and the hands alternate through it. Also in this example: flam taps, a flam. Bass drum: soft and round on beat 1 of every bar." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 3/4 \tempo "Moderato waltz" 4 = 116 \mark \default sn4-> r4 sn8 sn8 | % 1
   sn8 sn8 sn4 sn4-> | % 2
   r4 sn4-> sn8 sn8 | % 3
   sn4-> sn16->^\markup { \tiny "R" } sn16^\markup { \tiny "L" } sn16^\markup { \tiny "R" } sn16^\markup { \tiny "R" } sn16->^\markup { \tiny "L" } sn16^\markup { \tiny "R" } sn16^\markup { \tiny "L" } sn16^\markup { \tiny "L" } | % 4
   r4 sn8 sn8 sn4-> | % 5
   r4 sn4-> sn8 sn8 | % 6
   sn4 sn4 sn4 | % 7
-  r4 \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \slashedGrace sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 8
+  r4 \acciaccatura sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \acciaccatura sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 8
   \break
   \mark \default r4 sn4 sn4 | % 9
   sn8 sn8 sn4 sn4-> | % 10
   sn4 sn4 sn4 | % 11
-  r4 \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \slashedGrace sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 12
+  r4 \acciaccatura sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \acciaccatura sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 12
   r4 sn8 sn8 sn4-> | % 13
   r4 sn4-> sn8 sn8 | % 14
   sn8 sn8 sn4 sn4-> | % 15
@@ -7852,7 +7852,7 @@
   r4 sn4-> sn8 sn8 | % 21
   r4 sn4 sn4 | % 22
   sn8 sn8 sn4 sn4-> | % 23
-  r4 \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \slashedGrace sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 24
+  r4 \acciaccatura sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \acciaccatura sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 24
   \break
   \mark \default sn4 r4 sn8 sn8 | % 25
   r4 sn4 sn8 sn8 | % 26
@@ -7861,8 +7861,8 @@
   r4 sn4 sn4 | % 29
   sn4 r4 sn8 sn8 | % 30
   r4 sn8 sn8 sn4 | % 31
-  \slashedGrace sn8 sn4-> r4 r4 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 bd2. | % 1
+  \acciaccatura sn8 sn4-> r4 r4 | % 32
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 bd2. | % 1
   bd2 bd4 | % 2
   bd2. | % 3
   bd4 r8 bd8 r4 | % 4
@@ -7932,7 +7932,7 @@
  } }
 
 \bookpart {  \header { title = "No. 77" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 77" opus = "Snare: a steady two-step pulse. Focus: a 5-stroke roll: two double strokes and an accented final note, written as four sixteenths and an accent. Also in this example: a smooth, closed (buzz) roll, a paradiddle (R L R R, L R L L). Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "Moderato" 2 = 52 \mark \default R1*2/2 | % 1
+\score { \header { piece = "No. 77" opus = "Snare: a steady two-step pulse. Focus: a 5-stroke roll: two double strokes and an accented final note, written as four sixteenths and an accent. Also in this example: a smooth, closed (buzz) roll, a paradiddle (R L R R, L R L L). Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "Moderato" 2 = 52 \mark \default R1*2/2 | % 1
   R1*2/2 | % 2
   R1*2/2 | % 3
   R1*2/2 | % 4
@@ -7967,7 +7967,7 @@
   sn8 sn8 sn4-> sn8 sn8 sn4-> | % 30
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 31
   sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
   s1*2/2 | % 2
   s1*2/2 | % 3
   s1*2/2 | % 4
@@ -8035,14 +8035,14 @@
   s1^\markup { \italic "rit." }
   s1\!\mp } } >>
  }
-\score { \header { piece = "No. 78" opus = "Snare: quiet, long strokes under the melody. Focus: flam taps: a flam, then a single tap, with hands alternating; keep the taps lighter than the flams. Also in this example: a paradiddle (R L R R, L R L L), a smooth, closed (buzz) roll. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 3/4 \tempo "Adagio" 4 = 58 \mark \default R1*3/4 | % 1
+\score { \header { piece = "No. 78" opus = "Snare: quiet, long strokes under the melody. Focus: flam taps: a flam, then a single tap, with hands alternating; keep the taps lighter than the flams. Also in this example: a paradiddle (R L R R, L R L L), a smooth, closed (buzz) roll. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 3/4 \tempo "Adagio" 4 = 58 \mark \default R1*3/4 | % 1
   R1*3/4 | % 2
   R1*3/4 | % 3
   R1*3/4 | % 4
   R1*3/4 | % 5
   R1*3/4 | % 6
   R1*3/4 | % 7
-  r4 \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \slashedGrace sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 8
+  r4 \acciaccatura sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \acciaccatura sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 8
   \break
   \mark \default r4 sn8 sn8 sn4 | % 9
   r4 sn4 sn4 | % 10
@@ -8060,7 +8060,7 @@
   sn8 sn8 sn4 sn4 | % 21
   sn4 r4 sn8 sn8 | % 22
   r4 sn8 sn8 sn4 | % 23
-  sn8 sn8 \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \slashedGrace sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 24
+  sn8 sn8 \acciaccatura sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \acciaccatura sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 24
   \break
   \mark \default r4 sn4 sn4 | % 25
   sn8 sn8 sn4 sn4 | % 26
@@ -8070,7 +8070,7 @@
   sn8 sn8 sn4 sn4 | % 30
   r4 sn4 sn8 sn8 | % 31
   sn2.:32-> | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 s1*3/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 s1*3/4 | % 1
   s1*3/4 | % 2
   s1*3/4 | % 3
   s1*3/4 | % 4
@@ -8140,7 +8140,7 @@
  } }
 
 \bookpart {  \header { title = "No. 79" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 79" opus = "Snare: quiet, long strokes under the melody. Focus: a 5-stroke roll: two double strokes and an accented final note, written as four sixteenths and an accent. Also in this example: a paradiddle (R L R R, L R L L), a flam. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Allegro" 4 = 90 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 79" opus = "Snare: quiet, long strokes under the melody. Focus: a 5-stroke roll: two double strokes and an accented final note, written as four sixteenths and an accent. Also in this example: a paradiddle (R L R R, L R L L), a flam. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Allegro" 4 = 90 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -8174,8 +8174,8 @@
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 29
   sn4 sn4 sn4 sn4 | % 30
   r4 sn4 sn8 sn8 sn8 sn8 | % 31
-  \slashedGrace sn8 sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+  \acciaccatura sn8 sn4-> r4 r2 | % 32
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -8243,7 +8243,7 @@
   s1^\markup { \italic "rit." }
   s1\!\mp } } >>
  }
-\score { \header { piece = "No. 80" opus = "Snare: a steady backbeat. Focus: a 7-stroke roll: three double strokes and an accented final note. Also in this example: a paradiddle (R L R R, L R L L), a 5-stroke roll. Bass drum: lock with the bass line." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Straight eighths" 4 = 126 \mark \default r4 sn4-> r4 sn4-> | % 1
+\score { \header { piece = "No. 80" opus = "Snare: a steady backbeat. Focus: a 7-stroke roll: three double strokes and an accented final note. Also in this example: a paradiddle (R L R R, L R L L), a 5-stroke roll. Bass drum: lock with the bass line." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Straight eighths" 4 = 126 \mark \default r4 sn4-> r4 sn4-> | % 1
   r4 sn4-> r8 sn8 sn4-> | % 2
   r8 sn8 sn4-> sn4 sn4-> | % 3
   r4 r8 sn16^\markup { \tiny "L" } sn16^\markup { \tiny "L" } sn16^\markup { \tiny "R" } sn16^\markup { \tiny "R" } sn16^\markup { \tiny "L" } sn16^\markup { \tiny "L" } sn4->^\markup { \tiny "R" } | % 4
@@ -8278,7 +8278,7 @@
   r4 sn4-> r8 sn8 sn4-> | % 30
   r8 sn8 sn4-> sn4 sn4-> | % 31
   sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd2 bd2 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd2 bd2 | % 1
   bd4 r8 bd8 bd2 | % 2
   bd8 bd8 r4 bd4 bd4 | % 3
   bd2 bd8 bd8 r4 | % 4
@@ -8348,7 +8348,7 @@
  } }
 
 \bookpart {  \header { title = "No. 81" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 81" opus = "Snare: a steady two-step pulse. Focus: a 7-stroke roll: three double strokes and an accented final note. Also in this example: a smooth, closed (buzz) roll, a drag. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "March" 4 = 108 \mark \default r4 sn4 sn8 sn8 sn8 sn8 | % 1
+\score { \header { piece = "No. 81" opus = "Snare: a steady two-step pulse. Focus: a 7-stroke roll: three double strokes and an accented final note. Also in this example: a smooth, closed (buzz) roll, a drag. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "March" 4 = 108 \mark \default r4 sn4 sn8 sn8 sn8 sn8 | % 1
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 2
   sn4-> r8 sn8 sn4-> sn4 | % 3
   r8 sn8 r8 sn16^\markup { \tiny "L" } sn16^\markup { \tiny "L" } sn16^\markup { \tiny "R" } sn16^\markup { \tiny "R" } sn16^\markup { \tiny "L" } sn16^\markup { \tiny "L" } sn4->^\markup { \tiny "R" } | % 4
@@ -8364,12 +8364,12 @@
   r4 sn4-> r4 sn4-> | % 13
   sn4-> r4 sn4 sn4 | % 14
   r4 sn4 sn8 sn8 sn8 sn8 | % 15
-  sn4-> r4 sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 16
+  sn4-> r4 sn4^\markup { \tiny "R" } \appoggiatura { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 16
   \break
   \mark \default sn4-> sn4 sn4-> sn4 | % 17
   sn4-> r4 sn8 sn8 sn4-> | % 18
   sn8 sn8 sn4-> sn8 sn8 sn4-> | % 19
-  sn4-> r4 sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 20
+  sn4-> r4 sn4^\markup { \tiny "R" } \appoggiatura { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 20
   sn4-> r8 sn8 sn4-> sn4 | % 21
   sn8-> sn8 sn8 sn8 sn8-> sn8 sn8 sn8 | % 22
   r4 sn4 sn8 sn8 sn8 sn8 | % 23
@@ -8383,7 +8383,7 @@
   sn4-> r4 sn8 sn8 sn4-> | % 30
   sn4-> r4 sn4 sn4 | % 31
   sn1:32-> | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 bd2 bd2 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 bd2 bd2 | % 1
   bd2 bd2 | % 2
   bd2 bd2 | % 3
   bd2. bd4 | % 4
@@ -8451,7 +8451,7 @@
   s1^\markup { \italic "rit." }
   s1\!\mp } } >>
  }
-\score { \header { piece = "No. 82" opus = "Snare: a gentle lilt on beats 2 and 3. Focus: a 5-stroke roll: two double strokes and an accented final note, written as four sixteenths and an accent. Also in this example: a smooth, closed (buzz) roll, a 7-stroke roll. Bass drum: soft and round on beat 1 of every bar." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Allegro moderato" 4 = 100 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 82" opus = "Snare: a gentle lilt on beats 2 and 3. Focus: a 5-stroke roll: two double strokes and an accented final note, written as four sixteenths and an accent. Also in this example: a smooth, closed (buzz) roll, a 7-stroke roll. Bass drum: soft and round on beat 1 of every bar." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Allegro moderato" 4 = 100 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -8485,8 +8485,8 @@
   sn4 r4 sn4 sn4 | % 29
   sn4 sn4 sn4 sn4 | % 30
   r4 sn4 r4 sn4 | % 31
-  \slashedGrace sn8 sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+  \acciaccatura sn8 sn4-> r4 r2 | % 32
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -8556,14 +8556,14 @@
  } }
 
 \bookpart {  \header { title = "No. 83" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 83" opus = "Snare: quiet, long strokes under the melody. Focus: a drag: two quick grace notes before the main note; keep the two small notes soft and close, then play the main note strongly. Also in this example: a smooth, closed (buzz) roll, a 7-stroke roll. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 3/4 \tempo "Moderato" 4 = 60 \mark \default R1*3/4 | % 1
+\score { \header { piece = "No. 83" opus = "Snare: quiet, long strokes under the melody. Focus: a drag: two quick grace notes before the main note; keep the two small notes soft and close, then play the main note strongly. Also in this example: a smooth, closed (buzz) roll, a 7-stroke roll. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 3/4 \tempo "Moderato" 4 = 60 \mark \default R1*3/4 | % 1
   R1*3/4 | % 2
   R1*3/4 | % 3
   R1*3/4 | % 4
   R1*3/4 | % 5
   R1*3/4 | % 6
   R1*3/4 | % 7
-  r4 sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 8
+  r4 sn4^\markup { \tiny "R" } \appoggiatura { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 8
   \break
   \mark \default r4 sn4 sn4 | % 9
   r4 sn8 sn8 sn4 | % 10
@@ -8591,7 +8591,7 @@
   r4 sn8 sn8 sn4 | % 30
   sn4 sn4 sn4 | % 31
   sn4-> r4 r4 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 s1*3/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 s1*3/4 | % 1
   s1*3/4 | % 2
   s1*3/4 | % 3
   s1*3/4 | % 4
@@ -8659,14 +8659,14 @@
   s2.^\markup { \italic "rit." }
   s2.\!\mp } } >>
  }
-\score { \header { piece = "No. 84" opus = "Snare: a steady two-step pulse. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Also in this example: flam taps, a 7-stroke roll. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "Maestoso" 2 = 52 \mark \default R1*2/2 | % 1
+\score { \header { piece = "No. 84" opus = "Snare: a steady two-step pulse. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Also in this example: flam taps, a 7-stroke roll. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "Maestoso" 2 = 52 \mark \default R1*2/2 | % 1
   R1*2/2 | % 2
   R1*2/2 | % 3
   R1*2/2 | % 4
   R1*2/2 | % 5
   R1*2/2 | % 6
   R1*2/2 | % 7
-  r2 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 8
+  r2 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 8
   \break
   \mark \default r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 9
   sn4 r4 sn8 sn8 sn4 | % 10
@@ -8675,7 +8675,7 @@
   sn4 sn4 sn4 sn4 | % 13
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 14
   r4 sn4 sn8 sn8 sn8 sn8 | % 15
-  sn4 sn4 \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \slashedGrace sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 16
+  sn4 sn4 \acciaccatura sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \acciaccatura sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 16
   \break
   \tempo "Più mosso" 2 = 56 \mark \default r4 sn4 r4 sn4 | % 17
   sn4 sn4 sn4 sn4 | % 18
@@ -8694,7 +8694,7 @@
   sn8 sn8 sn4-> sn8 sn8 sn4-> | % 30
   sn4-> r4 sn8 sn8 sn4-> | % 31
   sn1:32-> | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
   s1*2/2 | % 2
   s1*2/2 | % 3
   s1*2/2 | % 4
@@ -8764,14 +8764,14 @@
  } }
 
 \bookpart {  \header { title = "No. 85" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 85" opus = "Snare: quiet, long strokes under the melody. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Also in this example: flam taps, a 7-stroke roll. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "Allegro" 4 = 92 \mark \default R1*2/2 | % 1
+\score { \header { piece = "No. 85" opus = "Snare: quiet, long strokes under the melody. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Also in this example: flam taps, a 7-stroke roll. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "Allegro" 4 = 92 \mark \default R1*2/2 | % 1
   R1*2/2 | % 2
   R1*2/2 | % 3
   R1*2/2 | % 4
   R1*2/2 | % 5
   R1*2/2 | % 6
   R1*2/2 | % 7
-  r2 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 8
+  r2 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 8
   \break
   \mark \default sn4 r4 sn8 sn8 sn4 | % 9
   sn4 sn4 sn4 sn4 | % 10
@@ -8780,7 +8780,7 @@
   sn4 sn4 sn4 sn4 | % 13
   sn4 r8 sn8 sn4 sn4 | % 14
   r4 sn4 r4 sn4 | % 15
-  sn4 sn4 \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \slashedGrace sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 16
+  sn4 sn4 \acciaccatura sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \acciaccatura sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 16
   \break
   \mark \default r4 sn4 r4 sn4 | % 17
   r4 sn4 sn8 sn8 sn8 sn8 | % 18
@@ -8798,8 +8798,8 @@
   r4 sn4 r4 sn4 | % 29
   r4 sn4 sn8 sn8 sn8 sn8 | % 30
   sn4 r8 sn8 sn4 sn4 | % 31
-  \slashedGrace sn8 sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
+  \acciaccatura sn8 sn4-> r4 r2 | % 32
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
   s1*2/2 | % 2
   s1*2/2 | % 3
   s1*2/2 | % 4
@@ -8867,19 +8867,19 @@
   s1^\markup { \italic "rit." }
   s1\!\mp } } >>
  }
-\score { \header { piece = "No. 86" opus = "Snare: a light, even, off-beat dance. Focus: a 7-stroke roll: three double strokes and an accented final note. Also in this example: a drag, a paradiddle (R L R R, L R L L). Bass drum: lock with the bass line, soft and short." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Rhumba" 4 = 114 \mark \default ss4 r8 ss8 r4 ss4 | % 1
+\score { \header { piece = "No. 86" opus = "Snare: a light, even, off-beat dance. Focus: a 7-stroke roll: three double strokes and an accented final note. Also in this example: a drag, a paradiddle (R L R R, L R L L). Bass drum: lock with the bass line, soft and short." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Rhumba" 4 = 114 \mark \default ss4 r8 ss8 r4 ss4 | % 1
   r4 ss4 ss4 r4 | % 2
   ss4 r8 ss8 r4 ss4 | % 3
   r4 ss8 sn16^\markup { \tiny "L" } sn16^\markup { \tiny "L" } sn16^\markup { \tiny "R" } sn16^\markup { \tiny "R" } sn16^\markup { \tiny "L" } sn16^\markup { \tiny "L" } sn4->^\markup { \tiny "R" } | % 4
   ss4 r8 ss8 r4 ss4 | % 5
   r4 ss4 ss4 r4 | % 6
   ss4 r8 ss8 r4 ss4 | % 7
-  r4 ss4 sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 8
+  r4 ss4 sn4^\markup { \tiny "R" } \appoggiatura { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 8
   \break
   \mark \default ss4 r8 ss8 r4 ss4 | % 9
   r4 ss4 ss4 r4 | % 10
   ss4 r8 ss8 r4 ss4 | % 11
-  r4 ss4 sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 12
+  r4 ss4 sn4^\markup { \tiny "R" } \appoggiatura { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 12
   ss4 r8 ss8 r4 ss4 | % 13
   r4 ss4 ss4 r4 | % 14
   ss4 r8 ss8 r4 ss4 | % 15
@@ -8902,7 +8902,7 @@
   r4 ss4 ss4 r4 | % 30
   ss4 r8 ss8 r4 ss4 | % 31
   sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd4 r8 bd8 bd4 r8 bd8 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd4 r8 bd8 bd4 r8 bd8 | % 1
   bd4 r8 bd8 bd4 bd4 | % 2
   bd4 r8 bd8 bd4 r8 bd8 | % 3
   bd4 r8 bd8 bd4 bd4 | % 4
@@ -8972,7 +8972,7 @@
  } }
 
 \bookpart {  \header { title = "No. 87" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 87" opus = "Snare: a steady backbeat. Focus: a 7-stroke roll: three double strokes and an accented final note. Also in this example: a 5-stroke roll, a flam. Bass drum: lock with the bass line." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Driving rock" 4 = 112 \mark \default r4 sn4-> r4 sn4-> | % 1
+\score { \header { piece = "No. 87" opus = "Snare: a steady backbeat. Focus: a 7-stroke roll: three double strokes and an accented final note. Also in this example: a 5-stroke roll, a flam. Bass drum: lock with the bass line." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Driving rock" 4 = 112 \mark \default r4 sn4-> r4 sn4-> | % 1
   r4 sn4-> r8 sn8 sn4-> | % 2
   r8 sn8 sn4-> sn4 sn4-> | % 3
   r4 r8 sn16^\markup { \tiny "L" } sn16^\markup { \tiny "L" } sn16^\markup { \tiny "R" } sn16^\markup { \tiny "R" } sn16^\markup { \tiny "L" } sn16^\markup { \tiny "L" } sn4->^\markup { \tiny "R" } | % 4
@@ -8988,12 +8988,12 @@
   r4 sn4-> r4 sn4-> | % 13
   r4 sn4-> r8 sn8 sn4-> | % 14
   r8 sn8 sn4-> sn4 sn4-> | % 15
-  r4 sn4-> \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 16
+  r4 sn4-> \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 16
   \break
   \mark \default r4 sn4-> r4 sn4-> | % 17
   r4 sn4-> r8 sn8 sn4-> | % 18
   r8 sn8 sn4-> sn4 sn4-> | % 19
-  r4 sn4-> \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 20
+  r4 sn4-> \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 20
   r4 sn4-> r4 sn4-> | % 21
   r4 sn4-> r8 sn8 sn4-> | % 22
   r8 sn8 sn4-> sn4 sn4-> | % 23
@@ -9007,7 +9007,7 @@
   r4 sn4-> r8 sn8 sn4-> | % 30
   r8 sn8 sn4-> sn4 sn4-> | % 31
   sn1:32-> | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd2 bd2 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd2 bd2 | % 1
   bd4 r8 bd8 bd2 | % 2
   bd8 bd8 r4 bd4 bd4 | % 3
   bd2 bd8 bd8 r4 | % 4
@@ -9075,14 +9075,14 @@
   s1^\markup { \italic "rit." }
   s1\!\mp } } >>
  }
-\score { \header { piece = "No. 88" opus = "Snare: quiet, long strokes under the melody. Focus: flam taps: a flam, then a single tap, with hands alternating; keep the taps lighter than the flams. Also in this example: a drag, a smooth, closed (buzz) roll. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Andante" 4 = 66 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 88" opus = "Snare: quiet, long strokes under the melody. Focus: flam taps: a flam, then a single tap, with hands alternating; keep the taps lighter than the flams. Also in this example: a drag, a smooth, closed (buzz) roll. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Andante" 4 = 66 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
   R1*4/4 | % 5
   R1*4/4 | % 6
   R1*4/4 | % 7
-  r2 \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \slashedGrace sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 8
+  r2 \acciaccatura sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \acciaccatura sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 8
   \break
   \mark \default sn4 r8 sn8 sn4 sn4 | % 9
   sn4 sn4 sn4 sn4 | % 10
@@ -9091,7 +9091,7 @@
   r4 sn4 r4 sn4 | % 13
   sn4 r8 sn8 sn4 sn4 | % 14
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 15
-  r4 sn4 sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 16
+  r4 sn4 sn4^\markup { \tiny "R" } \appoggiatura { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 16
   \break
   \tempo "Più mosso" 4 = 71 \mark \default r4 sn4 r4 sn4 | % 17
   sn4 sn4 sn4 sn4 | % 18
@@ -9109,8 +9109,8 @@
   sn4 sn4 sn4 sn4 | % 29
   sn4 r4 sn8 sn8 sn4 | % 30
   r4 sn4 sn8 sn8 sn8 sn8 | % 31
-  \slashedGrace sn8 sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+  \acciaccatura sn8 sn4-> r4 r2 | % 32
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -9180,14 +9180,14 @@
  } }
 
 \bookpart {  \header { title = "No. 89" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 89" opus = "Snare: quiet, long strokes under the melody. Focus: flam taps: a flam, then a single tap, with hands alternating; keep the taps lighter than the flams. Also in this example: a smooth, closed (buzz) roll, a 7-stroke roll. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "Allegretto" 4 = 86 \mark \default R1*2/2 | % 1
+\score { \header { piece = "No. 89" opus = "Snare: quiet, long strokes under the melody. Focus: flam taps: a flam, then a single tap, with hands alternating; keep the taps lighter than the flams. Also in this example: a smooth, closed (buzz) roll, a 7-stroke roll. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "Allegretto" 4 = 86 \mark \default R1*2/2 | % 1
   R1*2/2 | % 2
   R1*2/2 | % 3
   R1*2/2 | % 4
   R1*2/2 | % 5
   R1*2/2 | % 6
   R1*2/2 | % 7
-  r2 \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \slashedGrace sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 8
+  r2 \acciaccatura sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \acciaccatura sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 8
   \break
   \mark \default r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 9
   sn4 r4 sn4 sn4 | % 10
@@ -9215,7 +9215,7 @@
   sn4 r4 sn4 sn4 | % 30
   r4 sn4 sn8 sn8 sn8 sn8 | % 31
   sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
   s1*2/2 | % 2
   s1*2/2 | % 3
   s1*2/2 | % 4
@@ -9283,14 +9283,14 @@
   s1^\markup { \italic "rit." }
   s1\!\mp } } >>
  }
-\score { \header { piece = "No. 90" opus = "Snare: a syncopated, offbeat pulse. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Also in this example: a smooth, closed (buzz) roll, a 7-stroke roll. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Allegretto" 4 = 106 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 90" opus = "Snare: a syncopated, offbeat pulse. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Also in this example: a smooth, closed (buzz) roll, a 7-stroke roll. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Allegretto" 4 = 106 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
   R1*4/4 | % 5
   R1*4/4 | % 6
   R1*4/4 | % 7
-  r2 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 8
+  r2 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 8
   \break
   \mark \default sn4 r4 sn8 sn8 sn4 | % 9
   sn4 r4 sn4 sn4 | % 10
@@ -9318,7 +9318,7 @@
   sn4 r4 sn4 sn4 | % 30
   r4 sn4 r4 sn4 | % 31
   sn1:32-> | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -9388,42 +9388,42 @@
  } }
 
 \bookpart {  \header { title = "No. 91" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 91" opus = "Snare: a steady two-step pulse. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Also in this example: a drag. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/4 \tempo "Alla marcia" 4 = 106 \mark \default r4 sn8 sn8 | % 1
+\score { \header { piece = "No. 91" opus = "Snare: a steady two-step pulse. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Also in this example: a drag. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/4 \tempo "Alla marcia" 4 = 106 \mark \default r4 sn8 sn8 | % 1
   sn4-> sn8 sn8 | % 2
   sn4 sn4 | % 3
-  sn4-> \slashedGrace sn8 sn4->^\markup { \tiny "lR" } | % 4
+  sn4-> \acciaccatura sn8 sn4->^\markup { \tiny "lR" } | % 4
   r4 sn8 sn8 | % 5
   sn4 sn4 | % 6
   r4 sn4 | % 7
-  sn4 \grace { sn32[ sn32] } sn4->^\markup { \tiny "llR" } | % 8
+  sn4 \appoggiatura { sn32[ sn32] } sn4->^\markup { \tiny "llR" } | % 8
   \break
   \mark \default sn8-> sn8 sn8-> sn8 | % 9
   r4 sn4 | % 10
   sn4-> sn8 sn8 | % 11
-  r4 \grace { sn32[ sn32] } sn4->^\markup { \tiny "llR" } | % 12
+  r4 \appoggiatura { sn32[ sn32] } sn4->^\markup { \tiny "llR" } | % 12
   sn8 sn8 sn4-> | % 13
   r4 sn8 sn8 | % 14
   r4 sn4 | % 15
-  r4 \slashedGrace sn8 sn4->^\markup { \tiny "lR" } | % 16
+  r4 \acciaccatura sn8 sn4->^\markup { \tiny "lR" } | % 16
   \break
   \mark \default sn8-> sn8 sn8-> sn8 | % 17
   r4 sn4 | % 18
   sn8 sn8 sn4-> | % 19
-  r4 \slashedGrace sn8 sn4->^\markup { \tiny "lR" } | % 20
+  r4 \acciaccatura sn8 sn4->^\markup { \tiny "lR" } | % 20
   sn4-> sn8 sn8 | % 21
   r4 sn8 sn8 | % 22
   sn4 sn4 | % 23
-  r4 \slashedGrace sn8 sn4->^\markup { \tiny "lR" } | % 24
+  r4 \acciaccatura sn8 sn4->^\markup { \tiny "lR" } | % 24
   \break
   \mark \default sn8-> sn8 sn8-> sn8 | % 25
   sn4 sn4 | % 26
   sn8 sn8 sn4-> | % 27
-  sn4 \slashedGrace sn8 sn4->^\markup { \tiny "lR" } | % 28
+  sn4 \acciaccatura sn8 sn4->^\markup { \tiny "lR" } | % 28
   sn4-> sn8 sn8 | % 29
   r4 sn8 sn8 | % 30
   r4 sn4 | % 31
-  \slashedGrace sn8 sn4-> r4 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/4 r4 bd4 | % 1
+  \acciaccatura sn8 sn4-> r4 | % 32
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/4 r4 bd4 | % 1
   bd2 | % 2
   r4 bd4 | % 3
   bd2 | % 4
@@ -9491,19 +9491,19 @@
   s2^\markup { \italic "rit." }
   s2\!\mp } } >>
  }
-\score { \header { piece = "No. 92" opus = "Snare: a gentle lilt on beats 2 and 3. Focus: a drag: two quick grace notes before the main note; keep the two small notes soft and close, then play the main note strongly. Also in this example: a 5-stroke roll, a smooth, closed (buzz) roll. Bass drum: soft and round on beat 1 of every bar." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Vivace" 4 = 110 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 92" opus = "Snare: a gentle lilt on beats 2 and 3. Focus: a drag: two quick grace notes before the main note; keep the two small notes soft and close, then play the main note strongly. Also in this example: a 5-stroke roll, a smooth, closed (buzz) roll. Bass drum: soft and round on beat 1 of every bar." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Vivace" 4 = 110 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
   R1*4/4 | % 5
   R1*4/4 | % 6
   R1*4/4 | % 7
-  r2 sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 8
+  r2 sn4^\markup { \tiny "R" } \appoggiatura { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 8
   \break
   \time 3/4 \tempo "Tempo" 4 = 110 \mark \default r4 sn4 sn4 | % 9
   r4 sn4 sn4 | % 10
   sn8 sn8 sn4 sn4-> | % 11
-  sn4-> sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 12
+  sn4-> sn4^\markup { \tiny "R" } \appoggiatura { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 12
   sn8 sn8 sn4 sn4-> | % 13
   r4 sn4-> sn8 sn8 | % 14
   r4 sn4 sn4 | % 15
@@ -9526,7 +9526,7 @@
   r4 sn4 sn8 sn8 sn8 sn8 | % 30
   sn4 r8 sn8 sn4 sn4 | % 31
   sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -9596,14 +9596,14 @@
  } }
 
 \bookpart {  \header { title = "No. 93" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 93" opus = "Snare: quiet, long strokes under the melody. Focus: a drag: two quick grace notes before the main note; keep the two small notes soft and close, then play the main note strongly. Also in this example: a smooth, closed (buzz) roll, a 7-stroke roll. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Adagio" 4 = 62 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 93" opus = "Snare: quiet, long strokes under the melody. Focus: a drag: two quick grace notes before the main note; keep the two small notes soft and close, then play the main note strongly. Also in this example: a smooth, closed (buzz) roll, a 7-stroke roll. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Adagio" 4 = 62 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
   R1*4/4 | % 5
   R1*4/4 | % 6
   R1*4/4 | % 7
-  r2 sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 8
+  r2 sn4^\markup { \tiny "R" } \appoggiatura { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 8
   \break
   \mark \default sn4 r8 sn8 sn4 sn4 | % 9
   r4 sn4 r4 sn4 | % 10
@@ -9631,7 +9631,7 @@
   r4 sn4 r4 sn4 | % 30
   sn4 sn4 sn4 sn4 | % 31
   sn1:32-> | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -9699,7 +9699,7 @@
   s1^\markup { \italic "rit." }
   s1\!\mp } } >>
  }
-\score { \header { piece = "No. 94" opus = "Snare: a steady two-step pulse. Focus: a 7-stroke roll: three double strokes and an accented final note. Also in this example: a 5-stroke roll, a smooth, closed (buzz) roll. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Allegro maestoso" 2 = 50 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 94" opus = "Snare: a steady two-step pulse. Focus: a 7-stroke roll: three double strokes and an accented final note. Also in this example: a 5-stroke roll, a smooth, closed (buzz) roll. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Allegro maestoso" 2 = 50 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -9733,8 +9733,8 @@
   sn4-> r8 sn8 sn4-> sn4 | % 29
   sn8-> sn8 sn8 sn8 sn8-> sn8 sn8 sn8 | % 30
   r4 sn4 sn8 sn8 sn8 sn8 | % 31
-  \slashedGrace sn8 sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+  \acciaccatura sn8 sn4-> r4 r2 | % 32
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -9804,14 +9804,14 @@
  } }
 
 \bookpart {  \header { title = "No. 95" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 95" opus = "Snare: quiet, long strokes under the melody. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Also in this example: flam taps, a smooth, closed (buzz) roll. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Allegretto" 4 = 84 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 95" opus = "Snare: quiet, long strokes under the melody. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Also in this example: flam taps, a smooth, closed (buzz) roll. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Allegretto" 4 = 84 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
   R1*4/4 | % 5
   R1*4/4 | % 6
   R1*4/4 | % 7
-  r2 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 8
+  r2 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 8
   \break
   \mark \default r4 sn4 r4 sn4 | % 9
   r4 sn4 sn8 sn8 sn8 sn8 | % 10
@@ -9820,7 +9820,7 @@
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 13
   r4 sn4 r4 sn4 | % 14
   sn4 r4 sn8 sn8 sn4 | % 15
-  r8 sn8 r8 sn8 \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \slashedGrace sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 16
+  r8 sn8 r8 sn8 \acciaccatura sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \acciaccatura sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 16
   \break
   \mark \default r4 sn4 r4 sn4 | % 17
   r4 sn4 r4 sn4 | % 18
@@ -9839,7 +9839,7 @@
   sn4 sn4 sn4 sn4 | % 30
   r4 sn4 r4 sn4 | % 31
   sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -9907,14 +9907,14 @@
   s1^\markup { \italic "rit." }
   s1\!\mp } } >>
  }
-\score { \header { piece = "No. 96" opus = "Snare: quiet, long strokes under the melody. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Also in this example: flam taps, a 9-stroke roll. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "Andante" 4 = 70 \mark \default R1*2/2 | % 1
+\score { \header { piece = "No. 96" opus = "Snare: quiet, long strokes under the melody. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Also in this example: flam taps, a 9-stroke roll. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "Andante" 4 = 70 \mark \default R1*2/2 | % 1
   R1*2/2 | % 2
   R1*2/2 | % 3
   R1*2/2 | % 4
   R1*2/2 | % 5
   R1*2/2 | % 6
   R1*2/2 | % 7
-  r2 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 8
+  r2 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 8
   \break
   \mark \default sn4 r8 sn8 sn4 sn4 | % 9
   sn4 r4 sn4 sn4 | % 10
@@ -9923,7 +9923,7 @@
   r4 sn4 r4 sn4 | % 13
   sn4 r4 sn4 sn4 | % 14
   sn4 r4 sn8 sn8 sn4 | % 15
-  r4 sn4 \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \slashedGrace sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 16
+  r4 sn4 \acciaccatura sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } \acciaccatura sn8 sn8^\markup { \tiny "rL" } sn8^\markup { \tiny "R" } | % 16
   \break
   \tempo "Più mosso" 4 = 75 \mark \default r4 sn4 r4 sn4 | % 17
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 18
@@ -9942,7 +9942,7 @@
   sn4 sn4 sn4 sn4 | % 30
   r4 sn4 r4 sn4 | % 31
   sn1:32-> | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
   s1*2/2 | % 2
   s1*2/2 | % 3
   s1*2/2 | % 4
@@ -10012,19 +10012,19 @@
  } }
 
 \bookpart {  \header { title = "No. 97" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 97" opus = "Snare: a light, even, off-beat dance. Focus: a 9-stroke roll: four double strokes and an accented final note. Also in this example: a drag, a 5-stroke roll. Bass drum: lock with the bass line, soft and short." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Bossa nova" 4 = 108 \mark \default ss4 r8 ss8 r4 ss4 | % 1
+\score { \header { piece = "No. 97" opus = "Snare: a light, even, off-beat dance. Focus: a 9-stroke roll: four double strokes and an accented final note. Also in this example: a drag, a 5-stroke roll. Bass drum: lock with the bass line, soft and short." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Bossa nova" 4 = 108 \mark \default ss4 r8 ss8 r4 ss4 | % 1
   r4 ss4 ss4 r4 | % 2
   ss4 r8 ss8 r4 ss4 | % 3
   r4 sn16^\markup { \tiny "L" } sn16^\markup { \tiny "L" } sn16^\markup { \tiny "R" } sn16^\markup { \tiny "R" } sn16^\markup { \tiny "L" } sn16^\markup { \tiny "L" } sn16^\markup { \tiny "R" } sn16^\markup { \tiny "R" } sn4->^\markup { \tiny "L" } | % 4
   ss4 r8 ss8 r4 ss4 | % 5
   r4 ss4 ss4 r4 | % 6
   ss4 r8 ss8 r4 ss4 | % 7
-  r4 ss4 sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 8
+  r4 ss4 sn4^\markup { \tiny "R" } \appoggiatura { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 8
   \break
   \mark \default ss4 r8 ss8 r4 ss4 | % 9
   r4 ss4 ss4 r4 | % 10
   ss4 r8 ss8 r4 ss4 | % 11
-  r4 ss4 sn4^\markup { \tiny "R" } \grace { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 12
+  r4 ss4 sn4^\markup { \tiny "R" } \appoggiatura { sn32[ sn32] } sn4->^\markup { \tiny "rrL" } | % 12
   ss4 r8 ss8 r4 ss4 | % 13
   r4 ss4 ss4 r4 | % 14
   ss4 r8 ss8 r4 ss4 | % 15
@@ -10046,8 +10046,8 @@
   ss4 r8 ss8 r4 ss4 | % 29
   r4 ss4 ss4 r4 | % 30
   ss4 r8 ss8 r4 ss4 | % 31
-  \slashedGrace sn8 sn4-> r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd4 r8 bd8 bd4 r8 bd8 | % 1
+  \acciaccatura sn8 sn4-> r4 r2 | % 32
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd4 r8 bd8 bd4 r8 bd8 | % 1
   bd4 r8 bd8 bd4 bd4 | % 2
   bd4 r8 bd8 bd4 r8 bd8 | % 3
   bd4 r8 bd8 bd4 bd4 | % 4
@@ -10115,7 +10115,7 @@
   s1^\markup { \italic "rit." }
   s1\!\mp } } >>
  }
-\score { \header { piece = "No. 98" opus = "Snare: quiet, long strokes under the melody. Focus: a paradiddle (R L R R, L R L L): the accent falls on the first note of each group, and the hands alternate through it. Also in this example: a 7-stroke roll, a flam. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 3/4 \tempo "Moderato" 4 = 60 \mark \default R1*3/4 | % 1
+\score { \header { piece = "No. 98" opus = "Snare: quiet, long strokes under the melody. Focus: a paradiddle (R L R R, L R L L): the accent falls on the first note of each group, and the hands alternate through it. Also in this example: a 7-stroke roll, a flam. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 3/4 \tempo "Moderato" 4 = 60 \mark \default R1*3/4 | % 1
   R1*3/4 | % 2
   R1*3/4 | % 3
   R1*3/4 | % 4
@@ -10140,7 +10140,7 @@
   sn4 r4 sn8 sn8 | % 21
   sn8 sn8 sn4 sn4 | % 22
   sn4 sn4 sn4 | % 23
-  sn4 \slashedGrace sn8 sn4^\markup { \tiny "lR" } \slashedGrace sn8 sn4->^\markup { \tiny "rL" } | % 24
+  sn4 \acciaccatura sn8 sn4^\markup { \tiny "lR" } \acciaccatura sn8 sn4->^\markup { \tiny "rL" } | % 24
   \break
   \mark \default r4 sn4 sn4 | % 25
   r4 sn4 sn8 sn8 | % 26
@@ -10150,7 +10150,7 @@
   r4 sn4 sn4 | % 30
   sn8 sn8 sn4 sn4 | % 31
   sn4-> r4 r4 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 s1*3/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 s1*3/4 | % 1
   s1*3/4 | % 2
   s1*3/4 | % 3
   s1*3/4 | % 4
@@ -10220,7 +10220,7 @@
  } }
 
 \bookpart {  \header { title = "No. 99" instrument = \markup { Snare Drum & Bass Drum — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 99" opus = "Snare: quiet, long strokes under the melody. Focus: a 5-stroke roll: two double strokes and an accented final note, written as four sixteenths and an accent. Also in this example: a smooth, closed (buzz) roll, a 9-stroke roll. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 4 = 88 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 99" opus = "Snare: quiet, long strokes under the melody. Focus: a 5-stroke roll: two double strokes and an accented final note, written as four sixteenths and an accent. Also in this example: a smooth, closed (buzz) roll, a 9-stroke roll. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 4 = 88 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -10255,7 +10255,7 @@
   r4 sn4 r4 sn4 | % 30
   r4 sn4 sn8 sn8 sn8 sn8 | % 31
   sn1:32-> | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -10323,10 +10323,10 @@
   s1^\markup { \italic "rit." }
   s1\!\mp } } >>
  }
-\score { \header { piece = "No. 100" opus = "Snare: a steady two-step pulse. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Also in this example: a 5-stroke roll, flam taps. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/4 \tempo "Alla marcia" 4 = 116 \mark \default r4 sn8 sn8 | % 1
+\score { \header { piece = "No. 100" opus = "Snare: a steady two-step pulse. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Also in this example: a 5-stroke roll, flam taps. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Slur.direction = #DOWN \override Slur.height-limit = #0.45 \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/4 \tempo "Alla marcia" 4 = 116 \mark \default r4 sn8 sn8 | % 1
   r4 sn4 | % 2
   sn4 sn4 | % 3
-  r4 \slashedGrace sn8 sn4->^\markup { \tiny "lR" } | % 4
+  r4 \acciaccatura sn8 sn4->^\markup { \tiny "lR" } | % 4
   r4 sn8 sn8 | % 5
   sn8 sn8 sn4-> | % 6
   r4 sn4 | % 7
@@ -10339,26 +10339,26 @@
   r4 sn8 sn8 | % 13
   sn4 sn4 | % 14
   sn8 sn8 sn4-> | % 15
-  sn4 \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } | % 16
+  sn4 \acciaccatura sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } | % 16
   \break
   \tempo "Più mosso" 4 = 125 \mark \default sn8-> sn8 sn8-> sn8 | % 17
   r4 sn8 sn8 | % 18
   sn8 sn8 sn4-> | % 19
-  r4 \slashedGrace sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } | % 20
+  r4 \acciaccatura sn8 sn8^\markup { \tiny "lR" } sn8^\markup { \tiny "L" } | % 20
   r4 sn8 sn8 | % 21
   sn4 sn4 | % 22
   r4 sn4 | % 23
-  sn4 \slashedGrace sn8 sn4->^\markup { \tiny "lR" } | % 24
+  sn4 \acciaccatura sn8 sn4->^\markup { \tiny "lR" } | % 24
   \break
   \mark \default sn8-> sn8 sn8-> sn8 | % 25
   r4 sn4 | % 26
   sn4-> sn8 sn8 | % 27
-  r4 \slashedGrace sn8 sn4->^\markup { \tiny "lR" } | % 28
+  r4 \acciaccatura sn8 sn4->^\markup { \tiny "lR" } | % 28
   sn4-> sn8 sn8 | % 29
   r4 sn4 | % 30
   r4 sn8 sn8 | % 31
-  \slashedGrace sn8 sn4-> r4 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/4 r4 bd4 | % 1
+  \acciaccatura sn8 sn4-> r4 | % 32
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-5.2 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/4 r4 bd4 | % 1
   bd2 | % 2
   r4 bd4 | % 3
   bd4 bd4 | % 4
