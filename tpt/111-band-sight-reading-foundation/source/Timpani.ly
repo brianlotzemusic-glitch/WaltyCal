@@ -1776,7 +1776,7 @@
  } }
 
 \bookpart {  \header { title = "No. 47" instrument = \markup { Timpani — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 47" opus = "Tune to the tonic and the dominant of each key. Play long, warm notes on the first beat of a phrase and let them ring: you are the root of the chord, so match the low brass in pitch and length." } \new Staff { \clef bass \compressMMRests { \time 4/4 \tempo "Swing" 4 = 102 \mark \default a,4-.\mf r4 a,4-. r4 | % 1
+\score { \header { piece = "No. 47" opus = "Tune to the tonic and the dominant of each key. Play long, warm notes on the first beat of a phrase and let them ring: you are the root of the chord, so match the low brass in pitch and length." } \new Staff { \clef bass \compressMMRests { \time 4/4 \tempo \markup { \bold "Swing!" \concat { "(" \note {8} #UP \note {8} #UP " = " \note {4} #UP \raise #1 \tiny "3" \note {8} #UP ")" } } 4 = 102 \mark \default a,4-.\mf r4 a,4-. r4 | % 1
   a,4-. r8 a,4-. r8 r4 | % 2
   e,4-. r4 e,4-. r4 | % 3
   a,4-. r4 a,4-. r4 | % 4

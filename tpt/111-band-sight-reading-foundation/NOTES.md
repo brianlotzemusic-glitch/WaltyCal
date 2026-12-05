@@ -32,3 +32,8 @@ Title "The Daily Read" (subtitle "Band Sight-Reading"); cover page is page 1 of 
 - Drums carry no staccato or tenuto marks, the bass drum no accents; only the snare and aux accents remain.
 - Dynamics sit below the staff, clear of the bass drum stems.
 - Not done: multi-bar rests ("8") are not used. LilyPond 2.24 stretched whole systems whenever a rehearsal mark sat on or beside a skipped run of bars, so empty bars are written as single whole rests with their bar numbers.
+
+## Swing (written like a drum-set part, after the Simpsons drum part)
+- "Swing! (two eighths = quarter-eighth triplet)" marking at the start of a swing section; the notes are written straight, as in a drum-set chart.
+- Snare: backbeat on 2 and 4; fills at the end of phrases are written in triplets. Bass drum: feathered quarter notes on every beat.
+- Ride cymbal pattern (quarter, then a pair on 2, quarter, then a pair on 4) is in the Auxiliary Percussion book; the crash that replaces it on a downbeat is marked Cr.

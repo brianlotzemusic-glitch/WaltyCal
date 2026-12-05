@@ -1776,7 +1776,7 @@
  } }
 
 \bookpart {  \header { title = "No. 47" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 47" opus = "Your part is the shimmer above the chorale: single bell-like tones on chord tones, one or two per chord. Strike each note cleanly and let it ring; never play louder than the winds, and listen so your notes land exactly with the chord changes." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key a \minor \tempo "Swing" 4 = 102 \mark \default r4. c''8-.\mf r4. e''8-. | % 1
+\score { \header { piece = "No. 47" opus = "Your part is the shimmer above the chorale: single bell-like tones on chord tones, one or two per chord. Strike each note cleanly and let it ring; never play louder than the winds, and listen so your notes land exactly with the chord changes." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key a \minor \tempo \markup { \bold "Swing!" \concat { "(" \note {8} #UP \note {8} #UP " = " \note {4} #UP \raise #1 \tiny "3" \note {8} #UP ")" } } 4 = 102 \mark \default r4. c''8-.\mf r4. e''8-. | % 1
   r8 g'8-. r4. b'8-. r8 d''8-. | % 2
   r4. e''8-. r8 c''8-. r8 g''8-. | % 3
   r4. b'8-. r8 d''8-. g''8-. d''8-. | % 4

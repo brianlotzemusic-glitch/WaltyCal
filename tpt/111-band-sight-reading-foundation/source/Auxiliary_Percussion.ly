@@ -62,7 +62,7 @@
   cymr1:32\> | % 29
   cymr4 r4 r2 | % 30
   cymr4^\markup { \italic "rit." } r4 r2 | % 31
-  cymc1:32->\!\mp | % 32
+  cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  }
 \score { \header { piece = "No. 2" opus = "Triangle and Tambourine. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Adagio" 4 = 58 \mark \default tri4->^\markup { \tiny \bold "Triangle" }\p tri4 tri4 tri4 | % 1
@@ -138,7 +138,7 @@
   cymr1:32\> | % 29
   cymr4 r4 r2 | % 30
   cymr4^\markup { \italic "rit." } r4 r2 | % 31
-  cymc1:32->\!\mp | % 32
+  cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  }
 \score { \header { piece = "No. 4" opus = "Triangle and Suspended cymbal. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Play a steady two-step pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/2 \tempo "March" 2 = 54 \mark \default tri2->^\markup { \tiny \bold "Triangle" }\mf r2 | % 1
@@ -175,7 +175,7 @@
   cymr2->\> r2 | % 29
   cymr2 r2 | % 30
   cymr2^\markup { \italic "rit." } r2 | % 31
-  cymc1:32->\!\mp | % 32
+  cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  } }
 
@@ -214,7 +214,7 @@
   cymr1:32\> | % 29
   cymr4 r4 r2 | % 30
   cymr4^\markup { \italic "rit." } r4 r2 | % 31
-  cymc1:32->\!\mp | % 32
+  cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  }
 \score { \header { piece = "No. 6" opus = "Shaker and Tambourine. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play a syncopated, offbeat pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Allegretto" 4 = 104 \mark \default mar8->^\markup { \tiny \bold "Shaker" }\mf mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 1
@@ -302,7 +302,7 @@
   cymr2 r2 | % 7
   r2 cymr2 | % 8
   \break
-  \mark \default cymc2->\mp r2 | % 9
+  \mark \default cymc2->^\markup { \tiny \bold "Cr." }\mp r2 | % 9
   cymr2 r2 | % 10
   cymr2 r2 | % 11
   r2 cymr2 | % 12
@@ -327,7 +327,7 @@
   cymr2\> cymr2 | % 29
   cymr2 cymr2 | % 30
   cymr2^\markup { \italic "rit." } cymr2 | % 31
-  cymc1:32->\!\mp | % 32
+  cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  } }
 
@@ -366,7 +366,7 @@
   cymr1:32\> | % 29
   cymr2 r2 | % 30
   cymr2^\markup { \italic "rit." } r2 | % 31
-  cymc1:32->\!\mp | % 32
+  cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  }
 \score { \header { piece = "No. 10" opus = "Triangle and Wood block. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Play a steady two-step pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 4 = 92 \mark \default tri4->^\markup { \tiny \bold "Triangle" }\mf r4 r2 | % 1
@@ -403,7 +403,7 @@
   cymr1:32\> | % 29
   cymr4 r4 r2 | % 30
   cymr4^\markup { \italic "rit." } r4 r2 | % 31
-  cymc1:32->\!\mp | % 32
+  cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  } }
 
@@ -479,7 +479,7 @@
   cymr2.:32\> | % 29
   cymr4 r4 r4 | % 30
   cymr4^\markup { \italic "rit." } r4 r4 | % 31
-  cymc2.:32->\!\mp | % 32
+  cymc2.:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  } }
 
@@ -518,7 +518,7 @@
   cymr1:32\> | % 29
   cymr4 r4 r2 | % 30
   cymr4^\markup { \italic "rit." } r4 r2 | % 31
-  cymc1:32->\!\mp | % 32
+  cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  }
 \score { \header { piece = "No. 14" opus = "Suspended cymbal and Tambourine. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play a syncopated, offbeat pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Vivace" 4 = 108 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\mf | % 1
@@ -594,7 +594,7 @@
   cymr1:32\> | % 29
   cymr4 r4 r2 | % 30
   cymr4^\markup { \italic "rit." } r4 r2 | % 31
-  cymc1:32->\!\mp | % 32
+  cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  }
 \score { \header { piece = "No. 16" opus = "Triangle and Suspended cymbal. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Play an even pulse that never rushes, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Andante" 4 = 92 \mark \default tri4->^\markup { \tiny \bold "Triangle" }\mf r4 r2 | % 1
@@ -670,7 +670,7 @@
   cymr1:32\> | % 29
   cymr4 r4 r2 | % 30
   cymr4^\markup { \italic "rit." } r4 r2 | % 31
-  cymc1:32->\!\mp | % 32
+  cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  }
 \score { \header { piece = "No. 18" opus = "Suspended cymbal and Tambourine. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3/4 \tempo "Adagio" 4 = 64 \mark \default cymr2.:32^\markup { \tiny \bold "Suspended cymbal" }\p | % 1
@@ -746,7 +746,7 @@
   cymr1:32\> | % 29
   cymr4 r4 r2 | % 30
   cymr4^\markup { \italic "rit." } r4 r2 | % 31
-  cymc1:32->\!\mp | % 32
+  cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  }
 \score { \header { piece = "No. 20" opus = "Wood block and Tambourine. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play a syncopated, offbeat pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Vivace" 4 = 98 \mark \default wbh8^\markup { \tiny \bold "Wood block" }\mf r8 r8 wbh8 r4 wbh8 r8 | % 1
@@ -859,7 +859,7 @@
   cymr1:32\> | % 29
   cymr4 r4 r2 | % 30
   cymr4^\markup { \italic "rit." } r4 r2 | % 31
-  cymc1:32->\!\mp | % 32
+  cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  } }
 
@@ -935,7 +935,7 @@
   cymr1:32\> | % 29
   cymr4 r4 r2 | % 30
   cymr4^\markup { \italic "rit." } r4 r2 | % 31
-  cymc1:32->\!\mp | % 32
+  cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  } }
 
@@ -1087,7 +1087,7 @@
   cymr1:32\> | % 29
   cymr4 r4 r2 | % 30
   cymr4^\markup { \italic "rit." } r4 r2 | % 31
-  cymc1:32->\!\mp | % 32
+  cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  } }
 
@@ -1163,7 +1163,7 @@
   cymr1:32\> | % 29
   cymr4 r4 r2 | % 30
   cymr4^\markup { \italic "rit." } r4 r2 | % 31
-  cymc1:32->\!\mp | % 32
+  cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  } }
 
@@ -1202,7 +1202,7 @@
   cymr1:32\> | % 29
   cymr4 r4 r2 | % 30
   cymr4^\markup { \italic "rit." } r4 r2 | % 31
-  cymc1:32->\!\mp | % 32
+  cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  }
 \score { \header { piece = "No. 32" opus = "Suspended cymbal and Wood block. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Play a steady two-step pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 2 = 50 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\f | % 1
@@ -1214,7 +1214,7 @@
   cymr4 r4 r2 | % 7
   r2 r4 cymr4 | % 8
   \break
-  \mark \default cymc4->\mp r4 r2 | % 9
+  \mark \default cymc4->^\markup { \tiny \bold "Cr." }\mp r4 r2 | % 9
   cymr4 r4 r2 | % 10
   cymr4 r4 r2 | % 11
   r2 r4 cymr4 | % 12
@@ -1239,7 +1239,7 @@
   cymr4\> cymr4 cymr4 cymr4 | % 29
   cymr4 cymr4 cymr4 cymr4 | % 30
   cymr4^\markup { \italic "rit." } cymr4 cymr4 cymr4 | % 31
-  cymc1:32->\!\mp | % 32
+  cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  } }
 
@@ -1278,7 +1278,7 @@
   cymr1:32\> | % 29
   cymr4 r4 r2 | % 30
   cymr4^\markup { \italic "rit." } r4 r2 | % 31
-  cymc1:32->\!\mp | % 32
+  cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  }
 \score { \header { piece = "No. 34" opus = "Tambourine and Triangle. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Play a gentle lilt on beats 2 and 3, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3/4 \tempo "Moderato waltz" 4 = 132 \mark \default r4 tamb4->^\markup { \tiny \bold "Tambourine" }\mp r4 | % 1
@@ -1354,7 +1354,7 @@
   cymr1:32\> | % 29
   cymr4 r4 r2 | % 30
   cymr4^\markup { \italic "rit." } r4 r2 | % 31
-  cymc1:32->\!\mp | % 32
+  cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  }
 \score { \header { piece = "No. 36" opus = "Tambourine. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play a syncopated, offbeat pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Allegretto" 4 = 106 \mark \default tamb8->^\markup { \tiny \bold "Tambourine" }\mf tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 | % 1
@@ -1734,7 +1734,7 @@
   cymr1:32\> | % 29
   cymr2 r2 | % 30
   cymr2^\markup { \italic "rit." } r2 | % 31
-  cymc1:32->\!\mp | % 32
+  cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  }
 \score { \header { piece = "No. 46" opus = "Tambourine and Triangle. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Play a bouncy, dancing pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 6/8 \tempo "Allegro" 4. = 68 \mark \default tamb4.->^\markup { \tiny \bold "Tambourine" }\mf tamb4.-> | % 1
@@ -1776,41 +1776,41 @@
  } }
 
 \bookpart {  \header { title = "No. 47" instrument = \markup { Auxiliary Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 47" opus = "Tambourine and Suspended cymbal. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Play a light, rolling pulse (swing the eighth notes), and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Swing" 4 = 102 \mark \default tamb1:32^\markup { \tiny \bold "Tambourine" }\mf | % 1
-  tamb4-> tamb4 tamb4 tamb4 | % 2
-  tamb4-> tamb4 tamb4 tamb4 | % 3
-  tamb4-> tamb4 tamb4 tamb4 | % 4
-  tamb8-> tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 | % 5
-  tamb8-> tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 | % 6
-  tamb8-> tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 | % 7
-  tamb8-> tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 | % 8
+\score { \header { piece = "No. 47" opus = "Ride cymbal. Play the swing ride pattern: a quarter on 1, then 2 and the 'and' of 2 together, a quarter on 3, then 4 and the 'and' of 4; the pairs are swung (long-short), and the crash marked Cr. replaces the ride on the downbeat. Play a light, rolling pulse (swing the eighth notes), and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo \markup { \bold "Swing!" \concat { "(" \note {8} #UP \note {8} #UP " = " \note {4} #UP \raise #1 \tiny "3" \note {8} #UP ")" } } 4 = 102 \mark \default cymr4^\markup { \tiny \bold "Ride cymbal" }\mf cymr8 cymr8 cymr4 cymr8 cymr8 | % 1
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 2
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 3
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 4
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 5
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 6
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 7
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 8
   \break
-  \mark \default cymc4->^\markup { \tiny \bold "Suspended cymbal" }\mp r4 cymr2 | % 9
-  cymr2 cymr2 | % 10
-  cymr2 cymr2 | % 11
-  cymr2 cymr2 | % 12
-  cymr4\< cymr4 cymr4 cymr4 | % 13
-  cymr4 cymr4 cymr4 cymr4 | % 14
-  cymr4 cymr4 cymr4 cymr4 | % 15
-  cymr4\! cymr4 cymr4 cymr4 | % 16
+  \mark \default cymc4->^\markup { \tiny \bold "Cr." }\mp cymr8 cymr8 cymr4 cymr8 cymr8 | % 9
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 10
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 11
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 12
+  cymr4\< cymr8 cymr8 cymr4 cymr8 cymr8 | % 13
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 14
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 15
+  cymr4\! cymr8 cymr8 cymr4 cymr8 cymr8 | % 16
   \break
-  \mark \default tamb4->^\markup { \tiny \bold "Tambourine" }\f r4 r2 | % 17
-  tamb4-> tamb4 tamb4 tamb4 | % 18
-  tamb4-> tamb4 tamb4 tamb4 | % 19
-  tamb4-> tamb4 tamb4 tamb4 | % 20
-  tamb8->\< tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 | % 21
-  tamb8-> tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 | % 22
-  tamb8-> tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 | % 23
-  tamb8->\! tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 | % 24
+  \mark \default cymc4->^\markup { \tiny \bold "Cr." }\f cymr8 cymr8 cymr4 cymr8 cymr8 | % 17
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 18
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 19
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 20
+  cymr4\< cymr8 cymr8 cymr4 cymr8 cymr8 | % 21
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 22
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 23
+  cymr4\! cymr8 cymr8 cymr4 cymr8 cymr8 | % 24
   \break
-  \mark \default tamb4->\mf r4 r2 | % 25
-  tamb4-> tamb4 tamb4 tamb4 | % 26
-  tamb4-> tamb4 tamb4 tamb4 | % 27
-  tamb4-> tamb4 tamb4 tamb4 | % 28
-  tamb8->\> tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 | % 29
-  tamb8-> tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 | % 30
-  tamb8->^\markup { \italic "rit." } tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 | % 31
-  tamb4:32->\!\mp r4 r2 | % 32
+  \mark \default cymc4->^\markup { \tiny \bold "Cr." }\mf cymr8 cymr8 cymr4 cymr8 cymr8 | % 25
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 26
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 27
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 28
+  cymr4\> cymr8 cymr8 cymr4 cymr8 cymr8 | % 29
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 30
+  cymr4^\markup { \italic "rit." } cymr8 cymr8 cymr4 cymr8 cymr8 | % 31
+  cymc4->^\markup { \tiny \bold "Cr." }\!\mp r4 r2 | % 32
  \bar "|." } }
  }
 \score { \header { piece = "No. 48" opus = "Triangle and Suspended cymbal. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Adagio" 4 = 62 \mark \default r4 tri4^\markup { \tiny \bold "Triangle" }\p r4 tri4 | % 1
@@ -1847,7 +1847,7 @@
   cymr1:32\> | % 29
   cymr4 r4 r2 | % 30
   cymr4^\markup { \italic "rit." } r4 r2 | % 31
-  cymc1:32->\!\mp | % 32
+  cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  } }
 
@@ -1886,7 +1886,7 @@
   cymr1:32\> | % 29
   cymr2 r2 | % 30
   cymr2^\markup { \italic "rit." } r2 | % 31
-  cymc1:32->\!\mp | % 32
+  cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  }
 \score { \header { piece = "No. 50" opus = "Triangle. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 4 = 64 \mark \default tri4->^\markup { \tiny \bold "Triangle" }\p tri4 tri4 tri4 | % 1
@@ -1965,41 +1965,41 @@
   cymc2.->\!\mp | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 52" opus = "Tambourine and Shaker. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Play a light, rolling pulse (swing the eighth notes), and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Easy swing" 4 = 124 \mark \default r4 tamb4->^\markup { \tiny \bold "Tambourine" }\mf r4 tamb4-> | % 1
-  r4 tamb4-> r4 tamb4-> | % 2
-  r4 tamb4-> r4 tamb4-> | % 3
-  tamb4 tamb4-> r4 tamb4-> | % 4
-  tamb1:32 | % 5
-  tamb4-> tamb4 tamb4 tamb4 | % 6
-  tamb4-> tamb4 tamb4 tamb4 | % 7
-  tamb4-> tamb4 tamb4 tamb4 | % 8
+\score { \header { piece = "No. 52" opus = "Ride cymbal. Play the swing ride pattern: a quarter on 1, then 2 and the 'and' of 2 together, a quarter on 3, then 4 and the 'and' of 4; the pairs are swung (long-short), and the crash marked Cr. replaces the ride on the downbeat. Play a light, rolling pulse (swing the eighth notes), and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Easy swing" 4 = 124 \mark \default cymr4^\markup { \tiny \bold "Ride cymbal" }\mf cymr8 cymr8 cymr4 cymr8 cymr8 | % 1
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 2
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 3
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 4
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 5
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 6
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 7
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 8
   \break
-  \mark \default mar4->^\markup { \tiny \bold "Shaker" }\mp mar8 mar8 mar8-> mar8 mar8 mar8 | % 9
-  mar8-> mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 10
-  mar8-> mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 11
-  mar8-> mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 12
-  mar8->\< mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 13
-  mar8-> mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 14
-  mar8-> mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 15
-  mar8->\! mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 16
+  \mark \default cymc4->^\markup { \tiny \bold "Cr." }\mp cymr8 cymr8 cymr4 cymr8 cymr8 | % 9
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 10
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 11
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 12
+  cymr4\< cymr8 cymr8 cymr4 cymr8 cymr8 | % 13
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 14
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 15
+  cymr4\! cymr8 cymr8 cymr4 cymr8 cymr8 | % 16
   \break
-  \tempo "Più mosso" 4 = 133 \mark \default tamb4->^\markup { \tiny \bold "Tambourine" }\f tamb4-> r4 tamb4-> | % 17
-  r4 tamb4-> r4 tamb4-> | % 18
-  r4 tamb4-> r4 tamb4-> | % 19
-  tamb4 tamb4-> r4 tamb4-> | % 20
-  tamb1:32\< | % 21
-  tamb4-> tamb4 tamb4 tamb4 | % 22
-  tamb4-> tamb4 tamb4 tamb4 | % 23
-  tamb4->\! tamb4 tamb4 tamb4 | % 24
+  \tempo "Più mosso" 4 = 133 \mark \default cymc4->^\markup { \tiny \bold "Cr." }\f cymr8 cymr8 cymr4 cymr8 cymr8 | % 17
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 18
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 19
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 20
+  cymr4\< cymr8 cymr8 cymr4 cymr8 cymr8 | % 21
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 22
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 23
+  cymr4\! cymr8 cymr8 cymr4 cymr8 cymr8 | % 24
   \break
-  \mark \default tamb4->\mf tamb4-> r4 tamb4-> | % 25
-  r4 tamb4-> r4 tamb4-> | % 26
-  r4 tamb4-> r4 tamb4-> | % 27
-  tamb4 tamb4-> r4 tamb4-> | % 28
-  tamb1:32\> | % 29
-  tamb4-> tamb4 tamb4 tamb4 | % 30
-  tamb4->^\markup { \italic "rit." } tamb4 tamb4 tamb4 | % 31
-  tamb4:32->\!\mp r4 r2 | % 32
+  \mark \default cymc4->^\markup { \tiny \bold "Cr." }\mf cymr8 cymr8 cymr4 cymr8 cymr8 | % 25
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 26
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 27
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 28
+  cymr4\> cymr8 cymr8 cymr4 cymr8 cymr8 | % 29
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 30
+  cymr4^\markup { \italic "rit." } cymr8 cymr8 cymr4 cymr8 cymr8 | % 31
+  cymc4->^\markup { \tiny \bold "Cr." }\!\mp r4 r2 | % 32
  \bar "|." } }
  } }
 
@@ -2038,7 +2038,7 @@
   cymr1:32\> | % 29
   cymr4 r4 r2 | % 30
   cymr4^\markup { \italic "rit." } r4 r2 | % 31
-  cymc1:32->\!\mp | % 32
+  cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  }
 \score { \header { piece = "No. 54" opus = "Tambourine and Suspended cymbal. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Play an even pulse that never rushes, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/4 \tempo "Allegretto" 4 = 86 \mark \default tamb8->^\markup { \tiny \bold "Tambourine" }\mf tamb8 tamb8 tamb8 | % 1
@@ -2075,7 +2075,7 @@
   cymr2:32\> | % 29
   cymr4 r4 | % 30
   cymr4^\markup { \italic "rit." } r4 | % 31
-  cymc2:32->\!\mp | % 32
+  cymc2:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  } }
 
@@ -2114,7 +2114,7 @@
   cymr1:32\> | % 29
   cymr4 r4 r2 | % 30
   cymr4^\markup { \italic "rit." } r4 r2 | % 31
-  cymc1:32->\!\mp | % 32
+  cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  }
 \score { \header { piece = "No. 56" opus = "Suspended cymbal and Wood block. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/2 \tempo "Moderato" 4 = 60 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\p | % 1
@@ -2151,7 +2151,7 @@
   cymr1:32\> | % 29
   cymr2 r2 | % 30
   cymr2^\markup { \italic "rit." } r2 | % 31
-  cymc1:32->\!\mp | % 32
+  cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  } }
 
@@ -2269,41 +2269,41 @@
   tamb4:32->\!\mp r4 r2 | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 60" opus = "Tambourine and Suspended cymbal. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Play a light, rolling pulse (swing the eighth notes), and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Medium swing" 4 = 106 \mark \default tamb8->^\markup { \tiny \bold "Tambourine" }\mf tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 | % 1
-  tamb8-> tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 | % 2
-  tamb8-> tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 | % 3
-  tamb8-> tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 | % 4
-  r4 tamb4-> r4 tamb4-> | % 5
-  r4 tamb4-> r4 tamb4-> | % 6
-  r4 tamb4-> r4 tamb4-> | % 7
-  tamb4 tamb4-> r4 tamb4-> | % 8
+\score { \header { piece = "No. 60" opus = "Ride cymbal. Play the swing ride pattern: a quarter on 1, then 2 and the 'and' of 2 together, a quarter on 3, then 4 and the 'and' of 4; the pairs are swung (long-short), and the crash marked Cr. replaces the ride on the downbeat. Play a light, rolling pulse (swing the eighth notes), and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Medium swing" 4 = 106 \mark \default cymr4^\markup { \tiny \bold "Ride cymbal" }\mf cymr8 cymr8 cymr4 cymr8 cymr8 | % 1
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 2
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 3
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 4
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 5
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 6
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 7
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 8
   \break
-  \mark \default cymc4->^\markup { \tiny \bold "Suspended cymbal" }\mp cymr4 cymr4 cymr4 | % 9
-  cymr4 cymr4 cymr4 cymr4 | % 10
-  cymr4 cymr4 cymr4 cymr4 | % 11
-  cymr4 cymr4 cymr4 cymr4 | % 12
-  cymr4\< cymr4 cymr4 cymr4 | % 13
-  cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 | % 14
-  cymr4 cymr4 cymr4 cymr4 | % 15
-  cymr8\! cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 | % 16
+  \mark \default cymc4->^\markup { \tiny \bold "Cr." }\mp cymr8 cymr8 cymr4 cymr8 cymr8 | % 9
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 10
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 11
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 12
+  cymr4\< cymr8 cymr8 cymr4 cymr8 cymr8 | % 13
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 14
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 15
+  cymr4\! cymr8 cymr8 cymr4 cymr8 cymr8 | % 16
   \break
-  \tempo "Più mosso" 4 = 114 \mark \default tamb4->^\markup { \tiny \bold "Tambourine" }\f tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 | % 17
-  tamb8-> tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 | % 18
-  tamb8-> tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 | % 19
-  tamb8-> tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 | % 20
-  r4 tamb4->\< r4 tamb4-> | % 21
-  r4 tamb4-> r4 tamb4-> | % 22
-  r4 tamb4-> r4 tamb4-> | % 23
-  tamb4\! tamb4-> r4 tamb4-> | % 24
+  \tempo "Più mosso" 4 = 114 \mark \default cymc4->^\markup { \tiny \bold "Cr." }\f cymr8 cymr8 cymr4 cymr8 cymr8 | % 17
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 18
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 19
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 20
+  cymr4\< cymr8 cymr8 cymr4 cymr8 cymr8 | % 21
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 22
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 23
+  cymr4\! cymr8 cymr8 cymr4 cymr8 cymr8 | % 24
   \break
-  \mark \default tamb4->\mf tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 | % 25
-  tamb8-> tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 | % 26
-  tamb8-> tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 | % 27
-  tamb8-> tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 | % 28
-  r4 tamb4->\> r4 tamb4-> | % 29
-  r4 tamb4-> r4 tamb4-> | % 30
-  r4 tamb4->^\markup { \italic "rit." } r4 tamb4-> | % 31
-  tamb4:32->\!\mp r4 r2 | % 32
+  \mark \default cymc4->^\markup { \tiny \bold "Cr." }\mf cymr8 cymr8 cymr4 cymr8 cymr8 | % 25
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 26
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 27
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 28
+  cymr4\> cymr8 cymr8 cymr4 cymr8 cymr8 | % 29
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 30
+  cymr4^\markup { \italic "rit." } cymr8 cymr8 cymr4 cymr8 cymr8 | % 31
+  cymc4->^\markup { \tiny \bold "Cr." }\!\mp r4 r2 | % 32
  \bar "|." } }
  } }
 
@@ -2497,41 +2497,41 @@
   tamb4:32->\!\mp r4 r2 | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 66" opus = "Suspended cymbal and Shaker. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Play a light, rolling pulse (swing the eighth notes), and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Medium swing" 4 = 124 \mark \default cymr4^\markup { \tiny \bold "Suspended cymbal" }\mf cymr4 cymr4 cymr4 | % 1
-  cymr4 cymr4 cymr4 cymr4 | % 2
-  cymr4 cymr4 cymr4 cymr4 | % 3
-  cymr4 cymr4 cymr4 cymr4 | % 4
-  cymr4 cymr4 cymr4 cymr4 | % 5
-  cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 | % 6
-  cymr4 cymr4 cymr4 cymr4 | % 7
-  cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 | % 8
+\score { \header { piece = "No. 66" opus = "Ride cymbal. Play the swing ride pattern: a quarter on 1, then 2 and the 'and' of 2 together, a quarter on 3, then 4 and the 'and' of 4; the pairs are swung (long-short), and the crash marked Cr. replaces the ride on the downbeat. Play a light, rolling pulse (swing the eighth notes), and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Medium swing" 4 = 124 \mark \default cymr4^\markup { \tiny \bold "Ride cymbal" }\mf cymr8 cymr8 cymr4 cymr8 cymr8 | % 1
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 2
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 3
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 4
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 5
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 6
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 7
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 8
   \break
-  \mark \default mar4->^\markup { \tiny \bold "Shaker" }\mp mar8 mar8 mar8-> mar8 mar8 mar8 | % 9
-  mar8-> mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 10
-  mar8-> mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 11
-  mar16-> mar16 mar16 mar16 mar16 mar16 mar16 mar16 mar16-> mar16 mar16 mar16 mar16 mar16 mar16 mar16 | % 12
-  mar8->\< mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 13
-  mar8-> mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 14
-  mar8-> mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 15
-  mar16->\! mar16 mar16 mar16 mar16 mar16 mar16 mar16 mar16-> mar16 mar16 mar16 mar16 mar16 mar16 mar16 | % 16
+  \mark \default cymc4->^\markup { \tiny \bold "Cr." }\mp cymr8 cymr8 cymr4 cymr8 cymr8 | % 9
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 10
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 11
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 12
+  cymr4\< cymr8 cymr8 cymr4 cymr8 cymr8 | % 13
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 14
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 15
+  cymr4\! cymr8 cymr8 cymr4 cymr8 cymr8 | % 16
   \break
-  \tempo "Più mosso" 4 = 133 \mark \default cymc4->^\markup { \tiny \bold "Suspended cymbal" }\f cymr4 cymr4 cymr4 | % 17
-  cymr4 cymr4 cymr4 cymr4 | % 18
-  cymr4 cymr4 cymr4 cymr4 | % 19
-  cymr4 cymr4 cymr4 cymr4 | % 20
-  cymr4\< cymr4 cymr4 cymr4 | % 21
-  cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 | % 22
-  cymr4 cymr4 cymr4 cymr4 | % 23
-  cymr8\! cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 | % 24
+  \tempo "Più mosso" 4 = 133 \mark \default cymc4->^\markup { \tiny \bold "Cr." }\f cymr8 cymr8 cymr4 cymr8 cymr8 | % 17
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 18
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 19
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 20
+  cymr4\< cymr8 cymr8 cymr4 cymr8 cymr8 | % 21
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 22
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 23
+  cymr4\! cymr8 cymr8 cymr4 cymr8 cymr8 | % 24
   \break
-  \mark \default cymc4->\mf cymr4 cymr4 cymr4 | % 25
-  cymr4 cymr4 cymr4 cymr4 | % 26
-  cymr4 cymr4 cymr4 cymr4 | % 27
-  cymr4 cymr4 cymr4 cymr4 | % 28
-  cymr4\> cymr4 cymr4 cymr4 | % 29
-  cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 | % 30
-  cymr4^\markup { \italic "rit." } cymr4 cymr4 cymr4 | % 31
-  cymc1:32->\!\mp | % 32
+  \mark \default cymc4->^\markup { \tiny \bold "Cr." }\mf cymr8 cymr8 cymr4 cymr8 cymr8 | % 25
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 26
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 27
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 28
+  cymr4\> cymr8 cymr8 cymr4 cymr8 cymr8 | % 29
+  cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 30
+  cymr4^\markup { \italic "rit." } cymr8 cymr8 cymr4 cymr8 cymr8 | % 31
+  cymc4->^\markup { \tiny \bold "Cr." }\!\mp r4 r2 | % 32
  \bar "|." } }
  } }
 
@@ -2607,7 +2607,7 @@
   cymr1:32\> | % 29
   cymr4 r4 r2 | % 30
   cymr4^\markup { \italic "rit." } r4 r2 | % 31
-  cymc1:32->\!\mp | % 32
+  cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  } }
 
@@ -2646,7 +2646,7 @@
   cymr1:32\> | % 29
   cymr2 r2 | % 30
   cymr2^\markup { \italic "rit." } r2 | % 31
-  cymc1:32->\!\mp | % 32
+  cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  }
 \score { \header { piece = "No. 70" opus = "Triangle and Shaker. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Play a gentle lilt on beats 2 and 3, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3/4 \tempo "Moderato waltz" 4 = 116 \mark \default tri4->^\markup { \tiny \bold "Triangle" }\mp r4 r4 | % 1
@@ -2734,7 +2734,7 @@
   cymr4 cymr4 cymr4 cymr4 | % 7
   cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 | % 8
   \break
-  \time 3/4 \tempo "Tempo" 4 = 126 \mark \default cymc4->\mp cymr4 cymr4 | % 9
+  \time 3/4 \tempo "Tempo" 4 = 126 \mark \default cymc4->^\markup { \tiny \bold "Cr." }\mp cymr4 cymr4 | % 9
   cymr4 cymr4 cymr4 | % 10
   cymr4 cymr4 cymr4 | % 11
   cymr4 cymr4 cymr4 | % 12
@@ -2743,7 +2743,7 @@
   cymr4 cymr4 cymr4 | % 15
   cymr8\! cymr8 cymr8 cymr8 cymr8 cymr8 | % 16
   \break
-  \time 4/4 \tempo "Più mosso" 4 = 136 \mark \default cymc4->\f cymr4 cymr4 cymr4 | % 17
+  \time 4/4 \tempo "Più mosso" 4 = 136 \mark \default cymc4->^\markup { \tiny \bold "Cr." }\f cymr4 cymr4 cymr4 | % 17
   cymr4 cymr4 cymr4 cymr4 | % 18
   cymr4 cymr4 cymr4 cymr4 | % 19
   cymr4 cymr4 cymr4 cymr4 | % 20
@@ -2752,14 +2752,14 @@
   cymr4 cymr4 cymr4 cymr4 | % 23
   cymr8\! cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 | % 24
   \break
-  \mark \default cymc4->\ff cymr4 cymr4 cymr4 | % 25
+  \mark \default cymc4->^\markup { \tiny \bold "Cr." }\ff cymr4 cymr4 cymr4 | % 25
   cymr4 cymr4 cymr4 cymr4 | % 26
   cymr4 cymr4 cymr4 cymr4 | % 27
   cymr4 cymr4 cymr4 cymr4 | % 28
   cymr4\> cymr4 cymr4 cymr4 | % 29
   cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 | % 30
   cymr4^\markup { \italic "rit." } cymr4 cymr4 cymr4 | % 31
-  cymc1:32->\!\mp | % 32
+  cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  } }
 
@@ -2911,7 +2911,7 @@
   cymr2.:32\> | % 29
   cymr4 r4 r4 | % 30
   cymr4^\markup { \italic "rit." } r4 r4 | % 31
-  cymc2.:32->\!\mp | % 32
+  cymc2.:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  } }
 
@@ -3063,7 +3063,7 @@
   cymr4\> cymr4 cymr4 cymr4 | % 29
   cymr4 cymr4 cymr4 cymr4 | % 30
   cymr4^\markup { \italic "rit." } cymr4 cymr4 cymr4 | % 31
-  cymc1:32->\!\mp | % 32
+  cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  } }
 
@@ -3102,7 +3102,7 @@
   cymr2\> cymr2 | % 29
   cymr2 cymr2 | % 30
   cymr2^\markup { \italic "rit." } cymr2 | % 31
-  cymc1:32->\!\mp | % 32
+  cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  }
 \score { \header { piece = "No. 82" opus = "Suspended cymbal and Triangle. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Play a gentle lilt on beats 2 and 3, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Allegro moderato" 4 = 100 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\mf | % 1
@@ -3266,7 +3266,7 @@
   cymr4 cymr4 cymr4 cymr4 | % 7
   cymr4 cymr4 cymr4 cymr4 | % 8
   \break
-  \mark \default cymc4->\mp r4 cymr2 | % 9
+  \mark \default cymc4->^\markup { \tiny \bold "Cr." }\mp r4 cymr2 | % 9
   cymr2 cymr2 | % 10
   cymr2 cymr2 | % 11
   cymr2 cymr2 | % 12
@@ -3275,7 +3275,7 @@
   cymr4 cymr4 cymr4 cymr4 | % 15
   cymr4\! cymr4 cymr4 cymr4 | % 16
   \break
-  \tempo "Più mosso" 4 = 123 \mark \default cymc4->\mf r4 cymr2 | % 17
+  \tempo "Più mosso" 4 = 123 \mark \default cymc4->^\markup { \tiny \bold "Cr." }\mf r4 cymr2 | % 17
   cymr2 cymr2 | % 18
   cymr2 cymr2 | % 19
   cymr2 cymr2 | % 20
@@ -3284,14 +3284,14 @@
   cymr4 cymr4 cymr4 cymr4 | % 23
   cymr4\! cymr4 cymr4 cymr4 | % 24
   \break
-  \mark \default cymc4->\f r4 cymr2 | % 25
+  \mark \default cymc4->^\markup { \tiny \bold "Cr." }\f r4 cymr2 | % 25
   cymr2 cymr2 | % 26
   cymr2 cymr2 | % 27
   cymr2 cymr2 | % 28
   cymr4\> cymr4 cymr4 cymr4 | % 29
   cymr4 cymr4 cymr4 cymr4 | % 30
   cymr4^\markup { \italic "rit." } cymr4 cymr4 cymr4 | % 31
-  cymc1:32->\!\mp | % 32
+  cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  } }
 
@@ -3367,7 +3367,7 @@
   cymr1:32\> | % 29
   cymr4 r4 r2 | % 30
   cymr4^\markup { \italic "rit." } r4 r2 | % 31
-  cymc1:32->\!\mp | % 32
+  cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  } }
 
@@ -3634,7 +3634,7 @@
   cymr1:32\> | % 29
   cymr4 r4 r2 | % 30
   cymr4^\markup { \italic "rit." } r4 r2 | % 31
-  cymc1:32->\!\mp | % 32
+  cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  }
 \score { \header { piece = "No. 96" opus = "Triangle and Tambourine. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/2 \tempo "Andante" 4 = 70 \mark \default r2 tri2^\markup { \tiny \bold "Triangle" }\p | % 1
@@ -3786,7 +3786,7 @@
   cymr1:32\> | % 29
   cymr4 r4 r2 | % 30
   cymr4^\markup { \italic "rit." } r4 r2 | % 31
-  cymc1:32->\!\mp | % 32
+  cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  }
 \score { \header { piece = "No. 100" opus = "Suspended cymbal and Tambourine. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play a steady two-step pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/4 \tempo "Alla marcia" 4 = 116 \mark \default cymr4^\markup { \tiny \bold "Suspended cymbal" }\mf cymr4 | % 1
@@ -3798,7 +3798,7 @@
   cymr4 r4 | % 7
   cymr4 r4 | % 8
   \break
-  \mark \default cymc4->\f cymr4 | % 9
+  \mark \default cymc4->^\markup { \tiny \bold "Cr." }\f cymr4 | % 9
   cymr8 cymr8 cymr8 cymr8 | % 10
   cymr4 cymr4 | % 11
   cymr8 cymr8 cymr8 cymr8 | % 12
@@ -3823,6 +3823,6 @@
   cymr4->\> r4 | % 29
   cymr4 r4 | % 30
   cymr4^\markup { \italic "rit." } r4 | % 31
-  cymc2:32->\!\mp | % 32
+  cymc2:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  } }

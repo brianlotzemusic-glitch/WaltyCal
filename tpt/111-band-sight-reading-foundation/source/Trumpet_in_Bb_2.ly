@@ -1776,7 +1776,7 @@
  } }
 
 \bookpart {  \header { title = "No. 47" instrument = \markup { Trumpet in B\flat 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 47" opus = "Play the off-beats lightly so the groove bounces.  This piece uses syncopation: count them carefully before you play. It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key b \minor \tempo "Swing" 4 = 102 \mark \default r4 d'4-.\mf r4 d'4-. | % 1
+\score { \header { piece = "No. 47" opus = "Play the off-beats lightly so the groove bounces.  This piece uses syncopation: count them carefully before you play. It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests { \time 4/4 \key b \minor \tempo \markup { \bold "Swing!" \concat { "(" \note {8} #UP \note {8} #UP " = " \note {4} #UP \raise #1 \tiny "3" \note {8} #UP ")" } } 4 = 102 \mark \default r4 d'4-.\mf r4 d'4-. | % 1
   a'4.-- a'8-. r2 | % 2
   r4 a'4-. r4 a'4-. | % 3
   a'4.-- a'8-. r2 | % 4
