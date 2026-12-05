@@ -4,7 +4,7 @@ from dataclasses import dataclass, field
 from core import *
 from compose import *
 
-DEFAULT_WIN = {1: dict(bass=(37, 46), h2=(53, 60), h1=(60, 67)), 2: dict(bass=(36, 49), h2=(45, 59), h1=(52, 68)),
+DEFAULT_WIN = {1: dict(bass=(37, 46), h2=(53, 60), h1=(60, 67)), 2: dict(bass=(38, 49), h2=(45, 59), h1=(52, 68)),
                3: dict(bass=(31, 52), h2=(43, 60), h1=(50, 70)), 4: dict(bass=(29, 52), h2=(41, 62), h1=(48, 72))}
 
 _WRITABLE = (72, 48, 36, 24, 18, 12, 9, 6, 3)
@@ -70,7 +70,7 @@ def build(piece):
             if (i + 1) in sec.dyn: cx.dyn = sec.dyn[i + 1]
             cxs.append(cx)
         bars += cxs
-        win = dict(DEFAULT_WIN[piece.year]); win.update(sec.win); win["timp"] = range_at(PART["Timpani"], piece.level); win["year"] = piece.year
+        win = dict(DEFAULT_WIN[piece.year]); win.update(sec.win); win["timp"] = range_at(PART["Timpani"], piece.level); win["year"] = piece.year; _ml, _mh = range_at(PART["Mallets (bells / xylophone)"], piece.level); win["mal"] = (max(_ml + 5, 64), _mh)
         who = f"#{piece.num} section {sec.label}"
         mel = parse_bars(sec.melody, cxs, sec.reg, who + " melody")
         ssl = parse_chords(sec.chords, cxs)
@@ -80,7 +80,7 @@ def build(piece):
                     sl = next(x for x in _ssl if x.bar == bn and x.t0 <= t < x.t0 + x.dur)
                     return (e.midi, e.midi % 12 in sl.chord.pcs)
             return None
-        voice_lead(ssl, mel_at, win, None, inversions=(sec.style in HL or piece.year == 1))
+        voice_lead(ssl, mel_at, win, None, inversions=(sec.style in HL or piece.year <= 2))
         slots += ssl
         gen = {v: [] for v in VOICES}; ctr_state = {}
         for i, cx in enumerate(cxs):

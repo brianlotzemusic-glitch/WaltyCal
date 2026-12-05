@@ -363,10 +363,16 @@ def perc_bar(c, style, spec):
     tw = c.win["timp"]; sec = c.sec; newsec = c.i == 0 and not sec.get("first"); endsec = c.i == c.nb - 1
     bd_hits, sn_hits = {}, []                              # bd_hits: t -> [dur, {names}, art]
     def tp(t, d, art=""):
+        d = min(d, T - t)
+        if d <= 0: return
         p = _timp_pitch(c.slot(t), tw)
         if p: out["tp"].append(mkev(t, d, p, art=art))
-    def sd(t, d, art="", r=False, name="sn"): sn_hits.append(mkev(t, d, None, drum=name, art=art, roll=r))
+    def sd(t, d, art="", r=False, name="sn"):
+        d = min(d, T - t)
+        if d > 0: sn_hits.append(mkev(t, d, None, drum=name, art=art, roll=r))
     def low(t, d, name, art=""):                            # bass drum / cymbals share one staff: hits at one time merge into a chord
+        d = min(d, T - t)
+        if d <= 0: return
         if t in bd_hits: bd_hits[t][1].add(name); bd_hits[t][0] = min(bd_hits[t][0], d)
         else: bd_hits[t] = [d, {name}, art]
     def P(lst, f):                                          # a list of (t, dur[, art]) into a voice function
@@ -440,13 +446,21 @@ def perc_bar(c, style, spec):
                 if sl.t0 == 0 and (c.i % 2 == 0 or c.last): tp(sl.t0, min(sl.dur, 48), "-")
         if roll: sd(0, T, "", True)
         elif spec.get("sdp"):
+            comp = c.cx.meter.den == 8
             if T == 48:
                 P([[(12, 12), (36, 12)], [(0, 12), (12, 12), (24, 12), (36, 12)], [(0, 12), (12, 12), (24, 24)], [(24, 6), (30, 6), (36, 6), (42, 6, ">")]][pos], sd)
+            elif comp:
+                P([[(18, 18)], [(0, 18), (18, 18)], [(0, 18), (18, 6), (24, 6), (30, 6)], [(18, 6), (24, 6), (30, 6, ">")]][pos], sd)
+            elif T == 36:
+                P([[(12, 12), (24, 12)], [(0, 12), (12, 12), (24, 12)], [(0, 12), (24, 12)], [(24, 6), (30, 6, ">")]][pos], sd)
             else:
-                for t in range(0, T, 12): sd(t, 12, "")
+                P([[(12, 12)], [(0, 12), (12, 12)], [(0, 24)], [(12, 6), (18, 6, ">")]][pos], sd)
         if spec.get("bdp") and not crash:
+            comp = c.cx.meter.den == 8
             if T == 48: P([[(0, 24), (24, 24)], [(0, 12), (24, 12)], [(0, 24), (24, 12), (36, 12)], [(0, 48)]][pos], lambda t, d, a: low(t, d, "bd"))
-            else: low(0, 24, "bd"); low(24, 24, "bd")
+            elif comp: P([[(0, 18)], [(0, 18), (18, 18)], [(0, 36)], [(0, 18), (18, 6), (24, 6)]][pos], lambda t, d, a: low(t, d, "bd"))
+            elif T == 36: P([[(0, 12)], [(0, 24)], [(0, 12), (24, 12)], [(0, 36)]][pos], lambda t, d, a: low(t, d, "bd"))
+            else: P([[(0, 12)], [(0, 24)], [(0, 12), (12, 12)], [(0, 24)]][pos], lambda t, d, a: low(t, d, "bd"))
     # a crash where each new section begins, a fill at the end of each section (the author may add more)
     if not rest and style not in HL:
         if newsec: crash = True
@@ -483,10 +497,12 @@ def _arp(sl, win):
 
 def mal_bar(c, style):
     """sparkle, ostinato or chimes in the style of the example: broken chords and off-beat figures built from the current chord, in the mallets' range"""
-    win = MAL_WIN[c.win.get("year", 1)]; T = c.ticks; pos = c.i % 4; ev = []
+    win = c.win.get("mal") or MAL_WIN[c.win.get("year", 1)]; T = c.ticks; pos = c.i % 4; ev = []
     def tone(t, k):
         a = _arp(c.slot(t), win); return a[k % len(a)] if a else None
     def put(t, d, k, art=""):
+        d = min(d, T - t)
+        if d <= 0: return
         p = tone(t, k)
         if p: ev.append(mkev(t, d, p, art=art))
     if style == "homo":

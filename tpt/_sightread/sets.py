@@ -27,3 +27,14 @@ def get_set(name):
         from foundation import step1
         pieces = step1()
     return pieces, folder
+
+SETS["foundation100"] = (None, "111-band-sight-reading-foundation")     # all 100 Foundation examples: 1-10 from foundation.py, 11-100 from gen2.py (cached in /tmp/found_*.pkl)
+_get = get_set
+def get_set(name):
+    if name == "foundation100":
+        import pickle, glob
+        from foundation import step1
+        pieces = list(step1()); extra = {}
+        for f in glob.glob("/tmp/found_*.pkl"): extra.update(pickle.load(open(f, "rb")))
+        return pieces + [extra[n] for n in sorted(extra)], SETS[name][1]
+    return _get(name)
