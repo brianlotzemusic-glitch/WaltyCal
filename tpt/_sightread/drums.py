@@ -20,12 +20,12 @@ HOW = {"buzz": "a smooth, closed (buzz) roll: press the sticks lightly and let t
        "r9": "a 9-stroke roll: four double strokes and an accented final note"}
 
 # the instrument each style likes (the seed picks one, different examples pick different ones)
-STYLE_AUX = {"march": ["cym", "tamb", "cymr", "tri"], "waltz": ["tri", "cymr", "tamb", "mar"], "swing": ["cymr", "mar", "tamb"], "jig": ["tamb", "tri", "cym"],
+STYLE_AUX = {"march": ["cym", "tamb", "cymr", "tri"], "waltz": ["tri", "cymr", "tamb", "mar"], "swing": ["ride"], "jig": ["tamb", "tri", "cym"],
              "rock": ["cymr", "tamb", "mar"], "latin": ["mar", "tamb", "wbh", "cymr"], "drive": ["cym", "cymr", "tamb"],
              "pulse": ["tamb", "wbh", "mar", "tri"], "walk": ["wbh", "mar", "tamb", "tri"], "sync": ["tamb", "mar", "wbh", "cymr"],
              "homo": ["cymr", "tri"], "half": ["cymr", "tri"]}
-AUX_NAME = {"cym": "Crash cymbals", "cymr": "Suspended cymbal", "tri": "Triangle", "tamb": "Tambourine", "mar": "Shaker", "wbh": "Wood block"}
-AUX_HOW = {"cym": "Hold the cymbals loosely, let them ring, and stop the sound on the rests; play the marked beats only.",
+AUX_NAME = {"ride": "Ride cymbal", "cym": "Crash cymbals", "cymr": "Suspended cymbal", "tri": "Triangle", "tamb": "Tambourine", "mar": "Shaker", "wbh": "Wood block"}
+AUX_HOW = {"ride": "Play the swing ride pattern: a quarter on 1, then 2 and the 'and' of 2 together, a quarter on 3, then 4 and the 'and' of 4; the pairs are swung (long-short), and the crash marked Cr. replaces the ride on the downbeat.", "cym": "Hold the cymbals loosely, let them ring, and stop the sound on the rests; play the marked beats only.",
            "cymr": "Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound.",
            "tri": "Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even.",
            "tamb": "Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes.",
@@ -93,7 +93,7 @@ BD = {48: [[(0, 24), (24, 24)], [(0, 12), (24, 12)], [(0, 24), (24, 12), (36, 12
       36: [[(0, 12)], [(0, 24)], [(0, 12), (24, 12)], [(0, 36)], [(0, 12), (12, 12)], [(0, 18), (18, 18)]],
       24: [[(0, 12)], [(0, 24)], [(0, 12), (12, 12)], [(12, 12)], [(0, 18), (18, 6)], [(0, 6), (6, 6), (12, 12)]]}
 VARY_SN = {"march", "waltz", "drive", "pulse", "walk", "sync", "homo", "half"}
-VARY_BD = {"march", "waltz", "drive", "pulse", "walk", "sync", "homo", "half", "swing"}
+VARY_BD = {"march", "waltz", "drive", "pulse", "walk", "sync", "homo", "half"}
 
 # ------------------------------------------------------------------ rudiment fills: (start tick, [(t, dur, accent, grace, sticking)], roll)
 # stickings follow the standard rudiment charts (starting on the left so that the accent lands on the right hand where possible)
@@ -136,7 +136,7 @@ def aux_bar(c, style, spec, inst, plan, rng):
     starts = []; t = 0
     for g in gs: starts.append(t); t += g
     newsec = c.i == 0 and not c.sec.get("first"); last = c.last_of_piece
-    nm = {"cym": "cymc", "cymr": "cymr", "tri": "tri", "tamb": "tamb", "mar": "mar", "wbh": "wbh"}[inst]
+    nm = {"ride": "cymr", "cym": "cymc", "cymr": "cymr", "tri": "tri", "tamb": "tamb", "mar": "mar", "wbh": "wbh"}[inst]
     def hit(t, d, art=""):
         d = min(d, T - t)
         if d > 0: out.append(mkev(t, d, None, drum=inst, art=art))
@@ -149,6 +149,9 @@ def aux_bar(c, style, spec, inst, plan, rng):
         if len(gs) >= 4 and pos in (0, 2): hit(starts[2], gs[2])
         if len(gs) == 3 and pos in (0, 2): hit(starts[2], gs[2])
         if pos == 3 and len(gs) >= 4: hit(starts[-1], gs[-1], ">")
+    elif inst == "ride":
+        if T == 48: [hit(t, d, "") for (t, d) in ((0, 12), (12, 6), (18, 6), (24, 12), (36, 6), (42, 6))]
+        else: [hit(s0, g, "") for s0, g in zip(starts, gs)]
     elif inst == "cymr":
         if style in HL or style in ("homo", "half"):
             if pos == 0: roll(0, T, "")
@@ -195,7 +198,7 @@ def aux_bar(c, style, spec, inst, plan, rng):
     if newsec or last:
         d0 = gs[0] if not last else T
         keep = [e for e in out if e.t >= d0]
-        out = keep + [mkev(0, d0 if inst in ("cym", "cymr", "tri") else min(gs[0], 12), None, drum=("cym" if inst in ("cymr", "cym") else inst), art=">", roll=(last and inst in ("cymr", "tamb", "tri")))]
+        out = keep + [mkev(0, d0 if inst in ("cym", "cymr", "tri") else min(gs[0], 12), None, drum=("cym" if inst in ("cymr", "cym", "ride") else inst), lbl=("Cr." if inst in ("cymr", "ride") else ""), art=">", roll=(last and inst in ("cymr", "tamb", "tri")))]
     out.sort(key=lambda e: e.t); safe, end = [], 0
     for e in out:                       # never two hits at once, never a hit running into the next one
         if e.t < end: continue
@@ -226,13 +229,21 @@ def perc_bar2(c, style, spec):
         if (style in VARY_BD or hl) and out["bd"] and T in BD and not crash:
             cb = ph.sample(BD[T], 3); sel = [cb[0], cb[1], cb[0], cb[2]][pos]
             out["bd"] = [mkev(t, d, None, drum="bd") for (t, d, *a) in sel]
+    # swing (as in a drum-set part): the bass drum feathers every beat
+    if style == "swing" and out["bd"] and T in (24, 36, 48): out["bd"] = [mkev(t, 12, None, drum="bd") for t in range(0, T, 12)]
     # swing: the snare simply plays the backbeat, beats 2 and 4 (beat 2 and 3 in 3/4)
     if style == "swing" and out["sd"] and not spec.get("roll") and not any(e.roll for e in out["sd"]):
         bk = {48: [12, 36], 36: [12, 24], 24: [12]}.get(T)
         if bk: out["sd"] = [mkev(t, 12, None, drum="sn", art=(">" if (pos == 2 and t == bk[-1]) else "")) for t in bk]      # the last backbeat of every third bar is accented, so the line breathes with the phrase
     # 3. rudiments: phrase-end fills, cadence rolls
     fillbar = (pos == 3 and not hl and c.nb >= 8 and not (c.i == 3 and spec.get("si", 0) == 0 and lv < 2.0)) or (endsec and not c.last_of_piece) or (hl and c.i % 8 == 7 and not c.last_of_piece)
-    if fillbar and out["sd"] is not None:
+    if fillbar and style == "swing" and T == 48 and not hl:           # swung fills are written in triplets, as in a drum-set part
+        k = (c.i // 4 + spec.get("si", 0) + plan["seed"]) % 3
+        hits = [[(24, 4, "", 0, "R"), (28, 4, "", 0, "L"), (32, 4, "", 0, "R"), (36, 12, ">", 0, "L")], [(24, 8, "", 0, "R"), (32, 8, "", 0, "L"), (40, 8, ">", 0, "R")],
+                [(36, 4, "", 0, "R"), (40, 4, "", 0, "L"), (44, 4, ">", 0, "R")]][k]
+        kept = [e for e in out["sd"] if e.t + e.dur <= hits[0][0]] + [mkev(t, d, None, drum="sn", art=a2, stk=k2) for (t, d, a2, g, k2) in hits]
+        out["sd"] = sorted(kept, key=lambda e: e.t)
+    elif fillbar and out["sd"] is not None:
         r = plan["rud"][(c.i // 4 + spec.get("si", 0)) % len(plan["rud"])]
         f = rud_fill(r, T, comp)
         if f is None: f = rud_fill("flam", T, comp); r = "flam"

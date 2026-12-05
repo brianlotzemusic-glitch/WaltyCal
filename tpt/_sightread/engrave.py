@@ -130,6 +130,8 @@ def _dur(d, trip):
 def _tempo_ly(t):
     text, bpm, unit = t
     u = {"q": "4", "q.": "4.", "h": "2", "e": "8", "e.": "8."}[unit]
+    if text == "Swing":              # the swing marking of a drum-set part: two eighths = quarter-eighth triplet
+        return f'\\tempo \\markup {{ \\bold "Swing!" \\concat {{ "(" \\note {{8}} #UP \\note {{8}} #UP " = " \\note {{4}} #UP \\raise #1 \\tiny "3" \\note {{8}} #UP ")" }} }} {u} = {bpm}'
     return f'\\tempo "{text}" {u} = {bpm}'
 
 def ly_events(evs, cx, drum_staff, dyn_pending, extra):
@@ -152,7 +154,7 @@ def ly_events(evs, cx, drum_staff, dyn_pending, extra):
         d = _dur(e.dur, trip)
         if drum_staff:
             if e.w is None and not e.drum: return f"r{d}"
-            _m = {"sn": "sn", "rim": "ss", "bd": "bd", "cym": "cymc", "cymr": "cymr", "tri": "tri", "tamb": "tamb", "mar": "mar", "wbh": "wbh"}; _n = [_m[x] for x in e.drum.split("+")]
+            _m = {"sn": "sn", "rim": "ss", "bd": "bd", "cym": "cymc", "cymr": "cymr", "ride": "cymr", "tri": "tri", "tamb": "tamb", "mar": "mar", "wbh": "wbh"}; _n = [_m[x] for x in e.drum.split("+")]
             name = _n[0] if len(_n) == 1 else "<" + " ".join(_n) + ">"
             pre = "\\slashedGrace sn8 " if e.grace == 1 else "\\grace { sn32[ sn32] } " if e.grace == 2 else ""
             lab = f'^\\markup {{ \\tiny \\bold "{e.lbl}" }}' if e.lbl else ""
@@ -325,6 +327,14 @@ def merge_percussion(built, sd_part, bd_part, asg):
             an eighth after an eighth rest on an offbeat); rests only fill whole silent beats and the offbeat before a hit, never the tail of a note.
             Rolls keep their written length."""
             ts = sorted(hits); out = []; cells = rest_cells(cx); skip = 0
+            if any(t % 3 for t in ts):                                   # a triplet bar: keep the written values, only the gaps become rests
+                t = 0
+                for i, ht in enumerate(ts):
+                    nxt = ts[i + 1] if i + 1 < len(ts) else T; h = hits[ht]; d = min((h.dur if isinstance(h, PE) else (max(h["d"]) if h["roll"] else min(h["d"]))), nxt - ht)
+                    if ht > t: out.append(PE(t, ht - t))
+                    out.append(mk(ht, d, h)); t = ht + d
+                if t < T: out.append(PE(t, T - t))
+                return norm_rests(out, cx)
             isroll = lambda h: (h.roll if isinstance(h, PE) else h["roll"])
             for (c0, g) in cells:
                 if c0 < skip: continue

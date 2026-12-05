@@ -155,12 +155,12 @@ def c_percussion(built, asg):
         bars = part_bars(built, PART[nm], asg); pats = [tuple((e.t, e.dur, e.drum, e.art, e.roll) for e in b if e.drum) for b in bars]
         play = [p for p in pats if p]
         if len(play) < 12: continue
-        need = 3 if nm == "Bass Drum" else 4          # the bass drum is the simplest line of the book
+        need = 2 if nm == "Bass Drum" else 4          # the bass drum is the simplest line of the book (swing feathers every beat)
         if len(set(play)) < need: bad.append(f"{nm}: only {len(set(play))} different bar patterns in {len(play)} playing bars (minimum {need})")
         run = best = 1
         for a, b in zip(pats, pats[1:]):
             run = run + 1 if (a == b and a) else 1; best = max(best, run)
-        if best > 3: bad.append(f"{nm}: the same bar {best} times in a row (maximum 3)")
+        if best > 3 and nm != "Bass Drum": bad.append(f"{nm}: the same bar {best} times in a row (maximum 3)")
     return bad
 
 def c_independent(built, asg):
