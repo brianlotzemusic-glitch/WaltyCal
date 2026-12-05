@@ -25,7 +25,7 @@
 \header { tagline = ##f }
 
 \bookpart { \header { title = "No. 1" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 1" opus = "You are part of the harmony, not the beat. Snare: soft sticks, and finish with a steady, even roll. Bass drum: full, round strokes that sound like a low note in the chord, never pushed. Aux (cymbal, or a similar sustained sound) appears only in the final section: prepare it and let it ring." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-2 0 2) drumStyleTable = #(alist->hash-table #'((snare default #f 2) (sidestick cross #f 2) (bassdrum default #f -2) (crashcymbal cross #f 0) (ridecymbal cross #f 0))) \override Clef.stencil = ##f } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Andante" 4 = 72 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 1" opus = "You are part of the harmony, not the beat. Snare: soft sticks, and finish with a steady, even roll. Bass drum: full, round strokes that sound like a low note in the chord, never pushed. Aux (cymbal, or a similar sustained sound) appears only in the final section: prepare it and let it ring." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Andante" 4 = 72 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -43,7 +43,7 @@
   sn4 sn4 sn2 | % 15
   r2 sn8\! sn8 sn8 sn8-> | % 16
   \break
-  \mark \default r4 sn4\f r4 sn4 | % 17
+  \mark \default cymc4->\f sn4 r4 sn4 | % 17
   sn4 sn4 sn4 sn4 | % 18
   sn4 sn4 sn2 | % 19
   r2 sn8 sn8 sn8 sn8-> | % 20
@@ -59,7 +59,7 @@
   r4 sn4\> r4 sn4 | % 29
   sn4 sn4 sn4 sn4 | % 30
   sn4^\markup { \italic "rit." } sn4 sn2 | % 31
-  r2 sn8\!\mp sn8 sn8 sn8-> | % 32
+  cymc2->\!\mp sn8 sn8 sn8 sn8-> | % 32
  \bar "|." } } \new DrumVoice { \voiceTwo \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
@@ -78,7 +78,7 @@
   bd2 bd4 bd4 | % 15
   bd1 | % 16
   
-  cymc2-> r2 | % 17
+  R1*4/4 | % 17
   bd4 r4 bd4 r4 | % 18
   bd2 bd4 bd4 | % 19
   bd1 | % 20
@@ -94,10 +94,10 @@
   bd2 bd2 | % 29
   bd4 r4 bd4 r4 | % 30
   bd2 bd4 bd4 | % 31
-  cymc2-> r2 | % 32
+  R1*4/4 | % 32
  \bar "|." } } >>
  }
-\score { \header { piece = "No. 2" opus = "You are part of the harmony, not the beat. Snare: soft sticks, and finish with a steady, even roll. Bass drum: full, round strokes that sound like a low note in the chord, never pushed. Aux (cymbal, or a similar sustained sound) appears only in the final section: prepare it and let it ring." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-2 0 2) drumStyleTable = #(alist->hash-table #'((snare default #f 2) (sidestick cross #f 2) (bassdrum default #f -2) (crashcymbal cross #f 0) (ridecymbal cross #f 0))) \override Clef.stencil = ##f } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Moderato" 4 = 88 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 2" opus = "You are part of the harmony, not the beat. Snare: soft sticks, and finish with a steady, even roll. Bass drum: full, round strokes that sound like a low note in the chord, never pushed. Aux (cymbal, or a similar sustained sound) appears only in the final section: prepare it and let it ring." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Moderato" 4 = 88 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -115,7 +115,7 @@
   sn4 sn4 sn2 | % 15
   r2 sn8\! sn8 sn8 sn8-> | % 16
   \break
-  \mark \default r4 sn4\f r4 sn4 | % 17
+  \mark \default cymc4->\f sn4 r4 sn4 | % 17
   sn4 sn4 sn4 sn4 | % 18
   sn4 sn4 sn2 | % 19
   r2 sn8 sn8 sn8 sn8-> | % 20
@@ -131,7 +131,7 @@
   r4 sn4\> r4 sn4 | % 29
   sn4 sn4 sn4 sn4 | % 30
   sn4^\markup { \italic "rit." } sn4 sn2 | % 31
-  r2 sn8\!\mp sn8 sn8 sn8-> | % 32
+  cymc2->\!\mp sn8 sn8 sn8 sn8-> | % 32
  \bar "|." } } \new DrumVoice { \voiceTwo \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
@@ -150,7 +150,7 @@
   bd2 bd4 bd4 | % 15
   bd1 | % 16
   
-  cymc2-> r2 | % 17
+  R1*4/4 | % 17
   bd4 r4 bd4 r4 | % 18
   bd2 bd4 bd4 | % 19
   bd1 | % 20
@@ -166,12 +166,12 @@
   bd2 bd2 | % 29
   bd4 r4 bd4 r4 | % 30
   bd2 bd4 bd4 | % 31
-  cymc2-> r2 | % 32
+  R1*4/4 | % 32
  \bar "|." } } >>
  } }
 
 \bookpart { \header { title = "No. 3" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 3" opus = "You are part of the harmony, not the beat. Snare: soft sticks, and finish with a steady, even roll. Bass drum: full, round strokes that sound like a low note in the chord, never pushed. Aux (cymbal, or a similar sustained sound) appears only in the final section: prepare it and let it ring." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-2 0 2) drumStyleTable = #(alist->hash-table #'((snare default #f 2) (sidestick cross #f 2) (bassdrum default #f -2) (crashcymbal cross #f 0) (ridecymbal cross #f 0))) \override Clef.stencil = ##f } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Adagio" 4 = 60 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 3" opus = "You are part of the harmony, not the beat. Snare: soft sticks, and finish with a steady, even roll. Bass drum: full, round strokes that sound like a low note in the chord, never pushed. Aux (cymbal, or a similar sustained sound) appears only in the final section: prepare it and let it ring." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Adagio" 4 = 60 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -189,7 +189,7 @@
   sn4 sn4 sn2 | % 15
   r2 sn8\! sn8 sn8 sn8-> | % 16
   \break
-  \mark \default r4 sn4\f r4 sn4 | % 17
+  \mark \default cymc4->\f sn4 r4 sn4 | % 17
   sn4 sn4 sn4 sn4 | % 18
   sn4 sn4 sn2 | % 19
   r2 sn8 sn8 sn8 sn8-> | % 20
@@ -205,7 +205,7 @@
   r4 sn4\> r4 sn4 | % 29
   sn4 sn4 sn4 sn4 | % 30
   sn4^\markup { \italic "rit." } sn4 sn2 | % 31
-  r2 sn8\!\mp sn8 sn8 sn8-> | % 32
+  cymc2->\!\mp sn8 sn8 sn8 sn8-> | % 32
  \bar "|." } } \new DrumVoice { \voiceTwo \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
@@ -224,7 +224,7 @@
   bd2 bd4 bd4 | % 15
   bd1 | % 16
   
-  cymc2-> r2 | % 17
+  R1*4/4 | % 17
   bd4 r4 bd4 r4 | % 18
   bd2 bd4 bd4 | % 19
   bd1 | % 20
@@ -240,10 +240,10 @@
   bd2 bd2 | % 29
   bd4 r4 bd4 r4 | % 30
   bd2 bd4 bd4 | % 31
-  cymc2-> r2 | % 32
+  R1*4/4 | % 32
  \bar "|." } } >>
  }
-\score { \header { piece = "No. 4" opus = "You are part of the harmony, not the beat. Snare: soft sticks, and finish with a steady, even roll. Bass drum: full, round strokes that sound like a low note in the chord, never pushed. Aux (cymbal, or a similar sustained sound) appears only in the final section: prepare it and let it ring." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-2 0 2) drumStyleTable = #(alist->hash-table #'((snare default #f 2) (sidestick cross #f 2) (bassdrum default #f -2) (crashcymbal cross #f 0) (ridecymbal cross #f 0))) \override Clef.stencil = ##f } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Andante" 4 = 80 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 4" opus = "You are part of the harmony, not the beat. Snare: soft sticks, and finish with a steady, even roll. Bass drum: full, round strokes that sound like a low note in the chord, never pushed. Aux (cymbal, or a similar sustained sound) appears only in the final section: prepare it and let it ring." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Andante" 4 = 80 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -261,7 +261,7 @@
   sn4 sn4 sn2 | % 15
   r2 sn8\! sn8 sn8 sn8-> | % 16
   \break
-  \mark \default r4 sn4\f r4 sn4 | % 17
+  \mark \default cymc4->\f sn4 r4 sn4 | % 17
   sn4 sn4 sn4 sn4 | % 18
   sn4 sn4 sn2 | % 19
   r2 sn8 sn8 sn8 sn8-> | % 20
@@ -277,7 +277,7 @@
   r4 sn4\> r4 sn4 | % 29
   sn4 sn4 sn4 sn4 | % 30
   sn4^\markup { \italic "rit." } sn4 sn2 | % 31
-  r2 sn8\!\mp sn8 sn8 sn8-> | % 32
+  cymc2->\!\mp sn8 sn8 sn8 sn8-> | % 32
  \bar "|." } } \new DrumVoice { \voiceTwo \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
@@ -296,7 +296,7 @@
   bd2 bd4 bd4 | % 15
   bd1 | % 16
   
-  cymc2-> r2 | % 17
+  R1*4/4 | % 17
   bd4 r4 bd4 r4 | % 18
   bd2 bd4 bd4 | % 19
   bd1 | % 20
@@ -312,12 +312,12 @@
   bd2 bd2 | % 29
   bd4 r4 bd4 r4 | % 30
   bd2 bd4 bd4 | % 31
-  cymc2-> r2 | % 32
+  R1*4/4 | % 32
  \bar "|." } } >>
  } }
 
 \bookpart { \header { title = "No. 5" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 5" opus = "You are part of the harmony, not the beat. Snare: soft sticks, and finish with a steady, even roll. Bass drum: full, round strokes that sound like a low note in the chord, never pushed. Aux (cymbal, or a similar sustained sound) appears only in the final section: prepare it and let it ring." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-2 0 2) drumStyleTable = #(alist->hash-table #'((snare default #f 2) (sidestick cross #f 2) (bassdrum default #f -2) (crashcymbal cross #f 0) (ridecymbal cross #f 0))) \override Clef.stencil = ##f } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Moderato" 4 = 92 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 5" opus = "You are part of the harmony, not the beat. Snare: soft sticks, and finish with a steady, even roll. Bass drum: full, round strokes that sound like a low note in the chord, never pushed. Aux (cymbal, or a similar sustained sound) appears only in the final section: prepare it and let it ring." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Moderato" 4 = 92 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -335,7 +335,7 @@
   sn4 sn4 sn2 | % 15
   r2 sn8\! sn8 sn8 sn8-> | % 16
   \break
-  \mark \default r4 sn4\f r4 sn4 | % 17
+  \mark \default cymc4->\f sn4 r4 sn4 | % 17
   sn4 sn4 sn4 sn4 | % 18
   sn4 sn4 sn2 | % 19
   r2 sn8 sn8 sn8 sn8-> | % 20
@@ -351,7 +351,7 @@
   r4 sn4\> r4 sn4 | % 29
   sn4 sn4 sn4 sn4 | % 30
   sn4^\markup { \italic "rit." } sn4 sn2 | % 31
-  r2 sn8\!\mp sn8 sn8 sn8-> | % 32
+  cymc2->\!\mp sn8 sn8 sn8 sn8-> | % 32
  \bar "|." } } \new DrumVoice { \voiceTwo \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
@@ -370,7 +370,7 @@
   bd2 bd4 bd4 | % 15
   bd1 | % 16
   
-  cymc2-> r2 | % 17
+  R1*4/4 | % 17
   bd4 r4 bd4 r4 | % 18
   bd2 bd4 bd4 | % 19
   bd1 | % 20
@@ -386,10 +386,10 @@
   bd2 bd2 | % 29
   bd4 r4 bd4 r4 | % 30
   bd2 bd4 bd4 | % 31
-  cymc2-> r2 | % 32
+  R1*4/4 | % 32
  \bar "|." } } >>
  }
-\score { \header { piece = "No. 6" opus = "You are part of the harmony, not the beat. Snare: soft sticks, and finish with a steady, even roll. Bass drum: full, round strokes that sound like a low note in the chord, never pushed. Aux (cymbal, or a similar sustained sound) appears only in the final section: prepare it and let it ring." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-2 0 2) drumStyleTable = #(alist->hash-table #'((snare default #f 2) (sidestick cross #f 2) (bassdrum default #f -2) (crashcymbal cross #f 0) (ridecymbal cross #f 0))) \override Clef.stencil = ##f } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Andante" 4 = 76 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 6" opus = "You are part of the harmony, not the beat. Snare: soft sticks, and finish with a steady, even roll. Bass drum: full, round strokes that sound like a low note in the chord, never pushed. Aux (cymbal, or a similar sustained sound) appears only in the final section: prepare it and let it ring." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Andante" 4 = 76 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -407,7 +407,7 @@
   sn4 sn4 sn2 | % 15
   r2 sn8\! sn8 sn8 sn8-> | % 16
   \break
-  \mark \default r4 sn4\f r4 sn4 | % 17
+  \mark \default cymc4->\f sn4 r4 sn4 | % 17
   sn4 sn4 sn4 sn4 | % 18
   sn4 sn4 sn2 | % 19
   r2 sn8 sn8 sn8 sn8-> | % 20
@@ -423,7 +423,7 @@
   r4 sn4\> r4 sn4 | % 29
   sn4 sn4 sn4 sn4 | % 30
   sn4^\markup { \italic "rit." } sn4 sn2 | % 31
-  r2 sn8\!\mp sn8 sn8 sn8-> | % 32
+  cymc2->\!\mp sn8 sn8 sn8 sn8-> | % 32
  \bar "|." } } \new DrumVoice { \voiceTwo \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
@@ -442,7 +442,7 @@
   bd2 bd4 bd4 | % 15
   bd1 | % 16
   
-  cymc2-> r2 | % 17
+  R1*4/4 | % 17
   bd4 r4 bd4 r4 | % 18
   bd2 bd4 bd4 | % 19
   bd1 | % 20
@@ -458,12 +458,12 @@
   bd2 bd2 | % 29
   bd4 r4 bd4 r4 | % 30
   bd2 bd4 bd4 | % 31
-  cymc2-> r2 | % 32
+  R1*4/4 | % 32
  \bar "|." } } >>
  } }
 
 \bookpart { \header { title = "No. 7" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 7" opus = "You are part of the harmony, not the beat. Snare: soft sticks, and finish with a steady, even roll. Bass drum: full, round strokes that sound like a low note in the chord, never pushed. Aux (cymbal, or a similar sustained sound) appears only in the final section: prepare it and let it ring." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-2 0 2) drumStyleTable = #(alist->hash-table #'((snare default #f 2) (sidestick cross #f 2) (bassdrum default #f -2) (crashcymbal cross #f 0) (ridecymbal cross #f 0))) \override Clef.stencil = ##f } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Adagio" 4 = 66 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 7" opus = "You are part of the harmony, not the beat. Snare: soft sticks, and finish with a steady, even roll. Bass drum: full, round strokes that sound like a low note in the chord, never pushed. Aux (cymbal, or a similar sustained sound) appears only in the final section: prepare it and let it ring." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Adagio" 4 = 66 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -481,7 +481,7 @@
   sn4 sn4 sn2 | % 15
   r2 sn8\! sn8 sn8 sn8-> | % 16
   \break
-  \mark \default r4 sn4\f r4 sn4 | % 17
+  \mark \default cymc4->\f sn4 r4 sn4 | % 17
   sn4 sn4 sn4 sn4 | % 18
   sn4 sn4 sn2 | % 19
   r2 sn8 sn8 sn8 sn8-> | % 20
@@ -497,7 +497,7 @@
   r4 sn4\> r4 sn4 | % 29
   sn4 sn4 sn4 sn4 | % 30
   sn4^\markup { \italic "rit." } sn4 sn2 | % 31
-  r2 sn8\!\mp sn8 sn8 sn8-> | % 32
+  cymc2->\!\mp sn8 sn8 sn8 sn8-> | % 32
  \bar "|." } } \new DrumVoice { \voiceTwo \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
@@ -516,7 +516,7 @@
   bd2 bd4 bd4 | % 15
   bd1 | % 16
   
-  cymc2-> r2 | % 17
+  R1*4/4 | % 17
   bd4 r4 bd4 r4 | % 18
   bd2 bd4 bd4 | % 19
   bd1 | % 20
@@ -532,10 +532,10 @@
   bd2 bd2 | % 29
   bd4 r4 bd4 r4 | % 30
   bd2 bd4 bd4 | % 31
-  cymc2-> r2 | % 32
+  R1*4/4 | % 32
  \bar "|." } } >>
  }
-\score { \header { piece = "No. 8" opus = "You are part of the harmony, not the beat. Snare: soft sticks, and finish with a steady, even roll. Bass drum: full, round strokes that sound like a low note in the chord, never pushed. Aux (cymbal, or a similar sustained sound) appears only in the final section: prepare it and let it ring." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-2 0 2) drumStyleTable = #(alist->hash-table #'((snare default #f 2) (sidestick cross #f 2) (bassdrum default #f -2) (crashcymbal cross #f 0) (ridecymbal cross #f 0))) \override Clef.stencil = ##f } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Moderato" 4 = 84 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 8" opus = "You are part of the harmony, not the beat. Snare: soft sticks, and finish with a steady, even roll. Bass drum: full, round strokes that sound like a low note in the chord, never pushed. Aux (cymbal, or a similar sustained sound) appears only in the final section: prepare it and let it ring." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Moderato" 4 = 84 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -553,7 +553,7 @@
   sn4 sn4 sn2 | % 15
   r2 sn8\! sn8 sn8 sn8-> | % 16
   \break
-  \mark \default r4 sn4\f r4 sn4 | % 17
+  \mark \default cymc4->\f sn4 r4 sn4 | % 17
   sn4 sn4 sn4 sn4 | % 18
   sn4 sn4 sn2 | % 19
   r2 sn8 sn8 sn8 sn8-> | % 20
@@ -569,7 +569,7 @@
   r4 sn4\> r4 sn4 | % 29
   sn4 sn4 sn4 sn4 | % 30
   sn4^\markup { \italic "rit." } sn4 sn2 | % 31
-  r2 sn8\!\mp sn8 sn8 sn8-> | % 32
+  cymc2->\!\mp sn8 sn8 sn8 sn8-> | % 32
  \bar "|." } } \new DrumVoice { \voiceTwo \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
@@ -588,7 +588,7 @@
   bd2 bd4 bd4 | % 15
   bd1 | % 16
   
-  cymc2-> r2 | % 17
+  R1*4/4 | % 17
   bd4 r4 bd4 r4 | % 18
   bd2 bd4 bd4 | % 19
   bd1 | % 20
@@ -604,12 +604,12 @@
   bd2 bd2 | % 29
   bd4 r4 bd4 r4 | % 30
   bd2 bd4 bd4 | % 31
-  cymc2-> r2 | % 32
+  R1*4/4 | % 32
  \bar "|." } } >>
  } }
 
 \bookpart { \header { title = "No. 9" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 9" opus = "You are part of the harmony, not the beat. Snare: soft sticks, and finish with a steady, even roll. Bass drum: full, round strokes that sound like a low note in the chord, never pushed. Aux (cymbal, or a similar sustained sound) appears only in the final section: prepare it and let it ring." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-2 0 2) drumStyleTable = #(alist->hash-table #'((snare default #f 2) (sidestick cross #f 2) (bassdrum default #f -2) (crashcymbal cross #f 0) (ridecymbal cross #f 0))) \override Clef.stencil = ##f } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Andante" 4 = 84 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 9" opus = "You are part of the harmony, not the beat. Snare: soft sticks, and finish with a steady, even roll. Bass drum: full, round strokes that sound like a low note in the chord, never pushed. Aux (cymbal, or a similar sustained sound) appears only in the final section: prepare it and let it ring." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Andante" 4 = 84 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -627,7 +627,7 @@
   sn4 sn4 sn2 | % 15
   r2 sn8\! sn8 sn8 sn8-> | % 16
   \break
-  \mark \default r4 sn4\f r4 sn4 | % 17
+  \mark \default cymc4->\f sn4 r4 sn4 | % 17
   sn4 sn4 sn4 sn4 | % 18
   sn4 sn4 sn2 | % 19
   r2 sn8 sn8 sn8 sn8-> | % 20
@@ -643,7 +643,7 @@
   r4 sn4\> r4 sn4 | % 29
   sn4 sn4 sn4 sn4 | % 30
   sn4^\markup { \italic "rit." } sn4 sn2 | % 31
-  r2 sn8\!\mp sn8 sn8 sn8-> | % 32
+  cymc2->\!\mp sn8 sn8 sn8 sn8-> | % 32
  \bar "|." } } \new DrumVoice { \voiceTwo \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
@@ -662,7 +662,7 @@
   bd2 bd4 bd4 | % 15
   bd1 | % 16
   
-  cymc2-> r2 | % 17
+  R1*4/4 | % 17
   bd4 r4 bd4 r4 | % 18
   bd2 bd4 bd4 | % 19
   bd1 | % 20
@@ -678,10 +678,10 @@
   bd2 bd2 | % 29
   bd4 r4 bd4 r4 | % 30
   bd2 bd4 bd4 | % 31
-  cymc2-> r2 | % 32
+  R1*4/4 | % 32
  \bar "|." } } >>
  }
-\score { \header { piece = "No. 10" opus = "You are part of the harmony, not the beat. Snare: soft sticks, and finish with a steady, even roll. Bass drum: full, round strokes that sound like a low note in the chord, never pushed. Aux (cymbal, or a similar sustained sound) appears only in the final section: prepare it and let it ring." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-2 0 2) drumStyleTable = #(alist->hash-table #'((snare default #f 2) (sidestick cross #f 2) (bassdrum default #f -2) (crashcymbal cross #f 0) (ridecymbal cross #f 0))) \override Clef.stencil = ##f } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Moderato" 4 = 96 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 10" opus = "You are part of the harmony, not the beat. Snare: soft sticks, and finish with a steady, even roll. Bass drum: full, round strokes that sound like a low note in the chord, never pushed. Aux (cymbal, or a similar sustained sound) appears only in the final section: prepare it and let it ring." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Moderato" 4 = 96 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -699,7 +699,7 @@
   sn4 sn4 sn2 | % 15
   r2 sn8\! sn8 sn8 sn8-> | % 16
   \break
-  \mark \default r4 sn4\f r4 sn4 | % 17
+  \mark \default cymc4->\f sn4 r4 sn4 | % 17
   sn4 sn4 sn4 sn4 | % 18
   sn4 sn4 sn2 | % 19
   r2 sn8 sn8 sn8 sn8-> | % 20
@@ -715,7 +715,7 @@
   r4 sn4\> r4 sn4 | % 29
   sn4 sn4 sn4 sn4 | % 30
   sn4^\markup { \italic "rit." } sn4 sn2 | % 31
-  r2 sn8\!\mp sn8 sn8 sn8-> | % 32
+  cymc2->\!\mp sn8 sn8 sn8 sn8-> | % 32
  \bar "|." } } \new DrumVoice { \voiceTwo \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
@@ -734,7 +734,7 @@
   bd2 bd4 bd4 | % 15
   bd1 | % 16
   
-  cymc2-> r2 | % 17
+  R1*4/4 | % 17
   bd4 r4 bd4 r4 | % 18
   bd2 bd4 bd4 | % 19
   bd1 | % 20
@@ -750,6 +750,6 @@
   bd2 bd2 | % 29
   bd4 r4 bd4 r4 | % 30
   bd2 bd4 bd4 | % 31
-  cymc2-> r2 | % 32
+  R1*4/4 | % 32
  \bar "|." } } >>
  } }

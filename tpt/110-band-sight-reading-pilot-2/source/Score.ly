@@ -35,10 +35,10 @@
   ees''4 d''4 c''4 a'4 | % 15
   d''1 | % 16
   \break
-  \key g \minor \mark \default d''4\p^\markup { \italic "dolce" } d''4 d''2 | % 17
-  ees''4 ees''4 ees''4 ees''4 | % 18
-  c''2 c''2 | % 19
-  d''4 d''4 d''2 | % 20
+  \key g \minor \mark \default g''4\p^\markup { \italic "dolce" } g''4 g''2 | % 17
+  g''4 g''4 g''4 g''4 | % 18
+  g''2 g''2 | % 19
+  fis''4 fis''4 fis''2 | % 20
   d''4\< d''4 d''2 | % 21
   d''2 d''2 | % 22
   c''4 c''4 c''2 | % 23
@@ -56,7 +56,7 @@
 \new Staff \with { instrumentName = "Fl. 2" } { \clef "treble" \time 4/4 \key bes \major \mark \default d''4\mp d''4 d''2 | % 1
   ees''4 ees''4 ees''2 | % 2
   ees''2 c''2 | % 3
-  a'4 a'4 a'2 | % 4
+  c''4 c''4 c''2 | % 4
   d''4 d''4 d''2 | % 5
   d''4 d''4 d''2 | % 6
   c''4 c''4 c''4 c''4 | % 7
@@ -65,11 +65,11 @@
   \mark \default d''4\mf d''4 d''4 d''4 | % 9
   ees''4 ees''4 ees''4 ees''4 | % 10
   ees''2 c''4 c''4 | % 11
-  a'4 a'4 a'2 | % 12
+  c''4 c''4 c''2 | % 12
   d''4 d''4 d''4 d''4 | % 13
   d''4 d''4 d''4 d''4 | % 14
-  c''4 c''4 a'4 a'4 | % 15
-  bes'1 | % 16
+  c''4 c''4 f''4 f''4 | % 15
+  f''1 | % 16
   \break
   \key g \minor \mark \default d'4\p^\markup { \italic "dolce" } g'4 bes'2 | % 17
   bes'4 a'4 g'4 bes'4 | % 18
@@ -82,11 +82,11 @@
   \break
   \key bes \major \mark \default d''4\f d''4 d''4 d''4 | % 25
   ees''4 ees''4 ees''4 ees''4 | % 26
-  ees''2 c''4 c''4 | % 27
-  a'4 a'4 a'2 | % 28
-  bes'2 bes'4 bes'4 | % 29
-  bes'2 bes'2 | % 30
-  c''4^\markup { \italic "rit." } c''4 c''4 c''4 | % 31
+  g''2 f''4 f''4 | % 27
+  f''4 f''4 f''2 | % 28
+  f''2 f''4 f''4 | % 29
+  g''2 g''2 | % 30
+  g''4^\markup { \italic "rit." } g''4 f''4 f''4 | % 31
   d''1\mf | % 32
  \bar "|." }
 \new Staff \with { instrumentName = "Ob. 1" } { \clef "treble" \time 4/4 \key bes \major \mark \default f'4\mp f'4 bes'2 | % 1
@@ -107,14 +107,14 @@
   ees''4 d''4 c''4 a'4 | % 15
   d''1 | % 16
   \break
-  \key g \minor \mark \default d''4\p^\markup { \italic "dolce" } d''4 d''2 | % 17
-  ees''4 ees''4 ees''4 ees''4 | % 18
-  c''2 c''2 | % 19
-  d''4 d''4 d''2 | % 20
-  d''4\< d''4 d''2 | % 21
-  d''2 d''2 | % 22
-  c''4 c''4 c''2 | % 23
-  c''1\! | % 24
+  \key g \minor \mark \default g'4\p^\markup { \italic "dolce" } g'4 g'2 | % 17
+  g'4 g'4 g'4 g'4 | % 18
+  g'2 g'2 | % 19
+  fis'4 fis'4 fis'2 | % 20
+  d'4\< d'4 d'2 | % 21
+  d'2 d'2 | % 22
+  c'4 c'4 c'2 | % 23
+  c'1\! | % 24
   \break
   \key bes \major \mark \default f'4\f f'4 bes'4 d''4 | % 25
   g'4 g'4 bes'4 ees''4 | % 26
@@ -125,23 +125,23 @@
   ees''4^\markup { \italic "rit." } d''4 c''4 a'4 | % 31
   bes'1\mf | % 32
  \bar "|." }
-\new Staff \with { instrumentName = "Ob. 2" } { \clef "treble" \time 4/4 \key bes \major \mark \default d''4\mp d''4 d''2 | % 1
-  ees''4 ees''4 ees''2 | % 2
-  ees''2 c''2 | % 3
-  a'4 a'4 a'2 | % 4
-  d''4 d''4 d''2 | % 5
-  d''4 d''4 d''2 | % 6
-  c''4 c''4 c''4 c''4 | % 7
-  d''1 | % 8
+\new Staff \with { instrumentName = "Ob. 2" } { \clef "treble" \time 4/4 \key bes \major \mark \default d'4\mp d'4 d'2 | % 1
+  ees'4 ees'4 ees'2 | % 2
+  ees'2 c'2 | % 3
+  c'4 c'4 c'2 | % 4
+  d'4 d'4 d'2 | % 5
+  d'4 d'4 d'2 | % 6
+  c'4 c'4 c'4 c'4 | % 7
+  d'1 | % 8
   \break
-  \mark \default d''4\mf d''4 d''4 d''4 | % 9
-  ees''4 ees''4 ees''4 ees''4 | % 10
-  ees''2 c''4 c''4 | % 11
-  a'4 a'4 a'2 | % 12
-  d''4 d''4 d''4 d''4 | % 13
-  d''4 d''4 d''4 d''4 | % 14
-  c''4 c''4 a'4 a'4 | % 15
-  bes'1 | % 16
+  \mark \default d'4\mf d'4 d'4 d'4 | % 9
+  ees'4 ees'4 ees'4 ees'4 | % 10
+  ees'2 c'4 c'4 | % 11
+  c'4 c'4 c'2 | % 12
+  d'4 d'4 d'4 d'4 | % 13
+  d'4 d'4 d'4 d'4 | % 14
+  c'4 c'4 f'4 f'4 | % 15
+  f'1 | % 16
   \break
   \key g \minor \mark \default d'4\p^\markup { \italic "dolce" } g'4 bes'2 | % 17
   bes'4 a'4 g'4 bes'4 | % 18
@@ -152,50 +152,50 @@
   c''4 ees''4 c''2 | % 23
   a'1\! | % 24
   \break
-  \key bes \major \mark \default d''4\f d''4 d''4 d''4 | % 25
-  ees''4 ees''4 ees''4 ees''4 | % 26
-  ees''2 c''4 c''4 | % 27
-  a'4 a'4 a'2 | % 28
-  bes'2 bes'4 bes'4 | % 29
-  bes'2 bes'2 | % 30
-  c''4^\markup { \italic "rit." } c''4 c''4 c''4 | % 31
-  d''1\mf | % 32
+  \key bes \major \mark \default d'4\f d'4 d'4 d'4 | % 25
+  ees'4 ees'4 ees'4 ees'4 | % 26
+  g'2 f'4 f'4 | % 27
+  f'4 f'4 f'2 | % 28
+  f'2 f'4 f'4 | % 29
+  g'2 g'2 | % 30
+  g'4^\markup { \italic "rit." } g'4 f'4 f'4 | % 31
+  d'1\mf | % 32
  \bar "|." }
 \new Staff \with { instrumentName = "Bsn. 1" } { \clef "bass" \time 4/4 \key bes \major \mark \default bes4\mp bes4 bes2 | % 1
   g4 g4 g2 | % 2
   g2 f2 | % 3
-  f4 f4 f2 | % 4
-  f4 f4 f2 | % 5
-  g4 g4 g2 | % 6
+  a4 a4 a2 | % 4
+  bes4 bes4 bes2 | % 5
+  bes4 bes4 bes2 | % 6
   g4 g4 a4 a4 | % 7
   bes1 | % 8
   \break
   \mark \default bes4\mf bes4 bes4 bes4 | % 9
   g4 g4 g4 g4 | % 10
   g2 f4 f4 | % 11
-  f4 f4 f2 | % 12
-  f4 f4 f4 f4 | % 13
-  g4 g4 g4 g4 | % 14
-  g4 g4 f4 f4 | % 15
-  f1 | % 16
+  a4 a4 a2 | % 12
+  bes4 bes4 bes4 bes4 | % 13
+  bes4 bes4 bes4 bes4 | % 14
+  g4 g4 a4 a4 | % 15
+  bes1 | % 16
   \break
   \key g \minor \mark \default bes4\p^\markup { \italic "dolce" } bes4 bes2 | % 17
   g4 g4 g4 g4 | % 18
   g2 g2 | % 19
-  fis4 fis4 fis2 | % 20
+  a4 a4 a2 | % 20
   bes4\< bes4 bes2 | % 21
   bes2 bes2 | % 22
   g4 g4 g2 | % 23
   f1\! | % 24
   \break
-  \key bes \major \mark \default bes4\f bes4 bes4 bes4 | % 25
-  g4 g4 g4 g4 | % 26
-  g2 f4 f4 | % 27
-  f4 f4 f2 | % 28
-  f2 f4 f4 | % 29
-  g2 g2 | % 30
-  g4^\markup { \italic "rit." } g4 a4 a4 | % 31
-  bes1\mf | % 32
+  \key bes \major \mark \default bes,4\f bes,4 bes,4 bes,4 | % 25
+  bes,4 bes,4 bes,4 bes,4 | % 26
+  c2 c4 c4 | % 27
+  a,4 a,4 a,2 | % 28
+  bes,2 bes,4 bes,4 | % 29
+  bes,2 bes,2 | % 30
+  c4^\markup { \italic "rit." } c4 a,4 a,4 | % 31
+  bes,1\mf | % 32
  \bar "|." }
 \new Staff \with { instrumentName = "Bsn. 2" } { \clef "bass" \time 4/4 \key bes \major \mark \default bes,4\mp bes,4 bes,2 | % 1
   ees,4 ees,4 ees,2 | % 2
@@ -251,14 +251,14 @@
   ees''4 d''4 c''4 a'4 | % 15
   d''1 | % 16
   \break
-  \key g \minor \mark \default d''4\p^\markup { \italic "dolce" } d''4 d''2 | % 17
-  ees''4 ees''4 ees''4 ees''4 | % 18
-  c''2 c''2 | % 19
-  d''4 d''4 d''2 | % 20
-  d''4\< d''4 d''2 | % 21
-  d''2 d''2 | % 22
-  c''4 c''4 c''2 | % 23
-  c''1\! | % 24
+  \key g \minor \mark \default g'4\p^\markup { \italic "dolce" } g'4 g'2 | % 17
+  g'4 g'4 g'4 g'4 | % 18
+  g'2 g'2 | % 19
+  fis'4 fis'4 fis'2 | % 20
+  d'4\< d'4 d'2 | % 21
+  d'2 d'2 | % 22
+  c'4 c'4 c'2 | % 23
+  c'1\! | % 24
   \break
   \key bes \major \mark \default f'4\f f'4 bes'4 d''4 | % 25
   g'4 g'4 bes'4 ees''4 | % 26
@@ -272,56 +272,56 @@
 \new Staff \with { instrumentName = "Cl. 2" } { \clef "treble" \time 4/4 \key bes \major \mark \default d''4\mp d''4 d''2 | % 1
   ees''4 ees''4 ees''2 | % 2
   ees''2 c''2 | % 3
-  a'4 a'4 a'2 | % 4
+  c''4 c''4 c''2 | % 4
   d''4 d''4 d''2 | % 5
   d''4 d''4 d''2 | % 6
   c''4 c''4 c''4 c''4 | % 7
   d''1 | % 8
   \break
-  \mark \default d''4\mf d''4 d''4 d''4 | % 9
-  ees''4 ees''4 ees''4 ees''4 | % 10
-  ees''2 c''4 c''4 | % 11
-  a'4 a'4 a'2 | % 12
-  d''4 d''4 d''4 d''4 | % 13
-  d''4 d''4 d''4 d''4 | % 14
-  c''4 c''4 a'4 a'4 | % 15
-  bes'1 | % 16
+  \mark \default d'4\mf d'4 d'4 d'4 | % 9
+  ees'4 ees'4 ees'4 ees'4 | % 10
+  ees'2 c'4 c'4 | % 11
+  c'4 c'4 c'2 | % 12
+  d'4 d'4 d'4 d'4 | % 13
+  d'4 d'4 d'4 d'4 | % 14
+  c'4 c'4 f'4 f'4 | % 15
+  f'1 | % 16
   \break
   \key g \minor \mark \default bes'4\p^\markup { \italic "dolce" } bes'4 bes'2 | % 17
   g'4 g'4 g'4 g'4 | % 18
   g'2 g'2 | % 19
-  fis'4 fis'4 fis'2 | % 20
+  a'4 a'4 a'2 | % 20
   bes'4\< bes'4 bes'2 | % 21
   bes'2 bes'2 | % 22
   g'4 g'4 g'2 | % 23
   f'1\! | % 24
   \break
-  \key bes \major \mark \default d''4\f d''4 d''4 d''4 | % 25
-  ees''4 ees''4 ees''4 ees''4 | % 26
-  ees''2 c''4 c''4 | % 27
-  a'4 a'4 a'2 | % 28
-  bes'2 bes'4 bes'4 | % 29
-  bes'2 bes'2 | % 30
-  c''4^\markup { \italic "rit." } c''4 c''4 c''4 | % 31
-  d''1\mf | % 32
+  \key bes \major \mark \default d'4\f d'4 d'4 d'4 | % 25
+  ees'4 ees'4 ees'4 ees'4 | % 26
+  g'2 f'4 f'4 | % 27
+  f'4 f'4 f'2 | % 28
+  f'2 f'4 f'4 | % 29
+  g'2 g'2 | % 30
+  g'4^\markup { \italic "rit." } g'4 f'4 f'4 | % 31
+  d'1\mf | % 32
  \bar "|." }
 \new Staff \with { instrumentName = "Cl. 3" } { \clef "treble" \time 4/4 \key bes \major \mark \default bes4\mp bes4 bes2 | % 1
   g4 g4 g2 | % 2
   g2 f2 | % 3
-  f4 f4 f2 | % 4
-  f4 f4 f2 | % 5
-  g4 g4 g2 | % 6
+  a4 a4 a2 | % 4
+  bes4 bes4 bes2 | % 5
+  bes4 bes4 bes2 | % 6
   g4 g4 a4 a4 | % 7
   bes1 | % 8
   \break
   \mark \default bes4\mf bes4 bes4 bes4 | % 9
   g4 g4 g4 g4 | % 10
   g2 f4 f4 | % 11
-  f4 f4 f2 | % 12
-  f4 f4 f4 f4 | % 13
-  g4 g4 g4 g4 | % 14
-  g4 g4 f4 f4 | % 15
-  f1 | % 16
+  a4 a4 a2 | % 12
+  bes4 bes4 bes4 bes4 | % 13
+  bes4 bes4 bes4 bes4 | % 14
+  g4 g4 a4 a4 | % 15
+  bes1 | % 16
   \break
   \key g \minor \mark \default d4\p^\markup { \italic "dolce" } g4 bes2 | % 17
   bes4 a4 g4 bes4 | % 18
@@ -333,54 +333,54 @@
   a1\! | % 24
   \break
   \key bes \major \mark \default bes4\f bes4 bes4 bes4 | % 25
-  g4 g4 g4 g4 | % 26
-  g2 f4 f4 | % 27
-  f4 f4 f2 | % 28
-  f2 f4 f4 | % 29
-  g2 g2 | % 30
-  g4^\markup { \italic "rit." } g4 a4 a4 | % 31
+  bes4 bes4 bes4 bes4 | % 26
+  c'2 c'4 c'4 | % 27
+  a4 a4 a2 | % 28
+  bes2 bes4 bes4 | % 29
+  bes2 bes2 | % 30
+  c'4^\markup { \italic "rit." } c'4 a4 a4 | % 31
   bes1\mf | % 32
  \bar "|." }
 \new Staff \with { instrumentName = "B. Cl." } { \clef "bass" \time 4/4 \key bes \major \mark \default bes4\mp bes4 bes2 | % 1
   g4 g4 g2 | % 2
   g2 f2 | % 3
-  f4 f4 f2 | % 4
-  f4 f4 f2 | % 5
-  g4 g4 g2 | % 6
+  a4 a4 a2 | % 4
+  bes4 bes4 bes2 | % 5
+  bes4 bes4 bes2 | % 6
   g4 g4 a4 a4 | % 7
   bes1 | % 8
   \break
   \mark \default bes4\mf bes4 bes4 bes4 | % 9
   g4 g4 g4 g4 | % 10
   g2 f4 f4 | % 11
-  f4 f4 f2 | % 12
-  f4 f4 f4 f4 | % 13
-  g4 g4 g4 g4 | % 14
-  g4 g4 f4 f4 | % 15
-  f1 | % 16
+  a4 a4 a2 | % 12
+  bes4 bes4 bes4 bes4 | % 13
+  bes4 bes4 bes4 bes4 | % 14
+  g4 g4 a4 a4 | % 15
+  bes1 | % 16
   \break
   \key g \minor \mark \default bes4\p^\markup { \italic "dolce" } bes4 bes2 | % 17
   g4 g4 g4 g4 | % 18
   g2 g2 | % 19
-  fis4 fis4 fis2 | % 20
+  a4 a4 a2 | % 20
   bes4\< bes4 bes2 | % 21
   bes2 bes2 | % 22
   g4 g4 g2 | % 23
   f1\! | % 24
   \break
-  \key bes \major \mark \default bes4\f bes4 bes4 bes4 | % 25
-  g4 g4 g4 g4 | % 26
-  g2 f4 f4 | % 27
-  f4 f4 f2 | % 28
-  f2 f4 f4 | % 29
-  g2 g2 | % 30
-  g4^\markup { \italic "rit." } g4 a4 a4 | % 31
-  bes1\mf | % 32
+  \key bes \major \mark \default bes,4\f bes,4 bes,4 bes,4 | % 25
+  bes,4 bes,4 bes,4 bes,4 | % 26
+  c2 c4 c4 | % 27
+  a,4 a,4 a,2 | % 28
+  bes,2 bes,4 bes,4 | % 29
+  bes,2 bes,2 | % 30
+  c4^\markup { \italic "rit." } c4 a,4 a,4 | % 31
+  bes,1\mf | % 32
  \bar "|." }
 \new Staff \with { instrumentName = "A. Sx. 1" } { \clef "treble" \time 4/4 \key bes \major \mark \default d'4\mp d'4 d'2 | % 1
   ees'4 ees'4 ees'2 | % 2
   ees'2 c'2 | % 3
-  a4 a4 a2 | % 4
+  c'4 c'4 c'2 | % 4
   d'4 d'4 d'2 | % 5
   d'4 d'4 d'2 | % 6
   c'4 c'4 c'4 c'4 | % 7
@@ -389,16 +389,16 @@
   \mark \default d'4\mf d'4 d'4 d'4 | % 9
   ees'4 ees'4 ees'4 ees'4 | % 10
   ees'2 c'4 c'4 | % 11
-  a4 a4 a2 | % 12
+  c'4 c'4 c'2 | % 12
   d'4 d'4 d'4 d'4 | % 13
   d'4 d'4 d'4 d'4 | % 14
-  c'4 c'4 a4 a4 | % 15
-  bes1 | % 16
+  c'4 c'4 f'4 f'4 | % 15
+  f'1 | % 16
   \break
   \key g \minor \mark \default bes'4\p^\markup { \italic "dolce" } bes'4 bes'2 | % 17
   g'4 g'4 g'4 g'4 | % 18
   g'2 g'2 | % 19
-  fis'4 fis'4 fis'2 | % 20
+  a'4 a'4 a'2 | % 20
   bes'4\< bes'4 bes'2 | % 21
   bes'2 bes'2 | % 22
   g'4 g'4 g'2 | % 23
@@ -406,83 +406,83 @@
   \break
   \key bes \major \mark \default d'4\f d'4 d'4 d'4 | % 25
   ees'4 ees'4 ees'4 ees'4 | % 26
-  ees'2 c'4 c'4 | % 27
-  a4 a4 a2 | % 28
-  bes2 bes4 bes4 | % 29
-  bes2 bes2 | % 30
-  c'4^\markup { \italic "rit." } c'4 c'4 c'4 | % 31
-  d'1\mf | % 32
- \bar "|." }
-\new Staff \with { instrumentName = "A. Sx. 2" } { \clef "treble" \time 4/4 \key bes \major \mark \default bes'4\mp bes'4 bes'2 | % 1
-  g'4 g'4 g'2 | % 2
-  g'2 f'2 | % 3
-  f'4 f'4 f'2 | % 4
-  f'4 f'4 f'2 | % 5
-  g'4 g'4 g'2 | % 6
-  g'4 g'4 a'4 a'4 | % 7
-  bes'1 | % 8
-  \break
-  \mark \default bes'4\mf bes'4 bes'4 bes'4 | % 9
-  g'4 g'4 g'4 g'4 | % 10
-  g'2 f'4 f'4 | % 11
-  f'4 f'4 f'2 | % 12
-  f'4 f'4 f'4 f'4 | % 13
-  g'4 g'4 g'4 g'4 | % 14
-  g'4 g'4 f'4 f'4 | % 15
-  f'1 | % 16
-  \break
-  \key g \minor \mark \default d'4\p^\markup { \italic "dolce" } d'4 d'2 | % 17
-  ees'4 ees'4 ees'4 ees'4 | % 18
-  c'2 c'2 | % 19
-  d'4 d'4 d'2 | % 20
-  d'4\< d'4 d'2 | % 21
-  d'2 d'2 | % 22
-  c'4 c'4 c'2 | % 23
-  c'1\! | % 24
-  \break
-  \key bes \major \mark \default bes'4\f bes'4 bes'4 bes'4 | % 25
-  g'4 g'4 g'4 g'4 | % 26
   g'2 f'4 f'4 | % 27
   f'4 f'4 f'2 | % 28
   f'2 f'4 f'4 | % 29
   g'2 g'2 | % 30
-  g'4^\markup { \italic "rit." } g'4 a'4 a'4 | % 31
-  bes'1\mf | % 32
+  g'4^\markup { \italic "rit." } g'4 f'4 f'4 | % 31
+  d'1\mf | % 32
  \bar "|." }
-\new Staff \with { instrumentName = "T. Sx." } { \clef "treble_8" \time 4/4 \key bes \major \mark \default bes4\mp bes4 bes2 | % 1
+\new Staff \with { instrumentName = "A. Sx. 2" } { \clef "treble" \time 4/4 \key bes \major \mark \default bes4\mp bes4 bes2 | % 1
   g4 g4 g2 | % 2
   g2 f2 | % 3
-  f4 f4 f2 | % 4
-  f4 f4 f2 | % 5
-  g4 g4 g2 | % 6
+  a4 a4 a2 | % 4
+  bes4 bes4 bes2 | % 5
+  bes4 bes4 bes2 | % 6
   g4 g4 a4 a4 | % 7
   bes1 | % 8
   \break
   \mark \default bes4\mf bes4 bes4 bes4 | % 9
   g4 g4 g4 g4 | % 10
   g2 f4 f4 | % 11
-  f4 f4 f2 | % 12
-  f4 f4 f4 f4 | % 13
-  g4 g4 g4 g4 | % 14
-  g4 g4 f4 f4 | % 15
-  f1 | % 16
+  a4 a4 a2 | % 12
+  bes4 bes4 bes4 bes4 | % 13
+  bes4 bes4 bes4 bes4 | % 14
+  g4 g4 a4 a4 | % 15
+  bes1 | % 16
+  \break
+  \key g \minor \mark \default g'4\p^\markup { \italic "dolce" } g'4 g'2 | % 17
+  g'4 g'4 g'4 g'4 | % 18
+  g'2 g'2 | % 19
+  fis'4 fis'4 fis'2 | % 20
+  d'4\< d'4 d'2 | % 21
+  d'2 d'2 | % 22
+  c'4 c'4 c'2 | % 23
+  c'1\! | % 24
+  \break
+  \key bes \major \mark \default bes4\f bes4 bes4 bes4 | % 25
+  bes4 bes4 bes4 bes4 | % 26
+  c'2 c'4 c'4 | % 27
+  a4 a4 a2 | % 28
+  bes2 bes4 bes4 | % 29
+  bes2 bes2 | % 30
+  c'4^\markup { \italic "rit." } c'4 a4 a4 | % 31
+  bes1\mf | % 32
+ \bar "|." }
+\new Staff \with { instrumentName = "T. Sx." } { \clef "treble_8" \time 4/4 \key bes \major \mark \default bes4\mp bes4 bes2 | % 1
+  g4 g4 g2 | % 2
+  g2 f2 | % 3
+  a4 a4 a2 | % 4
+  bes4 bes4 bes2 | % 5
+  bes4 bes4 bes2 | % 6
+  g4 g4 a4 a4 | % 7
+  bes1 | % 8
+  \break
+  \mark \default bes4\mf bes4 bes4 bes4 | % 9
+  g4 g4 g4 g4 | % 10
+  g2 f4 f4 | % 11
+  a4 a4 a2 | % 12
+  bes4 bes4 bes4 bes4 | % 13
+  bes4 bes4 bes4 bes4 | % 14
+  g4 g4 a4 a4 | % 15
+  bes1 | % 16
   \break
   \key g \minor \mark \default bes4\p^\markup { \italic "dolce" } bes4 bes2 | % 17
   g4 g4 g4 g4 | % 18
   g2 g2 | % 19
-  fis4 fis4 fis2 | % 20
+  a4 a4 a2 | % 20
   bes4\< bes4 bes2 | % 21
   bes2 bes2 | % 22
   g4 g4 g2 | % 23
   f1\! | % 24
   \break
   \key bes \major \mark \default bes4\f bes4 bes4 bes4 | % 25
-  g4 g4 g4 g4 | % 26
-  g2 f4 f4 | % 27
-  f4 f4 f2 | % 28
-  f2 f4 f4 | % 29
-  g2 g2 | % 30
-  g4^\markup { \italic "rit." } g4 a4 a4 | % 31
+  bes4 bes4 bes4 bes4 | % 26
+  c'2 c'4 c'4 | % 27
+  a4 a4 a2 | % 28
+  bes2 bes4 bes4 | % 29
+  bes2 bes2 | % 30
+  c'4^\markup { \italic "rit." } c'4 a4 a4 | % 31
   bes1\mf | % 32
  \bar "|." }
 \new Staff \with { instrumentName = "B. Sx." } { \clef "bass" \time 4/4 \key bes \major \mark \default bes,4\mp bes,4 bes,2 | % 1
@@ -566,14 +566,14 @@
   R1*4/4 | % 7
   R1*4/4 | % 8
   \break
-  \mark \default d''4\mf d''4 d''4 d''4 | % 9
-  ees''4 ees''4 ees''4 ees''4 | % 10
-  ees''2 c''4 c''4 | % 11
-  a'4 a'4 a'2 | % 12
-  d''4 d''4 d''4 d''4 | % 13
-  d''4 d''4 d''4 d''4 | % 14
-  c''4 c''4 a'4 a'4 | % 15
-  bes'1 | % 16
+  \mark \default d'4\mf d'4 d'4 d'4 | % 9
+  ees'4 ees'4 ees'4 ees'4 | % 10
+  ees'2 c'4 c'4 | % 11
+  c'4 c'4 c'2 | % 12
+  d'4 d'4 d'4 d'4 | % 13
+  d'4 d'4 d'4 d'4 | % 14
+  c'4 c'4 f'4 f'4 | % 15
+  f'1 | % 16
   \break
   \key g \minor \mark \default R1*4/4 | % 17
   R1*4/4 | % 18
@@ -584,14 +584,14 @@
   R1*4/4 | % 23
   R1*4/4 | % 24
   \break
-  \key bes \major \mark \default d''4\f d''4 d''4 d''4 | % 25
-  ees''4 ees''4 ees''4 ees''4 | % 26
-  ees''2 c''4 c''4 | % 27
-  a'4 a'4 a'2 | % 28
-  bes'2 bes'4 bes'4 | % 29
-  bes'2 bes'2 | % 30
-  c''4^\markup { \italic "rit." } c''4 c''4 c''4 | % 31
-  d''1\mf | % 32
+  \key bes \major \mark \default d'4\f d'4 d'4 d'4 | % 25
+  ees'4 ees'4 ees'4 ees'4 | % 26
+  g'2 f'4 f'4 | % 27
+  f'4 f'4 f'2 | % 28
+  f'2 f'4 f'4 | % 29
+  g'2 g'2 | % 30
+  g'4^\markup { \italic "rit." } g'4 f'4 f'4 | % 31
+  d'1\mf | % 32
  \bar "|." }
 \new Staff \with { instrumentName = "Tpt. 3" } { \clef "treble" \time 4/4 \key bes \major \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
@@ -605,11 +605,11 @@
   \mark \default bes'4\mf bes'4 bes'4 bes'4 | % 9
   g'4 g'4 g'4 g'4 | % 10
   g'2 f'4 f'4 | % 11
-  f'4 f'4 f'2 | % 12
-  f'4 f'4 f'4 f'4 | % 13
-  g'4 g'4 g'4 g'4 | % 14
-  g'4 g'4 f'4 f'4 | % 15
-  f'1 | % 16
+  a'4 a'4 a'2 | % 12
+  bes'4 bes'4 bes'4 bes'4 | % 13
+  bes'4 bes'4 bes'4 bes'4 | % 14
+  g'4 g'4 a'4 a'4 | % 15
+  bes'1 | % 16
   \break
   \key g \minor \mark \default R1*4/4 | % 17
   R1*4/4 | % 18
@@ -621,18 +621,18 @@
   R1*4/4 | % 24
   \break
   \key bes \major \mark \default bes'4\f bes'4 bes'4 bes'4 | % 25
-  g'4 g'4 g'4 g'4 | % 26
-  g'2 f'4 f'4 | % 27
-  f'4 f'4 f'2 | % 28
-  f'2 f'4 f'4 | % 29
-  g'2 g'2 | % 30
-  g'4^\markup { \italic "rit." } g'4 a'4 a'4 | % 31
+  bes'4 bes'4 bes'4 bes'4 | % 26
+  c''2 c''4 c''4 | % 27
+  a'4 a'4 a'2 | % 28
+  bes'2 bes'4 bes'4 | % 29
+  bes'2 bes'2 | % 30
+  c''4^\markup { \italic "rit." } c''4 a'4 a'4 | % 31
   bes'1\mf | % 32
  \bar "|." }
 \new Staff \with { instrumentName = "Hn. 1" } { \clef "treble" \time 4/4 \key bes \major \mark \default d'4\mp d'4 d'2 | % 1
   ees'4 ees'4 ees'2 | % 2
   ees'2 c'2 | % 3
-  a4 a4 a2 | % 4
+  c'4 c'4 c'2 | % 4
   d'4 d'4 d'2 | % 5
   d'4 d'4 d'2 | % 6
   c'4 c'4 c'4 c'4 | % 7
@@ -641,16 +641,16 @@
   \mark \default d'4\mf d'4 d'4 d'4 | % 9
   ees'4 ees'4 ees'4 ees'4 | % 10
   ees'2 c'4 c'4 | % 11
-  a4 a4 a2 | % 12
+  c'4 c'4 c'2 | % 12
   d'4 d'4 d'4 d'4 | % 13
   d'4 d'4 d'4 d'4 | % 14
-  c'4 c'4 a4 a4 | % 15
-  bes1 | % 16
+  c'4 c'4 f'4 f'4 | % 15
+  f'1 | % 16
   \break
   \key g \minor \mark \default bes4\p^\markup { \italic "dolce" } bes4 bes2 | % 17
   g4 g4 g4 g4 | % 18
   g2 g2 | % 19
-  fis4 fis4 fis2 | % 20
+  a4 a4 a2 | % 20
   bes4\< bes4 bes2 | % 21
   bes2 bes2 | % 22
   g4 g4 g2 | % 23
@@ -658,47 +658,47 @@
   \break
   \key bes \major \mark \default d'4\f d'4 d'4 d'4 | % 25
   ees'4 ees'4 ees'4 ees'4 | % 26
-  ees'2 c'4 c'4 | % 27
-  a4 a4 a2 | % 28
-  bes2 bes4 bes4 | % 29
-  bes2 bes2 | % 30
-  c'4^\markup { \italic "rit." } c'4 c'4 c'4 | % 31
+  g'2 f'4 f'4 | % 27
+  f'4 f'4 f'2 | % 28
+  f'2 f'4 f'4 | % 29
+  g'2 g'2 | % 30
+  g'4^\markup { \italic "rit." } g'4 f'4 f'4 | % 31
   d'1\mf | % 32
  \bar "|." }
 \new Staff \with { instrumentName = "Hn. 2" } { \clef "treble" \time 4/4 \key bes \major \mark \default bes4\mp bes4 bes2 | % 1
   g4 g4 g2 | % 2
   g2 f2 | % 3
-  f4 f4 f2 | % 4
-  f4 f4 f2 | % 5
-  g4 g4 g2 | % 6
+  a4 a4 a2 | % 4
+  bes4 bes4 bes2 | % 5
+  bes4 bes4 bes2 | % 6
   g4 g4 a4 a4 | % 7
   bes1 | % 8
   \break
   \mark \default bes4\mf bes4 bes4 bes4 | % 9
   g4 g4 g4 g4 | % 10
   g2 f4 f4 | % 11
-  f4 f4 f2 | % 12
-  f4 f4 f4 f4 | % 13
-  g4 g4 g4 g4 | % 14
-  g4 g4 f4 f4 | % 15
-  f1 | % 16
+  a4 a4 a2 | % 12
+  bes4 bes4 bes4 bes4 | % 13
+  bes4 bes4 bes4 bes4 | % 14
+  g4 g4 a4 a4 | % 15
+  bes1 | % 16
   \break
-  \key g \minor \mark \default d'4\p^\markup { \italic "dolce" } d'4 d'2 | % 17
-  ees'4 ees'4 ees'4 ees'4 | % 18
-  c'2 c'2 | % 19
-  d'4 d'4 d'2 | % 20
+  \key g \minor \mark \default g'4\p^\markup { \italic "dolce" } g'4 g'2 | % 17
+  g'4 g'4 g'4 g'4 | % 18
+  g'2 g'2 | % 19
+  fis'4 fis'4 fis'2 | % 20
   d'4\< d'4 d'2 | % 21
   d'2 d'2 | % 22
   c'4 c'4 c'2 | % 23
   c'1\! | % 24
   \break
   \key bes \major \mark \default bes4\f bes4 bes4 bes4 | % 25
-  g4 g4 g4 g4 | % 26
-  g2 f4 f4 | % 27
-  f4 f4 f2 | % 28
-  f2 f4 f4 | % 29
-  g2 g2 | % 30
-  g4^\markup { \italic "rit." } g4 a4 a4 | % 31
+  bes4 bes4 bes4 bes4 | % 26
+  c'2 c'4 c'4 | % 27
+  a4 a4 a2 | % 28
+  bes2 bes4 bes4 | % 29
+  bes2 bes2 | % 30
+  c'4^\markup { \italic "rit." } c'4 a4 a4 | % 31
   bes1\mf | % 32
  \bar "|." }
 \new Staff \with { instrumentName = "Tbn. 1" } { \clef "bass" \time 4/4 \key bes \major \mark \default R1*4/4 | % 1
@@ -713,11 +713,11 @@
   \mark \default d4\mf d4 d4 d4 | % 9
   ees4 ees4 ees4 ees4 | % 10
   ees2 c4 c4 | % 11
-  a,4 a,4 a,2 | % 12
+  c4 c4 c2 | % 12
   d4 d4 d4 d4 | % 13
   d4 d4 d4 d4 | % 14
-  c4 c4 a,4 a,4 | % 15
-  bes,1 | % 16
+  c4 c4 f4 f4 | % 15
+  f1 | % 16
   \break
   \key g \minor \mark \default R1*4/4 | % 17
   R1*4/4 | % 18
@@ -730,11 +730,11 @@
   \break
   \key bes \major \mark \default d4\f d4 d4 d4 | % 25
   ees4 ees4 ees4 ees4 | % 26
-  ees2 c4 c4 | % 27
-  a,4 a,4 a,2 | % 28
-  bes,2 bes,4 bes,4 | % 29
-  bes,2 bes,2 | % 30
-  c4^\markup { \italic "rit." } c4 c4 c4 | % 31
+  g2 f4 f4 | % 27
+  f4 f4 f2 | % 28
+  f2 f4 f4 | % 29
+  g2 g2 | % 30
+  g4^\markup { \italic "rit." } g4 f4 f4 | % 31
   d1\mf | % 32
  \bar "|." }
 \new Staff \with { instrumentName = "Tbn. 2" } { \clef "bass" \time 4/4 \key bes \major \mark \default R1*4/4 | % 1
@@ -749,11 +749,11 @@
   \mark \default bes4\mf bes4 bes4 bes4 | % 9
   g4 g4 g4 g4 | % 10
   g2 f4 f4 | % 11
-  f4 f4 f2 | % 12
-  f4 f4 f4 f4 | % 13
-  g4 g4 g4 g4 | % 14
-  g4 g4 f4 f4 | % 15
-  f1 | % 16
+  a4 a4 a2 | % 12
+  bes4 bes4 bes4 bes4 | % 13
+  bes4 bes4 bes4 bes4 | % 14
+  g4 g4 a4 a4 | % 15
+  bes1 | % 16
   \break
   \key g \minor \mark \default R1*4/4 | % 17
   R1*4/4 | % 18
@@ -764,14 +764,14 @@
   R1*4/4 | % 23
   R1*4/4 | % 24
   \break
-  \key bes \major \mark \default bes4\f bes4 bes4 bes4 | % 25
-  g4 g4 g4 g4 | % 26
-  g2 f4 f4 | % 27
-  f4 f4 f2 | % 28
-  f2 f4 f4 | % 29
-  g2 g2 | % 30
-  g4^\markup { \italic "rit." } g4 a4 a4 | % 31
-  bes1\mf | % 32
+  \key bes \major \mark \default bes,4\f bes,4 bes,4 bes,4 | % 25
+  bes,4 bes,4 bes,4 bes,4 | % 26
+  c2 c4 c4 | % 27
+  a,4 a,4 a,2 | % 28
+  bes,2 bes,4 bes,4 | % 29
+  bes,2 bes,2 | % 30
+  c4^\markup { \italic "rit." } c4 a,4 a,4 | % 31
+  bes,1\mf | % 32
  \bar "|." }
 \new Staff \with { instrumentName = "Tbn. 3" } { \clef "bass" \time 4/4 \key bes \major \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
@@ -812,74 +812,74 @@
 \new Staff \with { instrumentName = "Euph." } { \clef "bass" \time 4/4 \key bes \major \mark \default bes4\mp bes4 bes2 | % 1
   g4 g4 g2 | % 2
   g2 f2 | % 3
-  f4 f4 f2 | % 4
-  f4 f4 f2 | % 5
-  g4 g4 g2 | % 6
+  a4 a4 a2 | % 4
+  bes4 bes4 bes2 | % 5
+  bes4 bes4 bes2 | % 6
   g4 g4 a4 a4 | % 7
   bes1 | % 8
   \break
   \mark \default bes4\mf bes4 bes4 bes4 | % 9
   g4 g4 g4 g4 | % 10
   g2 f4 f4 | % 11
-  f4 f4 f2 | % 12
-  f4 f4 f4 f4 | % 13
-  g4 g4 g4 g4 | % 14
-  g4 g4 f4 f4 | % 15
-  f1 | % 16
+  a4 a4 a2 | % 12
+  bes4 bes4 bes4 bes4 | % 13
+  bes4 bes4 bes4 bes4 | % 14
+  g4 g4 a4 a4 | % 15
+  bes1 | % 16
   \break
   \key g \minor \mark \default bes4\p^\markup { \italic "dolce" } bes4 bes2 | % 17
   g4 g4 g4 g4 | % 18
   g2 g2 | % 19
-  fis4 fis4 fis2 | % 20
+  a4 a4 a2 | % 20
   bes4\< bes4 bes2 | % 21
   bes2 bes2 | % 22
   g4 g4 g2 | % 23
   f1\! | % 24
   \break
-  \key bes \major \mark \default bes4\f bes4 bes4 bes4 | % 25
-  g4 g4 g4 g4 | % 26
-  g2 f4 f4 | % 27
-  f4 f4 f2 | % 28
-  f2 f4 f4 | % 29
-  g2 g2 | % 30
-  g4^\markup { \italic "rit." } g4 a4 a4 | % 31
-  bes1\mf | % 32
+  \key bes \major \mark \default bes,4\f bes,4 bes,4 bes,4 | % 25
+  bes,4 bes,4 bes,4 bes,4 | % 26
+  c2 c4 c4 | % 27
+  a,4 a,4 a,2 | % 28
+  bes,2 bes,4 bes,4 | % 29
+  bes,2 bes,2 | % 30
+  c4^\markup { \italic "rit." } c4 a,4 a,4 | % 31
+  bes,1\mf | % 32
  \bar "|." }
 \new Staff \with { instrumentName = "Euph. TC" } { \clef "bass" \time 4/4 \key bes \major \mark \default bes4\mp bes4 bes2 | % 1
   g4 g4 g2 | % 2
   g2 f2 | % 3
-  f4 f4 f2 | % 4
-  f4 f4 f2 | % 5
-  g4 g4 g2 | % 6
+  a4 a4 a2 | % 4
+  bes4 bes4 bes2 | % 5
+  bes4 bes4 bes2 | % 6
   g4 g4 a4 a4 | % 7
   bes1 | % 8
   \break
   \mark \default bes4\mf bes4 bes4 bes4 | % 9
   g4 g4 g4 g4 | % 10
   g2 f4 f4 | % 11
-  f4 f4 f2 | % 12
-  f4 f4 f4 f4 | % 13
-  g4 g4 g4 g4 | % 14
-  g4 g4 f4 f4 | % 15
-  f1 | % 16
+  a4 a4 a2 | % 12
+  bes4 bes4 bes4 bes4 | % 13
+  bes4 bes4 bes4 bes4 | % 14
+  g4 g4 a4 a4 | % 15
+  bes1 | % 16
   \break
   \key g \minor \mark \default bes4\p^\markup { \italic "dolce" } bes4 bes2 | % 17
   g4 g4 g4 g4 | % 18
   g2 g2 | % 19
-  fis4 fis4 fis2 | % 20
+  a4 a4 a2 | % 20
   bes4\< bes4 bes2 | % 21
   bes2 bes2 | % 22
   g4 g4 g2 | % 23
   f1\! | % 24
   \break
-  \key bes \major \mark \default bes4\f bes4 bes4 bes4 | % 25
-  g4 g4 g4 g4 | % 26
-  g2 f4 f4 | % 27
-  f4 f4 f2 | % 28
-  f2 f4 f4 | % 29
-  g2 g2 | % 30
-  g4^\markup { \italic "rit." } g4 a4 a4 | % 31
-  bes1\mf | % 32
+  \key bes \major \mark \default bes,4\f bes,4 bes,4 bes,4 | % 25
+  bes,4 bes,4 bes,4 bes,4 | % 26
+  c2 c4 c4 | % 27
+  a,4 a,4 a,2 | % 28
+  bes,2 bes,4 bes,4 | % 29
+  bes,2 bes,2 | % 30
+  c4^\markup { \italic "rit." } c4 a,4 a,4 | % 31
+  bes,1\mf | % 32
  \bar "|." }
 \new Staff \with { instrumentName = "Tuba" } { \clef "bass" \time 4/4 \key bes \major \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
@@ -1025,7 +1025,7 @@
   g''4--^\markup { \italic "rit." } r4 a''4-- r4 | % 31
   d''4--\mf r4 bes'4-- r4 | % 32
  \bar "|." }
-\new DrumStaff \with { instrumentName = "S.D." \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table #'((snare default #f 0) (sidestick cross #f 0))) \override Clef.stencil = ##f } \drummode { \time 4/4 \mark \default R1*4/4 | % 1
+\new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = "S.D./B.D./Aux" } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -1052,25 +1052,24 @@
   R1*4/4 | % 23
   R1*4/4 | % 24
   \break
-  \mark \default r4 sn4\f r4 sn4 | % 25
+  \mark \default cymc4->\f sn4 r4 sn4 | % 25
   sn4 sn4 sn4 sn4 | % 26
   sn4 sn4 sn2 | % 27
   r2 sn8 sn8 sn8 sn8-> | % 28
   r4 sn4 r4 sn4 | % 29
   sn4 sn4 sn4 sn4 | % 30
   sn4^\markup { \italic "rit." } sn4 sn2 | % 31
-  sn1:32\mf | % 32
- \bar "|." }
-\new DrumStaff \with { instrumentName = "B.D./Aux" \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \time 4/4 \mark \default R1*4/4 | % 1
-  R1*4/4 | % 2
-  R1*4/4 | % 3
-  R1*4/4 | % 4
-  R1*4/4 | % 5
-  R1*4/4 | % 6
-  R1*4/4 | % 7
-  R1*4/4 | % 8
-  \break
-  \mark \default bd2\mf bd2 | % 9
+  <sn cymc>1:32->\mf | % 32
+ \bar "|." } } \new DrumVoice { \voiceTwo \drummode { \time 4/4 s1*4/4 | % 1
+  s1*4/4 | % 2
+  s1*4/4 | % 3
+  s1*4/4 | % 4
+  s1*4/4 | % 5
+  s1*4/4 | % 6
+  s1*4/4 | % 7
+  s1*4/4 | % 8
+  
+  bd2 bd2 | % 9
   bd4 r4 bd4 r4 | % 10
   bd2 bd4 bd4 | % 11
   bd1 | % 12
@@ -1078,25 +1077,25 @@
   bd4 r4 bd4 r4 | % 14
   bd2 bd4 bd4 | % 15
   bd1 | % 16
-  \break
-  \mark \default R1*4/4 | % 17
-  R1*4/4 | % 18
-  R1*4/4 | % 19
-  R1*4/4 | % 20
-  R1*4/4 | % 21
-  R1*4/4 | % 22
-  R1*4/4 | % 23
-  R1*4/4 | % 24
-  \break
-  \mark \default cymc2->\f r2 | % 25
+  
+  s1*4/4 | % 17
+  s1*4/4 | % 18
+  s1*4/4 | % 19
+  s1*4/4 | % 20
+  s1*4/4 | % 21
+  s1*4/4 | % 22
+  s1*4/4 | % 23
+  s1*4/4 | % 24
+  
+  R1*4/4 | % 25
   bd4 r4 bd4 r4 | % 26
   bd2 bd4 bd4 | % 27
   bd1 | % 28
   bd2 bd2 | % 29
   bd4 r4 bd4 r4 | % 30
-  bd2^\markup { \italic "rit." } bd4 bd4 | % 31
-  cymc2->\mf r2 | % 32
- \bar "|." } >> >> } }
+  bd2 bd4 bd4 | % 31
+  R1*4/4 | % 32
+ \bar "|." } } >> >> >> } }
 
 \bookpart { \header { title = "No. 100"  footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
  \score { \header { piece = "No. 100" opus = "Lock your eighth notes to the rhythm section and keep the anticipations (the 'and' of 2 and 4) light and short. The last section turns to major, so let it shine." } << \new StaffGroup << \new Staff \with { instrumentName = "Fl. 1" } { \clef "treble" \time 4/4 \key d \minor \tempo "Latin groove" 4 = 112 \mark \default d''4.\mf^\markup { \italic "light and bouncy" } f''8 a''4 f''4 | % 1
@@ -2107,78 +2106,77 @@
   r8 a'8-. r8 cis''8-. r8 a'8-. r8 e''8-. | % 31
   r8 d''8-.\ff r8 a'8-. r4 fis''8-. d''8-. | % 32
  \bar "|." }
-\new DrumStaff \with { instrumentName = "S.D." \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table #'((snare default #f 0) (sidestick cross #f 0))) \override Clef.stencil = ##f } \drummode { \time 4/4 \mark \default ss8\mf^\markup { \italic "light and bouncy" } r4 ss8 r4 ss8 r8 | % 1
-  r4 ss8 r8 ss8 r4. | % 2
-  ss8 r4 ss8 r4 ss8 r8 | % 3
-  r4 ss8 r8 ss8 r4 sn16 sn16-> | % 4
-  ss8 r4 ss8 r4 ss8 r8 | % 5
-  r4 ss8 r8 ss8 r4. | % 6
-  ss8 r4 ss8 r4 ss8 r8 | % 7
-  r4 ss8 r8 sn16 sn16 sn16 sn16 sn16 sn16 sn16 sn16 | % 8
+\new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = "S.D./B.D./Aux" } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \mark \default ss8\mf^\markup { \italic "light and bouncy" } r4 <ss cymr>8-- r4 ss8 cymr8-- | % 1
+  r4 ss8 cymr8-- ss8 r4 cymr8-- | % 2
+  ss8 r4 <ss cymr>8-- r4 ss8 cymr8-- | % 3
+  r4 ss8 cymr8-- ss8 r4 <sn cymr>16-- sn16-> | % 4
+  ss8 r4 <ss cymr>8-- r4 ss8 cymr8-- | % 5
+  r4 ss8 cymr8-- ss8 r4 cymr8-- | % 6
+  ss8 r4 <ss cymr>8-- r4 ss8 cymr8-- | % 7
+  r4 ss8 cymr8-- sn16 sn16 sn16 sn16 sn16 sn16 <sn cymr>16-- sn16 | % 8
   \break
-  \mark \default ss8\mp^\markup { \italic "sing" } r4 ss8 r4 ss8 r8 | % 9
-  r4 ss8 r8 ss8 r4. | % 10
-  ss8 r4 ss8 r4 ss8 r8 | % 11
-  r4 ss8 r8 ss8 r4 sn16 sn16-> | % 12
-  ss8\< r4 ss8 r4 ss8 r8 | % 13
-  r4 ss8 r8 ss8 r4. | % 14
-  ss8 r4 ss8 r4 ss8 r8 | % 15
-  r4 ss8\! r8 sn16 sn16 sn16 sn16 sn16 sn16 sn16 sn16 | % 16
+  \mark \default <ss cymc>8->\mp^\markup { \italic "sing" } r4 <ss cymr>8-- r4 ss8 cymr8-- | % 9
+  r4 ss8 cymr8-- ss8 r4 cymr8-- | % 10
+  ss8 r4 <ss cymr>8-- r4 ss8 cymr8-- | % 11
+  r4 ss8 cymr8-- ss8 r4 <sn cymr>16-- sn16-> | % 12
+  ss8\< r4 <ss cymr>8-- r4 ss8 cymr8-- | % 13
+  r4 ss8 cymr8-- ss8 r4 cymr8-- | % 14
+  ss8 r4 <ss cymr>8-- r4 ss8 cymr8-- | % 15
+  r4 ss8\! cymr8-- sn16 sn16 sn16 sn16 sn16 sn16 <sn cymr>16-- sn16 | % 16
   \break
-  \mark \default ss8\f r4 ss8 r4 ss8 r8 | % 17
-  r4 ss8 r8 ss8 r4. | % 18
-  ss8 r4 ss8 r4 ss8 r8 | % 19
-  r4 ss8 r8 ss8 r4 sn16 sn16-> | % 20
-  ss8 r4 ss8 r4 ss8 r8 | % 21
-  r4 ss8 r8 ss8 r4. | % 22
-  ss8 r4 ss8 r4 ss8 r8 | % 23
-  r4 ss8 r8 sn16 sn16 sn16 sn16 sn16 sn16 sn16 sn16 | % 24
+  \mark \default <ss cymc>8->\f r4 <ss cymr>8-- r4 ss8 cymr8-- | % 17
+  r4 ss8 cymr8-- ss8 r4 cymr8-- | % 18
+  ss8 r4 <ss cymr>8-- r4 ss8 cymr8-- | % 19
+  r4 ss8 cymr8-- ss8 r4 <sn cymr>16-- sn16-> | % 20
+  ss8 r4 <ss cymr>8-- r4 ss8 cymr8-- | % 21
+  r4 ss8 cymr8-- ss8 r4 cymr8-- | % 22
+  ss8 r4 <ss cymr>8-- r4 ss8 cymr8-- | % 23
+  r4 ss8 cymr8-- sn16 sn16 sn16 sn16 sn16 sn16 <sn cymr>16-- sn16 | % 24
   \break
-  \mark \default ss8^\markup { \italic "brighter" } r4 ss8 r4 ss8 r8 | % 25
-  r4 ss8 r8 ss8 r4. | % 26
-  ss8 r4 ss8 r4 ss8 r8 | % 27
-  r4 ss8 r8 ss8 r4 sn16 sn16-> | % 28
-  ss8 r4 ss8 r4 ss8 r8 | % 29
-  r4 ss8 r8 ss8 r4. | % 30
-  ss8 r4 ss8 r4 ss8 r8 | % 31
-  r4 ss8\ff r8 ss8 r4 sn16 sn16-> | % 32
- \bar "|." }
-\new DrumStaff \with { instrumentName = "B.D./Aux" \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \time 4/4 \mark \default bd4\mf^\markup { \italic "light and bouncy" } r8 <bd cymr>8-- bd4 r8 <bd cymr>8-- | % 1
-  bd4 r8 <bd cymr>8-- bd4 bd8 cymr8-- | % 2
-  bd4 r8 <bd cymr>8-- bd4 r8 <bd cymr>8-- | % 3
-  bd4 r8 <bd cymr>8-- bd4 bd8 cymr8-- | % 4
-  bd4 r8 <bd cymr>8-- bd4 r8 <bd cymr>8-- | % 5
-  bd4 r8 <bd cymr>8-- bd4 bd8 cymr8-- | % 6
-  bd4 r8 <bd cymr>8-- bd4 r8 <bd cymr>8-- | % 7
-  bd4 r8 <bd cymr>8-- bd4 bd8 cymr8-- | % 8
-  \break
-  \mark \default <bd cymc>4->\mp^\markup { \italic "sing" } r8 <bd cymr>8-- bd4 r8 <bd cymr>8-- | % 9
-  bd4 r8 <bd cymr>8-- bd4 bd8 cymr8-- | % 10
-  bd4 r8 <bd cymr>8-- bd4 r8 <bd cymr>8-- | % 11
-  bd4 r8 <bd cymr>8-- bd4 bd8 cymr8-- | % 12
-  bd4\< r8 <bd cymr>8-- bd4 r8 <bd cymr>8-- | % 13
-  bd4 r8 <bd cymr>8-- bd4 bd8 cymr8-- | % 14
-  bd4 r8 <bd cymr>8-- bd4 r8 <bd cymr>8-- | % 15
-  bd4\! r8 <bd cymr>8-- bd4 bd8 cymr8-- | % 16
-  \break
-  \mark \default <bd cymc>4->\f r8 <bd cymr>8-- bd4 r8 <bd cymr>8-- | % 17
-  bd4 r8 <bd cymr>8-- bd4 bd8 cymr8-- | % 18
-  bd4 r8 <bd cymr>8-- bd4 r8 <bd cymr>8-- | % 19
-  bd4 r8 <bd cymr>8-- bd4 bd8 cymr8-- | % 20
-  bd4 r8 <bd cymr>8-- bd4 r8 <bd cymr>8-- | % 21
-  bd4 r8 <bd cymr>8-- bd4 bd8 cymr8-- | % 22
-  bd4 r8 <bd cymr>8-- bd4 r8 <bd cymr>8-- | % 23
-  bd4 r8 <bd cymr>8-- bd4 bd8 cymr8-- | % 24
-  \break
-  \mark \default <bd cymc>4->^\markup { \italic "brighter" } r8 <bd cymr>8-- bd4 r8 <bd cymr>8-- | % 25
-  bd4 r8 <bd cymr>8-- bd4 bd8 cymr8-- | % 26
-  bd4 r8 <bd cymr>8-- bd4 r8 <bd cymr>8-- | % 27
-  bd4 r8 <bd cymr>8-- bd4 bd8 cymr8-- | % 28
-  bd4 r8 <bd cymr>8-- bd4 r8 <bd cymr>8-- | % 29
-  bd4 r8 <bd cymr>8-- bd4 bd8 cymr8-- | % 30
-  bd4 r8 <bd cymr>8-- bd4 r8 <bd cymr>8-- | % 31
-  <bd cymc>4->\ff r8 <bd cymr>8-- bd4 bd8 cymr8-- | % 32
- \bar "|." } >> >> } }
+  \mark \default <ss cymc>8->^\markup { \italic "brighter" } r4 <ss cymr>8-- r4 ss8 cymr8-- | % 25
+  r4 ss8 cymr8-- ss8 r4 cymr8-- | % 26
+  ss8 r4 <ss cymr>8-- r4 ss8 cymr8-- | % 27
+  r4 ss8 cymr8-- ss8 r4 <sn cymr>16-- sn16-> | % 28
+  ss8 r4 <ss cymr>8-- r4 ss8 cymr8-- | % 29
+  r4 ss8 cymr8-- ss8 r4 cymr8-- | % 30
+  ss8 r4 <ss cymr>8-- r4 ss8 cymr8-- | % 31
+  cymc4->\ff ss8 cymr8-- ss8 r4 <sn cymr>16-- sn16-> | % 32
+ \bar "|." } } \new DrumVoice { \voiceTwo \drummode { \time 4/4 bd4 r8 bd8-- bd4 r8 bd8-- | % 1
+  bd4 r8 bd8-- bd4 bd8 r8 | % 2
+  bd4 r8 bd8-- bd4 r8 bd8-- | % 3
+  bd4 r8 bd8-- bd4 bd8 r8 | % 4
+  bd4 r8 bd8-- bd4 r8 bd8-- | % 5
+  bd4 r8 bd8-- bd4 bd8 r8 | % 6
+  bd4 r8 bd8-- bd4 r8 bd8-- | % 7
+  bd4 r8 bd8-- bd4 bd8 r8 | % 8
+  
+  bd4-> r8 bd8-- bd4 r8 bd8-- | % 9
+  bd4 r8 bd8-- bd4 bd8 r8 | % 10
+  bd4 r8 bd8-- bd4 r8 bd8-- | % 11
+  bd4 r8 bd8-- bd4 bd8 r8 | % 12
+  bd4 r8 bd8-- bd4 r8 bd8-- | % 13
+  bd4 r8 bd8-- bd4 bd8 r8 | % 14
+  bd4 r8 bd8-- bd4 r8 bd8-- | % 15
+  bd4 r8 bd8-- bd4 bd8 r8 | % 16
+  
+  bd4-> r8 bd8-- bd4 r8 bd8-- | % 17
+  bd4 r8 bd8-- bd4 bd8 r8 | % 18
+  bd4 r8 bd8-- bd4 r8 bd8-- | % 19
+  bd4 r8 bd8-- bd4 bd8 r8 | % 20
+  bd4 r8 bd8-- bd4 r8 bd8-- | % 21
+  bd4 r8 bd8-- bd4 bd8 r8 | % 22
+  bd4 r8 bd8-- bd4 r8 bd8-- | % 23
+  bd4 r8 bd8-- bd4 bd8 r8 | % 24
+  
+  bd4-> r8 bd8-- bd4 r8 bd8-- | % 25
+  bd4 r8 bd8-- bd4 bd8 r8 | % 26
+  bd4 r8 bd8-- bd4 r8 bd8-- | % 27
+  bd4 r8 bd8-- bd4 bd8 r8 | % 28
+  bd4 r8 bd8-- bd4 r8 bd8-- | % 29
+  bd4 r8 bd8-- bd4 bd8 r8 | % 30
+  bd4 r8 bd8-- bd4 r8 bd8-- | % 31
+  bd4-> r8 bd8-- bd4 bd8 r8 | % 32
+ \bar "|." } } >> >> >> } }
 
 \bookpart { \header { title = "No. 1"  footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
  \score { \header { piece = "No. 1" opus = "Swing the eighth notes, long then short, over a relaxed, steady quarter-note pulse. Phrase the bridge softly and build into the last section." } << \new StaffGroup << \new Staff \with { instrumentName = "Fl. 1" } { \clef "treble" \time 4/4 \key c \minor \tempo "Medium swing" 4 = 108 \mark \default c'4\mf^\markup { \italic "swing eighths" } ees'8 f'8 g'2 | % 1
@@ -3189,78 +3187,77 @@
   r4. d''8-.^\markup { \italic "rit." } r8 b'8-. r8 f''8-. | % 31
   r4. c''8-.\mf r8 ees''8-. g''8-. ees''8-. | % 32
  \bar "|." }
-\new DrumStaff \with { instrumentName = "S.D." \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table #'((snare default #f 0) (sidestick cross #f 0))) \override Clef.stencil = ##f } \drummode { \time 4/4 \mark \default r4. sn8-.\mf^\markup { \italic "swing eighths" } r4. sn8-. | % 1
-  r4. sn8-. r8 sn8-. r8 sn8-. | % 2
-  r8 sn8-. r8 sn8-. r4 sn8-> r8 | % 3
-  r2 \tuplet 3/2 { sn4 sn4 sn4-> } | % 4
-  r4. sn8-. r4. sn8-. | % 5
-  r4. sn8-. r8 sn8-. r8 sn8-. | % 6
-  r8 sn8-. r8 sn8-. r4 sn8-> r8 | % 7
-  r2 sn16 sn16 sn16 sn16 sn16 sn16 sn16 sn16 | % 8
+\new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = "S.D./B.D./Aux" } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \mark \default cymr4\mf^\markup { \italic "swing eighths" } cymr8 <sn cymr>8-. cymr4 cymr8 <sn cymr>8-. | % 1
+  cymr4 cymr8 <sn cymr>8-. cymr8 sn8-. cymr8 <sn cymr>8-. | % 2
+  cymr8 sn8-. cymr8 <sn cymr>8-. cymr4 <sn cymr>8-> r8 | % 3
+  cymr4 cymr8 cymr8 \tuplet 3/2 { <sn cymr>4 sn4 sn4-> } | % 4
+  cymr4 cymr8 <sn cymr>8-. cymr4 cymr8 <sn cymr>8-. | % 5
+  cymr4 cymr8 <sn cymr>8-. cymr8 sn8-. cymr8 <sn cymr>8-. | % 6
+  cymr8 sn8-. cymr8 <sn cymr>8-. cymr4 <sn cymr>8-> r8 | % 7
+  cymr4 cymr8 cymr8 <sn cymr>16 sn16 sn16 sn16 sn16 sn16 sn16 sn16 | % 8
   \break
-  \mark \default r4. sn8-. r4. sn8-. | % 9
-  r4. sn8-. r8 sn8-. r8 sn8-. | % 10
-  r8 sn8-. r8 sn8-. r4 sn8-> r8 | % 11
-  r2 \tuplet 3/2 { sn4 sn4 sn4-> } | % 12
-  r4. sn8-. r4. sn8-. | % 13
-  r4. sn8-. r8 sn8-. r8 sn8-. | % 14
-  r8 sn8-. r8 sn8-. r4 sn8-> r8 | % 15
-  r2 sn16 sn16 sn16 sn16 sn16 sn16 sn16 sn16 | % 16
+  \mark \default cymc4-> cymr8 <sn cymr>8-. cymr4 cymr8 <sn cymr>8-. | % 9
+  cymr4 cymr8 <sn cymr>8-. cymr8 sn8-. cymr8 <sn cymr>8-. | % 10
+  cymr8 sn8-. cymr8 <sn cymr>8-. cymr4 <sn cymr>8-> r8 | % 11
+  cymr4 cymr8 cymr8 \tuplet 3/2 { <sn cymr>4 sn4 sn4-> } | % 12
+  cymr4 cymr8 <sn cymr>8-. cymr4 cymr8 <sn cymr>8-. | % 13
+  cymr4 cymr8 <sn cymr>8-. cymr8 sn8-. cymr8 <sn cymr>8-. | % 14
+  cymr8 sn8-. cymr8 <sn cymr>8-. cymr4 <sn cymr>8-> r8 | % 15
+  cymr4 cymr8 cymr8 <sn cymr>16 sn16 sn16 sn16 sn16 sn16 sn16 sn16 | % 16
   \break
-  \mark \default r4. sn8-.\mp^\markup { \italic "bridge" } r4. sn8-. | % 17
-  r4. sn8-. r8 sn8-. r8 sn8-. | % 18
-  r8 sn8-. r8 sn8-. r4 sn8-> r8 | % 19
-  r2 \tuplet 3/2 { sn4 sn4 sn4-> } | % 20
-  r4. sn8-.\< r4. sn8-. | % 21
-  r4. sn8-. r8 sn8-. r8 sn8-. | % 22
-  r8 sn8-. r8 sn8-. r4 sn8-> r8 | % 23
-  r2 sn16\! sn16 sn16 sn16 sn16 sn16 sn16 sn16 | % 24
+  \mark \default cymc4->\mp^\markup { \italic "bridge" } cymr8 <sn cymr>8-. cymr4 cymr8 <sn cymr>8-. | % 17
+  cymr4 cymr8 <sn cymr>8-. cymr8 sn8-. cymr8 <sn cymr>8-. | % 18
+  cymr8 sn8-. cymr8 <sn cymr>8-. cymr4 <sn cymr>8-> r8 | % 19
+  cymr4 cymr8 cymr8 \tuplet 3/2 { <sn cymr>4 sn4 sn4-> } | % 20
+  cymr4\< cymr8 <sn cymr>8-. cymr4 cymr8 <sn cymr>8-. | % 21
+  cymr4 cymr8 <sn cymr>8-. cymr8 sn8-. cymr8 <sn cymr>8-. | % 22
+  cymr8 sn8-. cymr8 <sn cymr>8-. cymr4 <sn cymr>8-> r8 | % 23
+  cymr4\! cymr8 cymr8 <sn cymr>16 sn16 sn16 sn16 sn16 sn16 sn16 sn16 | % 24
   \break
-  \mark \default r4. sn8-.\f r4. sn8-. | % 25
-  r4. sn8-. r8 sn8-. r8 sn8-. | % 26
-  r8 sn8-. r8 sn8-. r4 sn8-> r8 | % 27
-  r2 \tuplet 3/2 { sn4 sn4 sn4-> } | % 28
-  r4. sn8-. r4. sn8-. | % 29
-  r4. sn8-. r8 sn8-. r8 sn8-. | % 30
-  r8 sn8-.^\markup { \italic "rit." } r8 sn8-. r4 sn8-> r8 | % 31
-  r2 \tuplet 3/2 { sn4\mf sn4 sn4-> } | % 32
- \bar "|." }
-\new DrumStaff \with { instrumentName = "B.D./Aux" \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \time 4/4 \mark \default <bd cymr>4\mf^\markup { \italic "swing eighths" } <bd cymr>8 cymr8 <bd cymr>4 <bd cymr>8 cymr8 | % 1
-  <bd cymr>4 <bd cymr>8 cymr8 <bd cymr>4 <bd cymr>8 cymr8 | % 2
-  <bd cymr>4 <bd cymr>8 cymr8 <bd cymr>4 <bd cymr>8 r8 | % 3
-  <bd cymr>4 <bd cymr>8 cymr8 <bd cymr>4 bd8-- r8 | % 4
-  <bd cymr>4 <bd cymr>8 cymr8 <bd cymr>4 <bd cymr>8 cymr8 | % 5
-  <bd cymr>4 <bd cymr>8 cymr8 <bd cymr>4 <bd cymr>8 cymr8 | % 6
-  <bd cymr>4 <bd cymr>8 cymr8 <bd cymr>4 <bd cymr>8 r8 | % 7
-  <bd cymr>4 <bd cymr>8 cymr8 <bd cymr>4 bd8-- r8 | % 8
-  \break
-  \mark \default <bd cymc>4-> <bd cymr>8 cymr8 <bd cymr>4 <bd cymr>8 cymr8 | % 9
-  <bd cymr>4 <bd cymr>8 cymr8 <bd cymr>4 <bd cymr>8 cymr8 | % 10
-  <bd cymr>4 <bd cymr>8 cymr8 <bd cymr>4 <bd cymr>8 r8 | % 11
-  <bd cymr>4 <bd cymr>8 cymr8 <bd cymr>4 bd8-- r8 | % 12
-  <bd cymr>4 <bd cymr>8 cymr8 <bd cymr>4 <bd cymr>8 cymr8 | % 13
-  <bd cymr>4 <bd cymr>8 cymr8 <bd cymr>4 <bd cymr>8 cymr8 | % 14
-  <bd cymr>4 <bd cymr>8 cymr8 <bd cymr>4 <bd cymr>8 r8 | % 15
-  <bd cymr>4 <bd cymr>8 cymr8 <bd cymr>4 bd8-- r8 | % 16
-  \break
-  \mark \default <bd cymc>4->\mp^\markup { \italic "bridge" } <bd cymr>8 cymr8 <bd cymr>4 <bd cymr>8 cymr8 | % 17
-  <bd cymr>4 <bd cymr>8 cymr8 <bd cymr>4 <bd cymr>8 cymr8 | % 18
-  <bd cymr>4 <bd cymr>8 cymr8 <bd cymr>4 <bd cymr>8 r8 | % 19
-  <bd cymr>4 <bd cymr>8 cymr8 <bd cymr>4 bd8-- r8 | % 20
-  <bd cymr>4\< <bd cymr>8 cymr8 <bd cymr>4 <bd cymr>8 cymr8 | % 21
-  <bd cymr>4 <bd cymr>8 cymr8 <bd cymr>4 <bd cymr>8 cymr8 | % 22
-  <bd cymr>4 <bd cymr>8 cymr8 <bd cymr>4 <bd cymr>8 r8 | % 23
-  <bd cymr>4\! <bd cymr>8 cymr8 <bd cymr>4 bd8-- r8 | % 24
-  \break
-  \mark \default <bd cymc>4->\f <bd cymr>8 cymr8 <bd cymr>4 <bd cymr>8 cymr8 | % 25
-  <bd cymr>4 <bd cymr>8 cymr8 <bd cymr>4 <bd cymr>8 cymr8 | % 26
-  <bd cymr>4 <bd cymr>8 cymr8 <bd cymr>4 <bd cymr>8 r8 | % 27
-  <bd cymr>4 <bd cymr>8 cymr8 <bd cymr>4 bd8-- r8 | % 28
-  <bd cymr>4 <bd cymr>8 cymr8 <bd cymr>4 <bd cymr>8 cymr8 | % 29
-  <bd cymr>4 <bd cymr>8 cymr8 <bd cymr>4 <bd cymr>8 cymr8 | % 30
-  <bd cymr>4^\markup { \italic "rit." } <bd cymr>8 cymr8 <bd cymr>4 <bd cymr>8 r8 | % 31
-  <bd cymc>4->\mf <bd cymr>8 cymr8 <bd cymr>4 bd8-- r8 | % 32
- \bar "|." } >> >> } }
+  \mark \default cymc4->\f cymr8 <sn cymr>8-. cymr4 cymr8 <sn cymr>8-. | % 25
+  cymr4 cymr8 <sn cymr>8-. cymr8 sn8-. cymr8 <sn cymr>8-. | % 26
+  cymr8 sn8-. cymr8 <sn cymr>8-. cymr4 <sn cymr>8-> r8 | % 27
+  cymr4 cymr8 cymr8 \tuplet 3/2 { <sn cymr>4 sn4 sn4-> } | % 28
+  cymr4 cymr8 <sn cymr>8-. cymr4 cymr8 <sn cymr>8-. | % 29
+  cymr4 cymr8 <sn cymr>8-. cymr8 sn8-. cymr8 <sn cymr>8-. | % 30
+  cymr8^\markup { \italic "rit." } sn8-. cymr8 <sn cymr>8-. cymr4 <sn cymr>8-> r8 | % 31
+  cymc4->\mf cymr8 cymr8 \tuplet 3/2 { <sn cymr>4 sn4 sn4-> } | % 32
+ \bar "|." } } \new DrumVoice { \voiceTwo \drummode { \time 4/4 bd4 bd8 r8 bd4 bd8 r8 | % 1
+  bd4 bd8 r8 bd4 bd8 r8 | % 2
+  bd4 bd8 r8 bd4 bd8 r8 | % 3
+  bd4 bd8 r8 bd4 bd8-- r8 | % 4
+  bd4 bd8 r8 bd4 bd8 r8 | % 5
+  bd4 bd8 r8 bd4 bd8 r8 | % 6
+  bd4 bd8 r8 bd4 bd8 r8 | % 7
+  bd4 bd8 r8 bd4 bd8-- r8 | % 8
+  
+  bd4-> bd8 r8 bd4 bd8 r8 | % 9
+  bd4 bd8 r8 bd4 bd8 r8 | % 10
+  bd4 bd8 r8 bd4 bd8 r8 | % 11
+  bd4 bd8 r8 bd4 bd8-- r8 | % 12
+  bd4 bd8 r8 bd4 bd8 r8 | % 13
+  bd4 bd8 r8 bd4 bd8 r8 | % 14
+  bd4 bd8 r8 bd4 bd8 r8 | % 15
+  bd4 bd8 r8 bd4 bd8-- r8 | % 16
+  
+  bd4-> bd8 r8 bd4 bd8 r8 | % 17
+  bd4 bd8 r8 bd4 bd8 r8 | % 18
+  bd4 bd8 r8 bd4 bd8 r8 | % 19
+  bd4 bd8 r8 bd4 bd8-- r8 | % 20
+  bd4 bd8 r8 bd4 bd8 r8 | % 21
+  bd4 bd8 r8 bd4 bd8 r8 | % 22
+  bd4 bd8 r8 bd4 bd8 r8 | % 23
+  bd4 bd8 r8 bd4 bd8-- r8 | % 24
+  
+  bd4-> bd8 r8 bd4 bd8 r8 | % 25
+  bd4 bd8 r8 bd4 bd8 r8 | % 26
+  bd4 bd8 r8 bd4 bd8 r8 | % 27
+  bd4 bd8 r8 bd4 bd8-- r8 | % 28
+  bd4 bd8 r8 bd4 bd8 r8 | % 29
+  bd4 bd8 r8 bd4 bd8 r8 | % 30
+  bd4 bd8 r8 bd4 bd8 r8 | % 31
+  bd4-> bd8 r8 bd4 bd8-- r8 | % 32
+ \bar "|." } } >> >> >> } }
 
 \bookpart { \header { title = "No. 100"  footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
  \score { \header { piece = "No. 100" opus = "Count 7/8 as 2+2+3 and 5/4 as 3+2, keeping the eighth note constant. Read the new key signature at the finale before you play it." } << \new StaffGroup << \new Staff \with { instrumentName = "Fl. 1" } { \clef "treble" \time 2,2,3 7/8 \key c \minor \tempo "Driving" 4 = 96 \mark \default c''4\mf^\markup { \italic "2 + 2 + 3" } ees''4 g''4. | % 1
@@ -4271,13 +4268,13 @@
   r4 ais'4-. r4 cis''4-. | % 31
   fis'4->\!\ff b'4-. dis''4-. fis''4-. | % 32
  \bar "|." }
-\new DrumStaff \with { instrumentName = "S.D." \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table #'((snare default #f 0) (sidestick cross #f 0))) \override Clef.stencil = ##f } \drummode { \time 2,2,3 7/8 \mark \default r4 sn8->\mf^\markup { \italic "2 + 2 + 3" } r2 | % 1
+\new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = "S.D./B.D./Aux" } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 2,2,3 7/8 \mark \default r4 sn8->\mf^\markup { \italic "2 + 2 + 3" } r2 | % 1
   r4 sn8-> r8 sn8-> sn8 r8 | % 2
-  r4 sn8-> r2 | % 3
+  r4 <sn cymr>8-> r2 | % 3
   sn8-> r4. sn16 sn16 sn16 sn16 sn16 sn16-> | % 4
   r4 sn8-> r2 | % 5
   r4 sn8-> r8 sn8-> sn8 r8 | % 6
-  r4 sn8-> r2 | % 7
+  r4 <sn cymr>8-> r2 | % 7
   sn8-> r4 sn16 sn16 sn16 sn16 sn16 sn16 sn16 sn16 | % 8
   \break
   \time 3,2 5/4 \mark \default R1*5/4 | % 9
@@ -4289,60 +4286,59 @@
   R1*5/4 | % 15
   sn1:32 sn4:32 | % 16
   \break
-  \time 2,2,3 7/8 \mark \default r4 sn8->\f r2 | % 17
+  \time 2,2,3 7/8 \mark \default cymc4->\f sn8-> r2 | % 17
   r4 sn8-> r8 sn8-> sn8 r8 | % 18
-  r4 sn8-> r2 | % 19
+  r4 <sn cymr>8-> r2 | % 19
   sn8-> r4. sn16 sn16 sn16 sn16 sn16 sn16-> | % 20
   r4 sn8-> r2 | % 21
   r4 sn8-> r8 sn8-> sn8 r8 | % 22
-  r4 sn8-> r2 | % 23
+  r4 <sn cymr>8-> r2 | % 23
   sn8-> r4 sn16 sn16 sn16 sn16 sn16 sn16 sn16 sn16 | % 24
   \break
-  \time 4/4 \mark \default sn4-> sn4 sn4-> sn4 | % 25
+  \time 4/4 \mark \default <sn cymc>4-> sn4 sn4-> sn4 | % 25
   sn4.-> sn8 sn4-> sn4 | % 26
-  sn4-> sn8 sn8 sn4-> sn8 sn8 | % 27
+  sn4-> sn8 sn8 <sn cymr>4-> sn8 sn8 | % 27
   sn4-> sn4 sn8 sn8 sn8 sn8 | % 28
   sn4->\< sn4 sn4-> sn4 | % 29
   sn4.-> sn8 sn4-> sn4 | % 30
-  sn4-> sn8 sn8 sn4-> sn8 sn8 | % 31
-  sn4->\!\ff sn4 sn8 sn8 sn8 sn8 | % 32
- \bar "|." }
-\new DrumStaff \with { instrumentName = "B.D./Aux" \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \time 2,2,3 7/8 \mark \default bd4->\mf^\markup { \italic "2 + 2 + 3" } bd4-> bd4-> r8 | % 1
+  sn4-> sn8 sn8 <sn cymr>4-> sn8 sn8 | % 31
+  <sn cymc>4->\!\ff sn4 sn8 sn8 sn8 sn8 | % 32
+ \bar "|." } } \new DrumVoice { \voiceTwo \drummode { \time 2,2,3 7/8 bd4-> bd4-> bd4-> r8 | % 1
   bd4-> bd4-> bd4-> r8 | % 2
-  bd4-> <bd cymr>8-> r8 bd4-> r8 | % 3
+  bd4-> bd8-> r8 bd4-> r8 | % 3
   bd4-> bd4-> bd4-> r8 | % 4
   bd4-> bd4-> bd4-> r8 | % 5
   bd4-> bd4-> bd4-> r8 | % 6
-  bd4-> <bd cymr>8-> r8 bd4-> r8 | % 7
+  bd4-> bd8-> r8 bd4-> r8 | % 7
   bd4-> bd4-> bd4-> r8 | % 8
-  \break
-  \time 3,2 5/4 \mark \default R1*5/4 | % 9
-  R1*5/4 | % 10
-  R1*5/4 | % 11
-  R1*5/4 | % 12
-  R1*5/4 | % 13
-  R1*5/4 | % 14
-  R1*5/4 | % 15
+  
+  \time 3,2 5/4 s1*5/4 | % 9
+  s1*5/4 | % 10
+  s1*5/4 | % 11
+  s1*5/4 | % 12
+  s1*5/4 | % 13
+  s1*5/4 | % 14
+  s1*5/4 | % 15
   R1*5/4 | % 16
-  \break
-  \time 2,2,3 7/8 \mark \default <bd cymc>4->\f bd4-> bd4-> r8 | % 17
+  
+  \time 2,2,3 7/8 bd4-> bd4-> bd4-> r8 | % 17
   bd4-> bd4-> bd4-> r8 | % 18
-  bd4-> <bd cymr>8-> r8 bd4-> r8 | % 19
+  bd4-> bd8-> r8 bd4-> r8 | % 19
   bd4-> bd4-> bd4-> r8 | % 20
   bd4-> bd4-> bd4-> r8 | % 21
   bd4-> bd4-> bd4-> r8 | % 22
-  bd4-> <bd cymr>8-> r8 bd4-> r8 | % 23
+  bd4-> bd8-> r8 bd4-> r8 | % 23
   bd4-> bd4-> bd4-> r8 | % 24
-  \break
-  \time 4/4 \mark \default <bd cymc>2-> bd2 | % 25
+  
+  \time 4/4 bd2-> bd2 | % 25
   bd2 bd4 bd4 | % 26
-  bd2 <bd cymr>2 | % 27
+  bd2 bd2 | % 27
   bd2 bd4 bd4 | % 28
-  bd2\< bd2 | % 29
+  bd2 bd2 | % 29
   bd2 bd4 bd4 | % 30
-  bd2 <bd cymr>2 | % 31
-  <bd cymc>2->\!\ff bd4 bd4 | % 32
- \bar "|." } >> >> } }
+  bd2 bd2 | % 31
+  bd2-> bd4 bd4 | % 32
+ \bar "|." } } >> >> >> } }
 
 \bookpart { \header { title = "No. 50"  footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
  \score { \header { piece = "No. 50" opus = "Keep the eighth notes straight and drive with the drums' backbeat on 2 and 4. Play the accents sharply, make the chorus bigger than the verse, and let the key change lift the whole band." } << \new StaffGroup << \new Staff \with { instrumentName = "Fl. 1" } { \clef "treble" \time 4/4 \key e \minor \tempo "Driving rock" 4 = 126 \mark \default b''4.\mf^\markup { \italic "straight eighths" } g''8 e''4 g''4 | % 1
@@ -5353,75 +5349,74 @@
   fis'8-> d''8-. fis'8-> d''8-. fis'8-> d''8-. a'8-> d''8-. | % 31
   b'8-> gis''8-. b'8-> gis''8-. b'8-> gis''8-. e''8-> gis''8-. | % 32
  \bar "|." }
-\new DrumStaff \with { instrumentName = "S.D." \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table #'((snare default #f 0) (sidestick cross #f 0))) \override Clef.stencil = ##f } \drummode { \time 4/4 \mark \default r4 sn4->\mf^\markup { \italic "straight eighths" } r4 sn4-> | % 1
-  r4 sn4-> r8 sn8-. sn4-> | % 2
-  r8 sn8-. sn4-> sn8-. r8 sn4-> | % 3
-  r4 sn4-> r4 sn16 sn16 sn16 sn16-> | % 4
-  r4 sn4-> r4 sn4-> | % 5
-  r4 sn4-> r8 sn8-. sn4-> | % 6
-  r8 sn8-. sn4-> sn8-. r8 sn4-> | % 7
-  r4 sn4-> sn16 sn16 sn16 sn16 sn16 sn16 sn16 sn16 | % 8
+\new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = "S.D./B.D./Aux" } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \mark \default cymr4\mf^\markup { \italic "straight eighths" } <sn cymr>4-> cymr4 <sn cymr>4-> | % 1
+  cymr4 <sn cymr>8-> r8 cymr8 sn8-. <sn cymr>4-> | % 2
+  cymr8 sn8-. <sn cymr>4-> <sn cymr>8-. r8 <sn cymr>4-> | % 3
+  cymr4 <sn cymr>4-> cymr8 r8 <sn cymr>16 sn16 sn16 sn16-> | % 4
+  cymr4 <sn cymr>4-> cymr4 <sn cymr>4-> | % 5
+  cymr4 <sn cymr>8-> r8 cymr8 sn8-. <sn cymr>4-> | % 6
+  cymr8 sn8-. <sn cymr>4-> <sn cymr>8-. r8 <sn cymr>4-> | % 7
+  cymr4 <sn cymr>4-> <sn cymr>16 sn16 sn16 sn16 <sn cymr>16 sn16 sn16 sn16 | % 8
   \break
-  \mark \default r4 sn4->\f^\markup { \italic "chorus: open up" } r4 sn4-> | % 9
-  r4 sn4-> r8 sn8-. sn4-> | % 10
-  r8 sn8-. sn4-> sn8-. r8 sn4-> | % 11
-  r4 sn4-> r4 sn16 sn16 sn16 sn16-> | % 12
-  r4 sn4->\< r4 sn4-> | % 13
-  r4 sn4-> r8 sn8-. sn4-> | % 14
-  r8 sn8-. sn4-> sn8-. r8 sn4-> | % 15
-  r4 sn4->\! sn16 sn16 sn16 sn16 sn16 sn16 sn16 sn16 | % 16
+  \mark \default cymc4->\f^\markup { \italic "chorus: open up" } <sn cymr>4-> cymr4 <sn cymr>4-> | % 9
+  cymr4 <sn cymr>8-> r8 cymr8 sn8-. <sn cymr>4-> | % 10
+  cymr8 sn8-. <sn cymr>4-> <sn cymr>8-. r8 <sn cymr>4-> | % 11
+  cymr4 <sn cymr>4-> cymr8 r8 <sn cymr>16 sn16 sn16 sn16-> | % 12
+  cymr4\< <sn cymr>4-> cymr4 <sn cymr>4-> | % 13
+  cymr4 <sn cymr>8-> r8 cymr8 sn8-. <sn cymr>4-> | % 14
+  cymr8 sn8-. <sn cymr>4-> <sn cymr>8-. r8 <sn cymr>4-> | % 15
+  cymr4\! <sn cymr>4-> <sn cymr>16 sn16 sn16 sn16 <sn cymr>16 sn16 sn16 sn16 | % 16
   \break
-  \mark \default r4 sn4->\mp r4 sn4-> | % 17
-  r4 sn4-> r8 sn8-. sn4-> | % 18
-  r8 sn8-. sn4-> sn8-. r8 sn4-> | % 19
-  r4 sn4-> r4 sn16 sn16 sn16 sn16-> | % 20
-  r4 sn4->\< r4 sn4-> | % 21
-  r4 sn4-> r8 sn8-. sn4-> | % 22
-  r8 sn8-. sn4-> sn8-. r8 sn4-> | % 23
-  r4 sn4->\! sn16 sn16 sn16 sn16 sn16 sn16 sn16 sn16 | % 24
+  \mark \default cymc4->\mp <sn cymr>4-> cymr4 <sn cymr>4-> | % 17
+  cymr4 <sn cymr>8-> r8 cymr8 sn8-. <sn cymr>4-> | % 18
+  cymr8 sn8-. <sn cymr>4-> <sn cymr>8-. r8 <sn cymr>4-> | % 19
+  cymr4 <sn cymr>4-> cymr8 r8 <sn cymr>16 sn16 sn16 sn16-> | % 20
+  cymr4\< <sn cymr>4-> cymr4 <sn cymr>4-> | % 21
+  cymr4 <sn cymr>8-> r8 cymr8 sn8-. <sn cymr>4-> | % 22
+  cymr8 sn8-. <sn cymr>4-> <sn cymr>8-. r8 <sn cymr>4-> | % 23
+  cymr4\! <sn cymr>4-> <sn cymr>16 sn16 sn16 sn16 <sn cymr>16 sn16 sn16 sn16 | % 24
   \break
-  \mark \default r4 sn4->\ff^\markup { \italic "key change: lift" } r4 sn4-> | % 25
-  r4 sn4-> r8 sn8-. sn4-> | % 26
-  r8 sn8-. sn4-> sn8-. r8 sn4-> | % 27
-  r4 sn4-> r4 sn16 sn16 sn16 sn16-> | % 28
-  r4 sn4-> r4 sn4-> | % 29
-  r4 sn4-> r8 sn8-. sn4-> | % 30
-  r8 sn8-. sn4-> sn8-. r8 sn4-> | % 31
-  r4 sn4-> r4 sn16 sn16 sn16 sn16-> | % 32
- \bar "|." }
-\new DrumStaff \with { instrumentName = "B.D./Aux" \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \time 4/4 \mark \default <bd cymr>4\mf^\markup { \italic "straight eighths" } cymr4 <bd cymr>4 cymr4 | % 1
-  <bd cymr>4 cymr8 bd8 <bd cymr>4 cymr4 | % 2
-  <bd cymr>8 bd8 cymr4 <bd cymr>4 <bd cymr>4 | % 3
-  <bd cymr>4 cymr4 <bd cymr>8 bd8 cymr4 | % 4
-  <bd cymr>4 cymr4 <bd cymr>4 cymr4 | % 5
-  <bd cymr>4 cymr8 bd8 <bd cymr>4 cymr4 | % 6
-  <bd cymr>8 bd8 cymr4 <bd cymr>4 <bd cymr>4 | % 7
-  <bd cymr>4 cymr4 <bd cymr>8 bd8 cymr4 | % 8
-  \break
-  \mark \default <bd cymc>4->\f^\markup { \italic "chorus: open up" } cymr4 <bd cymr>4 cymr4 | % 9
-  <bd cymr>4 cymr8 bd8 <bd cymr>4 cymr4 | % 10
-  <bd cymr>8 bd8 cymr4 <bd cymr>4 <bd cymr>4 | % 11
-  <bd cymr>4 cymr4 <bd cymr>8 bd8 cymr4 | % 12
-  <bd cymr>4\< cymr4 <bd cymr>4 cymr4 | % 13
-  <bd cymr>4 cymr8 bd8 <bd cymr>4 cymr4 | % 14
-  <bd cymr>8 bd8 cymr4 <bd cymr>4 <bd cymr>4 | % 15
-  <bd cymr>4\! cymr4 <bd cymr>8 bd8 cymr4 | % 16
-  \break
-  \mark \default <bd cymc>4->\mp cymr4 <bd cymr>4 cymr4 | % 17
-  <bd cymr>4 cymr8 bd8 <bd cymr>4 cymr4 | % 18
-  <bd cymr>8 bd8 cymr4 <bd cymr>4 <bd cymr>4 | % 19
-  <bd cymr>4 cymr4 <bd cymr>8 bd8 cymr4 | % 20
-  <bd cymr>4\< cymr4 <bd cymr>4 cymr4 | % 21
-  <bd cymr>4 cymr8 bd8 <bd cymr>4 cymr4 | % 22
-  <bd cymr>8 bd8 cymr4 <bd cymr>4 <bd cymr>4 | % 23
-  <bd cymr>4\! cymr4 <bd cymr>8 bd8 cymr4 | % 24
-  \break
-  \mark \default <bd cymc>4->\ff^\markup { \italic "key change: lift" } cymr4 <bd cymr>4 cymr4 | % 25
-  <bd cymr>4 cymr8 bd8 <bd cymr>4 cymr4 | % 26
-  <bd cymr>8 bd8 cymr4 <bd cymr>4 <bd cymr>4 | % 27
-  <bd cymr>4 cymr4 <bd cymr>8 bd8 cymr4 | % 28
-  <bd cymr>4 cymr4 <bd cymr>4 cymr4 | % 29
-  <bd cymr>4 cymr8 bd8 <bd cymr>4 cymr4 | % 30
-  <bd cymr>8 bd8 cymr4 <bd cymr>4 <bd cymr>4 | % 31
-  <bd cymc>4-> cymr4 <bd cymr>8 bd8 cymr4 | % 32
- \bar "|." } >> >> } }
+  \mark \default cymc4->\ff^\markup { \italic "key change: lift" } <sn cymr>4-> cymr4 <sn cymr>4-> | % 25
+  cymr4 <sn cymr>8-> r8 cymr8 sn8-. <sn cymr>4-> | % 26
+  cymr8 sn8-. <sn cymr>4-> <sn cymr>8-. r8 <sn cymr>4-> | % 27
+  cymr4 <sn cymr>4-> cymr8 r8 <sn cymr>16 sn16 sn16 sn16-> | % 28
+  cymr4 <sn cymr>4-> cymr4 <sn cymr>4-> | % 29
+  cymr4 <sn cymr>8-> r8 cymr8 sn8-. <sn cymr>4-> | % 30
+  cymr8 sn8-. <sn cymr>4-> <sn cymr>8-. r8 <sn cymr>4-> | % 31
+  cymc4-> <sn cymr>4-> cymr8 r8 <sn cymr>16 sn16 sn16 sn16-> | % 32
+ \bar "|." } } \new DrumVoice { \voiceTwo \drummode { \time 4/4 bd4 r4 bd4 r4 | % 1
+  bd4 r8 bd8 bd4 r4 | % 2
+  bd8 bd8 r4 bd4 bd4 | % 3
+  bd4 r4 bd8 bd8 r4 | % 4
+  bd4 r4 bd4 r4 | % 5
+  bd4 r8 bd8 bd4 r4 | % 6
+  bd8 bd8 r4 bd4 bd4 | % 7
+  bd4 r4 bd8 bd8 r4 | % 8
+  
+  bd4-> r4 bd4 r4 | % 9
+  bd4 r8 bd8 bd4 r4 | % 10
+  bd8 bd8 r4 bd4 bd4 | % 11
+  bd4 r4 bd8 bd8 r4 | % 12
+  bd4 r4 bd4 r4 | % 13
+  bd4 r8 bd8 bd4 r4 | % 14
+  bd8 bd8 r4 bd4 bd4 | % 15
+  bd4 r4 bd8 bd8 r4 | % 16
+  
+  bd4-> r4 bd4 r4 | % 17
+  bd4 r8 bd8 bd4 r4 | % 18
+  bd8 bd8 r4 bd4 bd4 | % 19
+  bd4 r4 bd8 bd8 r4 | % 20
+  bd4 r4 bd4 r4 | % 21
+  bd4 r8 bd8 bd4 r4 | % 22
+  bd8 bd8 r4 bd4 bd4 | % 23
+  bd4 r4 bd8 bd8 r4 | % 24
+  
+  bd4-> r4 bd4 r4 | % 25
+  bd4 r8 bd8 bd4 r4 | % 26
+  bd8 bd8 r4 bd4 bd4 | % 27
+  bd4 r4 bd8 bd8 r4 | % 28
+  bd4 r4 bd4 r4 | % 29
+  bd4 r8 bd8 bd4 r4 | % 30
+  bd8 bd8 r4 bd4 bd4 | % 31
+  bd4-> r4 bd8 bd8 r4 | % 32
+ \bar "|." } } >> >> >> } }

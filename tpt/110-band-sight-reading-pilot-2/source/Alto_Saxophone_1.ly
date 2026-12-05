@@ -28,7 +28,7 @@
 \score { \header { piece = "No. 1" opus = "Breathe together and keep every long note full and connected, with a steady half-note pulse. Listen across the band so the chords balance." } \new Staff { \clef treble \compressMMRests \time 4/4 \key g \major \tempo "Andante" 4 = 72 \mark \default b'4\mp b'4 b'2 | % 1
   c''4 c''4 c''2 \breathe | % 2
   c''2 a'2 | % 3
-  fis'4 fis'4 fis'2 \breathe | % 4
+  a'4 a'4 a'2 \breathe | % 4
   b'4 b'4 b'2 | % 5
   b'4 b'4 b'2 \breathe | % 6
   a'4 a'4 a'4 a'4 | % 7
@@ -37,16 +37,16 @@
   \mark \default b'4\mf b'4 b'4 b'4 | % 9
   c''4 c''4 c''4 c''4 \breathe | % 10
   c''2 a'4 a'4 | % 11
-  fis'4 fis'4 fis'2 \breathe | % 12
+  a'4 a'4 a'2 \breathe | % 12
   b'4 b'4 b'4 b'4 | % 13
   b'4 b'4 b'4 b'4 \breathe | % 14
-  a'4 a'4 fis'4 fis'4 | % 15
-  g'1 \breathe | % 16
+  a'4 a'4 d''4 d''4 | % 15
+  d''1 \breathe | % 16
   \break
   \key e \minor \mark \default g''4\p^\markup { \italic "dolce" } g''4 g''2 | % 17
   e''4 e''4 e''4 e''4 \breathe | % 18
   e''2 e''2 | % 19
-  dis''4 dis''4 dis''2 \breathe | % 20
+  fis''4 fis''4 fis''2 \breathe | % 20
   g''4\< g''4 g''2 | % 21
   g''2 g''2 \breathe | % 22
   e''4 e''4 e''2 | % 23
@@ -54,11 +54,11 @@
   \break
   \key g \major \mark \default b'4\f b'4 b'4 b'4 | % 25
   c''4 c''4 c''4 c''4 \breathe | % 26
-  c''2 a'4 a'4 | % 27
-  fis'4 fis'4 fis'2 \breathe | % 28
-  g'2 g'4 g'4 | % 29
-  g'2 g'2 \breathe | % 30
-  a'4^\markup { \italic "rit." } a'4 a'4 a'4 | % 31
+  e''2 d''4 d''4 | % 27
+  d''4 d''4 d''2 \breathe | % 28
+  d''2 d''4 d''4 | % 29
+  e''2 e''2 \breathe | % 30
+  e''4^\markup { \italic "rit." } e''4 d''4 d''4 | % 31
   b'1\mf | % 32
  \bar "|." }
  }

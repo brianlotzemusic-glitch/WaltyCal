@@ -43,14 +43,14 @@
   ees''4 d''4 c''4 a'4 | % 15
   d''1 \breathe | % 16
   \break
-  \key g \minor \mark \default d''4\p^\markup { \italic "dolce" } d''4 d''2 | % 17
-  ees''4 ees''4 ees''4 ees''4 \breathe | % 18
-  c''2 c''2 | % 19
-  d''4 d''4 d''2 \breathe | % 20
-  d''4\< d''4 d''2 | % 21
-  d''2 d''2 \breathe | % 22
-  c''4 c''4 c''2 | % 23
-  c''1\! \breathe | % 24
+  \key g \minor \mark \default g'4\p^\markup { \italic "dolce" } g'4 g'2 | % 17
+  g'4 g'4 g'4 g'4 \breathe | % 18
+  g'2 g'2 | % 19
+  fis'4 fis'4 fis'2 \breathe | % 20
+  d'4\< d'4 d'2 | % 21
+  d'2 d'2 \breathe | % 22
+  c'4 c'4 c'2 | % 23
+  c'1\! \breathe | % 24
   \break
   \key bes \major \mark \default f'4\f f'4 bes'4 d''4 | % 25
   g'4 g'4 bes'4 ees''4 \breathe | % 26

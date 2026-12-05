@@ -28,38 +28,38 @@
 \score { \header { piece = "No. 1" opus = "Breathe together and keep every long note full and connected, with a steady half-note pulse. Listen across the band so the chords balance." } \new Staff { \clef treble \compressMMRests \time 4/4 \key c \major \tempo "Andante" 4 = 72 \mark \default e''4\mp e''4 e''2 | % 1
   f''4 f''4 f''2 \breathe | % 2
   f''2 d''2 | % 3
-  b'4 b'4 b'2 \breathe | % 4
+  d''4 d''4 d''2 \breathe | % 4
   e''4 e''4 e''2 | % 5
   e''4 e''4 e''2 \breathe | % 6
   d''4 d''4 d''4 d''4 | % 7
   e''1 \breathe | % 8
   \break
-  \mark \default e''4\mf e''4 e''4 e''4 | % 9
-  f''4 f''4 f''4 f''4 \breathe | % 10
-  f''2 d''4 d''4 | % 11
-  b'4 b'4 b'2 \breathe | % 12
-  e''4 e''4 e''4 e''4 | % 13
-  e''4 e''4 e''4 e''4 \breathe | % 14
-  d''4 d''4 b'4 b'4 | % 15
-  c''1 \breathe | % 16
+  \mark \default e'4\mf e'4 e'4 e'4 | % 9
+  f'4 f'4 f'4 f'4 \breathe | % 10
+  f'2 d'4 d'4 | % 11
+  d'4 d'4 d'2 \breathe | % 12
+  e'4 e'4 e'4 e'4 | % 13
+  e'4 e'4 e'4 e'4 \breathe | % 14
+  d'4 d'4 g'4 g'4 | % 15
+  g'1 \breathe | % 16
   \break
   \key a \minor \mark \default c''4\p^\markup { \italic "dolce" } c''4 c''2 | % 17
   a'4 a'4 a'4 a'4 \breathe | % 18
   a'2 a'2 | % 19
-  gis'4 gis'4 gis'2 \breathe | % 20
+  b'4 b'4 b'2 \breathe | % 20
   c''4\< c''4 c''2 | % 21
   c''2 c''2 \breathe | % 22
   a'4 a'4 a'2 | % 23
   g'1\! \breathe | % 24
   \break
-  \key c \major \mark \default e''4\f e''4 e''4 e''4 | % 25
-  f''4 f''4 f''4 f''4 \breathe | % 26
-  f''2 d''4 d''4 | % 27
-  b'4 b'4 b'2 \breathe | % 28
-  c''2 c''4 c''4 | % 29
-  c''2 c''2 \breathe | % 30
-  d''4^\markup { \italic "rit." } d''4 d''4 d''4 | % 31
-  e''1\mf | % 32
+  \key c \major \mark \default e'4\f e'4 e'4 e'4 | % 25
+  f'4 f'4 f'4 f'4 \breathe | % 26
+  a'2 g'4 g'4 | % 27
+  g'4 g'4 g'2 \breathe | % 28
+  g'2 g'4 g'4 | % 29
+  a'2 a'2 \breathe | % 30
+  a'4^\markup { \italic "rit." } a'4 g'4 g'4 | % 31
+  e'1\mf | % 32
  \bar "|." }
  }
 \score { \header { piece = "No. 100" opus = "Lock your eighth notes to the rhythm section and keep the anticipations (the 'and' of 2 and 4) light and short. The last section turns to major, so let it shine." } \new Staff { \clef treble \compressMMRests \time 4/4 \key e \minor \tempo "Latin groove" 4 = 112 \mark \default r8 b'8-.\mf^\markup { \italic "light and bouncy" } r8 b'8-. r8 b'8-. r8 b'8-. | % 1

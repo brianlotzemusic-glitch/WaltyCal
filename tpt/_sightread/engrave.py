@@ -231,22 +231,54 @@ FOOTER = "Hudson Beat · Band Sight-Reading · licensed for one director's own e
 def instrument_markup(name):
     return name.replace(" in Bb", " in B\\flat").replace(", Bb)", ", B\\flat)").replace("(", " (").replace("  ", " ")
 
-PAIRSTYLE = "#'((snare default #f 2) (sidestick cross #f 2) (bassdrum default #f -2) (crashcymbal cross #f 0) (ridecymbal cross #f 0))"
+# Standard band notation on ONE five-line staff with the percussion clef: snare on the third space (stems up), bass drum on the bottom space (stems down),
+# crash / ride / other aux as x noteheads above the staff (stems up with the snare). Positions: lines are -4 -2 0 2 4, spaces -3 -1 1 3, above the staff 5.
+PAIRSTYLE = "'((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))"
 
-def _drum_pair_staff(built, sd_part, bd_part, asg):
-    """snare (stems up, top line) and bass drum / aux (stems down, bottom line / middle line) as two voices of ONE staff, like a school snare & bass drum book"""
-    up = staff_music(built, sd_part, part_bars(built, sd_part, asg), False, True, True, "sd", False, True)
-    dn = staff_music(built, bd_part, part_bars(built, bd_part, asg), False, False, True, "bd", True, True)
-    bars2 = []
+def merge_percussion(built, sd_part, bd_part, asg):
+    """-> (upper, lower): per-bar PE lists. Upper voice = snare, cross-stick and every cymbal / aux hit; lower voice = bass drum only.
+    Hits that start together become one chord; a hit never runs into the next one (durations are trimmed), gaps become rests."""
+    sd_bars = part_bars(built, sd_part, asg); bd_bars = part_bars(built, bd_part, asg); upper, lower = [], []
+    for bi, cx in enumerate(built.bars):
+        T = cx.meter.ticks; up = {}; dn = {}
+        for e in sd_bars[bi]:
+            if e.drum: up.setdefault(e.t, {"n": [], "d": [], "art": "", "roll": False}); u = up[e.t]; u["n"].append(e.drum); u["d"].append(e.dur); u["art"] = u["art"] or e.art; u["roll"] = u["roll"] or e.roll
+        for e in bd_bars[bi]:
+            if not e.drum: continue
+            for nm in e.drum.split("+"):
+                if nm == "bd": dn[e.t] = PE(e.t, e.dur, drum="bd", art=e.art)
+                else:
+                    up.setdefault(e.t, {"n": [], "d": [], "art": "", "roll": False}); u = up[e.t]; u["n"].append(nm); u["d"].append(e.dur); u["art"] = u["art"] or e.art
+        def line(hits):
+            out, t = [], 0
+            ts = sorted(hits)
+            for i, ht in enumerate(ts):
+                h = hits[ht]; nxt = ts[i + 1] if i + 1 < len(ts) else T
+                if isinstance(h, PE): d, ev = min(h.dur, nxt - ht), h; ev = PE(ht, d, drum=h.drum, art=h.art)
+                else:
+                    d = max(h["d"]) if h["roll"] else min(h["d"]); d = min(d, nxt - ht)
+                    ev = PE(ht, d, drum="+".join(sorted(set(h["n"]), key=lambda x: ["sn", "rim", "cym", "cymr"].index(x) if x in ("sn", "rim", "cym", "cymr") else 9)), art=h["art"], roll=h["roll"])
+                if ht > t: out.append(PE(t, ht - t))
+                out.append(ev); t = ht + d
+            if t < T: out.append(PE(t, T - t))
+            return out or [PE(0, T)]
+        upper.append(line(up)); lower.append(line(dn))
+    return upper, lower
+
+def _pair_music(built, sd_part, bd_part, asg, with_marks=True):
+    up_bars, dn_bars = merge_percussion(built, sd_part, bd_part, asg)
+    return (staff_music(built, sd_part, up_bars, False, with_marks, True, "sd", False, True), staff_music(built, bd_part, dn_bars, False, False, True, "bd", True, True))
+
+def _drum_pair_staff(built, sd_part, bd_part, asg, name="", with_marks=True):
+    import re
+    up, dn = _pair_music(built, sd_part, bd_part, asg, with_marks); bars2 = []
     for u, d in zip(up, dn):
         d = d.replace("\\break", "")
-        if "R1*" in u.split("|")[0] and "R1*" in d.split("|")[0]:           # both voices rest the whole bar: one multi-measure rest, the lower voice spaces
-            import re
-            d = re.sub(r"R1\*(\d+/\d+)", r"s1*\1", d)
+        if "R1*" in u.split("|")[0] and "R1*" in d.split("|")[0]: d = re.sub(r"R1\*(\d+/\d+)", r"s1*\1", d)       # both voices rest: one multi-measure rest, the lower voice spaces
         bars2.append(d)
-    return ("\\new DrumStaff \\with {{ \\override StaffSymbol.line-positions = #'(-2 0 2) drumStyleTable = #(alist->hash-table {PAIRSTYLE}) \\override Clef.stencil = ##f }} << "
-            "\\new DrumVoice {{ \\voiceOne \\drummode {{ \\compressMMRests {up}\n \\bar \"|.\" }} }} "
-            "\\new DrumVoice {{ \\voiceTwo \\drummode {{ {down}\n \\bar \"|.\" }} }} >>").format(PAIRSTYLE=PAIRSTYLE, up="\n  ".join(up), down="\n  ".join(bars2))
+    w = f"\\override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table {PAIRSTYLE})" + (f' instrumentName = "{name}"' if name else "")
+    return (f"\\new DrumStaff \\with {{ {w} }} << \\new DrumVoice {{ \\voiceOne \\drummode {{ \\compressMMRests " + "\n  ".join(up) + "\n \\bar \"|.\" } } "
+            f"\\new DrumVoice {{ \\voiceTwo \\drummode {{ " + "\n  ".join(bars2) + "\n \\bar \"|.\" } } >>")
 
 COMBINED = "Snare Drum / Aux"        # the snare and bass drum/cymbals are one player's book: two staves in one system
 
@@ -302,7 +334,10 @@ def score_ly(builts, assigns, staff_size=8.2):
             staves = []
             for nm in grp:
                 part = PART[nm]; bars = part_bars(built, part, asg, concert_view=True)
-                kind = "sd" if nm.startswith("Snare") else "bd" if nm.startswith("Bass Drum") else None
+                if nm.startswith("Bass Drum"): continue                       # shares the snare's staff
+                if nm.startswith("Snare"):
+                    staves.append(_drum_pair_staff(built, part, PART["Bass Drum / Aux"], asg, "S.D./B.D./Aux", False)); first = False; continue
+                kind = None
                 music = staff_music(built, part, bars, True, first, False, kind)
                 name = f'instrumentName = "{part.name if len(part.name) < 22 else part.short}" shortInstrumentName = "{part.short}"'
                 name = f'instrumentName = "{part.short}"'

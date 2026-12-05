@@ -37,11 +37,11 @@
   \mark \default bes4\mf bes4 bes4 bes4 | % 9
   g4 g4 g4 g4 \breathe | % 10
   g2 f4 f4 | % 11
-  f4 f4 f2 \breathe | % 12
-  f4 f4 f4 f4 | % 13
-  g4 g4 g4 g4 \breathe | % 14
-  g4 g4 f4 f4 | % 15
-  f1 | % 16
+  a4 a4 a2 \breathe | % 12
+  bes4 bes4 bes4 bes4 | % 13
+  bes4 bes4 bes4 bes4 \breathe | % 14
+  g4 g4 a4 a4 | % 15
+  bes1 | % 16
   \break
   \key g \minor \mark \default R1*4/4 | % 17
   R1*4/4 | % 18
@@ -52,14 +52,14 @@
   R1*4/4 | % 23
   R1*4/4 | % 24
   \break
-  \key bes \major \mark \default bes4\f bes4 bes4 bes4 | % 25
-  g4 g4 g4 g4 \breathe | % 26
-  g2 f4 f4 | % 27
-  f4 f4 f2 \breathe | % 28
-  f2 f4 f4 | % 29
-  g2 g2 \breathe | % 30
-  g4^\markup { \italic "rit." } g4 a4 a4 | % 31
-  bes1\mf | % 32
+  \key bes \major \mark \default bes,4\f bes,4 bes,4 bes,4 | % 25
+  bes,4 bes,4 bes,4 bes,4 \breathe | % 26
+  c2 c4 c4 | % 27
+  a,4 a,4 a,2 \breathe | % 28
+  bes,2 bes,4 bes,4 | % 29
+  bes,2 bes,2 \breathe | % 30
+  c4^\markup { \italic "rit." } c4 a,4 a,4 | % 31
+  bes,1\mf | % 32
  \bar "|." }
  }
 \score { \header { piece = "No. 100" opus = "Lock your eighth notes to the rhythm section and keep the anticipations (the 'and' of 2 and 4) light and short. The last section turns to major, so let it shine." } \new Staff { \clef bass \compressMMRests \time 4/4 \key d \minor \tempo "Latin groove" 4 = 112 \mark \default r8 f8-.\mf^\markup { \italic "light and bouncy" } r8 f8-. r8 f8-. r8 f8-. | % 1

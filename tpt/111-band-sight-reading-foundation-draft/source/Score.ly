@@ -1025,7 +1025,7 @@
   a''4--^\markup { \italic "rit." } r4 f''4-- r4 | % 31
   d''4--\!\mp r4 bes'4-- r4 | % 32
  \bar "|." }
-\new DrumStaff \with { instrumentName = "S.D." \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table #'((snare default #f 0) (sidestick cross #f 0))) \override Clef.stencil = ##f } \drummode { \time 4/4 \mark \default R1*4/4 | % 1
+\new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = "S.D./B.D./Aux" } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -1043,7 +1043,7 @@
   sn4 sn4 sn2 | % 15
   r2 sn8\! sn8 sn8 sn8-> | % 16
   \break
-  \mark \default r4 sn4\f r4 sn4 | % 17
+  \mark \default cymc4->\f sn4 r4 sn4 | % 17
   sn4 sn4 sn4 sn4 | % 18
   sn4 sn4 sn2 | % 19
   r2 sn8 sn8 sn8 sn8-> | % 20
@@ -1059,27 +1059,26 @@
   r4 sn4\> r4 sn4 | % 29
   sn4 sn4 sn4 sn4 | % 30
   sn4^\markup { \italic "rit." } sn4 sn2 | % 31
-  r2 sn8\!\mp sn8 sn8 sn8-> | % 32
- \bar "|." }
-\new DrumStaff \with { instrumentName = "B.D./Aux" \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \time 4/4 \mark \default R1*4/4 | % 1
-  R1*4/4 | % 2
-  R1*4/4 | % 3
-  R1*4/4 | % 4
-  R1*4/4 | % 5
-  R1*4/4 | % 6
-  R1*4/4 | % 7
-  R1*4/4 | % 8
-  \break
-  \mark \default bd2\mp bd2 | % 9
+  cymc2->\!\mp sn8 sn8 sn8 sn8-> | % 32
+ \bar "|." } } \new DrumVoice { \voiceTwo \drummode { \time 4/4 s1*4/4 | % 1
+  s1*4/4 | % 2
+  s1*4/4 | % 3
+  s1*4/4 | % 4
+  s1*4/4 | % 5
+  s1*4/4 | % 6
+  s1*4/4 | % 7
+  s1*4/4 | % 8
+  
+  bd2 bd2 | % 9
   bd4 r4 bd4 r4 | % 10
   bd2 bd4 bd4 | % 11
   bd1 | % 12
-  bd2\< bd2 | % 13
+  bd2 bd2 | % 13
   bd4 r4 bd4 r4 | % 14
   bd2 bd4 bd4 | % 15
-  bd1\! | % 16
-  \break
-  \mark \default cymc2->\f r2 | % 17
+  bd1 | % 16
+  
+  R1*4/4 | % 17
   bd4 r4 bd4 r4 | % 18
   bd2 bd4 bd4 | % 19
   bd1 | % 20
@@ -1087,16 +1086,16 @@
   bd4 r4 bd4 r4 | % 22
   bd2 bd4 bd4 | % 23
   bd1 | % 24
-  \break
-  \mark \default bd2 bd2 | % 25
+  
+  bd2 bd2 | % 25
   bd4 r4 bd4 r4 | % 26
   bd2 bd4 bd4 | % 27
   bd1 | % 28
-  bd2\> bd2 | % 29
+  bd2 bd2 | % 29
   bd4 r4 bd4 r4 | % 30
-  bd2^\markup { \italic "rit." } bd4 bd4 | % 31
-  cymc2->\!\mp r2 | % 32
- \bar "|." } >> >> } }
+  bd2 bd4 bd4 | % 31
+  R1*4/4 | % 32
+ \bar "|." } } >> >> >> } }
 
 \bookpart { \header { title = "No. 2"  footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
  \score { \header { piece = "No. 2" opus = "Aim each short note at the long note it leads to, and let the long note sing. The music grows to its loudest point in the third phrase and then settles into the ending: pace your volume." } << \new StaffGroup << \new Staff \with { instrumentName = "Fl. 1" } { \clef "treble" \time 4/4 \key ees \major \tempo "Moderato" 4 = 88 \mark \default g'4\mp aes'4 bes'2 | % 1
@@ -2107,7 +2106,7 @@
   bes'4--^\markup { \italic "rit." } r4 f''4-- r4 | % 31
   g'4--\!\mp r4 g''4-- r4 | % 32
  \bar "|." }
-\new DrumStaff \with { instrumentName = "S.D." \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table #'((snare default #f 0) (sidestick cross #f 0))) \override Clef.stencil = ##f } \drummode { \time 4/4 \mark \default R1*4/4 | % 1
+\new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = "S.D./B.D./Aux" } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -2125,7 +2124,7 @@
   sn4 sn4 sn2 | % 15
   r2 sn8\! sn8 sn8 sn8-> | % 16
   \break
-  \mark \default r4 sn4\f r4 sn4 | % 17
+  \mark \default cymc4->\f sn4 r4 sn4 | % 17
   sn4 sn4 sn4 sn4 | % 18
   sn4 sn4 sn2 | % 19
   r2 sn8 sn8 sn8 sn8-> | % 20
@@ -2141,27 +2140,26 @@
   r4 sn4\> r4 sn4 | % 29
   sn4 sn4 sn4 sn4 | % 30
   sn4^\markup { \italic "rit." } sn4 sn2 | % 31
-  r2 sn8\!\mp sn8 sn8 sn8-> | % 32
- \bar "|." }
-\new DrumStaff \with { instrumentName = "B.D./Aux" \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \time 4/4 \mark \default R1*4/4 | % 1
-  R1*4/4 | % 2
-  R1*4/4 | % 3
-  R1*4/4 | % 4
-  R1*4/4 | % 5
-  R1*4/4 | % 6
-  R1*4/4 | % 7
-  R1*4/4 | % 8
-  \break
-  \mark \default bd2\mp bd2 | % 9
+  cymc2->\!\mp sn8 sn8 sn8 sn8-> | % 32
+ \bar "|." } } \new DrumVoice { \voiceTwo \drummode { \time 4/4 s1*4/4 | % 1
+  s1*4/4 | % 2
+  s1*4/4 | % 3
+  s1*4/4 | % 4
+  s1*4/4 | % 5
+  s1*4/4 | % 6
+  s1*4/4 | % 7
+  s1*4/4 | % 8
+  
+  bd2 bd2 | % 9
   bd4 r4 bd4 r4 | % 10
   bd2 bd4 bd4 | % 11
   bd1 | % 12
-  bd2\< bd2 | % 13
+  bd2 bd2 | % 13
   bd4 r4 bd4 r4 | % 14
   bd2 bd4 bd4 | % 15
-  bd1\! | % 16
-  \break
-  \mark \default cymc2->\f r2 | % 17
+  bd1 | % 16
+  
+  R1*4/4 | % 17
   bd4 r4 bd4 r4 | % 18
   bd2 bd4 bd4 | % 19
   bd1 | % 20
@@ -2169,16 +2167,16 @@
   bd4 r4 bd4 r4 | % 22
   bd2 bd4 bd4 | % 23
   bd1 | % 24
-  \break
-  \mark \default bd2 bd2 | % 25
+  
+  bd2 bd2 | % 25
   bd4 r4 bd4 r4 | % 26
   bd2 bd4 bd4 | % 27
   bd1 | % 28
-  bd2\> bd2 | % 29
+  bd2 bd2 | % 29
   bd4 r4 bd4 r4 | % 30
-  bd2^\markup { \italic "rit." } bd4 bd4 | % 31
-  cymc2->\!\mp r2 | % 32
- \bar "|." } >> >> } }
+  bd2 bd4 bd4 | % 31
+  R1*4/4 | % 32
+ \bar "|." } } >> >> >> } }
 
 \bookpart { \header { title = "No. 3"  footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
  \score { \header { piece = "No. 3" opus = "Aim each short note at the long note it leads to, and let the long note sing. Notice how the tune turns upside down in the second phrase, then returns; keep your tone even through the change." } << \new StaffGroup << \new Staff \with { instrumentName = "Fl. 1" } { \clef "treble" \time 4/4 \key f \major \tempo "Adagio" 4 = 60 \mark \default f'4\mp e'4 f'2 | % 1
@@ -3189,7 +3187,7 @@
   g''4--^\markup { \italic "rit." } r4 e''4-- r4 | % 31
   a'4--\!\mp r4 a''4-- r4 | % 32
  \bar "|." }
-\new DrumStaff \with { instrumentName = "S.D." \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table #'((snare default #f 0) (sidestick cross #f 0))) \override Clef.stencil = ##f } \drummode { \time 4/4 \mark \default R1*4/4 | % 1
+\new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = "S.D./B.D./Aux" } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -3207,7 +3205,7 @@
   sn4 sn4 sn2 | % 15
   r2 sn8\! sn8 sn8 sn8-> | % 16
   \break
-  \mark \default r4 sn4\f r4 sn4 | % 17
+  \mark \default cymc4->\f sn4 r4 sn4 | % 17
   sn4 sn4 sn4 sn4 | % 18
   sn4 sn4 sn2 | % 19
   r2 sn8 sn8 sn8 sn8-> | % 20
@@ -3223,27 +3221,26 @@
   r4 sn4\> r4 sn4 | % 29
   sn4 sn4 sn4 sn4 | % 30
   sn4^\markup { \italic "rit." } sn4 sn2 | % 31
-  r2 sn8\!\mp sn8 sn8 sn8-> | % 32
- \bar "|." }
-\new DrumStaff \with { instrumentName = "B.D./Aux" \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \time 4/4 \mark \default R1*4/4 | % 1
-  R1*4/4 | % 2
-  R1*4/4 | % 3
-  R1*4/4 | % 4
-  R1*4/4 | % 5
-  R1*4/4 | % 6
-  R1*4/4 | % 7
-  R1*4/4 | % 8
-  \break
-  \mark \default bd2\mp bd2 | % 9
+  cymc2->\!\mp sn8 sn8 sn8 sn8-> | % 32
+ \bar "|." } } \new DrumVoice { \voiceTwo \drummode { \time 4/4 s1*4/4 | % 1
+  s1*4/4 | % 2
+  s1*4/4 | % 3
+  s1*4/4 | % 4
+  s1*4/4 | % 5
+  s1*4/4 | % 6
+  s1*4/4 | % 7
+  s1*4/4 | % 8
+  
+  bd2 bd2 | % 9
   bd4 r4 bd4 r4 | % 10
   bd2 bd4 bd4 | % 11
   bd1 | % 12
-  bd2\< bd2 | % 13
+  bd2 bd2 | % 13
   bd4 r4 bd4 r4 | % 14
   bd2 bd4 bd4 | % 15
-  bd1\! | % 16
-  \break
-  \mark \default cymc2->\f r2 | % 17
+  bd1 | % 16
+  
+  R1*4/4 | % 17
   bd4 r4 bd4 r4 | % 18
   bd2 bd4 bd4 | % 19
   bd1 | % 20
@@ -3251,16 +3248,16 @@
   bd4 r4 bd4 r4 | % 22
   bd2 bd4 bd4 | % 23
   bd1 | % 24
-  \break
-  \mark \default bd2 bd2 | % 25
+  
+  bd2 bd2 | % 25
   bd4 r4 bd4 r4 | % 26
   bd2 bd4 bd4 | % 27
   bd1 | % 28
-  bd2\> bd2 | % 29
+  bd2 bd2 | % 29
   bd4 r4 bd4 r4 | % 30
-  bd2^\markup { \italic "rit." } bd4 bd4 | % 31
-  cymc2->\!\mp r2 | % 32
- \bar "|." } >> >> } }
+  bd2 bd4 bd4 | % 31
+  R1*4/4 | % 32
+ \bar "|." } } >> >> >> } }
 
 \bookpart { \header { title = "No. 4"  footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
  \score { \header { piece = "No. 4" opus = "Play the long notes full and connected and keep the half-note pulse steady. The opening idea comes back in every phrase, so listen for it in the other parts and match its shape." } << \new StaffGroup << \new Staff \with { instrumentName = "Fl. 1" } { \clef "treble" \time 4/4 \key bes \major \tempo "Andante" 4 = 80 \mark \default d'2\mp f'2 | % 1
@@ -4271,7 +4268,7 @@
   a''4--^\markup { \italic "rit." } r4 f''4-- r4 | % 31
   d''4--\!\mp r4 bes'4-- r4 | % 32
  \bar "|." }
-\new DrumStaff \with { instrumentName = "S.D." \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table #'((snare default #f 0) (sidestick cross #f 0))) \override Clef.stencil = ##f } \drummode { \time 4/4 \mark \default R1*4/4 | % 1
+\new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = "S.D./B.D./Aux" } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -4289,7 +4286,7 @@
   sn4 sn4 sn2 | % 15
   r2 sn8\! sn8 sn8 sn8-> | % 16
   \break
-  \mark \default r4 sn4\f r4 sn4 | % 17
+  \mark \default cymc4->\f sn4 r4 sn4 | % 17
   sn4 sn4 sn4 sn4 | % 18
   sn4 sn4 sn2 | % 19
   r2 sn8 sn8 sn8 sn8-> | % 20
@@ -4305,27 +4302,26 @@
   r4 sn4\> r4 sn4 | % 29
   sn4 sn4 sn4 sn4 | % 30
   sn4^\markup { \italic "rit." } sn4 sn2 | % 31
-  r2 sn8\!\mp sn8 sn8 sn8-> | % 32
- \bar "|." }
-\new DrumStaff \with { instrumentName = "B.D./Aux" \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \time 4/4 \mark \default R1*4/4 | % 1
-  R1*4/4 | % 2
-  R1*4/4 | % 3
-  R1*4/4 | % 4
-  R1*4/4 | % 5
-  R1*4/4 | % 6
-  R1*4/4 | % 7
-  R1*4/4 | % 8
-  \break
-  \mark \default bd2\mp bd2 | % 9
+  cymc2->\!\mp sn8 sn8 sn8 sn8-> | % 32
+ \bar "|." } } \new DrumVoice { \voiceTwo \drummode { \time 4/4 s1*4/4 | % 1
+  s1*4/4 | % 2
+  s1*4/4 | % 3
+  s1*4/4 | % 4
+  s1*4/4 | % 5
+  s1*4/4 | % 6
+  s1*4/4 | % 7
+  s1*4/4 | % 8
+  
+  bd2 bd2 | % 9
   bd4 r4 bd4 r4 | % 10
   bd2 bd4 bd4 | % 11
   bd1 | % 12
-  bd2\< bd2 | % 13
+  bd2 bd2 | % 13
   bd4 r4 bd4 r4 | % 14
   bd2 bd4 bd4 | % 15
-  bd1\! | % 16
-  \break
-  \mark \default cymc2->\f r2 | % 17
+  bd1 | % 16
+  
+  R1*4/4 | % 17
   bd4 r4 bd4 r4 | % 18
   bd2 bd4 bd4 | % 19
   bd1 | % 20
@@ -4333,16 +4329,16 @@
   bd4 r4 bd4 r4 | % 22
   bd2 bd4 bd4 | % 23
   bd1 | % 24
-  \break
-  \mark \default bd2 bd2 | % 25
+  
+  bd2 bd2 | % 25
   bd4 r4 bd4 r4 | % 26
   bd2 bd4 bd4 | % 27
   bd1 | % 28
-  bd2\> bd2 | % 29
+  bd2 bd2 | % 29
   bd4 r4 bd4 r4 | % 30
-  bd2^\markup { \italic "rit." } bd4 bd4 | % 31
-  cymc2->\!\mp r2 | % 32
- \bar "|." } >> >> } }
+  bd2 bd4 bd4 | % 31
+  R1*4/4 | % 32
+ \bar "|." } } >> >> >> } }
 
 \bookpart { \header { title = "No. 5"  footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
  \score { \header { piece = "No. 5" opus = "Aim each short note at the long note it leads to, and let the long note sing. Hear the same little tune travel through the band, and shape each four-bar phrase with the dynamics." } << \new StaffGroup << \new Staff \with { instrumentName = "Fl. 1" } { \clef "treble" \time 4/4 \key ees \major \tempo "Moderato" 4 = 92 \mark \default g'2\mp g'4 f'4 | % 1
@@ -5353,7 +5349,7 @@
   bes'4--^\markup { \italic "rit." } r4 f''4-- r4 | % 31
   g'4--\!\mp r4 g''4-- r4 | % 32
  \bar "|." }
-\new DrumStaff \with { instrumentName = "S.D." \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table #'((snare default #f 0) (sidestick cross #f 0))) \override Clef.stencil = ##f } \drummode { \time 4/4 \mark \default R1*4/4 | % 1
+\new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = "S.D./B.D./Aux" } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -5371,7 +5367,7 @@
   sn4 sn4 sn2 | % 15
   r2 sn8\! sn8 sn8 sn8-> | % 16
   \break
-  \mark \default r4 sn4\f r4 sn4 | % 17
+  \mark \default cymc4->\f sn4 r4 sn4 | % 17
   sn4 sn4 sn4 sn4 | % 18
   sn4 sn4 sn2 | % 19
   r2 sn8 sn8 sn8 sn8-> | % 20
@@ -5387,27 +5383,26 @@
   r4 sn4\> r4 sn4 | % 29
   sn4 sn4 sn4 sn4 | % 30
   sn4^\markup { \italic "rit." } sn4 sn2 | % 31
-  r2 sn8\!\mp sn8 sn8 sn8-> | % 32
- \bar "|." }
-\new DrumStaff \with { instrumentName = "B.D./Aux" \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \time 4/4 \mark \default R1*4/4 | % 1
-  R1*4/4 | % 2
-  R1*4/4 | % 3
-  R1*4/4 | % 4
-  R1*4/4 | % 5
-  R1*4/4 | % 6
-  R1*4/4 | % 7
-  R1*4/4 | % 8
-  \break
-  \mark \default bd2\mp bd2 | % 9
+  cymc2->\!\mp sn8 sn8 sn8 sn8-> | % 32
+ \bar "|." } } \new DrumVoice { \voiceTwo \drummode { \time 4/4 s1*4/4 | % 1
+  s1*4/4 | % 2
+  s1*4/4 | % 3
+  s1*4/4 | % 4
+  s1*4/4 | % 5
+  s1*4/4 | % 6
+  s1*4/4 | % 7
+  s1*4/4 | % 8
+  
+  bd2 bd2 | % 9
   bd4 r4 bd4 r4 | % 10
   bd2 bd4 bd4 | % 11
   bd1 | % 12
-  bd2\< bd2 | % 13
+  bd2 bd2 | % 13
   bd4 r4 bd4 r4 | % 14
   bd2 bd4 bd4 | % 15
-  bd1\! | % 16
-  \break
-  \mark \default cymc2->\f r2 | % 17
+  bd1 | % 16
+  
+  R1*4/4 | % 17
   bd4 r4 bd4 r4 | % 18
   bd2 bd4 bd4 | % 19
   bd1 | % 20
@@ -5415,16 +5410,16 @@
   bd4 r4 bd4 r4 | % 22
   bd2 bd4 bd4 | % 23
   bd1 | % 24
-  \break
-  \mark \default bd2 bd2 | % 25
+  
+  bd2 bd2 | % 25
   bd4 r4 bd4 r4 | % 26
   bd2 bd4 bd4 | % 27
   bd1 | % 28
-  bd2\> bd2 | % 29
+  bd2 bd2 | % 29
   bd4 r4 bd4 r4 | % 30
-  bd2^\markup { \italic "rit." } bd4 bd4 | % 31
-  cymc2->\!\mp r2 | % 32
- \bar "|." } >> >> } }
+  bd2 bd4 bd4 | % 31
+  R1*4/4 | % 32
+ \bar "|." } } >> >> >> } }
 
 \bookpart { \header { title = "No. 6"  footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
  \score { \header { piece = "No. 6" opus = "Aim each short note at the long note it leads to, and let the long note sing. The music grows to its loudest point in the third phrase and then settles into the ending: pace your volume." } << \new StaffGroup << \new Staff \with { instrumentName = "Fl. 1" } { \clef "treble" \time 4/4 \key f \major \tempo "Andante" 4 = 76 \mark \default a'4\mp g'4 a'2 | % 1
@@ -6435,7 +6430,7 @@
   g''4--^\markup { \italic "rit." } r4 e''4-- r4 | % 31
   a'4--\!\mp r4 a''4-- r4 | % 32
  \bar "|." }
-\new DrumStaff \with { instrumentName = "S.D." \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table #'((snare default #f 0) (sidestick cross #f 0))) \override Clef.stencil = ##f } \drummode { \time 4/4 \mark \default R1*4/4 | % 1
+\new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = "S.D./B.D./Aux" } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -6453,7 +6448,7 @@
   sn4 sn4 sn2 | % 15
   r2 sn8\! sn8 sn8 sn8-> | % 16
   \break
-  \mark \default r4 sn4\f r4 sn4 | % 17
+  \mark \default cymc4->\f sn4 r4 sn4 | % 17
   sn4 sn4 sn4 sn4 | % 18
   sn4 sn4 sn2 | % 19
   r2 sn8 sn8 sn8 sn8-> | % 20
@@ -6469,27 +6464,26 @@
   r4 sn4\> r4 sn4 | % 29
   sn4 sn4 sn4 sn4 | % 30
   sn4^\markup { \italic "rit." } sn4 sn2 | % 31
-  r2 sn8\!\mp sn8 sn8 sn8-> | % 32
- \bar "|." }
-\new DrumStaff \with { instrumentName = "B.D./Aux" \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \time 4/4 \mark \default R1*4/4 | % 1
-  R1*4/4 | % 2
-  R1*4/4 | % 3
-  R1*4/4 | % 4
-  R1*4/4 | % 5
-  R1*4/4 | % 6
-  R1*4/4 | % 7
-  R1*4/4 | % 8
-  \break
-  \mark \default bd2\mp bd2 | % 9
+  cymc2->\!\mp sn8 sn8 sn8 sn8-> | % 32
+ \bar "|." } } \new DrumVoice { \voiceTwo \drummode { \time 4/4 s1*4/4 | % 1
+  s1*4/4 | % 2
+  s1*4/4 | % 3
+  s1*4/4 | % 4
+  s1*4/4 | % 5
+  s1*4/4 | % 6
+  s1*4/4 | % 7
+  s1*4/4 | % 8
+  
+  bd2 bd2 | % 9
   bd4 r4 bd4 r4 | % 10
   bd2 bd4 bd4 | % 11
   bd1 | % 12
-  bd2\< bd2 | % 13
+  bd2 bd2 | % 13
   bd4 r4 bd4 r4 | % 14
   bd2 bd4 bd4 | % 15
-  bd1\! | % 16
-  \break
-  \mark \default cymc2->\f r2 | % 17
+  bd1 | % 16
+  
+  R1*4/4 | % 17
   bd4 r4 bd4 r4 | % 18
   bd2 bd4 bd4 | % 19
   bd1 | % 20
@@ -6497,16 +6491,16 @@
   bd4 r4 bd4 r4 | % 22
   bd2 bd4 bd4 | % 23
   bd1 | % 24
-  \break
-  \mark \default bd2 bd2 | % 25
+  
+  bd2 bd2 | % 25
   bd4 r4 bd4 r4 | % 26
   bd2 bd4 bd4 | % 27
   bd1 | % 28
-  bd2\> bd2 | % 29
+  bd2 bd2 | % 29
   bd4 r4 bd4 r4 | % 30
-  bd2^\markup { \italic "rit." } bd4 bd4 | % 31
-  cymc2->\!\mp r2 | % 32
- \bar "|." } >> >> } }
+  bd2 bd4 bd4 | % 31
+  R1*4/4 | % 32
+ \bar "|." } } >> >> >> } }
 
 \bookpart { \header { title = "No. 7"  footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
  \score { \header { piece = "No. 7" opus = "Aim each short note at the long note it leads to, and let the long note sing. Notice how the tune turns upside down in the second phrase, then returns; keep your tone even through the change." } << \new StaffGroup << \new Staff \with { instrumentName = "Fl. 1" } { \clef "treble" \time 4/4 \key bes \major \tempo "Adagio" 4 = 66 \mark \default f'4\mp g'4 a'2 | % 1
@@ -7517,7 +7511,7 @@
   a''4--^\markup { \italic "rit." } r4 f''4-- r4 | % 31
   d''4--\!\mp r4 bes'4-- r4 | % 32
  \bar "|." }
-\new DrumStaff \with { instrumentName = "S.D." \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table #'((snare default #f 0) (sidestick cross #f 0))) \override Clef.stencil = ##f } \drummode { \time 4/4 \mark \default R1*4/4 | % 1
+\new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = "S.D./B.D./Aux" } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -7535,7 +7529,7 @@
   sn4 sn4 sn2 | % 15
   r2 sn8\! sn8 sn8 sn8-> | % 16
   \break
-  \mark \default r4 sn4\f r4 sn4 | % 17
+  \mark \default cymc4->\f sn4 r4 sn4 | % 17
   sn4 sn4 sn4 sn4 | % 18
   sn4 sn4 sn2 | % 19
   r2 sn8 sn8 sn8 sn8-> | % 20
@@ -7551,27 +7545,26 @@
   r4 sn4\> r4 sn4 | % 29
   sn4 sn4 sn4 sn4 | % 30
   sn4^\markup { \italic "rit." } sn4 sn2 | % 31
-  r2 sn8\!\mp sn8 sn8 sn8-> | % 32
- \bar "|." }
-\new DrumStaff \with { instrumentName = "B.D./Aux" \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \time 4/4 \mark \default R1*4/4 | % 1
-  R1*4/4 | % 2
-  R1*4/4 | % 3
-  R1*4/4 | % 4
-  R1*4/4 | % 5
-  R1*4/4 | % 6
-  R1*4/4 | % 7
-  R1*4/4 | % 8
-  \break
-  \mark \default bd2\mp bd2 | % 9
+  cymc2->\!\mp sn8 sn8 sn8 sn8-> | % 32
+ \bar "|." } } \new DrumVoice { \voiceTwo \drummode { \time 4/4 s1*4/4 | % 1
+  s1*4/4 | % 2
+  s1*4/4 | % 3
+  s1*4/4 | % 4
+  s1*4/4 | % 5
+  s1*4/4 | % 6
+  s1*4/4 | % 7
+  s1*4/4 | % 8
+  
+  bd2 bd2 | % 9
   bd4 r4 bd4 r4 | % 10
   bd2 bd4 bd4 | % 11
   bd1 | % 12
-  bd2\< bd2 | % 13
+  bd2 bd2 | % 13
   bd4 r4 bd4 r4 | % 14
   bd2 bd4 bd4 | % 15
-  bd1\! | % 16
-  \break
-  \mark \default cymc2->\f r2 | % 17
+  bd1 | % 16
+  
+  R1*4/4 | % 17
   bd4 r4 bd4 r4 | % 18
   bd2 bd4 bd4 | % 19
   bd1 | % 20
@@ -7579,16 +7572,16 @@
   bd4 r4 bd4 r4 | % 22
   bd2 bd4 bd4 | % 23
   bd1 | % 24
-  \break
-  \mark \default bd2 bd2 | % 25
+  
+  bd2 bd2 | % 25
   bd4 r4 bd4 r4 | % 26
   bd2 bd4 bd4 | % 27
   bd1 | % 28
-  bd2\> bd2 | % 29
+  bd2 bd2 | % 29
   bd4 r4 bd4 r4 | % 30
-  bd2^\markup { \italic "rit." } bd4 bd4 | % 31
-  cymc2->\!\mp r2 | % 32
- \bar "|." } >> >> } }
+  bd2 bd4 bd4 | % 31
+  R1*4/4 | % 32
+ \bar "|." } } >> >> >> } }
 
 \bookpart { \header { title = "No. 8"  footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
  \score { \header { piece = "No. 8" opus = "Aim each short note at the long note it leads to, and let the long note sing. The opening idea comes back in every phrase, so listen for it in the other parts and match its shape." } << \new StaffGroup << \new Staff \with { instrumentName = "Fl. 1" } { \clef "treble" \time 4/4 \key f \major \tempo "Moderato" 4 = 84 \mark \default a'4\mp g'4 f'4 e'4 | % 1
@@ -8599,7 +8592,7 @@
   g''4--^\markup { \italic "rit." } r4 e''4-- r4 | % 31
   a'4--\!\mp r4 a''4-- r4 | % 32
  \bar "|." }
-\new DrumStaff \with { instrumentName = "S.D." \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table #'((snare default #f 0) (sidestick cross #f 0))) \override Clef.stencil = ##f } \drummode { \time 4/4 \mark \default R1*4/4 | % 1
+\new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = "S.D./B.D./Aux" } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -8617,7 +8610,7 @@
   sn4 sn4 sn2 | % 15
   r2 sn8\! sn8 sn8 sn8-> | % 16
   \break
-  \mark \default r4 sn4\f r4 sn4 | % 17
+  \mark \default cymc4->\f sn4 r4 sn4 | % 17
   sn4 sn4 sn4 sn4 | % 18
   sn4 sn4 sn2 | % 19
   r2 sn8 sn8 sn8 sn8-> | % 20
@@ -8633,27 +8626,26 @@
   r4 sn4\> r4 sn4 | % 29
   sn4 sn4 sn4 sn4 | % 30
   sn4^\markup { \italic "rit." } sn4 sn2 | % 31
-  r2 sn8\!\mp sn8 sn8 sn8-> | % 32
- \bar "|." }
-\new DrumStaff \with { instrumentName = "B.D./Aux" \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \time 4/4 \mark \default R1*4/4 | % 1
-  R1*4/4 | % 2
-  R1*4/4 | % 3
-  R1*4/4 | % 4
-  R1*4/4 | % 5
-  R1*4/4 | % 6
-  R1*4/4 | % 7
-  R1*4/4 | % 8
-  \break
-  \mark \default bd2\mp bd2 | % 9
+  cymc2->\!\mp sn8 sn8 sn8 sn8-> | % 32
+ \bar "|." } } \new DrumVoice { \voiceTwo \drummode { \time 4/4 s1*4/4 | % 1
+  s1*4/4 | % 2
+  s1*4/4 | % 3
+  s1*4/4 | % 4
+  s1*4/4 | % 5
+  s1*4/4 | % 6
+  s1*4/4 | % 7
+  s1*4/4 | % 8
+  
+  bd2 bd2 | % 9
   bd4 r4 bd4 r4 | % 10
   bd2 bd4 bd4 | % 11
   bd1 | % 12
-  bd2\< bd2 | % 13
+  bd2 bd2 | % 13
   bd4 r4 bd4 r4 | % 14
   bd2 bd4 bd4 | % 15
-  bd1\! | % 16
-  \break
-  \mark \default cymc2->\f r2 | % 17
+  bd1 | % 16
+  
+  R1*4/4 | % 17
   bd4 r4 bd4 r4 | % 18
   bd2 bd4 bd4 | % 19
   bd1 | % 20
@@ -8661,16 +8653,16 @@
   bd4 r4 bd4 r4 | % 22
   bd2 bd4 bd4 | % 23
   bd1 | % 24
-  \break
-  \mark \default bd2 bd2 | % 25
+  
+  bd2 bd2 | % 25
   bd4 r4 bd4 r4 | % 26
   bd2 bd4 bd4 | % 27
   bd1 | % 28
-  bd2\> bd2 | % 29
+  bd2 bd2 | % 29
   bd4 r4 bd4 r4 | % 30
-  bd2^\markup { \italic "rit." } bd4 bd4 | % 31
-  cymc2->\!\mp r2 | % 32
- \bar "|." } >> >> } }
+  bd2 bd4 bd4 | % 31
+  R1*4/4 | % 32
+ \bar "|." } } >> >> >> } }
 
 \bookpart { \header { title = "No. 9"  footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
  \score { \header { piece = "No. 9" opus = "Aim each short note at the long note it leads to, and let the long note sing. Hear the same little tune travel through the band, and shape each four-bar phrase with the dynamics." } << \new StaffGroup << \new Staff \with { instrumentName = "Fl. 1" } { \clef "treble" \time 4/4 \key ees \major \tempo "Andante" 4 = 84 \mark \default g'4\mp aes'4 bes'2 | % 1
@@ -9681,7 +9673,7 @@
   bes'4--^\markup { \italic "rit." } r4 f''4-- r4 | % 31
   g'4--\!\mp r4 g''4-- r4 | % 32
  \bar "|." }
-\new DrumStaff \with { instrumentName = "S.D." \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table #'((snare default #f 0) (sidestick cross #f 0))) \override Clef.stencil = ##f } \drummode { \time 4/4 \mark \default R1*4/4 | % 1
+\new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = "S.D./B.D./Aux" } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -9699,7 +9691,7 @@
   sn4 sn4 sn2 | % 15
   r2 sn8\! sn8 sn8 sn8-> | % 16
   \break
-  \mark \default r4 sn4\f r4 sn4 | % 17
+  \mark \default cymc4->\f sn4 r4 sn4 | % 17
   sn4 sn4 sn4 sn4 | % 18
   sn4 sn4 sn2 | % 19
   r2 sn8 sn8 sn8 sn8-> | % 20
@@ -9715,27 +9707,26 @@
   r4 sn4\> r4 sn4 | % 29
   sn4 sn4 sn4 sn4 | % 30
   sn4^\markup { \italic "rit." } sn4 sn2 | % 31
-  r2 sn8\!\mp sn8 sn8 sn8-> | % 32
- \bar "|." }
-\new DrumStaff \with { instrumentName = "B.D./Aux" \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \time 4/4 \mark \default R1*4/4 | % 1
-  R1*4/4 | % 2
-  R1*4/4 | % 3
-  R1*4/4 | % 4
-  R1*4/4 | % 5
-  R1*4/4 | % 6
-  R1*4/4 | % 7
-  R1*4/4 | % 8
-  \break
-  \mark \default bd2\mp bd2 | % 9
+  cymc2->\!\mp sn8 sn8 sn8 sn8-> | % 32
+ \bar "|." } } \new DrumVoice { \voiceTwo \drummode { \time 4/4 s1*4/4 | % 1
+  s1*4/4 | % 2
+  s1*4/4 | % 3
+  s1*4/4 | % 4
+  s1*4/4 | % 5
+  s1*4/4 | % 6
+  s1*4/4 | % 7
+  s1*4/4 | % 8
+  
+  bd2 bd2 | % 9
   bd4 r4 bd4 r4 | % 10
   bd2 bd4 bd4 | % 11
   bd1 | % 12
-  bd2\< bd2 | % 13
+  bd2 bd2 | % 13
   bd4 r4 bd4 r4 | % 14
   bd2 bd4 bd4 | % 15
-  bd1\! | % 16
-  \break
-  \mark \default cymc2->\f r2 | % 17
+  bd1 | % 16
+  
+  R1*4/4 | % 17
   bd4 r4 bd4 r4 | % 18
   bd2 bd4 bd4 | % 19
   bd1 | % 20
@@ -9743,16 +9734,16 @@
   bd4 r4 bd4 r4 | % 22
   bd2 bd4 bd4 | % 23
   bd1 | % 24
-  \break
-  \mark \default bd2 bd2 | % 25
+  
+  bd2 bd2 | % 25
   bd4 r4 bd4 r4 | % 26
   bd2 bd4 bd4 | % 27
   bd1 | % 28
-  bd2\> bd2 | % 29
+  bd2 bd2 | % 29
   bd4 r4 bd4 r4 | % 30
-  bd2^\markup { \italic "rit." } bd4 bd4 | % 31
-  cymc2->\!\mp r2 | % 32
- \bar "|." } >> >> } }
+  bd2 bd4 bd4 | % 31
+  R1*4/4 | % 32
+ \bar "|." } } >> >> >> } }
 
 \bookpart { \header { title = "No. 10"  footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
  \score { \header { piece = "No. 10" opus = "Aim each short note at the long note it leads to, and let the long note sing. The music grows to its loudest point in the third phrase and then settles into the ending: pace your volume." } << \new StaffGroup << \new Staff \with { instrumentName = "Fl. 1" } { \clef "treble" \time 4/4 \key bes \major \tempo "Moderato" 4 = 96 \mark \default f'4\mp ees'4 d'2 | % 1
@@ -10763,7 +10754,7 @@
   a''4--^\markup { \italic "rit." } r4 f''4-- r4 | % 31
   d''4--\!\mp r4 bes'4-- r4 | % 32
  \bar "|." }
-\new DrumStaff \with { instrumentName = "S.D." \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table #'((snare default #f 0) (sidestick cross #f 0))) \override Clef.stencil = ##f } \drummode { \time 4/4 \mark \default R1*4/4 | % 1
+\new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = "S.D./B.D./Aux" } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -10781,7 +10772,7 @@
   sn4 sn4 sn2 | % 15
   r2 sn8\! sn8 sn8 sn8-> | % 16
   \break
-  \mark \default r4 sn4\f r4 sn4 | % 17
+  \mark \default cymc4->\f sn4 r4 sn4 | % 17
   sn4 sn4 sn4 sn4 | % 18
   sn4 sn4 sn2 | % 19
   r2 sn8 sn8 sn8 sn8-> | % 20
@@ -10797,27 +10788,26 @@
   r4 sn4\> r4 sn4 | % 29
   sn4 sn4 sn4 sn4 | % 30
   sn4^\markup { \italic "rit." } sn4 sn2 | % 31
-  r2 sn8\!\mp sn8 sn8 sn8-> | % 32
- \bar "|." }
-\new DrumStaff \with { instrumentName = "B.D./Aux" \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \time 4/4 \mark \default R1*4/4 | % 1
-  R1*4/4 | % 2
-  R1*4/4 | % 3
-  R1*4/4 | % 4
-  R1*4/4 | % 5
-  R1*4/4 | % 6
-  R1*4/4 | % 7
-  R1*4/4 | % 8
-  \break
-  \mark \default bd2\mp bd2 | % 9
+  cymc2->\!\mp sn8 sn8 sn8 sn8-> | % 32
+ \bar "|." } } \new DrumVoice { \voiceTwo \drummode { \time 4/4 s1*4/4 | % 1
+  s1*4/4 | % 2
+  s1*4/4 | % 3
+  s1*4/4 | % 4
+  s1*4/4 | % 5
+  s1*4/4 | % 6
+  s1*4/4 | % 7
+  s1*4/4 | % 8
+  
+  bd2 bd2 | % 9
   bd4 r4 bd4 r4 | % 10
   bd2 bd4 bd4 | % 11
   bd1 | % 12
-  bd2\< bd2 | % 13
+  bd2 bd2 | % 13
   bd4 r4 bd4 r4 | % 14
   bd2 bd4 bd4 | % 15
-  bd1\! | % 16
-  \break
-  \mark \default cymc2->\f r2 | % 17
+  bd1 | % 16
+  
+  R1*4/4 | % 17
   bd4 r4 bd4 r4 | % 18
   bd2 bd4 bd4 | % 19
   bd1 | % 20
@@ -10825,13 +10815,13 @@
   bd4 r4 bd4 r4 | % 22
   bd2 bd4 bd4 | % 23
   bd1 | % 24
-  \break
-  \mark \default bd2 bd2 | % 25
+  
+  bd2 bd2 | % 25
   bd4 r4 bd4 r4 | % 26
   bd2 bd4 bd4 | % 27
   bd1 | % 28
-  bd2\> bd2 | % 29
+  bd2 bd2 | % 29
   bd4 r4 bd4 r4 | % 30
-  bd2^\markup { \italic "rit." } bd4 bd4 | % 31
-  cymc2->\!\mp r2 | % 32
- \bar "|." } >> >> } }
+  bd2 bd4 bd4 | % 31
+  R1*4/4 | % 32
+ \bar "|." } } >> >> >> } }

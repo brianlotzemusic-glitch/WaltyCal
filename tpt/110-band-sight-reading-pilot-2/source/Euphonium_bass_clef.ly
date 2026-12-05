@@ -28,38 +28,38 @@
 \score { \header { piece = "No. 1" opus = "Breathe together and keep every long note full and connected, with a steady half-note pulse. Listen across the band so the chords balance." } \new Staff { \clef bass \compressMMRests \time 4/4 \key bes \major \tempo "Andante" 4 = 72 \mark \default bes4\mp bes4 bes2 | % 1
   g4 g4 g2 \breathe | % 2
   g2 f2 | % 3
-  f4 f4 f2 \breathe | % 4
-  f4 f4 f2 | % 5
-  g4 g4 g2 \breathe | % 6
+  a4 a4 a2 \breathe | % 4
+  bes4 bes4 bes2 | % 5
+  bes4 bes4 bes2 \breathe | % 6
   g4 g4 a4 a4 | % 7
   bes1 \breathe | % 8
   \break
   \mark \default bes4\mf bes4 bes4 bes4 | % 9
   g4 g4 g4 g4 \breathe | % 10
   g2 f4 f4 | % 11
-  f4 f4 f2 \breathe | % 12
-  f4 f4 f4 f4 | % 13
-  g4 g4 g4 g4 \breathe | % 14
-  g4 g4 f4 f4 | % 15
-  f1 \breathe | % 16
+  a4 a4 a2 \breathe | % 12
+  bes4 bes4 bes4 bes4 | % 13
+  bes4 bes4 bes4 bes4 \breathe | % 14
+  g4 g4 a4 a4 | % 15
+  bes1 \breathe | % 16
   \break
   \key g \minor \mark \default bes4\p^\markup { \italic "dolce" } bes4 bes2 | % 17
   g4 g4 g4 g4 \breathe | % 18
   g2 g2 | % 19
-  fis4 fis4 fis2 \breathe | % 20
+  a4 a4 a2 \breathe | % 20
   bes4\< bes4 bes2 | % 21
   bes2 bes2 \breathe | % 22
   g4 g4 g2 | % 23
   f1\! \breathe | % 24
   \break
-  \key bes \major \mark \default bes4\f bes4 bes4 bes4 | % 25
-  g4 g4 g4 g4 \breathe | % 26
-  g2 f4 f4 | % 27
-  f4 f4 f2 \breathe | % 28
-  f2 f4 f4 | % 29
-  g2 g2 \breathe | % 30
-  g4^\markup { \italic "rit." } g4 a4 a4 | % 31
-  bes1\mf | % 32
+  \key bes \major \mark \default bes,4\f bes,4 bes,4 bes,4 | % 25
+  bes,4 bes,4 bes,4 bes,4 \breathe | % 26
+  c2 c4 c4 | % 27
+  a,4 a,4 a,2 \breathe | % 28
+  bes,2 bes,4 bes,4 | % 29
+  bes,2 bes,2 \breathe | % 30
+  c4^\markup { \italic "rit." } c4 a,4 a,4 | % 31
+  bes,1\mf | % 32
  \bar "|." }
  }
 \score { \header { piece = "No. 100" opus = "Lock your eighth notes to the rhythm section and keep the anticipations (the 'and' of 2 and 4) light and short. The last section turns to major, so let it shine." } \new Staff { \clef bass \compressMMRests \time 4/4 \key d \minor \tempo "Latin groove" 4 = 112 \mark \default r8 f8-.\mf^\markup { \italic "light and bouncy" } r8 f8-. r8 f8-. r8 f8-. | % 1

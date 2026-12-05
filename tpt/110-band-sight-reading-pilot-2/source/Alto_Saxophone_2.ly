@@ -25,41 +25,41 @@
 \header { tagline = ##f }
 
 \bookpart { \header { title = "No. 1" instrument = \markup { Alto Saxophone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 1" opus = "Breathe together and keep every long note full and connected, with a steady half-note pulse. Listen across the band so the chords balance." } \new Staff { \clef treble \compressMMRests \time 4/4 \key g \major \tempo "Andante" 4 = 72 \mark \default g''4\mp g''4 g''2 | % 1
-  e''4 e''4 e''2 \breathe | % 2
-  e''2 d''2 | % 3
-  d''4 d''4 d''2 \breathe | % 4
-  d''4 d''4 d''2 | % 5
-  e''4 e''4 e''2 \breathe | % 6
-  e''4 e''4 fis''4 fis''4 | % 7
-  g''1 \breathe | % 8
+\score { \header { piece = "No. 1" opus = "Breathe together and keep every long note full and connected, with a steady half-note pulse. Listen across the band so the chords balance." } \new Staff { \clef treble \compressMMRests \time 4/4 \key g \major \tempo "Andante" 4 = 72 \mark \default g'4\mp g'4 g'2 | % 1
+  e'4 e'4 e'2 \breathe | % 2
+  e'2 d'2 | % 3
+  fis'4 fis'4 fis'2 \breathe | % 4
+  g'4 g'4 g'2 | % 5
+  g'4 g'4 g'2 \breathe | % 6
+  e'4 e'4 fis'4 fis'4 | % 7
+  g'1 \breathe | % 8
   \break
-  \mark \default g''4\mf g''4 g''4 g''4 | % 9
-  e''4 e''4 e''4 e''4 \breathe | % 10
-  e''2 d''4 d''4 | % 11
-  d''4 d''4 d''2 \breathe | % 12
-  d''4 d''4 d''4 d''4 | % 13
-  e''4 e''4 e''4 e''4 \breathe | % 14
-  e''4 e''4 d''4 d''4 | % 15
-  d''1 \breathe | % 16
+  \mark \default g'4\mf g'4 g'4 g'4 | % 9
+  e'4 e'4 e'4 e'4 \breathe | % 10
+  e'2 d'4 d'4 | % 11
+  fis'4 fis'4 fis'2 \breathe | % 12
+  g'4 g'4 g'4 g'4 | % 13
+  g'4 g'4 g'4 g'4 \breathe | % 14
+  e'4 e'4 fis'4 fis'4 | % 15
+  g'1 \breathe | % 16
   \break
-  \key e \minor \mark \default b'4\p^\markup { \italic "dolce" } b'4 b'2 | % 17
-  c''4 c''4 c''4 c''4 \breathe | % 18
-  a'2 a'2 | % 19
-  b'4 b'4 b'2 \breathe | % 20
+  \key e \minor \mark \default e''4\p^\markup { \italic "dolce" } e''4 e''2 | % 17
+  e''4 e''4 e''4 e''4 \breathe | % 18
+  e''2 e''2 | % 19
+  dis''4 dis''4 dis''2 \breathe | % 20
   b'4\< b'4 b'2 | % 21
   b'2 b'2 \breathe | % 22
   a'4 a'4 a'2 | % 23
   a'1\! \breathe | % 24
   \break
-  \key g \major \mark \default g''4\f g''4 g''4 g''4 | % 25
-  e''4 e''4 e''4 e''4 \breathe | % 26
-  e''2 d''4 d''4 | % 27
-  d''4 d''4 d''2 \breathe | % 28
-  d''2 d''4 d''4 | % 29
-  e''2 e''2 \breathe | % 30
-  e''4^\markup { \italic "rit." } e''4 fis''4 fis''4 | % 31
-  g''1\mf | % 32
+  \key g \major \mark \default g'4\f g'4 g'4 g'4 | % 25
+  g'4 g'4 g'4 g'4 \breathe | % 26
+  a'2 a'4 a'4 | % 27
+  fis'4 fis'4 fis'2 \breathe | % 28
+  g'2 g'4 g'4 | % 29
+  g'2 g'2 \breathe | % 30
+  a'4^\markup { \italic "rit." } a'4 fis'4 fis'4 | % 31
+  g'1\mf | % 32
  \bar "|." }
  }
 \score { \header { piece = "No. 100" opus = "Lock your eighth notes to the rhythm section and keep the anticipations (the 'and' of 2 and 4) light and short. The last section turns to major, so let it shine." } \new Staff { \clef treble \compressMMRests \time 4/4 \key b \minor \tempo "Latin groove" 4 = 112 \mark \default r8 d''8-.\mf^\markup { \italic "light and bouncy" } r8 d''8-. r8 d''8-. r8 d''8-. | % 1
