@@ -56,7 +56,7 @@ def main():
         layout.append(f"- {'PASS' if ok else 'FAIL'}: {nm}: {pages} pages (expected {want}), lilypond warnings {len(warns)}, margin problems {len(mp)}")
         for x in (warns + mp)[:4]: layout.append(f"    - {x}")
         bad_n += (not ok)
-    shutil.rmtree(OUT, ignore_errors=True); os.makedirs(os.path.join(OUT, "parts")); os.makedirs(os.path.join(OUT, "source"))
+    for d in ("parts", "source"): shutil.rmtree(os.path.join(OUT, d), ignore_errors=True); os.makedirs(os.path.join(OUT, d))     # NOTES.md, RANGES.md, midi/ and audio/ are kept
     for j in jobs:
         nm = os.path.basename(j)[:-3]; pdf = j[:-3] + ".pdf"
         if os.path.exists(pdf): shutil.copy(pdf, os.path.join(OUT, "Score.pdf" if nm == "Score" else f"parts/{nm}.pdf"))
