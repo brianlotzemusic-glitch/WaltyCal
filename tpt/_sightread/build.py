@@ -46,7 +46,7 @@ class Piece:
 class Built:
     piece: Piece; bars: list; slots: list; voices: dict; secs: list; nct: set = field(default_factory=set)
 
-VOICES = ["mel", "ctr", "h1", "h2", "bass", "sd", "bd", "tp"]
+VOICES = ["mel", "ctr", "h1", "h2", "bass", "mal", "sd", "bd", "tp"]
 
 def build(piece):
     bars, slots, secs = [], [], []
@@ -86,6 +86,7 @@ def build(piece):
             pb = perc_bar(c, sec.style, pspec)
             for v in ("h1", "h2", "bass"): gen[v].append(fill(acc.get(v, []), cx.meter.ticks, f"{who} {v} bar {cx.n}"))
             for v in ("sd", "bd", "tp"): gen[v].append(fill(pb.get(v, []), cx.meter.ticks, f"{who} {v} bar {cx.n}"))
+            gen["mal"].append(fill(mal_bar(c, sec.style), cx.meter.ticks, f"{who} mallets bar {cx.n}"))
         for v in ("h1", "h2", "bass"):
             txt = getattr(sec, v)
             gen[v] = parse_bars(txt, cxs, sec.regs.get(v, sec.reg), f"{who} {v}") if txt else gen[v]
@@ -93,7 +94,7 @@ def build(piece):
         gen["ctr"] = parse_bars(sec.ctr, cxs, sec.regs.get("ctr", sec.reg), who + " ctr") if sec.ctr else [[Ev(0, cx.meter.ticks)] for cx in cxs]
         for v in VOICES: voices[v] += gen[v]
         secs.append((sec, cxs[0].n, cxs[-1].n, win))
-    for v in ("h1", "h2", "bass", "mel", "sd", "bd", "tp"):
+    for v in ("h1", "h2", "bass", "mel", "mal", "sd", "bd", "tp"):
         voices[v] = [split_writable(bar) for bar in voices[v]]
     b = Built(piece, bars, slots, voices, secs)
     b.nct = {(cx.n, e.t) for bi, cx in enumerate(bars) for e in voices['mel'][bi] if e.tag == 'nct'}

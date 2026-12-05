@@ -1,17 +1,17 @@
 """Pilot pieces, Year 1 part B: #25 Harvest Waltz, #50 Parade Ground, #75 Blue Lantern, #100 Harbor Lights."""
 from build import *
 
-def plan(mel, h1, h2, bass, ctr=()):
+def plan(mel, h1, h2, bass, ctr=(), mal=()):
     d = {}
-    for role, names in (("mel", mel), ("h1", h1), ("h2", h2), ("bass", bass), ("ctr", ctr)):
+    for role, names in (("mel", mel), ("h1", h1), ("h2", h2), ("bass", bass), ("ctr", ctr), ("mal", mal)):
         for n in names: d[n] = role
     return d
 
 FL, OB, CL, BCL, AS, TS, BS = "Flute", "Oboe", "Clarinet in Bb", "Bass Clarinet", "Alto Saxophone", "Tenor Saxophone", "Baritone Saxophone"
 TP, HN, TB, EU, ET, TU, SB, BN, MAL = "Trumpet in Bb", "Horn in F", "Trombone", "Euphonium (bass clef)", "Euphonium (treble clef, Bb)", "Tuba", "String Bass", "Bassoon", "Mallets (bells / xylophone)"
 
-FULL = plan([FL, OB, CL, TP, MAL], [AS, HN], [TS, BCL, TB, EU, ET], [BN, BS, TU, SB])
-SOFT = plan([FL, OB, CL], [AS, HN], [TS, BCL, EU, ET], [BN, BS, SB])
+FULL = plan([FL, OB, CL, TP], [AS, HN], [TS, BCL, TB, EU, ET], [BN, BS, TU, SB], mal=[MAL])
+SOFT = plan([FL, OB, CL], [AS, HN], [TS, BCL, EU, ET], [BN, BS, SB], mal=[MAL])
 
 # ---------------------------------------------------------------- #25 Harvest Waltz
 A_MEL = "3:q 5:q 3:q | 5:h 3:q | 2:q 4:q 2:q | 3:h. | 4:q 6:q 4:q | 6:q. 4:e 2:q | 5:q 2:q 4:q | 1:h."

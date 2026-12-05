@@ -13,6 +13,6 @@ CROSSROADS = Piece(100, 4, "Crossroads", "Odd meters and a key change", [
             tempo=("Lyrical", 72, "q"), dyn={1: "p"}, hairpins=[(5, 8, "cresc")], text={1: "legato"}, perc=dict(roll=[8])),
     Section("A", "Cm", "7/8:2+2+3", 8, 60, A7, "i | i | iv | i | VI | V7 | V7 | i", style="drive", plan="full",
             tempo=("Tempo I", 96, "q"), dyn={1: "f"}, perc=dict(fill=[8])),
-    Section("C", "B", "4/4", 8, 59, C4, "I | IV | V7 | I | I | IV | V7 | I", style="march", plan="full_c",
+    Section("C", "B", "4/4", 8, 59, C4, "I | IV | V7 | I | I | IV | V7 | I", style="march", plan="full",
             tempo=("Maestoso", 76, "q"), dyn={1: "f", 8: "ff"}, hairpins=[(5, 8, "cresc")], perc=dict(crash=[1, 8])),
-], plans={"full": FULL, "soft": SOFT, "full_c": FULL_C}, blurb="Count 7/8 as 2+2+3 and 5/4 as 3+2, keeping the eighth note constant. Read the new key signature at the finale before you play it.")
+], plans={"full": FULL, "soft": SOFT}, blurb="Count 7/8 as 2+2+3 and 5/4 as 3+2, keeping the eighth note constant. Read the new key signature at the finale before you play it.")

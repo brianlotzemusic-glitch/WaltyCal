@@ -417,3 +417,52 @@ def perc_bar(c, style, spec):
         for u in range(k, T, 6): kept.append(mkev(u, 3, None, drum="sn")); kept.append(mkev(u + 3, 3, None, drum="sn"))
         out["sd"] = kept
     return out
+
+
+# ------------------------------------------------------------------ mallets (bells / xylophone): their own part, not a doubling
+MAL_WIN = {1: (67, 81), 2: (66, 84), 3: (66, 84), 4: (65, 84)}
+
+def _arp(sl, win):
+    """chord tones of the slot inside the mallet window, ascending: [(midi, s, a), ...]"""
+    out = []
+    for (pc, st, al) in sl.chord.tones:
+        for m in range(win[0], win[1] + 1):
+            if m % 12 == pc: out.append((m, st, al))
+    return sorted(out)
+
+def mal_bar(c, style):
+    """sparkle, ostinato or chimes in the style of the example: broken chords and off-beat figures built from the current chord, in the mallets' range"""
+    win = MAL_WIN[c.win.get("year", 1)]; T = c.ticks; pos = c.i % 4; ev = []
+    def tone(t, k):
+        a = _arp(c.slot(t), win); return a[k % len(a)] if a else None
+    def put(t, d, k, art=""):
+        p = tone(t, k)
+        if p: ev.append(mkev(t, d, p, art=art))
+    if style == "homo":
+        for sl in c.slots:
+            put(sl.t0, 12, 3 + (c.i % 2), "-")
+            if sl.dur >= 36: put(sl.t0 + 24, 12, 2 + (c.i % 2), "-")
+    elif style == "waltz":
+        if c.i % 2 == 0: put(12, 12, 1, "!"); put(24, 12, 2, "!")
+        else: put(12, 6, 0, "!"); put(18, 6, 1, "!"); put(24, 6, 2, "!"); put(30, 6, 1, "!")
+    elif style == "march":
+        sc = T // 24
+        if pos == 3:
+            for k in range(4): put(6 * k * sc, 6 * sc, k, ">" if k == 0 else "!")
+        else: put(6 * sc, 6 * sc, 1 + (c.i % 2), "!"); put(18 * sc, 6 * sc, 2 + (c.i % 2), "!")
+    elif style == "swing":
+        for (t, d, k) in ([(18, 6, 1), (42, 6, 2)], [(6, 6, 0), (30, 6, 1), (42, 6, 2)], [(18, 6, 2), (30, 6, 1), (42, 6, 3)], [(18, 6, 1), (30, 6, 2), (36, 6, 3), (42, 6, 2)])[pos]:
+            put(t, d, k, "!")
+    elif style == "jig":
+        for i, k in enumerate((0, 1, 2, 1, 2, 1) if pos != 3 else (0, 1, 2, 3, 2, 1)): put(i * 6, 6, k, ">" if i % 3 == 0 else "!")
+    elif style == "latin":
+        for (t, d, k) in ([(6, 6, 1), (18, 6, 2), (30, 6, 1), (42, 6, 3)] if c.i % 2 == 0 else [(6, 6, 2), (18, 6, 1), (36, 6, 3), (42, 6, 2)]): put(t, d, k, "!")
+    elif style == "rock":
+        ks = (0, 2, 0, 2, 0, 2, 1, 2) if c.i % 2 == 0 else (1, 3, 1, 3, 1, 3, 2, 3)
+        for i, k in enumerate(ks[: T // 6]): put(i * 6, 6, k, ">" if i % 2 == 0 else "!")
+    elif style == "drive":
+        t = 0
+        for gi, g in enumerate(c.cx.meter.beats):
+            for j in range(g // 6): put(t + 6 * j, 6, gi + j + (pos % 2), ">" if j == 0 else "!")
+            t += g
+    return ev
