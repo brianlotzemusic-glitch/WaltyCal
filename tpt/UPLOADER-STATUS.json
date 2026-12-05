@@ -1,29 +1,25 @@
 {
-  "ran_at": "2026-12-05T18:23:33.952Z",
-  "published": [],
+  "ran_at": "2026-12-05T20:15:45.156Z",
+  "published": [
+    {
+      "item": "114-voices-of-change-logic",
+      "url": "https://www.teacherspayteachers.com/Product/Logic-Pro-Spoken-Word-Project-Voice-Eq-Compressor-Ducking-Gr-9-12-18644494"
+    },
+    {
+      "item": "115-bass-clef-note-reading-worksheets",
+      "url": "https://www.teacherspayteachers.com/Product/Bass-Clef-Note-Reading-Worksheets-Lines-And-Spaces-Ledger-Lines-Gr-3-8-18644514"
+    }
+  ],
   "failed": [],
   "needs_login": false,
   "paused": false,
-  "pending_before": [],
+  "pending_before": [
+    "114-voices-of-change-logic",
+    "115-bass-clef-note-reading-worksheets"
+  ],
   "reupload": {
-    "ran_at": "2026-12-05T18:23:34.372Z",
-    "replaced": [
-      {
-        "item": "093-color-by-note-growing-bundle",
-        "url": "https://www.teacherspayteachers.com/Product/Color-By-Note-Growing-Bundle-6-Music-Coloring-Sets-Rhythm-Notes-Gr-1-6-18628333",
-        "files": 0
-      },
-      {
-        "item": "096-dmp2-projects-bundle",
-        "url": "https://www.teacherspayteachers.com/Product/Logic-Pro-Projects-Bundle-13-Music-Production-Projects-High-School-18559312",
-        "files": 0
-      },
-      {
-        "item": "099-holiday-logic-pro-project-pack-vol1",
-        "url": "https://www.teacherspayteachers.com/Product/Logic-Pro-Project-Pack-Volume-1-8-Music-Production-Projects-High-School-18568638",
-        "files": 0
-      }
-    ],
+    "ran_at": "2026-12-05T20:20:18.286Z",
+    "replaced": [],
     "failed": [],
     "waiting": [],
     "skipped": [
@@ -38,5 +34,6 @@
     ],
     "unverified": []
   },
+  "duplicate_check": "200 product links read, 0 duplicate title(s)",
   "ok": true
 }

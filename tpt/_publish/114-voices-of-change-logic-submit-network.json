@@ -1,0 +1,48 @@
+{
+  "at": "2026-12-05T20:17:53.126Z",
+  "outcome": "created",
+  "id": "18644494",
+  "ids": [
+    "18644494"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Logic-Pro-Spoken-Word-Project-Voice-Eq-Compressor-Ducking-Gr-9-12-18644494",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+7.1s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next",
+    "+13.8s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+13.8s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.8s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+13.8s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+13.8s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.8s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.8s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.8s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+13.8s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+13.8s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.8s POST https://www.teacherspayteachers.com/graph/graphql"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.3s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+7.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+12.3s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Logic-Pro-Spoken-Word-Project-Voice-EQ-Compressor-Ducking-Gr-9-12-18644494",
+    "+13.9s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+13.9s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.9s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.9s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+13.9s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+13.9s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.9s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.9s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+13.9s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+14.0s <- POST 200 https://www.teacherspayteachers.com/graph/graphql"
+  ]
+}
