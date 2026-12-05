@@ -58,7 +58,7 @@ def main():
     CHUNK_OF = {f"Score_{ci + 1:02d}": bs for ci, (i, bs, as_) in enumerate(chunks)}
     res = compile_all(jobs, WORK); layout = []; bad_n = 0
     import re
-    for rnd in (1, 2):                                       # pages LilyPond had to squeeze get tighter system spacing (two levels); every other page keeps the roomy spacing
+    for rnd in (1, 2, 3):                                       # pages LilyPond had to squeeze get tighter system spacing (two levels); every other page keeps the roomy spacing
         for j in jobs:
             if j in PARTOF and res[j][0] == 0:
                 pg = {int(x) - 1 for x in re.findall(r"page (\d+) has been compressed", res[j][1])}
