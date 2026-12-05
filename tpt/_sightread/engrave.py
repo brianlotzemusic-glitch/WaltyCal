@@ -289,10 +289,15 @@ PARTS_PAPER = r"""
   score-system-spacing = #'((basic-distance . 12) (minimum-distance . 9) (padding . 2) (stretchability . 0))
   markup-system-spacing = #'((basic-distance . 6) (minimum-distance . 4) (padding . 1) (stretchability . 0))
   score-markup-spacing = #'((basic-distance . 9) (minimum-distance . 6) (padding . 1) (stretchability . 0))
-  scoreTitleMarkup = \markup { \column { \vspace #1.5
-       \fill-line { \fontsize #6 \fromproperty #'header:piece }
-       \vspace #0.2
-       \override #'(line-width . 118) \fontsize #-1 \italic \wordwrap-field #'header:opus \vspace #0.6 } }
+  scoreTitleMarkup = \markup { \column { \vspace #1.6
+       \override #'(baseline-skip . 2.4) \line {
+         \override #'(font-name . "TeX Gyre Schola Bold") \fontsize #10 \fromproperty #'header:number
+         \hspace #1.2 \with-color #(x11-color 'grey55) \override #'(thickness . 1.6) \draw-line #'(0 . 4.6) \hspace #1.4
+         \column { \vspace #0.15
+           \with-color #(x11-color 'grey35) \fontsize #-3 \bold \caps "Focus"
+           \vspace #0.25
+           \override #'(line-width . 112) \fontsize #-0.5 \wordwrap-field #'header:opus } }
+       \vspace #0.5 \with-color #(x11-color 'grey70) \draw-hline \vspace #0.4 } }
   bookTitleMarkup = ##f
   oddHeaderMarkup = \markup { \fill-line { \bold \fromproperty #'header:instrument \fromproperty #'page:page-number-string } }
   evenHeaderMarkup = \markup { \fill-line { \bold \fromproperty #'header:instrument \fromproperty #'page:page-number-string } }
@@ -319,12 +324,13 @@ def _bookpart_header(built, part_title, footer, year=None):
 def _score_header(built, part=None):
     from perc_notes import note_for
     txt = note_for(built.piece, part.name, built.piece.blurb) if part else built.piece.blurb
-    return f'\\header {{ piece = "No. {built.piece.num}" opus = "{esc(txt)}" }}'
+    return f'\\header {{ piece = "No. {built.piece.num}" number = "{built.piece.num}" opus = "{esc(txt)}" }}'
 
-FOOTER = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music"
+FOOTER = "Hudson Beat · The Daily Read"
 
 def instrument_markup(name):
-    return name.replace(" in Bb", " in B\\flat").replace(", Bb)", ", B\\flat)").replace("(", " (").replace("  ", " ")
+    FL = '\\concat { B \\override #\'(font-name . "FreeSerif Bold") "♭" }'
+    return name.replace(" in Bb", " in " + FL).replace(", Bb)", ", " + FL + ")").replace("(", " (").replace("  ", " ")
 
 # Standard band notation on ONE five-line staff with the percussion clef: snare on the third space (stems up), bass drum on the bottom space (stems down),
 # crash / ride / other aux as x noteheads above the staff (stems up with the snare). Positions: lines are -4 -2 0 2 4, spaces -3 -1 1 3, above the staff 5.
@@ -482,8 +488,13 @@ SCORE_PAPER = r"""
 \paper { paper-width = 17\in paper-height = 11\in left-margin = 0.7\in right-margin = 0.6\in top-margin = 0.45\in bottom-margin = 0.5\in
   indent = 2.6\cm short-indent = 0 ragged-right = ##f ragged-bottom = ##f systems-per-page = 1 page-breaking = #ly:minimal-breaking
   bookTitleMarkup = ##f
-  scoreTitleMarkup = \markup { \column { \line { \fontsize #3 \bold \fromproperty #'header:piece }
-       \fontsize #-1 \wordwrap-field #'header:opus \vspace #0.2 } }
+  scoreTitleMarkup = \markup { \column {
+       \override #'(baseline-skip . 2.4) \line {
+         \override #'(font-name . "TeX Gyre Schola Bold") \fontsize #5 \fromproperty #'header:number
+         \hspace #1 \with-color #(x11-color 'grey55) \override #'(thickness . 1.4) \draw-line #'(0 . 3.4) \hspace #1
+         \column { \with-color #(x11-color 'grey35) \fontsize #-3 \bold "FOCUS"
+           \override #'(line-width . 190) \fontsize #-1 \wordwrap-field #'header:opus } }
+       \vspace #0.3 } }
   oddFooterMarkup = \markup { \fill-line { \fontsize #-2 \fromproperty #'header:footer } }
   evenFooterMarkup = \markup { \fill-line { \fontsize #-2 \fromproperty #'header:footer } } }
 \layout { \context { \Score \override BarNumber.break-visibility = #end-of-line-invisible barNumberVisibility = #all-bar-numbers-visible

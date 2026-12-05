@@ -71,9 +71,9 @@ def drum_note(piece, which):
     for r in plan["used"]:
         if r not in used: used.append(r)
     if used:
-        tail = f" Focus: {HOW[used[0]]}."
-        if len(used) > 1: tail += " Also in this example: " + ", ".join(HOW[r].split(":")[0] for r in used[1:3]) + "."
-    else: tail = " Focus: even strokes, clear accents and clean entrances."
+        tail = f" This example features {HOW[used[0]]}."
+        if len(used) > 1: tail += " It also uses " + " and ".join(HOW[r].split(":")[0] for r in used[1:3]) + "."
+    else: tail = " Keep the strokes even, the accents clear and the entrances clean."
     bd = {"march": "Bass drum: two short, firm steps per bar with the tuba.", "waltz": "Bass drum: soft and round on beat 1 of every bar.",
           "swing": "Bass drum: feather the beats, very light.", "jig": "Bass drum: the first beat of each group.",
           "rock": "Bass drum: lock with the bass line.", "latin": "Bass drum: lock with the bass line, soft and short.",
