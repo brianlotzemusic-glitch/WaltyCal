@@ -1,91 +1,18 @@
 {
-  "at": "2026-12-04T21:42:05.610Z",
+  "at": "2026-12-05T12:20:54.739Z",
   "tool": "tools/tpt.js reupload",
   "url": "https://www.teacherspayteachers.com/Product/Thanksgiving-Rhythm-Match-Echo-Cards-Ta-Ti-Ti-Rest-Half-Note-Grades-1-3-17900859",
-  "marker_sha256": "c1b9dd66d09c5ca511b661b050b8f9aed214f9820fdd6051e3629c9d11f07fb5",
-  "files": [
-    {
-      "slot": "product",
-      "file": "thanksgiving-rhythm-match.pdf",
-      "bytes": 743657,
-      "sha256": "5edaea403821ed08f514d8cd914356f616087f2b139af4e1de0217f760c981ff"
-    },
-    {
-      "slot": "preview",
-      "file": "thanksgiving-rhythm-match-PREVIEW.pdf",
-      "bytes": 219002,
-      "sha256": "4d6031c39df1d553f916ef14016aa1f91fdbe28ec9de0ad8e01aad7d7de48fa8"
-    },
-    {
-      "slot": "thumb1",
-      "file": "cover.png",
-      "bytes": 242622,
-      "sha256": "7fc91773035366f4ab9fe65a3ccbc5623cb5a183c33ba41f2eb7667eb28722c5"
-    },
-    {
-      "slot": "thumb2",
-      "file": "preview-1.png",
-      "bytes": 319860,
-      "sha256": "f4f7f538fc4a63fe207d907e73028dffab865daf9f1e5e1a48d582f75de6aa9c"
-    },
-    {
-      "slot": "thumb3",
-      "file": "preview-2.png",
-      "bytes": 323772,
-      "sha256": "98be1b03ae9cca22b14a5d2750a801be3ae1a03f0c87a243295ec4b754b5a1d5"
-    },
-    {
-      "slot": "thumb4",
-      "file": "preview-3.png",
-      "bytes": 179635,
-      "sha256": "e7d77d8c72aa9abd3b0f590fd95174fb63e9720553c3f4a0b9e2db269bbd4ee8"
-    }
+  "marker_sha256": "5f350a7bb7e1d7b767d56807670e16d353c133af7f431e06faf54db3c8231325",
+  "files": [],
+  "fix": [
+    "description"
   ],
-  "fix": [],
+  "fix_verified": {
+    "description_chars": 2076,
+    "description_sha256": "2ff85dc6ff7707d5d20d6c4725637a963cf6fce4c239d023d07a68eac41e6ad3",
+    "verified_on_public_page": true
+  },
   "verified_by": "file cards on the edit page",
-  "verdicts": [
-    {
-      "slot": "product",
-      "file": "thanksgiving-rhythm-match.pdf",
-      "verdict": "match",
-      "before": "ThanksgivingRhythmMatchEchoCardsTaTiTiRestHalfNoteGrades13.pdf Last updated: Nov 16, 2026 at 9:24 PM EST See Revision History 726.52 kB",
-      "after": "thanksgivingrhythmmatch.pdf Last updated: Nov 16, 2026 at 9:24 PM EST See Revision History 726.23 kB"
-    },
-    {
-      "slot": "preview",
-      "file": "thanksgiving-rhythm-match-PREVIEW.pdf",
-      "verdict": "match",
-      "before": "Preview demoThanksgivingRhythmMatchEchoCardsTaTiTiRestHalfNoteGrades1317900859.pdf (213.88 kB) Last updated: Nov 16, 2026 at 9:24 PM EST See Revision History",
-      "after": "Preview thanksgivingrhythmmatchPREVIEW.pdf (213.87 kB) Last updated: Dec 4, 2026 at 4:41 PM EST See Revision History"
-    },
-    {
-      "slot": "thumb1",
-      "file": "cover.png",
-      "verdict": "match",
-      "before": "Main Cover cover.png (30.99 kB) Last updated: Nov 16, 2026 at 10:24 PM EST",
-      "after": "Cancel Main Cover cover.png (30.99 kB) Last updated: Dec 4, 2026 at 5:41 PM EST"
-    },
-    {
-      "slot": "thumb2",
-      "file": "preview-1.png",
-      "verdict": "match",
-      "before": "Thumbnail (Optional) preview1.png (33.37 kB) Last updated: Nov 16, 2026 at 10:24 PM EST",
-      "after": "Cancel Thumbnail (Optional) preview1.png (33.37 kB) Last updated: Dec 4, 2026 at 5:41 PM EST"
-    },
-    {
-      "slot": "thumb3",
-      "file": "preview-2.png",
-      "verdict": "match",
-      "before": "Thumbnail (Optional) preview2.png (35.26 kB) Last updated: Nov 16, 2026 at 10:24 PM EST",
-      "after": "Cancel Thumbnail (Optional) preview2.png (35.26 kB) Last updated: Dec 4, 2026 at 5:41 PM EST"
-    },
-    {
-      "slot": "thumb4",
-      "file": "preview-3.png",
-      "verdict": "match",
-      "before": "Thumbnail (Optional) preview3.png (26.43 kB) Last updated: Nov 16, 2026 at 10:24 PM EST",
-      "after": "Cancel Thumbnail (Optional) preview3.png (26.43 kB) Last updated: Dec 4, 2026 at 5:41 PM EST"
-    }
-  ],
+  "verdicts": [],
   "save": "TpT answered the save (POST 302 https://www.teacherspayteachers.com/itemsDigital/editNext/17900859)"
 }

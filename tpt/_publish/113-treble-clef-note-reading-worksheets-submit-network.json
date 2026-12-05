@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-05T12:20:18.487Z",
+  "outcome": "created",
+  "id": "18640277",
+  "ids": [
+    "18640277"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Treble-Clef-Note-Reading-Worksheets-Lines-And-Spaces-Ledger-Lines-Gr-2-5-18640277",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+8.7s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.3s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.0s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.9s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.9s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+7.8s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+8.7s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+12.8s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Treble-Clef-Note-Reading-Worksheets-Lines-and-Spaces-Ledger-Lines-Gr-2-5-18640277"
+  ]
+}

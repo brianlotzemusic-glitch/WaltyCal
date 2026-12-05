@@ -256,14 +256,28 @@ def main():
     force = "--force" in args
     args = [a for a in args if a not in ("--mark", "--force")]
     if args and args[0] == "--mark-only":
-        for n in args[1:]:
+        fixdesc = "--fix-description" in args
+        nofiles = "--files-none" in args
+        for n in [a for a in args[1:] if not a.startswith("--")]:
             pdir = product_dir(n)
             if not pdir or not os.path.exists(os.path.join(pdir, "uploaded")):
                 print(n, "SKIP not live (no uploaded file)")
                 continue
-            with open(os.path.join(pdir, "reupload"), "a") as f:
-                f.write("2026-12-04 reupload: AI-disclosure line removed from the terms page (owner decision 4 Dec 2026); page text otherwise identical\n")
-            print(n, "reupload marker line appended")
+            um = os.path.join(pdir, "UPLOAD.md")
+            if fixdesc and os.path.exists(um) and re.search(r"AI tools|digital and AI", open(um, encoding="utf-8").read()):
+                print(n, "SKIP UPLOAD.md still mentions AI tools (the uploader would refuse)")
+                continue
+            mk = os.path.join(pdir, "reupload")
+            if os.path.exists(mk) and re.search(r"^\s*(fix|files)\s*:", open(mk, encoding="utf-8").read(), re.M | re.I):
+                print(n, "SKIP marker already has a fix:/files: directive, check by hand")
+                continue
+            with open(mk, "a") as f:
+                f.write("2026-12-05 reupload: AI-disclosure line removed (owner decision 4 Dec 2026); page text otherwise identical\n")
+                if nofiles:
+                    f.write("files: none\n")
+                if fixdesc:
+                    f.write("fix: description\n")
+            print(n, "marker appended" + (" (+files: none)" if nofiles else "") + (" (+fix: description)" if fixdesc else ""))
         return
     if args == ["--list"]:
         out = []
