@@ -138,7 +138,7 @@ def hint(p):
     """The short hint printed with a draw-the-note prompt: it makes (letter, hint) point at exactly one pitch of C2..C4."""
     h = half(p)
     return {-4: "2nd ledger line below", -3: "between ledger lines", -2: "ledger line below", -1: "just below the staff", 9: "just above the staff", 10: "middle C"}.get(
-        h, "low" if p in ("G2", "A2") else "high" if p in ("G3", "A3") else "")
+        h, "low" if p in ("G2", "A2") else "high" if p in ("G3", "A3") else "in the staff" if p == "F3" else "")
 
 
 def pos_text(p):
@@ -845,9 +845,9 @@ def key_as_block(x, y):
 
 
 KEY_NOTES = {
-    1: "Each answer is the note names in order from left to right. In sheet 1D, (L) means the note sits on a line and (S) means it sits in a space.",
+    1: "Each answer is the note names in order from left to right. In Level 1 · Line or Space?, (L) means the note sits on a line and (S) means it sits in a space.",
     2: "Each answer is the note names in order from left to right. In the spelling sheets the notes spell the word.",
-    3: "The drawn notes show one correct answer. In 3E any right letter is correct, in any octave of the staff, as long as the stem points the right way.",
+    3: "The drawn notes show one correct answer. In Level 3 · Write the Word in Notes any right letter is correct, in any octave of the staff, as long as the stem points the right way.",
 }
 
 
@@ -1126,7 +1126,7 @@ def cover_square():
     return sq_doc(
         f'<div class="sq"><div class="store">{BRAND}</div>'
         f'<div class="panel2" style="margin-top:12px;height:480px"><div style="width:760px;margin-top:0px">{hero_svg("100%")}</div>'
-        f'<div class="rib" style="left:26px;bottom:-24px;font-size:30px;padding:7px 14px 8px;transform:rotate(-3deg)">3 levels</div>'
+        f'<div class="rib" style="left:26px;bottom:-24px;font-size:30px;padding:7px 14px 8px;transform:rotate(-3deg)">No prep</div>'
         f'<div class="rib" style="right:26px;bottom:-24px;font-size:30px;padding:7px 14px 8px;transform:rotate(2deg)">Answer keys included</div></div>'
         f'<div class="hd" style="font-size:46px;margin-top:40px">Lines · Spaces · Ledger Lines</div>'
         f'<div class="hd" style="font-size:124px;margin-top:2px">Bass Clef</div>'
