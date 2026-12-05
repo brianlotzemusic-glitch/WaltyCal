@@ -369,9 +369,10 @@ def _drum_pair_staff(built, sd_part, bd_part, asg, name="", with_marks=True):
     up, dn = _pair_music(built, sd_part, bd_part, asg, with_marks); ups, bars2 = [], []
     for u, d in zip(up, dn):
         d = d.replace("\\break", "")
-        if "R1*" in u.split("|")[0] and "R1*" in d.split("|")[0]: d = re.sub(r"R1\*(\d+/\d+)", r"s1*\1", d)        # both voices rest: one rest, the lower voice spaces
-        elif "R1*" in u.split("|")[0]: u = re.sub(r"R1\*(\d+/\d+) \|", r"R1*\1*1 |", u)                               # only the snare rests: never merged
-        if d.lstrip().startswith("R1*") or ("R1*" in d.split("|")[0] and "s1*" not in d.split("|")[0]): d = re.sub(r"R1\*(\d+/\d+) \|", r"R1*\1*1 |", d)      # only the bass drum rests: never merged
+        ur, dr = "R1*" in u.split("|")[0], "R1*" in d.split("|")[0]
+        if ur and dr: d = re.sub(r"R1\*(\d+/\d+)", r"s1*\1", d)                        # both voices silent: one bar rest, the lower voice spaces
+        elif ur: u = re.sub(r"R1\*(\d+/\d+)", r"s1*\1", u)                              # only the snare is silent the whole bar: its rest is omitted
+        elif dr: d = re.sub(r"R1\*(\d+/\d+)", r"s1*\1", d)                              # only the bass drum is silent the whole bar: its rest is omitted
         ups.append(u); bars2.append(d)
     up = merge_mm(ups); bars2 = merge_mm(bars2)
     w = f"\\override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table {PAIRSTYLE})" + ((f' instrumentName = {name}' if name.startswith("\\markup") else f' instrumentName = "{name}"') if name else "")
