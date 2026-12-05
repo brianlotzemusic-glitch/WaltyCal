@@ -95,38 +95,40 @@ BD = {48: [[(0, 24), (24, 24)], [(0, 12), (24, 12)], [(0, 24), (24, 12), (36, 12
 VARY_SN = {"march", "waltz", "drive", "pulse", "walk", "sync", "homo", "half"}
 VARY_BD = {"march", "waltz", "drive", "pulse", "walk", "sync", "homo", "half"}
 
-# ------------------------------------------------------------------ rudiment fills: (start tick, [(t, dur, accent, grace)], roll)
-def _s(t0, n, art_first=""):          # n sixteenths from t0
-    return [(t0 + 3 * k, 3, art_first if k == 0 else "", 0) for k in range(n)]
+# ------------------------------------------------------------------ rudiment fills: (start tick, [(t, dur, accent, grace, sticking)], roll)
+# stickings follow the standard rudiment charts (starting on the left so that the accent lands on the right hand where possible)
+def _s(t0, n, stk, art_first=""):          # n sixteenths from t0, one sticking letter each
+    return [(t0 + 3 * k, 3, art_first if k == 0 else "", 0, stk[k]) for k in range(n)]
 
 def rud_fill(name, T, comp):
     """-> (start_tick, hits, roll) for the end of a bar of T ticks, or None if the figure does not fit this bar"""
     if comp and T == 36:     # 6/8: two dotted-quarter groups
-        return {"buzz": (18, [(18, 18, ">", 0)], True), "flam": (18, [(18, 6, "", 1), (24, 6, "", 0), (30, 6, ">", 1)], False),
-                "drag": (18, [(18, 6, "", 0), (24, 6, "", 0), (30, 6, ">", 2)], False), "r5": (18, _s(18, 4) + [(30, 6, ">", 0)], False),
-                "r7": (12, _s(12, 6) + [(30, 6, ">", 0)], False), "r9": (6, _s(6, 8) + [(30, 6, ">", 0)], False),
-                "flamtap": (18, [(18, 6, "", 1), (24, 6, "", 0), (30, 6, "", 1)], False), "para": (18, [(18, 6, ">", 0), (24, 6, "", 0), (30, 6, "", 0)], False)}.get(name)
+        return {"buzz": (18, [(18, 18, ">", 0, "")], True), "flam": (18, [(18, 6, "", 1, "R"), (24, 6, "", 0, "L"), (30, 6, ">", 1, "R")], False),
+                "drag": (18, [(18, 6, "", 0, "R"), (24, 6, "", 0, "L"), (30, 6, ">", 2, "R")], False), "r5": (18, _s(18, 4, "LLRR") + [(30, 6, ">", 0, "L")], False),
+                "r7": (12, _s(12, 6, "LLRRLL") + [(30, 6, ">", 0, "R")], False), "r9": (6, _s(6, 8, "LLRRLLRR") + [(30, 6, ">", 0, "L")], False),
+                "flamtap": (18, [(18, 6, "", 1, "R"), (24, 6, "", 0, "L"), (30, 6, "", 1, "L")], False), "para": (18, [(18, 6, ">", 0, "R"), (24, 6, "", 0, "L"), (30, 6, "", 0, "R")], False)}.get(name)
     if T == 48:
-        return {"buzz": (24, [(24, 24, ">", 0)], True), "flam": (24, [(24, 12, "", 1), (36, 12, ">", 1)], False),
-                "drag": (24, [(24, 12, "", 0), (36, 12, ">", 2)], False), "r5": (24, _s(24, 4) + [(36, 12, ">", 0)], False),
-                "r7": (18, _s(18, 6) + [(36, 12, ">", 0)], False), "r9": (12, _s(12, 8) + [(36, 12, ">", 0)], False),
-                "flamtap": (24, [(24, 6, "", 1), (30, 6, "", 0), (36, 6, "", 1), (42, 6, "", 0)], False),
-                "para": (24, [(24, 3, ">", 0), (27, 3, "", 0), (30, 3, "", 0), (33, 3, "", 0), (36, 3, ">", 0), (39, 3, "", 0), (42, 3, "", 0), (45, 3, "", 0)], False)}.get(name)
+        return {"buzz": (24, [(24, 24, ">", 0, "")], True), "flam": (24, [(24, 12, "", 1, "R"), (36, 12, ">", 1, "L")], False),
+                "drag": (24, [(24, 12, "", 0, "R"), (36, 12, ">", 2, "L")], False), "r5": (24, _s(24, 4, "LLRR") + [(36, 12, ">", 0, "L")], False),
+                "r7": (18, _s(18, 6, "LLRRLL") + [(36, 12, ">", 0, "R")], False), "r9": (12, _s(12, 8, "LLRRLLRR") + [(36, 12, ">", 0, "L")], False),
+                "flamtap": (24, [(24, 6, "", 1, "R"), (30, 6, "", 0, "L"), (36, 6, "", 1, "L"), (42, 6, "", 0, "R")], False),
+                "para": (24, _s(24, 4, "RLRR", ">") + _s(36, 4, "LRLL", ">"), False)}.get(name)
     if T == 36:
-        return {"buzz": (12, [(12, 24, ">", 0)], True), "flam": (12, [(12, 12, "", 1), (24, 12, ">", 1)], False),
-                "drag": (12, [(12, 12, "", 0), (24, 12, ">", 2)], False), "r5": (12, _s(12, 4) + [(24, 12, ">", 0)], False),
-                "r7": (6, _s(6, 6) + [(24, 12, ">", 0)], False), "r9": (0, _s(0, 8) + [(24, 12, ">", 0)], False),
-                "flamtap": (12, [(12, 6, "", 1), (18, 6, "", 0), (24, 6, "", 1), (30, 6, "", 0)], False),
-                "para": (12, [(12, 3, ">", 0), (15, 3, "", 0), (18, 3, "", 0), (21, 3, "", 0), (24, 3, ">", 0), (27, 3, "", 0), (30, 3, "", 0), (33, 3, "", 0)], False)}.get(name)
+        return {"buzz": (12, [(12, 24, ">", 0, "")], True), "flam": (12, [(12, 12, "", 1, "R"), (24, 12, ">", 1, "L")], False),
+                "drag": (12, [(12, 12, "", 0, "R"), (24, 12, ">", 2, "L")], False), "r5": (12, _s(12, 4, "LLRR") + [(24, 12, ">", 0, "L")], False),
+                "r7": (6, _s(6, 6, "LLRRLL") + [(24, 12, ">", 0, "R")], False),
+                "flamtap": (12, [(12, 6, "", 1, "R"), (18, 6, "", 0, "L"), (24, 6, "", 1, "L"), (30, 6, "", 0, "R")], False),
+                "para": (12, _s(12, 4, "RLRR", ">") + _s(24, 4, "LRLL", ">"), False)}.get(name)
     if T == 24:
-        return {"buzz": (12, [(12, 12, ">", 0)], True), "flam": (12, [(12, 12, ">", 1)], False), "drag": (12, [(12, 12, ">", 2)], False),
-                "r5": (0, _s(0, 4) + [(12, 12, ">", 0)], False), "flamtap": (12, [(12, 6, "", 1), (18, 6, "", 0)], False),
-                "para": (0, [(0, 3, ">", 0), (3, 3, "", 0), (6, 3, "", 0), (9, 3, "", 0), (12, 3, ">", 0), (15, 3, "", 0), (18, 3, "", 0), (21, 3, "", 0)], False)}.get(name)
+        return {"buzz": (12, [(12, 12, ">", 0, "")], True), "flam": (12, [(12, 12, ">", 1, "R")], False), "drag": (12, [(12, 12, ">", 2, "R")], False),
+                "r5": (0, _s(0, 4, "LLRR") + [(12, 12, ">", 0, "L")], False), "flamtap": (12, [(12, 6, "", 1, "R"), (18, 6, "", 0, "L")], False),
+                "para": (0, _s(0, 4, "RLRR", ">") + _s(12, 4, "LRLL", ">"), False)}.get(name)
     return None
 
 def _label(plan, name, e):
+    """note that a rudiment was used (the focus note names the rudiments that really appear); no text is printed on the staff"""
     if name not in plan["seen"]:
-        plan["seen"].add(name); plan["used"].append(name); e.lbl = RUD[name][1]
+        plan["seen"].add(name); plan["used"].append(name)
 
 # ------------------------------------------------------------------ auxiliary percussion
 def aux_bar(c, style, spec, inst, plan, rng):
@@ -234,8 +236,8 @@ def perc_bar2(c, style, spec):
             t0, hits, rl = f
             kept = [e for e in out["sd"] if e.t + e.dur <= t0]
             first = True
-            for (t, d, a, g) in hits:
-                e = mkev(t, d, None, drum="sn", art=a, roll=rl, grace=g)
+            for (t, d, a, g, k) in hits:
+                e = mkev(t, d, None, drum="sn", art=a, roll=rl, grace=g, stk=k)
                 if first: _label(plan, r, e); first = False
                 kept.append(e)
             out["sd"] = sorted(kept, key=lambda e: e.t)

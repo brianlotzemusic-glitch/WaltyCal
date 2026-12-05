@@ -107,7 +107,7 @@ class Ev:
     t: int; dur: int; midi: int = None       # midi None = rest
     s: int = 0; a: int = 0
     tie: bool = False; art: str = ""; slur: str = ""; breath: bool = False
-    drum: str = ""; roll: bool = False; tag: str = ""; grace: int = 0; lbl: str = ""    # grace: 1 flam, 2 drag; lbl: rudiment name printed above; drum: 'sn','bd','cym' ; tag: 'strong' etc. for checks
+    drum: str = ""; roll: bool = False; tag: str = ""; grace: int = 0; lbl: str = ""; stk: str = ""    # grace: 1 flam, 2 drag; lbl: rudiment name printed above; drum: 'sn','bd','cym' ; tag: 'strong' etc. for checks
 
 @dataclass
 class BarCtx:
