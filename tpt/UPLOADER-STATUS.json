@@ -1,24 +1,13 @@
 {
-  "ran_at": "2026-12-05T01:30:25.611Z",
+  "ran_at": "2026-12-05T03:16:40.339Z",
   "published": [],
   "failed": [],
   "needs_login": false,
   "paused": false,
   "pending_before": [],
   "reupload": {
-    "ran_at": "2026-12-05T01:30:26.502Z",
-    "replaced": [
-      {
-        "item": "096-dmp2-projects-bundle",
-        "url": "https://www.teacherspayteachers.com/Product/Logic-Pro-Projects-Bundle-13-Music-Production-Projects-High-School-18559312",
-        "files": 6
-      },
-      {
-        "item": "099-holiday-logic-pro-project-pack-vol1",
-        "url": "https://www.teacherspayteachers.com/Product/Logic-Pro-Project-Pack-Volume-1-8-Music-Production-Projects-High-School-18568638",
-        "files": 6
-      }
-    ],
+    "ran_at": "2026-12-05T03:16:40.518Z",
+    "replaced": [],
     "failed": [],
     "waiting": [],
     "skipped": [
