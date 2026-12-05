@@ -1,0 +1,41 @@
+{
+  "price": "8.00",
+  "license_price": "8.00",
+  "tax_code": "Other Digital Goods - No Physical Media",
+  "grades": [
+    "9th-grade",
+    "10th-grade",
+    "11th-grade",
+    "12th-grade"
+  ],
+  "subjects": [
+    "Music",
+    "Music Composition",
+    "Computer Science - Technology"
+  ],
+  "tags": [
+    "Martin Luther King Day",
+    "Winter",
+    "Project-based Learning",
+    "Projects",
+    "Career and Technical Education",
+    "Activities"
+  ],
+  "formats": [
+    "PDF"
+  ],
+  "pages": 45,
+  "zip_contents": [
+    "voices-of-change-spoken-word.pdf",
+    "voices-of-change-spoken-word-intro-deck.pptx",
+    "voices-of-change-spoken-word-intro-deck.pdf"
+  ],
+  "files": {
+    "product": "voices-of-change-spoken-word.zip",
+    "preview": "voices-of-change-spoken-word-PREVIEW.pdf",
+    "thumb1": "cover.png",
+    "thumb2": "preview-1.png",
+    "thumb3": "preview-2.png",
+    "thumb4": "preview-3.png"
+  }
+}

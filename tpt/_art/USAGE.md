@@ -45,3 +45,4 @@
 2026-11-29 | 097 | hero.png (no-tech-music-sub-plan-how-a-song-gets-made)
 2026-11-29 | 098 | hero.png (write-a-holiday-song)
 2026-11-30 | 101 | hero.png (kwanzaa-celebration-groove)
+2026-12-05 | 114 | hero.png (microphone)
