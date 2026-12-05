@@ -3,6 +3,7 @@ import dataclasses
 from dataclasses import dataclass, field
 from core import *
 from compose import *
+from drums import perc_bar2, make_plan
 
 DEFAULT_WIN = {1: dict(bass=(37, 46), h2=(53, 60), h1=(60, 67)), 2: dict(bass=(38, 49), h2=(45, 59), h1=(52, 68)),
                3: dict(bass=(31, 52), h2=(43, 60), h1=(50, 70)), 4: dict(bass=(29, 52), h2=(41, 62), h1=(48, 72))}
@@ -51,12 +52,12 @@ class Piece:
 class Built:
     piece: Piece; bars: list; slots: list; voices: dict; secs: list; nct: set = field(default_factory=set)
 
-VOICES = ["mel", "ctr", "h1", "h2", "bass", "mal", "sd", "bd", "tp"]
+VOICES = ["mel", "ctr", "h1", "h2", "bass", "mal", "sd", "bd", "tp", "ax"]
 
 def build(piece):
     bars, slots, secs = [], [], []
     voices = {v: [] for v in VOICES}
-    n = 0; prev_key = prev_meter = None; letter = 0
+    plan = make_plan(piece); n = 0; prev_key = prev_meter = None; letter = 0
     for si, sec in enumerate(piece.sections):
         key, meter = key_of(sec.key), meter_of(sec.meter)
         cxs = []
@@ -88,9 +89,9 @@ def build(piece):
             c = Ctx(cx, bs, win, {"comp": sec.comp, "first": si == 0}, i, sec.bars); c.last_of_piece = (si == len(piece.sections) - 1 and i == sec.bars - 1)
             acc = STYLES[sec.style](c, mel[i])
             pspec = {k: ([x + cxs[0].n - 1 for x in v] if isinstance(v, list) else v) for k, v in sec.perc.items()}
-            pb = perc_bar(c, sec.style, pspec)
+            pspec.update(level=piece.level, si=si, plan=plan); pb = perc_bar2(c, sec.style, pspec)
             for v in ("h1", "h2", "bass"): gen[v].append(fill(acc.get(v, []), cx.meter.ticks, f"{who} {v} bar {cx.n}"))
-            for v in ("sd", "bd", "tp"): gen[v].append(fill(pb.get(v, []), cx.meter.ticks, f"{who} {v} bar {cx.n}"))
+            for v in ("sd", "bd", "tp", "ax"): gen[v].append(fill(pb.get(v, []), cx.meter.ticks, f"{who} {v} bar {cx.n}"))
             gen["mal"].append(fill(mal_bar(c, sec.style), cx.meter.ticks, f"{who} mallets bar {cx.n}"))
             if sec.ctr_auto: gen["ctr"].append(fill(counter_bar(c, mel[i], ctr_state), cx.meter.ticks, f"{who} counter bar {cx.n}"))
         for v in ("h1", "h2", "bass"):
@@ -100,7 +101,7 @@ def build(piece):
         if not sec.ctr_auto: gen["ctr"] = parse_bars(sec.ctr, cxs, sec.regs.get("ctr", sec.reg), who + " ctr") if sec.ctr else [[Ev(0, cx.meter.ticks)] for cx in cxs]
         for v in VOICES: voices[v] += gen[v]
         secs.append((sec, cxs[0].n, cxs[-1].n, win))
-    for v in ("h1", "h2", "bass", "mel", "ctr", "mal", "sd", "bd", "tp"):
+    for v in ("h1", "h2", "bass", "mel", "ctr", "mal", "sd", "bd", "tp", "ax"):
         voices[v] = [split_writable(bar) for bar in voices[v]]
     b = Built(piece, bars, slots, voices, secs)
     b.nct = {(cx.n, e.t) for bi, cx in enumerate(bars) for e in voices['mel'][bi] if e.tag == 'nct'}

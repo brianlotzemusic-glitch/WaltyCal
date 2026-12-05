@@ -140,6 +140,7 @@ def c_playing(built, asg):
     bad = []; y = built.piece.year; n = len(built.bars)
     min_share = {1: 0.5, 2: 0.55, 3: 0.6, 4: 0.6}[y]; max_rest = {1: 8, 2: 8, 3: 10, 4: 12}[y]
     for p in PARTS:
+        if p.name == "Auxiliary Percussion": continue
         bars = part_bars(built, p, asg); play = [any(e.w is not None or e.drum for e in b) for b in bars]
         share = sum(play) / n; run = best = 0
         for x in play: run = 0 if x else run + 1; best = max(best, run)
@@ -150,7 +151,7 @@ def c_playing(built, asg):
 def c_percussion(built, asg):
     """the drum parts must not be one bar repeated: enough different bar patterns, and never more than 3 identical bars in a row (drums that play 12+ bars)"""
     bad = []
-    for nm in ("Snare Drum / Aux", "Bass Drum / Aux"):
+    for nm in ("Snare Drum", "Bass Drum"):
         bars = part_bars(built, PART[nm], asg); pats = [tuple((e.t, e.dur, e.drum, e.art, e.roll) for e in b if e.drum) for b in bars]
         play = [p for p in pats if p]
         if len(play) < 12: continue

@@ -7,7 +7,7 @@ from build import *
 @dataclass
 class PE:                      # one engraved event of a part (written pitch)
     t: int; dur: int; w: int = None; letter: int = 0; alter: int = 0
-    tie: bool = False; art: str = ""; slur: str = ""; breath: bool = False; drum: str = ""; roll: bool = False; concert: int = None
+    tie: bool = False; art: str = ""; slur: str = ""; breath: bool = False; drum: str = ""; roll: bool = False; concert: int = None; grace: int = 0; lbl: str = ""
 
 SHIFTS = (-36, -24, -12, 0, 12, 24, 36)
 
@@ -18,8 +18,9 @@ def assign_all(built):
     for si, (sec, b0, b1, win) in enumerate(built.secs):
         plan = built.piece.plans[sec.plan]
         for p in PARTS:
-            if p.name in ("Snare Drum / Aux", "Bass Drum / Aux"): out[(p.name, si)] = ("sd" if p.name.startswith("Snare") else "bd", 0); continue
+            if p.name in ("Snare Drum", "Bass Drum"): out[(p.name, si)] = ("sd" if p.name.startswith("Snare") else "bd", 0); continue
             if p.name == "Timpani": out[(p.name, si)] = ("tp", 0); continue
+            if p.name == "Auxiliary Percussion": out[(p.name, si)] = ("ax", 0); continue
             role = plan.get(p.name, "-")
             if role == "-": out[(p.name, si)] = None; continue
             notes = [e.midi for bar in built.voices[role][b0 - 1:b1] for e in bar if e.midi is not None]
@@ -41,7 +42,7 @@ def part_bars(built, part, asg, concert_view=False):
         voice, shift = a; out = []
         for e in built.voices[voice][bi]:
             if e.drum:
-                out.append(PE(e.t, e.dur, drum=e.drum, art=e.art, roll=e.roll)); continue
+                out.append(PE(e.t, e.dur, drum=e.drum, art=e.art, roll=e.roll, grace=e.grace, lbl=e.lbl)); continue
             if e.midi is None: out.append(PE(e.t, e.dur)); continue
             if concert_view or not part.keysig:
                 key = cx.key; w = e.midi + shift + (0 if (concert_view or part.semis == 0) else part.semis)
@@ -117,9 +118,11 @@ def ly_events(evs, cx, drum_staff, dyn_pending, extra):
         d = _dur(e.dur, trip)
         if drum_staff:
             if e.w is None and not e.drum: return f"r{d}"
-            _m = {"sn": "sn", "rim": "ss", "bd": "bd", "cym": "cymc", "cymr": "cymr"}; _n = [_m[x] for x in e.drum.split("+")]
+            _m = {"sn": "sn", "rim": "ss", "bd": "bd", "cym": "cymc", "cymr": "cymr", "tri": "tri", "tamb": "tamb", "mar": "mar", "wbh": "wbh"}; _n = [_m[x] for x in e.drum.split("+")]
             name = _n[0] if len(_n) == 1 else "<" + " ".join(_n) + ">"
-            s = f"{name}{d}" + (":32" if e.roll else "") + ("~" if e.tie else "") + (ART[e.art] if e.art else "") + attach()
+            pre = "\\acciaccatura sn8 " if e.grace == 1 else "\\grace { sn32 sn32 } " if e.grace == 2 else ""
+            lab = f'^\\markup {{ \\tiny \\bold "{e.lbl}" }}' if e.lbl else ""
+            s = pre + f"{name}{d}" + (":32" if e.roll else "") + ("~" if e.tie else "") + (ART[e.art] if e.art else "") + lab + attach()
             return s
         if e.w is None: return f"r{d}"
         s = lily_pitch(e.letter, e.alter, e.w) + d
@@ -193,7 +196,7 @@ def esc(s): return s.replace('"', "'")
 PARTS_PAPER = r"""
 \paper { paper-width = 8.5\in paper-height = 11\in left-margin = 0.55\in right-margin = 0.55\in top-margin = 0.45\in bottom-margin = 0.5\in
   indent = 0 ragged-right = ##f ragged-bottom = ##t ragged-last-bottom = ##t page-breaking = #ly:minimal-breaking
-  system-system-spacing = #'((basic-distance . 13.5) (minimum-distance . 9) (padding . 2) (stretchability . 3))
+  system-system-spacing = #'((basic-distance . 16) (minimum-distance . 11) (padding . 3) (stretchability . 3))
   score-system-spacing = #'((basic-distance . 12) (minimum-distance . 9) (padding . 2) (stretchability . 0))
   markup-system-spacing = #'((basic-distance . 6) (minimum-distance . 4) (padding . 1) (stretchability . 0))
   score-markup-spacing = #'((basic-distance . 9) (minimum-distance . 6) (padding . 1) (stretchability . 0))
@@ -207,9 +210,12 @@ PARTS_PAPER = r"""
   oddFooterMarkup = \markup { \fill-line { \fontsize #-3 \fromproperty #'header:footer } }
   evenFooterMarkup = \markup { \fill-line { \fontsize #-3 \fromproperty #'header:footer } } }
 \layout { \context { \Score \override BarNumber.break-visibility = #end-of-line-invisible barNumberVisibility = #all-bar-numbers-visible
-    \override BarNumber.font-size = #-3 \override RehearsalMark.stencil = #(make-stencil-boxer 0.1 0.8 ly:text-interface::print)
-    \override RehearsalMark.font-size = #1 \override MultiMeasureRest.expand-limit = #1 \override MetronomeMark.padding = #1.2
-    \override RehearsalMark.padding = #0.8 \override StaffGrouper.staff-staff-spacing.basic-distance = #7 \override StaffGrouper.staff-staff-spacing.minimum-distance = #5 \override StaffGrouper.staff-staff-spacing.padding = #0.5 }
+    \override BarNumber.font-size = #-3 \override BarNumber.padding = #1.4 \override RehearsalMark.stencil = #(make-stencil-boxer 0.1 0.8 ly:text-interface::print)
+    \override RehearsalMark.font-size = #1 \override MultiMeasureRest.expand-limit = #2 \override MetronomeMark.padding = #1.8 \override MetronomeMark.outside-staff-padding = #1.2
+    \override RehearsalMark.padding = #2.0 \override RehearsalMark.outside-staff-padding = #1.4 \override TextScript.padding = #1.4 \override TextScript.outside-staff-padding = #1.0
+    \override Script.padding = #0.9
+    \override StaffGrouper.staff-staff-spacing.basic-distance = #7 \override StaffGrouper.staff-staff-spacing.minimum-distance = #5 \override StaffGrouper.staff-staff-spacing.padding = #0.5 }
+  \context { \Voice \override DynamicLineSpanner.staff-padding = #3.2 \override DynamicLineSpanner.outside-staff-padding = #1.0 }
   \context { \Staff \override TimeSignature.break-align-anchor-alignment = #CENTER } }
 """
 
@@ -242,7 +248,7 @@ def merge_percussion(built, sd_part, bd_part, asg):
     for bi, cx in enumerate(built.bars):
         T = cx.meter.ticks; up = {}; dn = {}
         for e in sd_bars[bi]:
-            if e.drum: up.setdefault(e.t, {"n": [], "d": [], "art": "", "roll": False}); u = up[e.t]; u["n"].append(e.drum); u["d"].append(e.dur); u["art"] = u["art"] or e.art; u["roll"] = u["roll"] or e.roll
+            if e.drum: up.setdefault(e.t, {"n": [], "d": [], "art": "", "roll": False}); u = up[e.t]; u["n"].append(e.drum); u["d"].append(e.dur); u["art"] = u["art"] or e.art; u["roll"] = u["roll"] or e.roll; u["grace"] = e.grace; u["lbl"] = e.lbl
         for e in bd_bars[bi]:
             if not e.drum: continue
             for nm in e.drum.split("+"):
@@ -257,7 +263,7 @@ def merge_percussion(built, sd_part, bd_part, asg):
                 if isinstance(h, PE): d, ev = min(h.dur, nxt - ht), h; ev = PE(ht, d, drum=h.drum, art=h.art)
                 else:
                     d = max(h["d"]) if h["roll"] else min(h["d"]); d = min(d, nxt - ht)
-                    ev = PE(ht, d, drum="+".join(sorted(set(h["n"]), key=lambda x: ["sn", "rim", "cym", "cymr"].index(x) if x in ("sn", "rim", "cym", "cymr") else 9)), art=h["art"], roll=h["roll"])
+                    ev = PE(ht, d, drum="+".join(sorted(set(h["n"]), key=lambda x: ["sn", "rim", "cym", "cymr"].index(x) if x in ("sn", "rim", "cym", "cymr") else 9)), art=h["art"], roll=h["roll"], grace=h.get("grace", 0), lbl=h.get("lbl", ""))
                 if ht > t: out.append(PE(t, ht - t))
                 out.append(ev); t = ht + d
             if t < T: out.append(PE(t, T - t))
@@ -277,12 +283,21 @@ def _drum_pair_staff(built, sd_part, bd_part, asg, name="", with_marks=True):
         if "R1*" in u.split("|")[0] and "R1*" in d.split("|")[0]: d = re.sub(r"R1\*(\d+/\d+)", r"s1*\1", d)       # both voices rest: one multi-measure rest, the lower voice spaces
         bars2.append(d)
     w = f"\\override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table {PAIRSTYLE})" + (f' instrumentName = "{name}"' if name else "")
-    return (f"\\new DrumStaff \\with {{ {w} }} << \\new DrumVoice {{ \\voiceOne \\drummode {{ \\compressMMRests " + "\n  ".join(up) + "\n \\bar \"|.\" } } "
-            f"\\new DrumVoice {{ \\voiceTwo \\drummode {{ " + "\n  ".join(bars2) + "\n \\bar \"|.\" } } >>")
+    return (f"\\new DrumStaff \\with {{ {w} }} << \\new DrumVoice {{ \\voiceOne \\override Rest.staff-position = #2 \\override MultiMeasureRest.staff-position = #2 \\override DynamicLineSpanner.direction = #DOWN \\drummode {{ \\compressMMRests " + "\n  ".join(up) + "\n \\bar \"|.\" } } "
+            f"\\new DrumVoice {{ \\voiceTwo \\override Rest.staff-position = #-2 \\override MultiMeasureRest.staff-position = #-2 \\drummode {{ " + "\n  ".join(bars2) + "\n \\bar \"|.\" } } >>")
 
-COMBINED = "Snare Drum / Aux"        # the snare and bass drum/cymbals are one player's book: two staves in one system
+AXSTYLE = "'((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))"
+AUXNAME = "Auxiliary Percussion"
 
-def part_ly(builts, assigns, part, year_staff=14.5, per_page=2):
+def _aux_staff(built, part, asg, name="", with_marks=True):
+    """auxiliary percussion: one line, the instrument named above its first note"""
+    music = staff_music(built, part, part_bars(built, part, asg), False, with_marks, True, "ax", False)
+    w = f"\\override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table {AXSTYLE})" + (f' instrumentName = "{name}"' if name else "")
+    return f"\\new DrumStaff \\with {{ {w} }} \\drummode {{ \\compressMMRests {music}\n \\bar \"|.\" }}"
+
+COMBINED = "Snare Drum"        # the snare and bass drum are one player's book: two voices on one staff
+
+def part_ly(builts, assigns, part, year_staff=14.5, per_page=2, tight=()):
     """one LilyPond file: the part book. Each page holds `per_page` examples (one bookpart per page); a new school year starts a new page.
     The snare part is engraved together with the bass drum / cymbals part as one two-staff book."""
     if part.name == COMBINED: year_staff = 14
@@ -292,12 +307,15 @@ def part_ly(builts, assigns, part, year_staff=14.5, per_page=2):
         if cur and (len(cur) == per_page or cur[0][0].piece.book != built.piece.book): pages.append(cur); cur = []
         cur.append((built, asg))
     if cur: pages.append(cur)
-    title = "Snare Drum, Bass Drum & Aux Percussion" if part.name == COMBINED else instrument_markup(part.name)
-    for pg in pages:
+    title = "Snare Drum & Bass Drum" if part.name == COMBINED else instrument_markup(part.name)
+    TIGHT = "\\paper { system-system-spacing = #'((basic-distance . 11.5) (minimum-distance . 8) (padding . 1.5) (stretchability . 1)) }"
+    for pi, pg in enumerate(pages):
         scores = []
         for built, asg in pg:
             if part.name == COMBINED:
-                staff = _drum_pair_staff(built, part, PART["Bass Drum / Aux"], asg)
+                staff = _drum_pair_staff(built, part, PART["Bass Drum"], asg)
+            elif part.name == AUXNAME:
+                staff = _aux_staff(built, part, asg)
             else:
                 bars = part_bars(built, part, asg); apply_breaths(bars, plan_breaths(built, asg).get(part.name, set()))
                 if part.name == "Timpani" or part.kind != "p" or part.name.startswith("Mallets"):
@@ -305,7 +323,7 @@ def part_ly(builts, assigns, part, year_staff=14.5, per_page=2):
                     staff = f"\\new Staff {{ \\clef {part.clef} \\compressMMRests {music}\n \\bar \"|.\" }}"
             scores.append(f"\\score {{ {_score_header(built, part)} {staff}\n }}")
         y = pg[0][0].piece.book or ('Year ' + str(pg[0][0].piece.year))
-        s.append(f"\\bookpart {{ {_bookpart_header(pg[0][0], title + ' — The Daily Read: ' + str(y), FOOTER)}\n" + "\n".join(scores) + " }\n")
+        s.append(f"\\bookpart {{ {TIGHT if pi in tight else ''} {_bookpart_header(pg[0][0], title + ' — The Daily Read: ' + str(y), FOOTER)}\n" + "\n".join(scores) + " }\n")
     return "\n".join(s)
 
 SCORE_PAPER = r"""
@@ -318,7 +336,7 @@ SCORE_PAPER = r"""
   evenFooterMarkup = \markup { \fill-line { \fontsize #-2 \fromproperty #'header:footer } } }
 \layout { \context { \Score \override BarNumber.break-visibility = #end-of-line-invisible barNumberVisibility = #all-bar-numbers-visible
     \override BarNumber.font-size = #-3 \override RehearsalMark.stencil = #(make-stencil-boxer 0.1 0.8 ly:text-interface::print)
-    \override RehearsalMark.font-size = #1 \override MetronomeMark.padding = #1.0 \override StaffGrouper.staff-staff-spacing.basic-distance = #6.2
+    \override RehearsalMark.font-size = #1 \override MultiMeasureRest.expand-limit = #2 \override MetronomeMark.padding = #1.4 \override RehearsalMark.padding = #1.4 \override StaffGrouper.staff-staff-spacing.basic-distance = #6.2
     \override StaffGrouper.staff-staff-spacing.minimum-distance = #5 \override StaffGrouper.staff-staff-spacing.padding = #0.5 }
   \context { \Staff \override TimeSignature.break-align-anchor-alignment = #CENTER } }
 """
@@ -335,8 +353,10 @@ def score_ly(builts, assigns, staff_size=8.2):
             for nm in grp:
                 part = PART[nm]; bars = part_bars(built, part, asg, concert_view=True)
                 if nm.startswith("Bass Drum"): continue                       # shares the snare's staff
+                if nm == AUXNAME:
+                    staves.append(_aux_staff(built, part, asg, "Aux.", False)); first = False; continue
                 if nm.startswith("Snare"):
-                    staves.append(_drum_pair_staff(built, part, PART["Bass Drum / Aux"], asg, "S.D./B.D./Aux", False)); first = False; continue
+                    staves.append(_drum_pair_staff(built, part, PART["Bass Drum"], asg, "S.D./B.D.", False)); first = False; continue
                 kind = None
                 music = staff_music(built, part, bars, True, first, False, kind)
                 name = f'instrumentName = "{part.name if len(part.name) < 22 else part.short}" shortInstrumentName = "{part.short}"'

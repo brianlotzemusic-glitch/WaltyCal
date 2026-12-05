@@ -107,7 +107,7 @@ class Ev:
     t: int; dur: int; midi: int = None       # midi None = rest
     s: int = 0; a: int = 0
     tie: bool = False; art: str = ""; slur: str = ""; breath: bool = False
-    drum: str = ""; roll: bool = False; tag: str = ""    # drum: 'sn','bd','cym' ; tag: 'strong' etc. for checks
+    drum: str = ""; roll: bool = False; tag: str = ""; grace: int = 0; lbl: str = ""    # grace: 1 flam, 2 drag; lbl: rudiment name printed above; drum: 'sn','bd','cym' ; tag: 'strong' etc. for checks
 
 @dataclass
 class BarCtx:
@@ -151,8 +151,9 @@ PARTS = [
  Part("Euphonium (treble clef, Bb)", "Euph. TC", "treble", 8, 14, "b", 52, _r(y1=("F3", "Bb4"), y2=("Bb2", "C5"), y3=("Bb2", "Eb5"), y4=("E2", "F5")), family="Euphonium", num=0),
  Part("Tuba", "Tuba", "bass", 0, 0, "b", 40, _r(y1=("Bb1", "F3"), y2=("F1", "G3"), y3=("Eb1", "Bb3"), y4=("D1", "C4")), family="Tuba", num=0),
  Part("String Bass", "Bass", "bass", 7, 12, "w", 40, _r(y1=("E2", "C4"), y2=("E2", "D4"), y3=("E2", "F4"), y4=("E2", "A4")), family="String Bass", num=0),
- Part("Snare Drum / Aux", "S.D.", "perc", 0, 0, "p", 0, {}, keysig=False),
- Part("Bass Drum / Aux", "B.D./Aux", "perc", 0, 0, "p", 0, {}, keysig=False),
+ Part("Snare Drum", "S.D.", "perc", 0, 0, "p", 0, {}, keysig=False),
+ Part("Bass Drum", "B.D.", "perc", 0, 0, "p", 0, {}, keysig=False),
+ Part("Auxiliary Percussion", "Aux.", "perc", 0, 0, "p", 0, {}, keysig=False),
  Part("Timpani", "Timp.", "bass", 0, 0, "p", 46, _r(y1=("F2", "F3"), y2=("D2", "A3"), y3=("D2", "A3"), y4=("D2", "A3")), keysig=False),
  Part("Mallets (bells / xylophone)", "Mal.", "treble", 0, 0, "p", 79, _r(y1=("C4", "A5"), y2=("C4", "C6"), y3=("C4", "C6"), y4=("C4", "C6"))),
 ]
@@ -190,7 +191,7 @@ SCORE_ORDER = [["Flute 1", "Flute 2", "Oboe 1", "Oboe 2", "Bassoon 1", "Bassoon 
                 "Alto Saxophone 1", "Alto Saxophone 2", "Tenor Saxophone", "Baritone Saxophone"],
                ["Trumpet in Bb 1", "Trumpet in Bb 2", "Trumpet in Bb 3", "Horn in F 1", "Horn in F 2", "Trombone 1", "Trombone 2", "Trombone 3",
                 "Euphonium (bass clef)", "Euphonium (treble clef, Bb)", "Tuba", "String Bass"],
-               ["Timpani", "Mallets (bells / xylophone)", "Snare Drum / Aux", "Bass Drum / Aux"]]
+               ["Timpani", "Mallets (bells / xylophone)", "Snare Drum", "Bass Drum", "Auxiliary Percussion"]]
 
 # ------------------------------------------------------------------ rhythm / pitch tokens
 _D = {"w": 48, "h": 24, "q": 12, "e": 6, "s": 3, "t": 4, "T": 8}

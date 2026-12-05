@@ -15,7 +15,7 @@ PROG = {"Flute": 73, "Oboe": 68, "Bassoon": 70, "Clarinet": 71, "Bass Clarinet":
 SKIP = {"Euphonium (treble clef, Bb)"}                 # same player and same sound as the bass-clef part
 CHAN = {}                                               # channel per program (clarinet and bass clarinet share one)
 VEL = {"pp": 45, "p": 58, "mp": 70, "mf": 82, "f": 96, "ff": 112}
-DRUM = {"sn": 38, "rim": 37, "bd": 36, "cym": 49, "cymr": 51}
+DRUM = {"sn": 38, "rim": 37, "bd": 36, "cym": 49, "cymr": 51, "tri": 81, "tamb": 54, "mar": 70, "wbh": 76}
 
 def vlq(n):
     b = [n & 0x7F]; n >>= 7
@@ -64,7 +64,7 @@ def render(built, asg, path):
     chunks = [track(meta)]; vel = bar_velocities(built)
     for p in PARTS:
         if p.name in SKIP: continue
-        drums = p.name.startswith(("Snare", "Bass Drum")); ev = []
+        drums = p.name.startswith(("Snare", "Bass Drum", "Auxiliary")); ev = []
         if drums: ch = 9
         else:
             prog = PROG[p.family or p.name]
@@ -81,6 +81,7 @@ def render(built, asg, path):
                 v = vel[bi] + (14 if ">" in e.art or "^" in e.art else 0)
                 if e.drum:
                     for pitch in [DRUM[x] for x in e.drum.split("+")]:
+                        for g in range(e.grace): notes.append([max(0, t0 - (e.grace - g) * 3), 2, pitch, max(30, v - 28)])
                         if e.roll:
                             for k in range(0, d, 3 * K): notes.append([t0 + k, 3 * K, pitch, max(30, v - 20)])
                         else: notes.append([t0, d, pitch, v])

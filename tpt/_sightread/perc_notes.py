@@ -50,7 +50,7 @@ NOTES = {
   timp="Strike the first note of each group in the 7/8 (2+2+3), tuned to the tonic or dominant, and retune for the finale's key before you reach it. Keep the strokes tight in the 7/8 and long and warm in the 5/4.",
   mal="You outline the groups of the odd meters with a broken-chord ostinato: strong on the first note of each group in 7/8 (2+2+3) and 5/4 (3+2), softer between. In the finale the pattern becomes a bright, steady march sparkle."),
 }
-KEY = {"Snare Drum / Aux": "snd", "Bass Drum / Aux": "snd", "Timpani": "timp", "Mallets (bells / xylophone)": "mal"}
+KEY = {"Snare Drum": "snd", "Bass Drum": "snd", "Timpani": "timp", "Mallets (bells / xylophone)": "mal"}
 TITLE_KEY = {"First Light": (1, 1), "Harvest Waltz": (1, 25), "Parade Ground": (1, 50), "Blue Lantern": (1, 75), "Harbor Lights": (1, 100),
              "Latin groove": (2, 60), "Pop-rock anthem": (3, 80), "Crossroads": (4, 100)}
 def note_for(piece, part_name, default):
@@ -91,6 +91,9 @@ STYLE_NOTES = {
   mal="Sparkling figures that grow with the band; keep them even and bright through the loud ending."),
 }
 def note_for(piece, part_name, default):
+    if piece.title.startswith("Foundation") and part_name in ("Snare Drum", "Bass Drum", "Auxiliary Percussion"):
+        from drums import drum_note
+        return drum_note(piece, "aux" if part_name.startswith("Aux") else "snd")
     key = TITLE_KEY.get(piece.title)
     if key is None and piece.title.startswith("Foundation"): return STYLE_NOTES.get(piece.style, NOTES[(1, 1)]).get(KEY.get(part_name), default)
     return NOTES.get(key, {}).get(KEY.get(part_name), default)
