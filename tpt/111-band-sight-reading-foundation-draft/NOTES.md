@@ -7,5 +7,10 @@ returned exactly, climbing by sequence to the climax in phrase three, half close
 strong-beat tune note is a chord tone, with fixed cadences (full at 8 and 32, half at 16 and 24). The 2nd and 3rd parts, the bass line, percussion and mallets are generated from that same data, roles rotate between phrases, and dynamics and tempo follow the phrases.
 Each candidate passes every automatic check (ranges per Level, 30-part independence, voice leading, clashes, percussion variety, layout); of about 14 valid candidates per example the most singable (fewest leaps, one clear climax) is kept.
 
+**Version 2 (after the owner said the writing was too homorhythmic).** Each phrase now has its own texture and orchestration, and the tune changes hands: woodwinds, then brass, then the whole band, with the second and third players taking the tune in rotated phrases.
+Textures: oom-pah pulse (bass on 1 and 3, inner voices on 2 and 4), walking quarter-note bass under sustained inner voices, syncopated inner voices (quarter, half, quarter) over a half-note bass, inner voices trading half notes, and the full chorale only where it belongs (the broad closing phrase).
+A generated counter-melody moves where the tune holds still (quarters under long notes, longer notes under moving ones, mostly a third or sixth below the tune, never in parallel fifths or octaves with it). The mallets and percussion follow each texture.
+Six orchestration templates are cycled across the ten examples.
+
 **Honest limits.** All ten are chorale and folk-song style in 4/4 because that is what Level 1.5 to 1.65 allows (whole, half and quarter notes). Their architecture is the same, so they will feel related; variety grows in later steps (dotted rhythms, 3/4 and 2/4, minor keys, other styles).
-Nobody has listened to them yet: please listen to `audio/` and tell me which sound like music and which do not.
+Still not done: imitation and canon (the tune answered by another section a bar or two later), call-and-response inside a phrase, ostinato figures, non-chord (passing) tones in the counter-melody, and rhythmic variety beyond whole, half and quarter notes (Level 1.5 does not allow them yet). Nobody has listened to them yet: please listen to `audio/` and tell me which sound like music and which do not.

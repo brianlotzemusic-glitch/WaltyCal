@@ -44,3 +44,26 @@ def rotated(plan, k=1):
             rs = [plan[n] for n in names]; rs = rs[k % len(rs):] + rs[:k % len(rs)]
             for n, r in zip(names, rs): d[n] = r
     return d
+
+
+# ---- Level 1.5 phrase-level orchestration: the tune and the counter-melody move between woodwinds, brass and the whole band
+def _ctr(plan):
+    d = dict(plan); d["Alto Saxophone 1"] = "ctr"; d["Alto Saxophone 2"] = "h2"; d["Trombone 1"] = "ctr" if "Trombone 1" in d else None
+    if d.get("Trombone 1") is None: d.pop("Trombone 1", None)
+    d["Euphonium (bass clef)"] = "ctr"; d["Euphonium (treble clef, Bb)"] = "ctr"
+    return d
+TUTTI_C = _ctr(FULL_L1)
+WOODS_C = _ctr(SOFT_L1)
+for _n in ("Euphonium (bass clef)", "Euphonium (treble clef, Bb)"): WOODS_C.pop(_n, None)
+BRASS_C = build({"Bassoon": ["h2", "bass"], "Alto": [None, None], "Trumpet": ["mel", "h1", "h2"], "Horn": ["h1", "h2"], "Trombone": ["ctr", "h2", "bass"]},
+                dict(Tenor="h2", Bari="bass", Euph="ctr", EuphTC="ctr", Tuba="bass", Bass="bass", Mallets="mal"))
+FOUNDATION_PLANS = {"tutti": TUTTI_C, "woods": WOODS_C, "brass": BRASS_C, "tutti_r": rotated(TUTTI_C, 1), "woods_r": rotated(WOODS_C, 1), "brass_r": rotated(BRASS_C, 1)}
+
+def _noctr(plan):
+    """phrases without a counter-melody: the counter players take inner harmony lines instead"""
+    d = dict(plan)
+    for n, r in plan.items():
+        if r == "ctr": d[n] = "h1" if n in ("Alto Saxophone 1", "Trombone 1") else "h2"
+    return d
+for _k, _base in (("tutti", TUTTI_C), ("woods", WOODS_C), ("brass", BRASS_C)):
+    FOUNDATION_PLANS[_k + "_n"] = _noctr(_base); FOUNDATION_PLANS[_k + "_r_n"] = rotated(_noctr(_base), 1)

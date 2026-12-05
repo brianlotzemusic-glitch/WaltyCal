@@ -171,7 +171,10 @@ def bass_pitch(role, sl, nxt, win):
         return (up, sl.bass[1], sl.bass[2]) if up <= win[1] else sl.bass
     k = {"fifth": 2, "third": 1}.get(role)
     if k is not None:
-        pc, s, a = ch.tones[k]; return (_near(win, pc, anchor), s, a)
+        for kk in (k, 3 - k, 0):                                  # the requested tone, else the other one, else the root: whichever has a note inside the bass window
+            pc, s, a = ch.tones[kk]
+            if any(m % 12 == pc for m in range(win[0], win[1] + 1)): return (_near(win, pc, anchor), s, a)
+        return sl.bass
     if role == "app":                                    # diatonic step toward the next bass note
         tgt = nxt.bass[0] if nxt else anchor
         up = tgt > anchor
@@ -291,7 +294,53 @@ def st_latin(c, mel_bar):
         sl = c.slot(t); out["h1"].append(mkev(t, d, sl.h1, art="!")); out["h2"].append(mkev(t, d, sl.h2, art="!"))
     return out
 
-STYLES = {"homo": st_homo, "waltz": st_waltz, "march": st_march, "swing": st_swing, "jig": st_jig, "drive": st_drive, "rock": st_rock, "latin": st_latin}
+def _bass_walk(c):
+    """quarter-note walking bass: root, third or fifth, fifth or octave, approach note into the next chord"""
+    out = []
+    for q in range(c.ticks // 12):
+        t = q * 12; sl = c.slot(t); nxt = next((s2 for s2 in c.slots if s2.t0 > sl.t0), None) or c.slot(0)
+        role = "root" if (q == 0 or t == sl.t0) else ("third" if q == 1 and c.i % 2 == 0 else "fifth" if q in (1, 2) else "oct" if q == 2 else "app")
+        out.append(mkev(t, 12, bass_pitch(role, sl, nxt, c.win["bass"]), art="-"))
+    return out
+
+def st_pulse(c, mel_bar):
+    """oom-pah at half-note level: the bass on 1 and 3, the inner voices on 2 and 4"""
+    out = {"h1": [], "h2": [], "bass": []}
+    for t in range(0, c.ticks, 24):
+        sl = c.slot(t); out["bass"].append(mkev(t, 12, bass_pitch("root" if t == sl.t0 or t == 0 else "fifth", sl, None, c.win["bass"]), art="!"))
+    for t in range(12, c.ticks, 24):
+        sl = c.slot(t); out["h1"].append(mkev(t, 12, sl.h1, art="!")); out["h2"].append(mkev(t, 12, sl.h2, art="!"))
+    return out
+
+def st_walk(c, mel_bar):
+    """walking quarter-note bass under sustained inner voices"""
+    out = {"h1": [], "h2": [], "bass": _bass_walk(c)}
+    for sl in c.slots: out["h1"].append(mkev(sl.t0, sl.dur, sl.h1, art="-")); out["h2"].append(mkev(sl.t0, sl.dur, sl.h2, art="-"))
+    return out
+
+def st_sync(c, mel_bar):
+    """half-note bass, inner voices on the weak beats: quarter, half, quarter"""
+    out = {"h1": [], "h2": [], "bass": []}
+    for t in range(0, c.ticks, 24):
+        sl = c.slot(t); out["bass"].append(mkev(t, min(24, c.ticks - t), bass_pitch("root" if t == sl.t0 or t == 0 else "fifth", sl, None, c.win["bass"]), art="-"))
+    if c.ticks >= 48:
+        for (t, d) in ((0, 12), (12, 24), (36, 12)):
+            sl = c.slot(t); out["h1"].append(mkev(t, d, sl.h1, art="-")); out["h2"].append(mkev(t, d, sl.h2, art="-"))
+    else:
+        for sl in c.slots: out["h1"].append(mkev(sl.t0, sl.dur, sl.h1)); out["h2"].append(mkev(sl.t0, sl.dur, sl.h2))
+    return out
+
+def st_half(c, mel_bar):
+    """the inner voices take turns on half notes (h1 on 1 and 3, h2 on 2 and 4) over a whole-note bass"""
+    out = {"h1": [], "h2": [], "bass": []}
+    for sl in c.slots: out["bass"].append(mkev(sl.t0, sl.dur, sl.bass if False else bass_pitch("root", sl, None, c.win["bass"]), art="-"))
+    for t in range(0, c.ticks, 24):
+        sl = c.slot(t); out["h1"].append(mkev(t, min(24, c.ticks - t), sl.h1, art="-"))
+    for t in range(12, c.ticks, 24):
+        sl = c.slot(t); out["h2"].append(mkev(t, min(24, c.ticks - t), sl.h2, art="-"))
+    return out
+
+STYLES = {"pulse": st_pulse, "walk": st_walk, "sync": st_sync, "half": st_half, "homo": st_homo, "waltz": st_waltz, "march": st_march, "swing": st_swing, "jig": st_jig, "drive": st_drive, "rock": st_rock, "latin": st_latin}
 
 # ------------------------------------------------------------------ percussion (concert; timpani is pitched)
 def _timp_pitch(sl, win):
@@ -302,6 +351,8 @@ def _timp_pitch(sl, win):
     m = opts[0] if opts else None
     if m is None: return None
     s = pick[1]; return (m, s, 0)
+
+HL = ("homo", "pulse", "walk", "sync", "half")      # chorale-like textures share the quiet percussion writing
 
 def perc_bar(c, style, spec):
     """Phrase-aware percussion. Every style has several bar patterns (chosen by the bar's place in its 4-bar phrase), a fill at the end of each
@@ -383,7 +434,7 @@ def perc_bar(c, style, spec):
             elif pos == 3 and gi == 0 and len(gs) > 2: sd(t, 6, ">")
             t += g
         if pos == 2 and lv >= 2: low(gs[0], 6, "cymr", "-")
-    elif style == "homo":
+    elif style in HL:
         if spec.get("tp", True):
             for sl in c.slots:
                 if sl.t0 == 0 and (c.i % 2 == 0 or c.last): tp(sl.t0, min(sl.dur, 48), "-")
@@ -397,7 +448,7 @@ def perc_bar(c, style, spec):
             if T == 48: P([[(0, 24), (24, 24)], [(0, 12), (24, 12)], [(0, 24), (24, 12), (36, 12)], [(0, 48)]][pos], lambda t, d, a: low(t, d, "bd"))
             else: low(0, 24, "bd"); low(24, 24, "bd")
     # a crash where each new section begins, a fill at the end of each section (the author may add more)
-    if not rest and style != "homo":
+    if not rest and style not in HL:
         if newsec: crash = True
         if endsec and not c.last_of_piece and style in ("march", "rock", "latin", "swing", "jig", "waltz", "drive") and c.nb >= 8: fl = fl or pos == 3
     for t in sorted(bd_hits):
@@ -409,7 +460,7 @@ def perc_bar(c, style, spec):
         has_bd = any(e.t == 0 and "bd" in e.drum for e in out["bd"]); first = next((e for e in out["bd"] if e.t == 0), None)
         d0 = first.dur if first else 12
         out["bd"] = [e for e in out["bd"] if e.t != 0]
-        out["bd"].append(mkev(0, d0 if style != "homo" else 24, None, drum="bd+cym" if has_bd or style in ("march", "waltz", "rock", "latin", "jig", "drive", "swing") else "cym", art=">"))
+        out["bd"].append(mkev(0, d0 if style not in HL else 24, None, drum="bd+cym" if has_bd or style in ("march", "waltz", "rock", "latin", "jig", "drive", "swing") else "cym", art=">"))
         out["bd"].sort(key=lambda e: e.t)
     if fl and not rest:
         k = max(0, T - 24)
@@ -442,6 +493,14 @@ def mal_bar(c, style):
         for sl in c.slots:
             put(sl.t0, 12, 3 + (c.i % 2), "-")
             if sl.dur >= 36: put(sl.t0 + 24, 12, 2 + (c.i % 2), "-")
+    elif style == "pulse":
+        put(12, 12, 2 + (c.i % 2), "!"); put(36, 12, 3 - (c.i % 2), "!")
+    elif style == "walk":
+        for q in range(T // 12): put(q * 12, 12, q if c.i % 2 == 0 else 3 - q, "-")
+    elif style == "sync":
+        put(0, 12, 3, "!"); put(12, 24, 2, "-"); put(36, 12, 4, "!")
+    elif style == "half":
+        put(0, 24, 3, "-"); put(24, 24, 4 if c.i % 2 else 2, "-")
     elif style == "waltz":
         if c.i % 2 == 0: put(12, 12, 1, "!"); put(24, 12, 2, "!")
         else: put(12, 6, 0, "!"); put(18, 6, 1, "!"); put(24, 6, 2, "!"); put(30, 6, 1, "!")
@@ -466,3 +525,36 @@ def mal_bar(c, style):
             for j in range(g // 6): put(t + 6 * j, 6, gi + j + (pos % 2), ">" if j == 0 else "!")
             t += g
     return ev
+
+
+# ------------------------------------------------------------------ an auto-generated counter-melody that moves where the tune holds still
+CTR_WIN = (51, 58)
+def counter_bar(c, mel_bar, state):
+    """a line in a complementary rhythm to the tune (quarters under long notes, longer notes under moving ones), on chord tones of the current chord,
+    mostly a third or sixth under the tune, never in parallel fifths or octaves with it"""
+    T = c.ticks; quarters = T // 12
+    mel = [e for e in mel_bar if e.midi is not None]
+    longs = sum(1 for e in mel if e.dur >= 24); moving = sum(1 for e in mel if e.dur <= 12)
+    if quarters == 4:
+        if longs >= max(1, moving): pats = [[12, 12, 12, 12], [12, 12, 24], [24, 12, 12]]
+        else: pats = [[24, 24], [48], [24, 12, 12], [12, 12, 24]]
+        pat = pats[(c.i + (c.i // 4)) % len(pats)]
+    else: pat = [12] * quarters
+    def mel_at(t):
+        for e in mel:
+            if e.t <= t < e.t + e.dur: return e.midi
+        return mel[-1].midi if mel else 70
+    out, t = [], 0; prev = state.get("prev")
+    for d in pat:
+        sl = c.slot(t); m = mel_at(t); cands = _arp(sl, CTR_WIN)
+        if not cands: t += d; continue
+        def cost(p):
+            iv = (m - p[0]) % 12; k = 0
+            if prev is not None: k += abs(p[0] - prev) * 0.6
+            if iv in (0, 7): k += 8
+            if iv in (3, 4, 8, 9): k -= 2
+            if p[0] >= m: k += 6                        # stay under the tune
+            return k
+        p = min(cands, key=cost); out.append(mkev(t, d, p, art="-" if d >= 24 else "")); prev = p[0]; t += d
+    state["prev"] = prev
+    return out

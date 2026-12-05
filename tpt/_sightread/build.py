@@ -37,6 +37,7 @@ class Section:
     mark: bool = True
     comp: str = "alt"
     text: dict = field(default_factory=dict)       # {bar_in_section: 'dolce'} expression text above the staff
+    ctr_auto: bool = False                        # generate a counter-melody for the 'ctr' role
 
 @dataclass
 class Piece:
@@ -79,9 +80,9 @@ def build(piece):
                     sl = next(x for x in _ssl if x.bar == bn and x.t0 <= t < x.t0 + x.dur)
                     return (e.midi, e.midi % 12 in sl.chord.pcs)
             return None
-        voice_lead(ssl, mel_at, win, None, inversions=(sec.style == 'homo'))
+        voice_lead(ssl, mel_at, win, None, inversions=(sec.style in HL or piece.year == 1))
         slots += ssl
-        gen = {v: [] for v in VOICES}
+        gen = {v: [] for v in VOICES}; ctr_state = {}
         for i, cx in enumerate(cxs):
             bs = [s for s in ssl if s.bar == cx.n]
             c = Ctx(cx, bs, win, {"comp": sec.comp, "first": si == 0}, i, sec.bars); c.last_of_piece = (si == len(piece.sections) - 1 and i == sec.bars - 1)
@@ -91,14 +92,15 @@ def build(piece):
             for v in ("h1", "h2", "bass"): gen[v].append(fill(acc.get(v, []), cx.meter.ticks, f"{who} {v} bar {cx.n}"))
             for v in ("sd", "bd", "tp"): gen[v].append(fill(pb.get(v, []), cx.meter.ticks, f"{who} {v} bar {cx.n}"))
             gen["mal"].append(fill(mal_bar(c, sec.style), cx.meter.ticks, f"{who} mallets bar {cx.n}"))
+            if sec.ctr_auto: gen["ctr"].append(fill(counter_bar(c, mel[i], ctr_state), cx.meter.ticks, f"{who} counter bar {cx.n}"))
         for v in ("h1", "h2", "bass"):
             txt = getattr(sec, v)
             gen[v] = parse_bars(txt, cxs, sec.regs.get(v, sec.reg), f"{who} {v}") if txt else gen[v]
         gen["mel"] = mel
-        gen["ctr"] = parse_bars(sec.ctr, cxs, sec.regs.get("ctr", sec.reg), who + " ctr") if sec.ctr else [[Ev(0, cx.meter.ticks)] for cx in cxs]
+        if not sec.ctr_auto: gen["ctr"] = parse_bars(sec.ctr, cxs, sec.regs.get("ctr", sec.reg), who + " ctr") if sec.ctr else [[Ev(0, cx.meter.ticks)] for cx in cxs]
         for v in VOICES: voices[v] += gen[v]
         secs.append((sec, cxs[0].n, cxs[-1].n, win))
-    for v in ("h1", "h2", "bass", "mel", "mal", "sd", "bd", "tp"):
+    for v in ("h1", "h2", "bass", "mel", "ctr", "mal", "sd", "bd", "tp"):
         voices[v] = [split_writable(bar) for bar in voices[v]]
     b = Built(piece, bars, slots, voices, secs)
     b.nct = {(cx.n, e.t) for bi, cx in enumerate(bars) for e in voices['mel'][bi] if e.tag == 'nct'}
