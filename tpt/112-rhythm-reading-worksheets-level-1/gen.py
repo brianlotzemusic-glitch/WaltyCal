@@ -925,7 +925,7 @@ def mini_row(pid, it, lab, ans, fm, fam, wt, size, x, y, w, aid=None):
     wn = (f.bb[2] - f.bb[0]) * s
     ys = y + 3.6 * s + 0.5
     xl = x + 18
-    g, tx, ty = put(f, pid, xl, ys, s, (xl - 3, y + 0.5, wn + 6, 36), "pattern key")
+    g, tx, ty = put(f, pid, xl, ys, s, (xl - 3, y - 3.5, wn + 6, 44), "pattern key")
     out = [g, ftext(x + 8, ys + 3.2, lab, 9, OSW7, 700, "Oswald", "middle", fill="#444", cell=(x, y, 16, KRH), cls="kn", ident=pid)]
     avail = x + w - (xl + wn + 8) - 3
     sz = size
@@ -937,19 +937,19 @@ def mini_row(pid, it, lab, ans, fm, fam, wt, size, x, y, w, aid=None):
     sz = size
     while fm.w(ans, sz) > w - 22 and sz > 8.0:
         sz -= 0.25
-    h = ys + 2.1 * s + 11.5 - y
+    h = ys + 2.1 * s + 14 - y
     out.append(ftext(xl, ys + 2.1 * s + 9.5, ans, sz, fm, wt, fam, "start", cell=(x, y, w, h), cls="ka", ident=aid or pid))
-    return "".join(out), h + 1
+    return "".join(out), h
 
 
 def text_row(pid, lab, ans, fm, fam, wt, size, x, y, w):
     """Text-only key row: the answer as counts, syllables or letters (no drawing)."""
-    yb = y + 11.5
-    out = [ftext(x + 8, yb, lab, 9, OSW7, 700, "Oswald", "middle", fill="#444", cell=(x, y, 16, KTH), cls="kn", ident=pid)]
+    yb = y + 10.8
+    out = [ftext(x + 8, yb, lab, 9, OSW7, 700, "Oswald", "middle", fill="#444", cell=(x, y - 1, 16, KTH + 2), cls="kn", ident=pid)]
     sz = size
     while fm.w(ans, sz) > w - 26 and sz > 8.0:
         sz -= 0.25
-    out.append(ftext(x + 24, yb, ans, sz, fm, wt, fam, "start", cell=(x, y, w, KTH), cls="ka", ident=pid))
+    out.append(ftext(x + 24, yb, ans, sz, fm, wt, fam, "start", cell=(x, y - 1, w, KTH + 2), cls="ka", ident=pid))
     return "".join(out), KTH
 
 
@@ -979,9 +979,9 @@ def key_e_block(x, y):
     yy += 4
     for i, t in enumerate(E_SYMS):
         pid = f"E1-{i + 1}"
-        out.append(ftext(x + 8, yy + 11.5, str(i + 1), 9, OSW7, 700, "Oswald", "middle", fill="#444", cell=(x, yy, 16, KTH), cls="kn", ident=pid))
-        out.append(ftext(x + 24, yy + 11.5, TOKENS[t]["name"], 10.5, SS6, 600, "Source Sans 3", "start", fill="#333", cell=(x, yy, 150, KTH), cls="kn", ident=pid))
-        out.append(ftext(x + 130, yy + 11.5, e1_ans(t), 10.5, OSW7, 700, "Oswald", "start", cell=(x + 126, yy, 40, KTH), cls="ka", ident=pid))
+        out.append(ftext(x + 8, yy + 10.8, str(i + 1), 9, OSW7, 700, "Oswald", "middle", fill="#444", cell=(x, yy - 1, 16, KTH + 2), cls="kn", ident=pid))
+        out.append(ftext(x + 24, yy + 10.8, TOKENS[t]["name"], 10.5, SS6, 600, "Source Sans 3", "start", fill="#333", cell=(x, yy - 1, 150, KTH + 2), cls="kn", ident=pid))
+        out.append(ftext(x + 130, yy + 10.8, e1_ans(t), 10.5, OSW7, 700, "Oswald", "start", cell=(x + 126, yy - 1, 40, KTH + 2), cls="ka", ident=pid))
         yy += KTH
     yy += 8
     for part, items, title, cw_, fn in (("E2", E_BARS, "Part 2: beats in the bar and the time signature", 66, e2_ans), ("E3", E_PART, "Part 3: beats missing from the bar", 66, e3_ans)):
