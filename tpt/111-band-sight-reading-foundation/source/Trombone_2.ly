@@ -24,7 +24,7 @@
 
 \header { tagline = ##f }
 
-\bookpart { \header { title = "No. 1" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 1" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 1" opus = "Sing every long note with a warm, connected sound, and let the tune pass from the woodwinds to the brass like a conversation." } \new Staff { \clef bass \compressMMRests \time 4/4 \key bes \major \tempo "Andante" 4 = 66 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -100,7 +100,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 3" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 3" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 3" opus = "The same tune enters again four bars later, so you are always playing a different bar from your neighbours. Count your entrance and listen across the band." } \new Staff { \clef bass \compressMMRests \time 4/4 \key f \major \tempo "Moderato" 4 = 84 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -176,7 +176,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 5" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 5" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 5" opus = "Listen for the bass theme coming round again under a different tune each time, and match the length of your notes to the players around you." } \new Staff { \clef bass \compressMMRests \time 4/4 \key f \major \tempo "Andante" 4 = 76 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -252,7 +252,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 7" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 7" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 7" opus = "Play very softly and smoothly, as if rocking a baby: no accents, just long, even, gentle sounds that blend into one." } \new Staff { \clef bass \compressMMRests \time 4/4 \key f \major \tempo "Lento" 4 = 54 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -328,7 +328,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 9" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 9" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 9" opus = "This round moves fast, so keep your notes short and your count exact. Know which bar of the tune you are on, and do not rush your entrance." } \new Staff { \clef bass \compressMMRests \time 2/2 \key bes \major \tempo "Allegro" 2 = 58 \mark \default R1*2/2 | % 1
   R1*2/2 | % 2
   R1*2/2 | % 3
@@ -404,7 +404,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 11" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 11" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 11" opus = "Sing every long note with a warm, connected sound, and let the tune pass between sections like a conversation.  This piece uses dotted half notes: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 4/4 \key c \minor \tempo "Moderato" 4 = 64 \mark \default r4 c2--\p c4-- | % 1
   r4 g,2-- g,4-- | % 2
   r4 c2-- c4-- | % 3
@@ -480,7 +480,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 13" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 13" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 13" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  This piece uses dotted half notes: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 4/4 \key c \minor \tempo "Andante" 4 = 74 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -556,7 +556,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 15" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 15" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 15" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses dotted half notes: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 4/4 \key c \minor \tempo "Moderato" 4 = 82 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -632,7 +632,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 17" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 17" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 17" opus = "Shape each phrase: grow toward the middle and settle at the end, and keep your tone even.  This piece uses dotted half notes: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 4/4 \key c \minor \tempo "Moderato" 4 = 66 \mark \default r4 g,2--\p g,4-- | % 1
   r4 g,2-- g,4-- | % 2
   r4 aes,2-- aes,4-- | % 3
@@ -708,7 +708,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 19" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 19" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 19" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses dotted half notes: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 4/4 \key c \minor \tempo "Allegro" 4 = 80 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -784,7 +784,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 21" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 21" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 21" opus = "Keep it light and bouncy, with a steady pulse and the off-beats placed exactly between the beats.  This piece uses eighth notes: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 4/4 \key c \minor \tempo "Allegretto" 4 = 108 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -860,7 +860,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 23" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 23" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 23" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  This piece uses eighth notes: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 3/4 \key f \major \tempo "Moderato" 4 = 66 \mark \default R1*3/4 | % 1
   R1*3/4 | % 2
   R1*3/4 | % 3
@@ -936,7 +936,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 25" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 25" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 25" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses eighth notes: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 2/2 \key a \minor \tempo "Allegro" 4 = 84 \mark \default R1*2/2 | % 1
   R1*2/2 | % 2
   R1*2/2 | % 3
@@ -1012,7 +1012,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 27" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 27" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 27" opus = "Keep it light and bouncy, with a steady pulse and the off-beats placed exactly between the beats.  This piece uses eighth notes: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 4/4 \key aes \major \tempo "Allegretto" 4 = 96 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -1088,7 +1088,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 29" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 29" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 29" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses eighth notes: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 2/2 \key bes \major \tempo "Allegretto" 4 = 92 \mark \default R1*2/2 | % 1
   R1*2/2 | % 2
   R1*2/2 | % 3
@@ -1164,7 +1164,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 31" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 31" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 31" opus = "Sing this like a folk song: relaxed, with the tune clear and the accompaniment never louder than the tune.  This piece uses dotted quarters: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 4/4 \key a \minor \tempo "Andante" 4 = 98 \mark \default r4 c4-.\mf r4 c4-. | % 1
   r4 c4-. r4 c4-. | % 2
   r4 a,4-. r4 a,4-. | % 3
@@ -1240,7 +1240,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 33" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 33" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 33" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  This piece uses dotted quarters: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 4/4 \key aes \major \tempo "Adagio" 4 = 76 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -1316,7 +1316,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 35" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 35" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 35" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses dotted quarters: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 4/4 \key bes \major \tempo "Allegretto" 4 = 96 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -1392,7 +1392,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 37" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 37" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 37" opus = "Listen so no one sticks out: the tune should float and everyone else should support.  This piece uses dotted quarters: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 4/4 \key c \minor \tempo "Adagio" 4 = 50 \mark \default r4 c2--\pp c4-- | % 1
   r4 c2-- c4-- | % 2
   r4 bes,2-- bes,4-- | % 3
@@ -1468,7 +1468,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 39" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 39" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 39" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses dotted quarters: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 4/4 \key f \major \tempo "Moderato" 4 = 94 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -1544,7 +1544,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 41" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 41" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 41" opus = "Open with a big, proud brass sound, answer softly, and bring everyone together for the grand finish: accent the first note of each bar.  This piece uses syncopation: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 4/4 \key bes \major \tempo "Moderato" 2 = 50 \mark \default f2\f f4 f4 | % 1
   f2 f2 | % 2
   f2 \breathe f4 f4 | % 3
@@ -1620,7 +1620,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 43" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 43" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 43" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  This piece uses syncopation: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 3/4 \key c \minor \tempo "Andante" 4 = 76 \mark \default R1*3/4 | % 1
   R1*3/4 | % 2
   R1*3/4 | % 3
@@ -1696,7 +1696,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 45" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 45" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 45" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses syncopation: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 2/2 \key f \major \tempo "Moderato" 4 = 98 \mark \default R1*2/2 | % 1
   R1*2/2 | % 2
   R1*2/2 | % 3
@@ -1772,7 +1772,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 47" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 47" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 47" opus = "Play the off-beats lightly so the groove bounces.  This piece uses syncopation: count them carefully before you play. It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests \time 4/4 \key a \minor \tempo "Swing" 4 = 102 \mark \default r4 a,4-.\mf r4 a,4-. | % 1
   b,4.-- b,8-. r2 | % 2
   r4 c4-. r4 c4-. | % 3
@@ -1848,7 +1848,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 49" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 49" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 49" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses syncopation: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 2/2 \key aes \major \tempo "Allegro" 4 = 100 \mark \default R1*2/2 | % 1
   R1*2/2 | % 2
   R1*2/2 | % 3
@@ -1924,7 +1924,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 51" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 51" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 51" opus = "Feel two big beats to the bar, each in three: lilting and light, never heavy.  This piece uses sixteenth notes: count them carefully before you play. Watch for the key change in the second phrase." } \new Staff { \clef bass \compressMMRests \time 6/8 \key f \major \tempo "Jig tempo" 4. = 60 \mark \default R1*6/8 | % 1
   R1*6/8 | % 2
   R1*6/8 | % 3
@@ -2000,7 +2000,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 53" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 53" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 53" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  This piece uses sixteenth notes: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 4/4 \key a \minor \tempo "Moderato" 4 = 72 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -2076,7 +2076,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 55" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 55" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 55" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses sixteenth notes: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 4/4 \key aes \major \tempo "Allegro" 4 = 82 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -2152,7 +2152,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 57" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 57" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 57" opus = "Play the short notes short and the accented notes strong, and keep the tempo steady: the drums set the pace.  This piece uses sixteenth notes: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 2/2 \key bes \major \tempo "March" 4 = 114 \mark \default R1*2/2 | % 1
   R1*2/2 | % 2
   R1*2/2 | % 3
@@ -2228,7 +2228,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 59" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 59" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 59" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses sixteenth notes: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 4/4 \key c \minor \tempo "Allegretto" 4 = 80 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -2304,7 +2304,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 61" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 61" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 61" opus = "The dotted rhythms bounce: play the short note short and light.  This piece uses dotted-eighth and sixteenth rhythms: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 6/8 \key aes \major \tempo "Allegro" 4. = 70 \mark \default r8 ees8-.\mf ees8-. r8 ees8-. ees8-. | % 1
   r8 ees8-. ees8-. r8 ees8-. ees8-. | % 2
   r8 ees8-. ees8-. r8 ees8-. ees8-. | % 3
@@ -2380,7 +2380,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 63" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 63" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 63" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  This piece uses dotted-eighth and sixteenth rhythms: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 3/4 \key bes \major \tempo "Adagio" 4 = 60 \mark \default R1*3/4 | % 1
   R1*3/4 | % 2
   R1*3/4 | % 3
@@ -2456,7 +2456,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 65" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 65" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 65" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses dotted-eighth and sixteenth rhythms: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 2/2 \key g \minor \tempo "Allegretto" 4 = 98 \mark \default R1*2/2 | % 1
   R1*2/2 | % 2
   R1*2/2 | % 3
@@ -2532,7 +2532,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 67" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 67" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 67" opus = "Every beat 1 is the strongest: lean into it, and match your note lengths exactly.  This piece uses dotted-eighth and sixteenth rhythms: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 2/4 \key f \major \tempo "Alla marcia" 4 = 100 \mark \default r8 a8-.\mf r8 a8-. | % 1
   r8 a8-. r8 a8-. | % 2
   r8 g8-. r8 g8-. | % 3
@@ -2608,7 +2608,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 69" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 69" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 69" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses dotted-eighth and sixteenth rhythms: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 2/2 \key e \minor \tempo "Moderato" 4 = 100 \mark \default R1*2/2 | % 1
   R1*2/2 | % 2
   R1*2/2 | % 3
@@ -2684,7 +2684,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 71" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 71" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 71" opus = "Lock your notes to the rhythm section and keep the anticipations on the 'and' of 2 and 4 light and short.  Watch for the key change in the second phrase." } \new Staff { \clef bass \compressMMRests \time 4/4 \key g \major \tempo "Rhumba" 4 = 102 \mark \default r8 g8-.\mf r8 g8-. r8 g8-. r8 g8-. | % 1
   r8 g8-. r8 g8-. r4 g4-. | % 2
   r8 a8-. r8 a8-. r8 a8-. r8 a8-. | % 3
@@ -2760,7 +2760,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 73" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 73" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 73" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance." } \new Staff { \clef bass \compressMMRests \time 4/4 \key bes \major \tempo "Andante" 4 = 62 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -2836,7 +2836,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 75" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 75" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 75" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests \time 4/4 \key g \minor \tempo "Moderato" 4 = 88 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -2912,7 +2912,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 77" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 77" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 77" opus = "Open with a big, proud brass sound, answer softly, and bring everyone together for the grand finish: accent the first note of each bar.  Watch for the key change in the second phrase." } \new Staff { \clef bass \compressMMRests \time 2/2 \key ees \major \tempo "Moderato" 2 = 52 \mark \default g8\f g4. g2 | % 1
   g2 g2 | % 2
   ees8 ees4. ees2 | % 3
@@ -2988,7 +2988,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 79" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 79" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 79" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests \time 4/4 \key c \minor \tempo "Allegro" 4 = 90 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -3064,7 +3064,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 81" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 81" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 81" opus = "Every beat 1 is the strongest: lean into it, and match your note lengths exactly.  It is in a minor key, so listen for the darker colour and watch for accidentals. Watch for the key change in the second phrase." } \new Staff { \clef bass \compressMMRests \time 2/2 \key c \minor \tempo "March" 4 = 108 \mark \default R1*2/2 | % 1
   R1*2/2 | % 2
   R1*2/2 | % 3
@@ -3140,7 +3140,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 83" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 83" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 83" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance." } \new Staff { \clef bass \compressMMRests \time 3/4 \key f \major \tempo "Moderato" 4 = 60 \mark \default R1*3/4 | % 1
   R1*3/4 | % 2
   R1*3/4 | % 3
@@ -3216,7 +3216,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 85" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 85" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 85" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests \time 2/2 \key e \minor \tempo "Allegro" 4 = 92 \mark \default R1*2/2 | % 1
   R1*2/2 | % 2
   R1*2/2 | % 3
@@ -3292,7 +3292,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 87" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 87" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 87" opus = "Keep the eighth notes straight and drive with the drums' backbeat on 2 and 4; make the loud sections bigger than the soft ones.  Watch for the key change in the second phrase." } \new Staff { \clef bass \compressMMRests \time 4/4 \key c \major \tempo "Driving rock" 4 = 112 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -3368,7 +3368,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 89" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 89" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 89" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests \time 2/2 \key b \minor \tempo "Allegretto" 4 = 86 \mark \default R1*2/2 | % 1
   R1*2/2 | % 2
   R1*2/2 | % 3
@@ -3444,7 +3444,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 91" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 91" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 91" opus = "Play the short notes short and the accented notes strong, and keep the tempo steady: the drums set the pace.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests \time 2/4 \key e \minor \tempo "Alla marcia" 4 = 106 \mark \default r8 e8-.\mf r8 e8-. | % 1
   r8 e8-. r8 e8-. | % 2
   r8 e8-. r8 e8-. | % 3
@@ -3520,7 +3520,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 93" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 93" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 93" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance." } \new Staff { \clef bass \compressMMRests \time 4/4 \key f \major \tempo "Adagio" 4 = 62 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -3596,7 +3596,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 95" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 95" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 95" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests \time 4/4 \key e \minor \tempo "Allegretto" 4 = 84 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -3672,7 +3672,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 97" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 97" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 97" opus = "Lock your notes to the rhythm section and keep the anticipations on the 'and' of 2 and 4 light and short.  Watch for the key change in the second phrase." } \new Staff { \clef bass \compressMMRests \time 4/4 \key f \major \tempo "Bossa nova" 4 = 108 \mark \default r8 f8-.\mf r8 f8-. r8 f8-. r8 f8-. | % 1
   r8 f8-. r8 f8-. r4 f4-. | % 2
   r8 f8-. r8 f8-. r8 f8-. r8 f8-. | % 3
@@ -3748,7 +3748,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 99" instrument = \markup { Trombone 2 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 99" instrument = \markup { Trombone 2 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 99" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests \time 4/4 \key e \minor \tempo "Moderato" 4 = 88 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3

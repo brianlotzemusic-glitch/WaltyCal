@@ -24,7 +24,7 @@
 
 \header { tagline = ##f }
 
-\bookpart { \header { title = "No. 1" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 1" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 1" opus = "You are part of the harmony, not the beat. Snare: soft sticks, and finish with a steady, even roll. Bass drum: full, round strokes that sound like a low note in the chord, never pushed. Aux (cymbal, or a similar sustained sound) appears only in the final section: prepare it and let it ring." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Andante" 4 = 66 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -170,7 +170,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 3" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 3" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 3" opus = "Keep a clear, steady pulse so the entrances line up. Snare: light and even; bass drum: on the beat with the bass line; aux only on the marked downbeats. Count your rests so every entry is exact." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Moderato" 4 = 84 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -316,7 +316,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 5" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 5" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 5" opus = "Steady and supportive. Bass drum with the ground bass, snare light and even as the layers build, aux only where marked. Add weight as each repeat adds players, never more than the winds can balance." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Andante" 4 = 76 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -462,7 +462,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 7" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 7" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 7" opus = "Almost nothing, and very soft: sticks close to the head, brushes if you have them. Play only the written notes, evenly, and let the rests be silent. Aux: one gentle sound (triangle or a soft cymbal) where marked." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Lento" 4 = 54 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -608,7 +608,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 9" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 9" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 9" opus = "Keep a clear, steady pulse so the entrances line up. Snare: light and even; bass drum: on the beat with the bass line; aux only on the marked downbeats. Count your rests so every entry is exact." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 2/2 \tempo "Allegro" 2 = 58 \mark \default R1*2/2 | % 1
   R1*2/2 | % 2
   R1*2/2 | % 3
@@ -754,7 +754,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 11" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 11" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 11" opus = "You are part of the harmony, not the beat. Snare: soft sticks, and finish with a steady, even roll. Bass drum: full, round strokes that sound like a low note in the chord, never pushed. Aux (cymbal, or a similar sustained sound) appears only in the final section: prepare it and let it ring." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Moderato" 4 = 64 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -900,7 +900,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 13" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 13" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 13" opus = "Steady and supportive. Bass drum with the ground bass, snare light and even as the layers build, aux only where marked. Add weight as each repeat adds players, never more than the winds can balance." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Andante" 4 = 74 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -1046,7 +1046,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 15" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 15" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 15" opus = "Keep a clear, steady pulse so the entrances line up. Snare: light and even; bass drum: on the beat with the bass line; aux only on the marked downbeats. Count your rests so every entry is exact." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Moderato" 4 = 82 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -1192,7 +1192,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 17" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 17" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 17" opus = "You are part of the harmony, not the beat. Snare: soft sticks, and finish with a steady, even roll. Bass drum: full, round strokes that sound like a low note in the chord, never pushed. Aux (cymbal, or a similar sustained sound) appears only in the final section: prepare it and let it ring." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Moderato" 4 = 66 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -1338,7 +1338,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 19" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 19" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 19" opus = "Keep a clear, steady pulse so the entrances line up. Snare: light and even; bass drum: on the beat with the bass line; aux only on the marked downbeats. Count your rests so every entry is exact." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Allegro" 4 = 80 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -1484,7 +1484,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 21" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 21" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 21" opus = "Keep everything light and bouncy. Snare: short, even strokes and small fills at the ends of phrases. Bass drum: soft and on the beat. Aux (tambourine, shaker or similar) adds the off-beat sparkle. Do not drown the winds." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Allegretto" 4 = 108 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -1630,7 +1630,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 23" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 23" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 23" opus = "Steady and supportive. Bass drum with the ground bass, snare light and even as the layers build, aux only where marked. Add weight as each repeat adds players, never more than the winds can balance." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 3/4 \tempo "Moderato" 4 = 66 \mark \default R1*3/4 | % 1
   R1*3/4 | % 2
   R1*3/4 | % 3
@@ -1776,7 +1776,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 25" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 25" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 25" opus = "Keep a clear, steady pulse so the entrances line up. Snare: light and even; bass drum: on the beat with the bass line; aux only on the marked downbeats. Count your rests so every entry is exact." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 2/2 \tempo "Allegro" 4 = 84 \mark \default R1*2/2 | % 1
   R1*2/2 | % 2
   R1*2/2 | % 3
@@ -1922,7 +1922,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 27" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 27" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 27" opus = "Keep everything light and bouncy. Snare: short, even strokes and small fills at the ends of phrases. Bass drum: soft and on the beat. Aux (tambourine, shaker or similar) adds the off-beat sparkle. Do not drown the winds." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Allegretto" 4 = 96 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -2068,7 +2068,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 29" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 29" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 29" opus = "Keep a clear, steady pulse so the entrances line up. Snare: light and even; bass drum: on the beat with the bass line; aux only on the marked downbeats. Count your rests so every entry is exact." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 2/2 \tempo "Allegretto" 4 = 92 \mark \default R1*2/2 | % 1
   R1*2/2 | % 2
   R1*2/2 | % 3
@@ -2214,7 +2214,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 31" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 31" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 31" opus = "You are part of the harmony, not the beat. Snare: soft sticks, and finish with a steady, even roll. Bass drum: full, round strokes that sound like a low note in the chord, never pushed. Aux (cymbal, or a similar sustained sound) appears only in the final section: prepare it and let it ring." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Andante" 4 = 98 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -2360,7 +2360,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 33" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 33" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 33" opus = "Steady and supportive. Bass drum with the ground bass, snare light and even as the layers build, aux only where marked. Add weight as each repeat adds players, never more than the winds can balance." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Adagio" 4 = 76 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -2506,7 +2506,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 35" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 35" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 35" opus = "Keep a clear, steady pulse so the entrances line up. Snare: light and even; bass drum: on the beat with the bass line; aux only on the marked downbeats. Count your rests so every entry is exact." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Allegretto" 4 = 96 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -2652,7 +2652,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 37" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 37" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 37" opus = "Almost nothing, and very soft: sticks close to the head, brushes if you have them. Play only the written notes, evenly, and let the rests be silent. Aux: one gentle sound (triangle or a soft cymbal) where marked." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Adagio" 4 = 50 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -2798,7 +2798,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 39" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 39" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 39" opus = "Keep a clear, steady pulse so the entrances line up. Snare: light and even; bass drum: on the beat with the bass line; aux only on the marked downbeats. Count your rests so every entry is exact." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Moderato" 4 = 94 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -2944,7 +2944,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 41" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 41" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 41" opus = "Big and proud. Snare: strong accents on the first note of each bar and clean fills into the louder phrases. Bass drum: full strokes with the tuba. Aux (crash cymbals) on the marked downbeats and the big final chord." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Moderato" 2 = 50 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -3090,7 +3090,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 43" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 43" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 43" opus = "Steady and supportive. Bass drum with the ground bass, snare light and even as the layers build, aux only where marked. Add weight as each repeat adds players, never more than the winds can balance." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 3/4 \tempo "Andante" 4 = 76 \mark \default R1*3/4 | % 1
   R1*3/4 | % 2
   R1*3/4 | % 3
@@ -3236,7 +3236,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 45" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 45" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 45" opus = "Keep a clear, steady pulse so the entrances line up. Snare: light and even; bass drum: on the beat with the bass line; aux only on the marked downbeats. Count your rests so every entry is exact." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 2/2 \tempo "Moderato" 4 = 98 \mark \default R1*2/2 | % 1
   R1*2/2 | % 2
   R1*2/2 | % 3
@@ -3382,7 +3382,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 47" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 47" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 47" opus = "You are part of the harmony, not the beat. Snare: soft sticks, and finish with a steady, even roll. Bass drum: full, round strokes that sound like a low note in the chord, never pushed. Aux (cymbal, or a similar sustained sound) appears only in the final section: prepare it and let it ring." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Swing" 4 = 102 \mark \default cymr4\mf cymr8 <sn cymr>8-. cymr4 cymr8 <sn cymr>8-. | % 1
   cymr4 cymr8 <sn cymr>8-. cymr8 sn8-. cymr8 <sn cymr>8-. | % 2
   cymr8 sn8-. cymr8 <sn cymr>8-. cymr4 <sn cymr>8-> r8 | % 3
@@ -3528,7 +3528,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 49" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 49" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 49" opus = "Keep a clear, steady pulse so the entrances line up. Snare: light and even; bass drum: on the beat with the bass line; aux only on the marked downbeats. Count your rests so every entry is exact." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 2/2 \tempo "Allegro" 4 = 100 \mark \default R1*2/2 | % 1
   R1*2/2 | % 2
   R1*2/2 | % 3
@@ -3674,7 +3674,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 51" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 51" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 51" opus = "You are part of the harmony, not the beat. Snare: soft sticks, and finish with a steady, even roll. Bass drum: full, round strokes that sound like a low note in the chord, never pushed. Aux (cymbal, or a similar sustained sound) appears only in the final section: prepare it and let it ring." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 6/8 \tempo "Jig tempo" 4. = 60 \mark \default sn8->\mf sn8 sn8 sn8-> sn8 sn8 | % 1
   sn4.-> sn8 sn8 sn8 | % 2
   sn8-> sn8 sn8 sn4.-> | % 3
@@ -3820,7 +3820,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 53" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 53" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 53" opus = "Steady and supportive. Bass drum with the ground bass, snare light and even as the layers build, aux only where marked. Add weight as each repeat adds players, never more than the winds can balance." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Moderato" 4 = 72 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -3966,7 +3966,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 55" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 55" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 55" opus = "Keep a clear, steady pulse so the entrances line up. Snare: light and even; bass drum: on the beat with the bass line; aux only on the marked downbeats. Count your rests so every entry is exact." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Allegro" 4 = 82 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -4112,7 +4112,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 57" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 57" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 57" opus = "You set the pace. Snare: crisp quarter notes with strong accents on beat 1, and the fill at the end of each phrase leads into the next. Bass drum: two steps per bar, together with the tuba. Aux (crash or any bright sound) on the marked downbeats. Everything gets louder to the last phrase." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 2/2 \tempo "March" 4 = 114 \mark \default sn4->\mf sn4 sn4-> sn4 | % 1
   sn4.-> sn8 sn4-> sn4 | % 2
   sn4-> sn8 sn8 <sn cymr>4-> sn8 sn8 | % 3
@@ -4258,7 +4258,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 59" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 59" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 59" opus = "Keep a clear, steady pulse so the entrances line up. Snare: light and even; bass drum: on the beat with the bass line; aux only on the marked downbeats. Count your rests so every entry is exact." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Allegretto" 4 = 80 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -4404,7 +4404,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 61" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 61" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 61" opus = "You are part of the harmony, not the beat. Snare: soft sticks, and finish with a steady, even roll. Bass drum: full, round strokes that sound like a low note in the chord, never pushed. Aux (cymbal, or a similar sustained sound) appears only in the final section: prepare it and let it ring." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 6/8 \tempo "Allegro" 4. = 70 \mark \default sn8->\mf sn8 sn8 sn8-> sn8 sn8 | % 1
   sn4.-> sn8 sn8 sn8 | % 2
   sn8-> sn8 sn8 sn4.-> | % 3
@@ -4550,7 +4550,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 63" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 63" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 63" opus = "Steady and supportive. Bass drum with the ground bass, snare light and even as the layers build, aux only where marked. Add weight as each repeat adds players, never more than the winds can balance." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 3/4 \tempo "Adagio" 4 = 60 \mark \default R1*3/4 | % 1
   R1*3/4 | % 2
   R1*3/4 | % 3
@@ -4696,7 +4696,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 65" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 65" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 65" opus = "Keep a clear, steady pulse so the entrances line up. Snare: light and even; bass drum: on the beat with the bass line; aux only on the marked downbeats. Count your rests so every entry is exact." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 2/2 \tempo "Allegretto" 4 = 98 \mark \default R1*2/2 | % 1
   R1*2/2 | % 2
   R1*2/2 | % 3
@@ -4842,7 +4842,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 67" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 67" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 67" opus = "You set the pace. Snare: crisp quarter notes with strong accents on beat 1, and the fill at the end of each phrase leads into the next. Bass drum: two steps per bar, together with the tuba. Aux (crash or any bright sound) on the marked downbeats. Everything gets louder to the last phrase." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 2/4 \tempo "Alla marcia" 4 = 100 \mark \default sn8->\mf sn8 sn8-> sn8 | % 1
   sn8.-> sn16 sn8-> sn8 | % 2
   sn8-> sn16 sn16 <sn cymr>8-> sn16 sn16 | % 3
@@ -4988,7 +4988,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 69" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 69" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 69" opus = "Keep a clear, steady pulse so the entrances line up. Snare: light and even; bass drum: on the beat with the bass line; aux only on the marked downbeats. Count your rests so every entry is exact." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 2/2 \tempo "Moderato" 4 = 100 \mark \default R1*2/2 | % 1
   R1*2/2 | % 2
   R1*2/2 | % 3
@@ -5134,7 +5134,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 71" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 71" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 71" opus = "You are part of the harmony, not the beat. Snare: soft sticks, and finish with a steady, even roll. Bass drum: full, round strokes that sound like a low note in the chord, never pushed. Aux (cymbal, or a similar sustained sound) appears only in the final section: prepare it and let it ring." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Rhumba" 4 = 102 \mark \default ss8\mf r4 <ss cymr>8-- r4 ss8 cymr8-- | % 1
   r4 ss8 cymr8-- ss8 r4 cymr8-- | % 2
   ss8 r4 <ss cymr>8-- r4 ss8 cymr8-- | % 3
@@ -5280,7 +5280,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 73" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 73" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 73" opus = "Steady and supportive. Bass drum with the ground bass, snare light and even as the layers build, aux only where marked. Add weight as each repeat adds players, never more than the winds can balance." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Andante" 4 = 62 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -5426,7 +5426,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 75" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 75" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 75" opus = "Keep a clear, steady pulse so the entrances line up. Snare: light and even; bass drum: on the beat with the bass line; aux only on the marked downbeats. Count your rests so every entry is exact." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Moderato" 4 = 88 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -5572,7 +5572,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 77" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 77" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 77" opus = "Big and proud. Snare: strong accents on the first note of each bar and clean fills into the louder phrases. Bass drum: full strokes with the tuba. Aux (crash cymbals) on the marked downbeats and the big final chord." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 2/2 \tempo "Moderato" 2 = 52 \mark \default R1*2/2 | % 1
   R1*2/2 | % 2
   R1*2/2 | % 3
@@ -5718,7 +5718,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 79" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 79" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 79" opus = "Keep a clear, steady pulse so the entrances line up. Snare: light and even; bass drum: on the beat with the bass line; aux only on the marked downbeats. Count your rests so every entry is exact." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Allegro" 4 = 90 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -5864,7 +5864,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 81" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 81" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 81" opus = "You set the pace. Snare: crisp quarter notes with strong accents on beat 1, and the fill at the end of each phrase leads into the next. Bass drum: two steps per bar, together with the tuba. Aux (crash or any bright sound) on the marked downbeats. Everything gets louder to the last phrase." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 2/2 \tempo "March" 4 = 108 \mark \default sn4->\mf sn4 sn4-> sn4 | % 1
   sn4.-> sn8 sn4-> sn4 | % 2
   sn4-> sn8 sn8 <sn cymr>4-> sn8 sn8 | % 3
@@ -6010,7 +6010,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 83" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 83" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 83" opus = "Steady and supportive. Bass drum with the ground bass, snare light and even as the layers build, aux only where marked. Add weight as each repeat adds players, never more than the winds can balance." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 3/4 \tempo "Moderato" 4 = 60 \mark \default R1*3/4 | % 1
   R1*3/4 | % 2
   R1*3/4 | % 3
@@ -6156,7 +6156,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 85" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 85" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 85" opus = "Keep a clear, steady pulse so the entrances line up. Snare: light and even; bass drum: on the beat with the bass line; aux only on the marked downbeats. Count your rests so every entry is exact." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 2/2 \tempo "Allegro" 4 = 92 \mark \default R1*2/2 | % 1
   R1*2/2 | % 2
   R1*2/2 | % 3
@@ -6302,7 +6302,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 87" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 87" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 87" opus = "You are part of the harmony, not the beat. Snare: soft sticks, and finish with a steady, even roll. Bass drum: full, round strokes that sound like a low note in the chord, never pushed. Aux (cymbal, or a similar sustained sound) appears only in the final section: prepare it and let it ring." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Driving rock" 4 = 112 \mark \default cymr4\mf <sn cymr>4-> cymr4 <sn cymr>4-> | % 1
   cymr4 <sn cymr>8-> r8 cymr8 sn8-. <sn cymr>4-> | % 2
   cymr8 sn8-. <sn cymr>4-> <sn cymr>8-. r8 <sn cymr>4-> | % 3
@@ -6448,7 +6448,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 89" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 89" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 89" opus = "Keep a clear, steady pulse so the entrances line up. Snare: light and even; bass drum: on the beat with the bass line; aux only on the marked downbeats. Count your rests so every entry is exact." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 2/2 \tempo "Allegretto" 4 = 86 \mark \default R1*2/2 | % 1
   R1*2/2 | % 2
   R1*2/2 | % 3
@@ -6594,7 +6594,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 91" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 91" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 91" opus = "You set the pace. Snare: crisp quarter notes with strong accents on beat 1, and the fill at the end of each phrase leads into the next. Bass drum: two steps per bar, together with the tuba. Aux (crash or any bright sound) on the marked downbeats. Everything gets louder to the last phrase." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 2/4 \tempo "Alla marcia" 4 = 106 \mark \default sn8->\mf sn8 sn8-> sn8 | % 1
   sn8.-> sn16 sn8-> sn8 | % 2
   sn8-> sn16 sn16 <sn cymr>8-> sn16 sn16 | % 3
@@ -6740,7 +6740,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 93" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 93" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 93" opus = "Steady and supportive. Bass drum with the ground bass, snare light and even as the layers build, aux only where marked. Add weight as each repeat adds players, never more than the winds can balance." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Adagio" 4 = 62 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -6886,7 +6886,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 95" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 95" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 95" opus = "Keep a clear, steady pulse so the entrances line up. Snare: light and even; bass drum: on the beat with the bass line; aux only on the marked downbeats. Count your rests so every entry is exact." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Allegretto" 4 = 84 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -7032,7 +7032,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 97" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 97" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 97" opus = "You are part of the harmony, not the beat. Snare: soft sticks, and finish with a steady, even roll. Bass drum: full, round strokes that sound like a low note in the chord, never pushed. Aux (cymbal, or a similar sustained sound) appears only in the final section: prepare it and let it ring." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Bossa nova" 4 = 108 \mark \default ss8\mf r4 <ss cymr>8-- r4 ss8 cymr8-- | % 1
   r4 ss8 cymr8-- ss8 r4 cymr8-- | % 2
   ss8 r4 <ss cymr>8-- r4 ss8 cymr8-- | % 3
@@ -7178,7 +7178,7 @@
  \bar "|." } } >>
  } }
 
-\bookpart { \header { title = "No. 99" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 99" instrument = \markup { Snare Drum, Bass Drum & Aux Percussion — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 99" opus = "Keep a clear, steady pulse so the entrances line up. Snare: light and even; bass drum: on the beat with the bass line; aux only on the marked downbeats. Count your rests so every entry is exact." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) } << \new DrumVoice { \voiceOne \drummode { \compressMMRests \time 4/4 \tempo "Moderato" 4 = 88 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3

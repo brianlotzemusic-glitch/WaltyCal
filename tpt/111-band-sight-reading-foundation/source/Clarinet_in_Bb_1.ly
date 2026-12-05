@@ -24,7 +24,7 @@
 
 \header { tagline = ##f }
 
-\bookpart { \header { title = "No. 1" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 1" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 1" opus = "Sing every long note with a warm, connected sound, and let the tune pass from the woodwinds to the brass like a conversation." } \new Staff { \clef treble \compressMMRests \time 4/4 \key c \major \tempo "Andante" 4 = 66 \mark \default g'4\p f'4 e'2-- | % 1
   f'2-- a'4 g'4 \breathe | % 2
   f'4 e'4 d'2-- | % 3
@@ -100,7 +100,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 3" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 3" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 3" opus = "The same tune enters again four bars later, so you are always playing a different bar from your neighbours. Count your entrance and listen across the band." } \new Staff { \clef treble \compressMMRests \time 4/4 \key g \major \tempo "Moderato" 4 = 84 \mark \default g'1\mp | % 1
   g'1 | % 2
   g'2 \breathe a'4 fis'4 | % 3
@@ -176,7 +176,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 5" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 5" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 5" opus = "Listen for the bass theme coming round again under a different tune each time, and match the length of your notes to the players around you." } \new Staff { \clef treble \compressMMRests \time 4/4 \key g \major \tempo "Andante" 4 = 76 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -252,7 +252,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 7" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 7" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 7" opus = "Play very softly and smoothly, as if rocking a baby: no accents, just long, even, gentle sounds that blend into one." } \new Staff { \clef treble \compressMMRests \time 4/4 \key g \major \tempo "Lento" 4 = 54 \mark \default b'2--\pp g'4 a'4 | % 1
   b'1-- \breathe | % 2
   d''2-- b'4 c''4 | % 3
@@ -328,7 +328,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 9" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 9" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 9" opus = "This round moves fast, so keep your notes short and your count exact. Know which bar of the tune you are on, and do not rush your entrance." } \new Staff { \clef treble \compressMMRests \time 2/2 \key c \major \tempo "Allegro" 2 = 58 \mark \default g'4\mf f'4 g'2 | % 1
   g'2 f'2 | % 2
   f'2 e'4 f'4 \breathe | % 3
@@ -404,7 +404,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 11" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 11" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 11" opus = "Sing every long note with a warm, connected sound, and let the tune pass between sections like a conversation.  This piece uses dotted half notes: count them carefully before you play." } \new Staff { \clef treble \compressMMRests \time 4/4 \key d \minor \tempo "Moderato" 4 = 64 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -480,7 +480,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 13" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 13" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 13" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  This piece uses dotted half notes: count them carefully before you play." } \new Staff { \clef treble \compressMMRests \time 4/4 \key d \minor \tempo "Andante" 4 = 74 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -556,7 +556,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 15" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 15" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 15" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses dotted half notes: count them carefully before you play." } \new Staff { \clef treble \compressMMRests \time 4/4 \key d \minor \tempo "Moderato" 4 = 82 \mark \default a'2\mp g'4-. bes'4-. | % 1
   bes'8-. c''8-. e''8-. f''8-. e''2 | % 2
   d''2. \breathe c''4-. | % 3
@@ -632,7 +632,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 17" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 17" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 17" opus = "Shape each phrase: grow toward the middle and settle at the end, and keep your tone even.  This piece uses dotted half notes: count them carefully before you play." } \new Staff { \clef treble \compressMMRests \time 4/4 \key d \minor \tempo "Moderato" 4 = 66 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -708,7 +708,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 19" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 19" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 19" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses dotted half notes: count them carefully before you play." } \new Staff { \clef treble \compressMMRests \time 4/4 \key d \minor \tempo "Allegro" 4 = 80 \mark \default a'2.\mp g'4-. | % 1
   g'4-. a'4-. g'4-. a'4-. \breathe | % 2
   g'4-. a'4-. c''4-. a'4-. | % 3
@@ -784,7 +784,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 21" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 21" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 21" opus = "Keep it light and bouncy, with a steady pulse and the off-beats placed exactly between the beats.  This piece uses eighth notes: count them carefully before you play." } \new Staff { \clef treble \compressMMRests \time 4/4 \key d \minor \tempo "Allegretto" 4 = 108 \mark \default a'2.\mf bes'4-. | % 1
   c''2 a'2 | % 2
   g'2. \breathe a'4-. | % 3
@@ -860,7 +860,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 23" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 23" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 23" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  This piece uses eighth notes: count them carefully before you play." } \new Staff { \clef treble \compressMMRests \time 3/4 \key g \major \tempo "Moderato" 4 = 66 \mark \default R1*3/4 | % 1
   R1*3/4 | % 2
   R1*3/4 | % 3
@@ -936,7 +936,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 25" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 25" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 25" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses eighth notes: count them carefully before you play." } \new Staff { \clef treble \compressMMRests \time 2/2 \key b \minor \tempo "Allegro" 4 = 84 \mark \default b'8-.\mp a'8-. g'4-. g'2 | % 1
   g'2 b'2 | % 2
   b'4-. cis''4-. a'8-. g'8-. g'4-. \breathe | % 3
@@ -1012,7 +1012,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 27" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 27" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 27" opus = "Keep it light and bouncy, with a steady pulse and the off-beats placed exactly between the beats.  This piece uses eighth notes: count them carefully before you play." } \new Staff { \clef treble \compressMMRests \time 4/4 \key bes \major \tempo "Allegretto" 4 = 96 \mark \default d''8-.\mf ees''8-. f''8-. ees''8-. d''2 | % 1
   c''2. d''4-. | % 2
   c''8-. d''8-. ees''8-. d''8-. c''2 \breathe | % 3
@@ -1088,7 +1088,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 29" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 29" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 29" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses eighth notes: count them carefully before you play." } \new Staff { \clef treble \compressMMRests \time 2/2 \key c \major \tempo "Allegretto" 4 = 92 \mark \default g'2\mp b'2 | % 1
   b'4-. d''4-. e''2 | % 2
   e''2 \breathe d''8-. e''8-. c''4-. | % 3
@@ -1164,7 +1164,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 31" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 31" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 31" opus = "Sing this like a folk song: relaxed, with the tune clear and the accompaniment never louder than the tune.  This piece uses dotted quarters: count them carefully before you play." } \new Staff { \clef treble \compressMMRests \time 4/4 \key b \minor \tempo "Andante" 4 = 98 \mark \default fis'8\mf e'8 g'4 fis'2 | % 1
   fis'2 fis'2 | % 2
   e'8 d'8 fis'4 e'2 \breathe | % 3
@@ -1240,7 +1240,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 33" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 33" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 33" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  This piece uses dotted quarters: count them carefully before you play." } \new Staff { \clef treble \compressMMRests \time 4/4 \key bes \major \tempo "Adagio" 4 = 76 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -1316,7 +1316,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 35" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 35" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 35" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses dotted quarters: count them carefully before you play." } \new Staff { \clef treble \compressMMRests \time 4/4 \key c \major \tempo "Allegretto" 4 = 96 \mark \default c''4-.\mp b'4-. c''4. d''8-. | % 1
   d''4-. c''4-. e''8-. f''8-. e''4-. | % 2
   e''4-. f''4-. e''4-. d''8-. c''8-. \breathe | % 3
@@ -1392,7 +1392,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 37" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 37" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 37" opus = "Listen so no one sticks out: the tune should float and everyone else should support.  This piece uses dotted quarters: count them carefully before you play." } \new Staff { \clef treble \compressMMRests \time 4/4 \key d \minor \tempo "Adagio" 4 = 50 \mark \default a'2--\pp f'4 e'4 | % 1
   f'1-- \breathe | % 2
   g'2-- e'4 d'4 | % 3
@@ -1468,7 +1468,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 39" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 39" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 39" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses dotted quarters: count them carefully before you play." } \new Staff { \clef treble \compressMMRests \time 4/4 \key g \major \tempo "Moderato" 4 = 94 \mark \default b'4-.\mp g'8-. a'8-. g'4-. a'4-. | % 1
   a'8-. b'8-. a'4-. g'2 | % 2
   g'2. \breathe a'4-. | % 3
@@ -1544,7 +1544,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 41" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 41" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 41" opus = "Open with a big, proud brass sound, answer softly, and bring everyone together for the grand finish: accent the first note of each bar.  This piece uses syncopation: count them carefully before you play." } \new Staff { \clef treble \compressMMRests \time 4/4 \key c \major \tempo "Moderato" 2 = 50 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -1620,7 +1620,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 43" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 43" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 43" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  This piece uses syncopation: count them carefully before you play." } \new Staff { \clef treble \compressMMRests \time 3/4 \key d \minor \tempo "Andante" 4 = 76 \mark \default R1*3/4 | % 1
   R1*3/4 | % 2
   R1*3/4 | % 3
@@ -1696,7 +1696,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 45" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 45" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 45" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses syncopation: count them carefully before you play." } \new Staff { \clef treble \compressMMRests \time 2/2 \key g \major \tempo "Moderato" 4 = 98 \mark \default g'4-.\mp g'4-. g'4. a'8-. | % 1
   a'4-. c''8-. b'4-. c''4. | % 2
   b'8-. a'8-. c''4-. b'2 \breathe | % 3
@@ -1772,7 +1772,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 47" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 47" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 47" opus = "Play the off-beats lightly so the groove bounces.  This piece uses syncopation: count them carefully before you play. It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests \time 4/4 \key b \minor \tempo "Swing" 4 = 102 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -1848,7 +1848,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 49" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 49" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 49" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses syncopation: count them carefully before you play." } \new Staff { \clef treble \compressMMRests \time 2/2 \key bes \major \tempo "Allegro" 4 = 100 \mark \default bes'4-.\mp g'8-. bes'4-. bes'8-. c''4-. | % 1
   c''4-. d''2. | % 2
   ees''4-. d''8-. c''8-. d''4-. c''4-. \breathe | % 3
@@ -1924,7 +1924,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 51" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 51" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 51" opus = "Feel two big beats to the bar, each in three: lilting and light, never heavy.  This piece uses sixteenth notes: count them carefully before you play. Watch for the key change in the second phrase." } \new Staff { \clef treble \compressMMRests \time 6/8 \key g \major \tempo "Jig tempo" 4. = 60 \mark \default d''4\mf e''8 fis''4. | % 1
   d''2. | % 2
   e''4 fis''8 g''4. | % 3
@@ -2000,7 +2000,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 53" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 53" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 53" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  This piece uses sixteenth notes: count them carefully before you play." } \new Staff { \clef treble \compressMMRests \time 4/4 \key b \minor \tempo "Moderato" 4 = 72 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -2076,7 +2076,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 55" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 55" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 55" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses sixteenth notes: count them carefully before you play." } \new Staff { \clef treble \compressMMRests \time 4/4 \key bes \major \tempo "Allegro" 4 = 82 \mark \default bes'4-.\mp c''4-. ees''2 | % 1
   ees''2 g''8-. f''8-. ees''4-. | % 2
   f''2. \breathe ees''4-. | % 3
@@ -2152,7 +2152,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 57" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 57" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 57" opus = "Play the short notes short and the accented notes strong, and keep the tempo steady: the drums set the pace.  This piece uses sixteenth notes: count them carefully before you play." } \new Staff { \clef treble \compressMMRests \time 2/2 \key c \major \tempo "March" 4 = 114 \mark \default e''2.\mf f''4-. | % 1
   g''4. f''8-. d''2 | % 2
   d''2. e''4-. | % 3
@@ -2228,7 +2228,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 59" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 59" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 59" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses sixteenth notes: count them carefully before you play." } \new Staff { \clef treble \compressMMRests \time 4/4 \key d \minor \tempo "Allegretto" 4 = 80 \mark \default d''4-.\mp c''8-. bes'8-. c''4-. d''4-. | % 1
   d''8-. c''8-. d''4-. e''2 | % 2
   e''2. \breathe d''4-. | % 3
@@ -2304,7 +2304,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 61" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 61" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 61" opus = "The dotted rhythms bounce: play the short note short and light.  This piece uses dotted-eighth and sixteenth rhythms: count them carefully before you play." } \new Staff { \clef treble \compressMMRests \time 6/8 \key bes \major \tempo "Allegro" 4. = 70 \mark \default bes'8\mf g'8 f'8 g'4. | % 1
   a'4. c''4. | % 2
   d''8 bes'8 a'8 bes'4. | % 3
@@ -2380,7 +2380,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 63" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 63" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 63" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  This piece uses dotted-eighth and sixteenth rhythms: count them carefully before you play." } \new Staff { \clef treble \compressMMRests \time 3/4 \key c \major \tempo "Adagio" 4 = 60 \mark \default R1*3/4 | % 1
   R1*3/4 | % 2
   R1*3/4 | % 3
@@ -2456,7 +2456,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 65" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 65" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 65" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses dotted-eighth and sixteenth rhythms: count them carefully before you play." } \new Staff { \clef treble \compressMMRests \time 2/2 \key a \minor \tempo "Allegretto" 4 = 98 \mark \default e''8-.\mp d''16-. b'16-. d''4-. c''2 | % 1
   d''2 e''2 | % 2
   f''2 e''2 | % 3
@@ -2532,7 +2532,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 67" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 67" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 67" opus = "Every beat 1 is the strongest: lean into it, and match your note lengths exactly.  This piece uses dotted-eighth and sixteenth rhythms: count them carefully before you play." } \new Staff { \clef treble \compressMMRests \time 2/4 \key g \major \tempo "Alla marcia" 4 = 100 \mark \default b'8-.\mf a'4-. a'8-. | % 1
   g'4. b'8-. | % 2
   d''8-. c''4-. c''8-. | % 3
@@ -2608,7 +2608,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 69" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 69" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 69" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses dotted-eighth and sixteenth rhythms: count them carefully before you play." } \new Staff { \clef treble \compressMMRests \time 2/2 \key fis \minor \tempo "Moderato" 4 = 100 \mark \default fis'4-.\mp fis'4-. fis'4-. a'8-. b'8-. | % 1
   b'16-. cis''16-. d''8-. b'4-. a'2 | % 2
   gis'4-. a'4-. fis'8-. fis'16-. fis'16-. gis'4-. | % 3
@@ -2684,7 +2684,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 71" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 71" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 71" opus = "Lock your notes to the rhythm section and keep the anticipations on the 'and' of 2 and 4 light and short.  Watch for the key change in the second phrase." } \new Staff { \clef treble \compressMMRests \time 4/4 \key a \major \tempo "Rhumba" 4 = 102 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -2760,7 +2760,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 73" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 73" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 73" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance." } \new Staff { \clef treble \compressMMRests \time 4/4 \key c \major \tempo "Andante" 4 = 62 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -2836,7 +2836,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 75" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 75" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 75" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests \time 4/4 \key a \minor \tempo "Moderato" 4 = 88 \mark \default c''8.-.\mp e''16-. f''4-. d''2 | % 1
   d''8-. f''8-. f''4-. g''2 | % 2
   g''2 g''4-. f''4-. \breathe | % 3
@@ -2912,7 +2912,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 77" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 77" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 77" opus = "Open with a big, proud brass sound, answer softly, and bring everyone together for the grand finish: accent the first note of each bar.  Watch for the key change in the second phrase." } \new Staff { \clef treble \compressMMRests \time 2/2 \key f \major \tempo "Moderato" 2 = 52 \mark \default R1*2/2 | % 1
   R1*2/2 | % 2
   R1*2/2 | % 3
@@ -2988,7 +2988,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 79" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 79" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 79" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests \time 4/4 \key d \minor \tempo "Allegro" 4 = 90 \mark \default a'8.-.\mp bes'16-. d''4-. d''2 | % 1
   d''2 c''4. d''8-. | % 2
   d''2 e''2 \breathe | % 3
@@ -3064,7 +3064,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 81" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 81" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 81" opus = "Every beat 1 is the strongest: lean into it, and match your note lengths exactly.  It is in a minor key, so listen for the darker colour and watch for accidentals. Watch for the key change in the second phrase." } \new Staff { \clef treble \compressMMRests \time 2/2 \key d \minor \tempo "March" 4 = 108 \mark \default f'4.\mf a'8-. c''2 | % 1
   d''8-. c''8-. a'4-. f'2 | % 2
   g'4. bes'8-. d''2 | % 3
@@ -3140,7 +3140,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 83" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 83" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 83" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance." } \new Staff { \clef treble \compressMMRests \time 3/4 \key g \major \tempo "Moderato" 4 = 60 \mark \default R1*3/4 | % 1
   R1*3/4 | % 2
   R1*3/4 | % 3
@@ -3216,7 +3216,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 85" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 85" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 85" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests \time 2/2 \key fis \minor \tempo "Allegro" 4 = 92 \mark \default a'8-.\mp b'16-. gis'16-. a'4-. gis'2 | % 1
   gis'4-. b'4-. cis''4. a'8-. | % 2
   a'8-. gis'4-. b'8-. cis''2 \breathe | % 3
@@ -3292,7 +3292,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 87" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 87" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 87" opus = "Keep the eighth notes straight and drive with the drums' backbeat on 2 and 4; make the loud sections bigger than the soft ones.  Watch for the key change in the second phrase." } \new Staff { \clef treble \compressMMRests \time 4/4 \key d \major \tempo "Driving rock" 4 = 112 \mark \default a'8->\mf fis'8 e'4 fis'2 | % 1
   g'4.-> a'8 b'4 a'4 | % 2
   b'8-> g'8 fis'4 g'2 | % 3
@@ -3368,7 +3368,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 89" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 89" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 89" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests \time 2/2 \key cis \minor \tempo "Allegretto" 4 = 86 \mark \default cis''2\mp e''2 | % 1
   e''4-. cis''8-. b'4-. cis''4. | % 2
   cis''8-. cis''16-. b'16-. cis''4-. e''2 \breathe | % 3
@@ -3444,7 +3444,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 91" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 91" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 91" opus = "Play the short notes short and the accented notes strong, and keep the tempo steady: the drums set the pace.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests \time 2/4 \key fis \minor \tempo "Alla marcia" 4 = 106 \mark \default cis''4.\mf b'8-. | % 1
   cis''8-. d''8-. cis''4-. | % 2
   d''4. cis''8-. | % 3
@@ -3520,7 +3520,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 93" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 93" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 93" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance." } \new Staff { \clef treble \compressMMRests \time 4/4 \key g \major \tempo "Adagio" 4 = 62 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
@@ -3596,7 +3596,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 95" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 95" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 95" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests \time 4/4 \key fis \minor \tempo "Allegretto" 4 = 84 \mark \default a'8.-.\mp cis''16-. b'4-. a'2 | % 1
   a'8-. b'8-. a'4-. b'2 | % 2
   b'2 d''4-. b'4-. \breathe | % 3
@@ -3672,7 +3672,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 97" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 97" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 97" opus = "Lock your notes to the rhythm section and keep the anticipations on the 'and' of 2 and 4 light and short.  Watch for the key change in the second phrase." } \new Staff { \clef treble \compressMMRests \time 4/4 \key g \major \tempo "Bossa nova" 4 = 108 \mark \default b'2\mf g'4-. a'4-. | % 1
   b'2. b'4-. | % 2
   d''2 b'4-. c''4-. | % 3
@@ -3748,7 +3748,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 99" instrument = \markup { Clarinet in B\flat 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 99" instrument = \markup { Clarinet in B\flat 1 — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 99" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef treble \compressMMRests \time 4/4 \key fis \minor \tempo "Moderato" 4 = 88 \mark \default fis''4-.\mp a''8-. cis'''4-. a''4. | % 1
   a''4-. b''4-. d'''8.-. cis'''16-. b''4-. | % 2
   b''2 a''4-. gis''4-. \breathe | % 3

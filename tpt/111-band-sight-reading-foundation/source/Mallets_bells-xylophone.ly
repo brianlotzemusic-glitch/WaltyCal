@@ -24,7 +24,7 @@
 
 \header { tagline = ##f }
 
-\bookpart { \header { title = "No. 1" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 1" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 1" opus = "Your part is the shimmer above the chorale: single bell-like tones on chord tones, one or two per chord. Strike each note cleanly and let it ring; never play louder than the winds, and listen so your notes land exactly with the chord changes." } \new Staff { \clef treble \compressMMRests \time 4/4 \key bes \major \tempo "Andante" 4 = 66 \mark \default f''2--\p d''2-- | % 1
   g''2-- g'2-- | % 2
   g''2-- ees''2-- | % 3
@@ -100,7 +100,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 3" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 3" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 3" opus = "Play the written figures steadily over the entries; stay quiet enough that the tune is always heard." } \new Staff { \clef treble \compressMMRests \time 4/4 \key f \major \tempo "Moderato" 4 = 84 \mark \default f''2--\mp c''2-- | % 1
   f''2-- a''2-- | % 2
   f''2-- d''2-- | % 3
@@ -176,7 +176,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 5" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 5" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 5" opus = "Gentle figures above the ground bass; fit them between the other lines and let each note ring." } \new Staff { \clef treble \compressMMRests \time 4/4 \key f \major \tempo "Andante" 4 = 76 \mark \default f''2--\p c''2-- | % 1
   g''2-- g'2-- | % 2
   f''2-- d''2-- | % 3
@@ -252,7 +252,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 7" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 7" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 7" opus = "Single soft chimes, evenly spaced, like a music box; let each one ring before the next." } \new Staff { \clef treble \compressMMRests \time 4/4 \key f \major \tempo "Lento" 4 = 54 \mark \default f''2--\pp c''2-- | % 1
   f''2-- a''2-- | % 2
   f''2-- c''2-- | % 3
@@ -328,7 +328,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 9" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 9" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 9" opus = "Play the written figures steadily over the entries; stay quiet enough that the tune is always heard." } \new Staff { \clef treble \compressMMRests \time 2/2 \key bes \major \tempo "Allegro" 2 = 58 \mark \default f''2--\mf d''2-- | % 1
   f''2-- a''2-- | % 2
   g''2-- ees''2-- | % 3
@@ -404,7 +404,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 11" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 11" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 11" opus = "Your part is the shimmer above the chorale: single bell-like tones on chord tones, one or two per chord. Strike each note cleanly and let it ring; never play louder than the winds, and listen so your notes land exactly with the chord changes." } \new Staff { \clef treble \compressMMRests \time 4/4 \key c \minor \tempo "Moderato" 4 = 64 \mark \default g''2--\p ees''2-- | % 1
   g''2-- g'2-- | % 2
   aes''2-- ees''2-- | % 3
@@ -480,7 +480,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 13" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 13" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 13" opus = "Gentle figures above the ground bass; fit them between the other lines and let each note ring." } \new Staff { \clef treble \compressMMRests \time 4/4 \key c \minor \tempo "Andante" 4 = 74 \mark \default g''2--\p ees''2-- | % 1
   aes''2-- aes'2-- | % 2
   f''2-- c''2-- | % 3
@@ -556,7 +556,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 15" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 15" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 15" opus = "Play the written figures steadily over the entries; stay quiet enough that the tune is always heard." } \new Staff { \clef treble \compressMMRests \time 4/4 \key c \minor \tempo "Moderato" 4 = 82 \mark \default g''2--\mp ees''2-- | % 1
   aes''2-- aes'2-- | % 2
   f''2-- c''2-- | % 3
@@ -632,7 +632,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 17" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 17" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 17" opus = "Your part is the shimmer above the chorale: single bell-like tones on chord tones, one or two per chord. Strike each note cleanly and let it ring; never play louder than the winds, and listen so your notes land exactly with the chord changes." } \new Staff { \clef treble \compressMMRests \time 4/4 \key c \minor \tempo "Moderato" 4 = 66 \mark \default g''2--\p ees''2-- | % 1
   g''2-- g'2-- | % 2
   f''2-- c''2-- | % 3
@@ -708,7 +708,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 19" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 19" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 19" opus = "Play the written figures steadily over the entries; stay quiet enough that the tune is always heard." } \new Staff { \clef treble \compressMMRests \time 4/4 \key c \minor \tempo "Allegro" 4 = 80 \mark \default g''2--\mp ees''2-- | % 1
   f''2-- aes''2-- | % 2
   f''2-- d''2-- | % 3
@@ -784,7 +784,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 21" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 21" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 21" opus = "Play the sparkle on the off-beats, short and bright, exactly between the beats." } \new Staff { \clef treble \compressMMRests \time 4/4 \key c \minor \tempo "Allegretto" 4 = 108 \mark \default g''4-.\mf ees''2-- g'4-. | % 1
   g''4-. ees''2-- bes''4-. | % 2
   f''4-. c''2-- aes''4-. | % 3
@@ -860,7 +860,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 23" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 23" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 23" opus = "Gentle figures above the ground bass; fit them between the other lines and let each note ring." } \new Staff { \clef treble \compressMMRests \time 3/4 \key f \major \tempo "Moderato" 4 = 66 \mark \default f''2--\p c''4-- | % 1
   f''2-- a''4-- | % 2
   f''2-- d''4-- | % 3
@@ -936,7 +936,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 25" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 25" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 25" opus = "Play the written figures steadily over the entries; stay quiet enough that the tune is always heard." } \new Staff { \clef treble \compressMMRests \time 2/2 \key a \minor \tempo "Allegro" 4 = 84 \mark \default a''2--\mp e''2-- | % 1
   f''2-- a''2-- | % 2
   f''2-- d''2-- | % 3
@@ -1012,7 +1012,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 27" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 27" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 27" opus = "Play the sparkle on the off-beats, short and bright, exactly between the beats." } \new Staff { \clef treble \compressMMRests \time 4/4 \key aes \major \tempo "Allegretto" 4 = 96 \mark \default aes''4-.\mf ees''2-- aes'4-. | % 1
   f''4-. des''2-- bes''4-. | % 2
   g''4-. ees''2-- bes''4-. | % 3
@@ -1088,7 +1088,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 29" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 29" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 29" opus = "Play the written figures steadily over the entries; stay quiet enough that the tune is always heard." } \new Staff { \clef treble \compressMMRests \time 2/2 \key bes \major \tempo "Allegretto" 4 = 92 \mark \default f''2--\mp d''2-- | % 1
   f''2-- a''2-- | % 2
   g''2-- d''2-- | % 3
@@ -1164,7 +1164,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 31" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 31" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 31" opus = "Your part is the shimmer above the chorale: single bell-like tones on chord tones, one or two per chord. Strike each note cleanly and let it ring; never play louder than the winds, and listen so your notes land exactly with the chord changes." } \new Staff { \clef treble \compressMMRests \time 4/4 \key a \minor \tempo "Andante" 4 = 98 \mark \default r4 e''4-.\mf r4 a''4-. | % 1
   r4 a''4-. r4 e''4-. | % 2
   r4 d''4-. r4 f''4-. | % 3
@@ -1240,7 +1240,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 33" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 33" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 33" opus = "Gentle figures above the ground bass; fit them between the other lines and let each note ring." } \new Staff { \clef treble \compressMMRests \time 4/4 \key aes \major \tempo "Adagio" 4 = 76 \mark \default aes''2--\p ees''2-- | % 1
   g''2-- bes''2-- | % 2
   f''2-- c''2-- | % 3
@@ -1316,7 +1316,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 35" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 35" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 35" opus = "Play the written figures steadily over the entries; stay quiet enough that the tune is always heard." } \new Staff { \clef treble \compressMMRests \time 4/4 \key bes \major \tempo "Allegretto" 4 = 96 \mark \default f''2--\mp d''2-- | % 1
   f''2-- a''2-- | % 2
   g''2-- d''2-- | % 3
@@ -1392,7 +1392,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 37" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 37" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 37" opus = "Single soft chimes, evenly spaced, like a music box; let each one ring before the next." } \new Staff { \clef treble \compressMMRests \time 4/4 \key c \minor \tempo "Adagio" 4 = 50 \mark \default g''2--\pp ees''2-- | % 1
   aes''2-- aes'2-- | % 2
   f''2-- d''2-- | % 3
@@ -1468,7 +1468,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 39" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 39" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 39" opus = "Play the written figures steadily over the entries; stay quiet enough that the tune is always heard." } \new Staff { \clef treble \compressMMRests \time 4/4 \key f \major \tempo "Moderato" 4 = 94 \mark \default f''2--\mp c''2-- | % 1
   g''2-- g'2-- | % 2
   f''2-- d''2-- | % 3
@@ -1544,7 +1544,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 41" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 41" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 41" opus = "Bright, accented notes that ring above the band; play the written figures exactly in time with the brass." } \new Staff { \clef treble \compressMMRests \time 4/4 \key bes \major \tempo "Moderato" 2 = 50 \mark \default f''4--\f r4 d''4-- r4 | % 1
   bes''4-- r4 f''4-- r4 | % 2
   f''4-- r4 c''4-- r4 | % 3
@@ -1620,7 +1620,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 43" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 43" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 43" opus = "Gentle figures above the ground bass; fit them between the other lines and let each note ring." } \new Staff { \clef treble \compressMMRests \time 3/4 \key c \minor \tempo "Andante" 4 = 76 \mark \default g''2--\p ees''4-- | % 1
   f''2-- bes''4-- | % 2
   aes''2-- ees''4-- | % 3
@@ -1696,7 +1696,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 45" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 45" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 45" opus = "Play the written figures steadily over the entries; stay quiet enough that the tune is always heard." } \new Staff { \clef treble \compressMMRests \time 2/2 \key f \major \tempo "Moderato" 4 = 98 \mark \default f''2--\mp c''2-- | % 1
   g''2-- g'2-- | % 2
   f''2-- d''2-- | % 3
@@ -1772,7 +1772,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 47" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 47" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 47" opus = "Your part is the shimmer above the chorale: single bell-like tones on chord tones, one or two per chord. Strike each note cleanly and let it ring; never play louder than the winds, and listen so your notes land exactly with the chord changes." } \new Staff { \clef treble \compressMMRests \time 4/4 \key a \minor \tempo "Swing" 4 = 102 \mark \default r4. c''8-.\mf r4. e''8-. | % 1
   r8 g'8-. r4. b'8-. r8 d''8-. | % 2
   r4. e''8-. r8 c''8-. r8 g''8-. | % 3
@@ -1848,7 +1848,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 49" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 49" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 49" opus = "Play the written figures steadily over the entries; stay quiet enough that the tune is always heard." } \new Staff { \clef treble \compressMMRests \time 2/2 \key aes \major \tempo "Allegro" 4 = 100 \mark \default aes''2--\mp ees''2-- | % 1
   g''2-- bes''2-- | % 2
   f''2-- des''2-- | % 3
@@ -1924,7 +1924,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 51" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 51" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 51" opus = "Your part is the shimmer above the chorale: single bell-like tones on chord tones, one or two per chord. Strike each note cleanly and let it ring; never play louder than the winds, and listen so your notes land exactly with the chord changes." } \new Staff { \clef treble \compressMMRests \time 6/8 \key f \major \tempo "Jig tempo" 4. = 60 \mark \default f'8->\mf a'8-. c''8-. a'8-> c''8-. a'8-. | % 1
   f'8-> a'8-. c''8-. a'8-> c''8-. a'8-. | % 2
   f'8-> bes'8-. d''8-. bes'8-> d''8-. bes'8-. | % 3
@@ -2000,7 +2000,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 53" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 53" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 53" opus = "Gentle figures above the ground bass; fit them between the other lines and let each note ring." } \new Staff { \clef treble \compressMMRests \time 4/4 \key a \minor \tempo "Moderato" 4 = 72 \mark \default a''2--\p e''2-- | % 1
   f''2-- a''2-- | % 2
   g''2-- d''2-- | % 3
@@ -2076,7 +2076,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 55" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 55" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 55" opus = "Play the written figures steadily over the entries; stay quiet enough that the tune is always heard." } \new Staff { \clef treble \compressMMRests \time 4/4 \key aes \major \tempo "Allegro" 4 = 82 \mark \default aes''2--\mp ees''2-- | % 1
   f''2-- aes''2-- | % 2
   g''2-- ees''2-- | % 3
@@ -2152,7 +2152,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 57" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 57" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 57" opus = "Bright, short strokes on the off-beats, with an accent where marked. Keep the tempo exactly with the snare." } \new Staff { \clef treble \compressMMRests \time 2/2 \key bes \major \tempo "March" 4 = 114 \mark \default r4 bes'4-.\mf r4 d''4-. | % 1
   r4 c''4-. r4 f''4-. | % 2
   r4 a'4-. r4 c''4-. | % 3
@@ -2228,7 +2228,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 59" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 59" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 59" opus = "Play the written figures steadily over the entries; stay quiet enough that the tune is always heard." } \new Staff { \clef treble \compressMMRests \time 4/4 \key c \minor \tempo "Allegretto" 4 = 80 \mark \default g''2--\mp ees''2-- | % 1
   f''2-- aes''2-- | % 2
   f''2-- d''2-- | % 3
@@ -2304,7 +2304,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 61" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 61" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 61" opus = "Your part is the shimmer above the chorale: single bell-like tones on chord tones, one or two per chord. Strike each note cleanly and let it ring; never play louder than the winds, and listen so your notes land exactly with the chord changes." } \new Staff { \clef treble \compressMMRests \time 6/8 \key aes \major \tempo "Allegro" 4. = 70 \mark \default aes'8->\mf c''8-. ees''8-. c''8-> ees''8-. c''8-. | % 1
   g'8-> bes'8-. ees''8-. bes'8-> ees''8-. bes'8-. | % 2
   aes'8-> c''8-. ees''8-. c''8-> ees''8-. c''8-. | % 3
@@ -2380,7 +2380,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 63" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 63" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 63" opus = "Gentle figures above the ground bass; fit them between the other lines and let each note ring." } \new Staff { \clef treble \compressMMRests \time 3/4 \key bes \major \tempo "Adagio" 4 = 60 \mark \default f''2--\p d''4-- | % 1
   g''2-- bes''4-- | % 2
   g''2-- ees''4-- | % 3
@@ -2456,7 +2456,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 65" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 65" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 65" opus = "Play the written figures steadily over the entries; stay quiet enough that the tune is always heard." } \new Staff { \clef treble \compressMMRests \time 2/2 \key g \minor \tempo "Allegretto" 4 = 98 \mark \default g''2--\mp d''2-- | % 1
   f''2-- a''2-- | % 2
   g''2-- ees''2-- | % 3
@@ -2532,7 +2532,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 67" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 67" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 67" opus = "Bright, short strokes on the off-beats, with an accent where marked. Keep the tempo exactly with the snare." } \new Staff { \clef treble \compressMMRests \time 2/4 \key f \major \tempo "Alla marcia" 4 = 100 \mark \default r8 a'8-.\mf r8 c''8-. | % 1
   r8 c''8-. r8 f''8-. | % 2
   r8 c''8-. r8 e''8-. | % 3
@@ -2608,7 +2608,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 69" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 69" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 69" opus = "Play the written figures steadily over the entries; stay quiet enough that the tune is always heard." } \new Staff { \clef treble \compressMMRests \time 2/2 \key e \minor \tempo "Moderato" 4 = 100 \mark \default g''2--\mp e''2-- | % 1
   a''2-- a'2-- | % 2
   fis''2-- d''2-- | % 3
@@ -2684,7 +2684,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 71" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 71" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 71" opus = "Your part is the shimmer above the chorale: single bell-like tones on chord tones, one or two per chord. Strike each note cleanly and let it ring; never play louder than the winds, and listen so your notes land exactly with the chord changes." } \new Staff { \clef treble \compressMMRests \time 4/4 \key g \major \tempo "Rhumba" 4 = 102 \mark \default r8 b'8-.\mf r8 d''8-. r8 b'8-. r8 g''8-. | % 1
   r8 e''8-. r8 c''8-. r4 g''8-. e''8-. | % 2
   r8 c''8-. r8 e''8-. r8 c''8-. r8 a''8-. | % 3
@@ -2760,7 +2760,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 73" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 73" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 73" opus = "Gentle figures above the ground bass; fit them between the other lines and let each note ring." } \new Staff { \clef treble \compressMMRests \time 4/4 \key bes \major \tempo "Andante" 4 = 62 \mark \default f''2--\p d''2-- | % 1
   f''2-- a''2-- | % 2
   g''2-- d''2-- | % 3
@@ -2836,7 +2836,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 75" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 75" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 75" opus = "Play the written figures steadily over the entries; stay quiet enough that the tune is always heard." } \new Staff { \clef treble \compressMMRests \time 4/4 \key g \minor \tempo "Moderato" 4 = 88 \mark \default g''2--\mp d''2-- | % 1
   g''2-- g'2-- | % 2
   f''2-- c''2-- | % 3
@@ -2912,7 +2912,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 77" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 77" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 77" opus = "Bright, accented notes that ring above the band; play the written figures exactly in time with the brass." } \new Staff { \clef treble \compressMMRests \time 2/2 \key ees \major \tempo "Moderato" 2 = 52 \mark \default g''4--\f r4 ees''4-- r4 | % 1
   bes''4-- r4 g''4-- r4 | % 2
   aes''4-- r4 ees''4-- r4 | % 3
@@ -2988,7 +2988,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 79" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 79" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 79" opus = "Play the written figures steadily over the entries; stay quiet enough that the tune is always heard." } \new Staff { \clef treble \compressMMRests \time 4/4 \key c \minor \tempo "Allegro" 4 = 90 \mark \default g''2--\mp ees''2-- | % 1
   aes''2-- aes'2-- | % 2
   f''2-- c''2-- | % 3
@@ -3064,7 +3064,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 81" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 81" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 81" opus = "Bright, short strokes on the off-beats, with an accent where marked. Keep the tempo exactly with the snare." } \new Staff { \clef treble \compressMMRests \time 2/2 \key c \minor \tempo "March" 4 = 108 \mark \default r4 c''4-.\mf r4 ees''4-. | % 1
   r4 ees''4-. r4 g''4-. | % 2
   r4 aes'4-. r4 c''4-. | % 3
@@ -3140,7 +3140,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 83" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 83" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 83" opus = "Gentle figures above the ground bass; fit them between the other lines and let each note ring." } \new Staff { \clef treble \compressMMRests \time 3/4 \key f \major \tempo "Moderato" 4 = 60 \mark \default f''2--\p c''4-- | % 1
   f''2-- bes''4-- | % 2
   f''2-- d''4-- | % 3
@@ -3216,7 +3216,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 85" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 85" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 85" opus = "Play the written figures steadily over the entries; stay quiet enough that the tune is always heard." } \new Staff { \clef treble \compressMMRests \time 2/2 \key e \minor \tempo "Allegro" 4 = 92 \mark \default g''2--\mp e''2-- | % 1
   fis''2-- a''2-- | % 2
   g''2-- e''2-- | % 3
@@ -3292,7 +3292,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 87" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 87" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 87" opus = "Your part is the shimmer above the chorale: single bell-like tones on chord tones, one or two per chord. Strike each note cleanly and let it ring; never play louder than the winds, and listen so your notes land exactly with the chord changes." } \new Staff { \clef treble \compressMMRests \time 4/4 \key c \major \tempo "Driving rock" 4 = 112 \mark \default g'8->\mf e''8-. g'8-> e''8-. g'8-> e''8-. c''8-> e''8-. | % 1
   a'8-> f''8-. a'8-> f''8-. a'8-> f''8-. c''8-> f''8-. | % 2
   f'8-> d''8-. f'8-> d''8-. f'8-> d''8-. a'8-> d''8-. | % 3
@@ -3368,7 +3368,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 89" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 89" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 89" opus = "Play the written figures steadily over the entries; stay quiet enough that the tune is always heard." } \new Staff { \clef treble \compressMMRests \time 2/2 \key b \minor \tempo "Allegretto" 4 = 86 \mark \default fis''2--\mp d''2-- | % 1
   g''2-- b''2-- | % 2
   g''2-- e''2-- | % 3
@@ -3444,7 +3444,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 91" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 91" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 91" opus = "Bright, short strokes on the off-beats, with an accent where marked. Keep the tempo exactly with the snare." } \new Staff { \clef treble \compressMMRests \time 2/4 \key e \minor \tempo "Alla marcia" 4 = 106 \mark \default r8 b'8-.\mf r8 e''8-. | % 1
   r8 e''8-. r8 g''8-. | % 2
   r8 c''8-. r8 e''8-. | % 3
@@ -3520,7 +3520,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 93" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 93" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 93" opus = "Gentle figures above the ground bass; fit them between the other lines and let each note ring." } \new Staff { \clef treble \compressMMRests \time 4/4 \key f \major \tempo "Adagio" 4 = 62 \mark \default f''2--\p c''2-- | % 1
   f''2-- bes''2-- | % 2
   f''2-- d''2-- | % 3
@@ -3596,7 +3596,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 95" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 95" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 95" opus = "Play the written figures steadily over the entries; stay quiet enough that the tune is always heard." } \new Staff { \clef treble \compressMMRests \time 4/4 \key e \minor \tempo "Allegretto" 4 = 84 \mark \default g''2--\mp e''2-- | % 1
   g''2-- c'''2-- | % 2
   a''2-- e''2-- | % 3
@@ -3672,7 +3672,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 97" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 97" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 97" opus = "Your part is the shimmer above the chorale: single bell-like tones on chord tones, one or two per chord. Strike each note cleanly and let it ring; never play louder than the winds, and listen so your notes land exactly with the chord changes." } \new Staff { \clef treble \compressMMRests \time 4/4 \key f \major \tempo "Bossa nova" 4 = 108 \mark \default r8 a'8-.\mf r8 c''8-. r8 a'8-. r8 f''8-. | % 1
   r8 c''8-. r8 a'8-. r4 f''8-. c''8-. | % 2
   r8 a'8-. r8 c''8-. r8 a'8-. r8 f''8-. | % 3
@@ -3748,7 +3748,7 @@
  \bar "|." }
  } }
 
-\bookpart { \header { title = "No. 99" instrument = \markup { Mallets (bells / xylophone) — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\bookpart { \header { title = "No. 99" instrument = \markup { Mallets (bells / xylophone) — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
 \score { \header { piece = "No. 99" opus = "Play the written figures steadily over the entries; stay quiet enough that the tune is always heard." } \new Staff { \clef treble \compressMMRests \time 4/4 \key e \minor \tempo "Moderato" 4 = 88 \mark \default g''2--\mp e''2-- | % 1
   g''2-- c'''2-- | % 2
   a''2-- e''2-- | % 3
