@@ -30,13 +30,13 @@ def B(book, inst, kind):  # full-bleed rising bars behind; text stacked at top; 
 .bars{{position:absolute;left:0;right:0;bottom:0;height:100%;display:flex;align-items:flex-end;gap:0}}.bars i{{flex:1;background:{dark};opacity:.55;border-left:5pt solid {col}}}
 .top{{position:absolute;left:.7in;top:.65in;font-weight:500;font-size:13pt;letter-spacing:4pt}}
 .t{{position:absolute;left:.7in;top:1.15in;font-weight:700;line-height:.88;font-size:92pt;letter-spacing:-1pt}}
-.t small{{display:block;font-weight:300;font-size:92pt}}
+.t{{font-size:112pt !important}}.t small{{display:block;font-weight:300;font-size:112pt}}.t em{{display:block;font-style:normal;font-weight:500;font-size:34pt;letter-spacing:8pt;line-height:1.3}}.sub{{position:absolute;left:.7in;top:4.7in;font-weight:500;font-size:22pt;letter-spacing:6pt}}
 .book{{position:absolute;left:.7in;top:5.4in;font-weight:700;font-size:62pt;letter-spacing:8pt;border-top:5pt solid #fff;padding-top:14pt}}
 .lvl{{position:absolute;left:.7in;top:6.85in;font-weight:500;font-size:20pt;letter-spacing:5pt}}
 .inst{{position:absolute;left:.7in;right:.7in;bottom:1.0in;font-weight:700;font-size:44pt;letter-spacing:4pt;background:#fff;color:{col};height:.95in;padding:0 22pt 3.6pt;display:flex;align-items:center;line-height:1}}
 .foot{{position:absolute;left:.7in;bottom:.45in;font-weight:300;font-size:10pt;letter-spacing:2pt}}</style>
 <div class="bars">{bars}</div><div class="top">100 examples · Full concert band</div>
-<div class="t">Band<small>Sight-<br>Reading</small></div><div class="book">{h}</div><div class="lvl">{lvl}</div>
+<div class="t"><em>The</em>Daily<small>Read</small></div><div class="sub">Band Sight-Reading</div><div class="book">{h}</div><div class="lvl">{lvl}</div>
 <div class="inst">{inst}</div><div class="foot">&copy; 2026 Brian Lotze</div>"""
 
 def C(book, inst, kind):  # centred inside a white keyline frame, bars along the bottom of the frame
