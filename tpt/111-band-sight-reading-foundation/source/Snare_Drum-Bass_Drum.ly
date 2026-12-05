@@ -63,7 +63,7 @@
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 30
   sn4^\markup { \italic "rit." } sn4 sn4 sn4 | % 31
   sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -135,7 +135,7 @@
   r4 sn4 r4 sn4 | % 30
   sn4^\markup { \italic "rit." } r8 sn8 sn4 sn4 | % 31
   sn1:32->\!\mp | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -209,7 +209,7 @@
   r4 sn4 r4 sn4 | % 30
   sn4^\markup { \italic "rit." } sn4 sn4 sn4 | % 31
   sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -281,7 +281,7 @@
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 30
   sn8->^\markup { \italic "rit." } sn8 sn8 sn8 sn8-> sn8 sn8 sn8 | % 31
   sn1:32->\!\mp | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 2/2 bd4 r4 bd4 r4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 bd4 r4 bd4 r4 | % 1
   bd4 r4 r2 | % 2
   bd4 r4 bd4 r4 | % 3
   bd4 r4 bd4 bd4 | % 4
@@ -355,7 +355,7 @@
   r4 sn4 sn8 sn8 sn8 sn8 | % 30
   r8 sn8^\markup { \italic "rit." } r8 sn8 r8 sn8 r8 sn8 | % 31
   sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -427,7 +427,7 @@
   sn4 sn4 sn4 sn4 | % 30
   sn4^\markup { \italic "rit." } r4 sn8 sn8 sn4 | % 31
   sn1:32->\!\mp | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -501,7 +501,7 @@
   r4 sn4 sn8 sn8 sn8 sn8 | % 30
   sn4^\markup { \italic "rit." } sn4 sn4 sn4 | % 31
   sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -573,7 +573,7 @@
   r4 sn4 sn8 sn8 sn8 sn8 | % 30
   sn4->^\markup { \italic "rit." } r4 sn8 sn8 sn4-> | % 31
   sn1:32->\!\mp | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 2/2 s1*2/2 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
   s1*2/2 | % 2
   s1*2/2 | % 3
   s1*2/2 | % 4
@@ -647,7 +647,7 @@
   sn4 r4 sn4 sn4 | % 30
   r4 sn4^\markup { \italic "rit." } sn8 sn8 sn8 sn8 | % 31
   sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 2/2 s1*2/2 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
   s1*2/2 | % 2
   s1*2/2 | % 3
   s1*2/2 | % 4
@@ -719,7 +719,7 @@
   r4 sn4 sn8 sn8 sn8 sn8 | % 30
   sn4^\markup { \italic "rit." } r4 sn8 sn8 sn4 | % 31
   sn1:32->\!\mp | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -793,7 +793,7 @@
   r4 sn4 r4 sn4 | % 30
   sn4^\markup { \italic "rit." } sn4 sn4 sn4 | % 31
   sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -865,7 +865,7 @@
   r4 sn8 sn8 sn4 | % 30
   sn8^\markup { \italic "rit." } sn8 sn4 sn4 | % 31
   sn2.:32->\!\mp | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 3/4 bd4 r4 r4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 bd4 r4 r4 | % 1
   bd4 bd4 r4 | % 2
   bd4 r4 r4 | % 3
   bd4 r4 r4 | % 4
@@ -939,7 +939,7 @@
   sn4 sn4 sn4 sn4 | % 30
   r4 sn4^\markup { \italic "rit." } r4 sn4 | % 31
   sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -1011,7 +1011,7 @@
   sn4 r4 sn4 sn4 | % 30
   r8 sn8^\markup { \italic "rit." } r8 sn8 r8 sn8 r8 sn8 | % 31
   sn1:32->\!\mp | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -1085,7 +1085,7 @@
   sn4 r8 sn8 sn4 sn4 | % 30
   sn4^\markup { \italic "rit." } r4 sn8 sn8 sn4 | % 31
   sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -1157,7 +1157,7 @@
   sn4 r4 sn8 sn8 sn4 | % 30
   sn4^\markup { \italic "rit." } r8 sn8 sn4 sn4 | % 31
   sn1:32->\!\mp | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -1231,7 +1231,7 @@
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 30
   sn4^\markup { \italic "rit." } sn4 sn4 sn4 | % 31
   sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -1303,7 +1303,7 @@
   r4 sn8 sn8 sn4 | % 30
   sn8^\markup { \italic "rit." } sn8 sn4 sn4 | % 31
   sn2.:32->\!\mp | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 3/4 s1*3/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 s1*3/4 | % 1
   s1*3/4 | % 2
   s1*3/4 | % 3
   s1*3/4 | % 4
@@ -1377,7 +1377,7 @@
   sn4 sn4 sn4 sn4 | % 30
   sn4^\markup { \italic "rit." } r8 sn8 sn4 sn4 | % 31
   sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -1449,7 +1449,7 @@
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 30
   sn4^\markup { \italic "rit." } r8 sn8 sn4 sn4 | % 31
   sn1:32->\!\mp | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -1523,7 +1523,7 @@
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 30
   sn4^\markup { \italic "rit." } r8 sn8 sn4 sn4 | % 31
   sn1:32->\!\mp | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -1595,7 +1595,7 @@
   sn4 r8 sn8 sn4 sn4 | % 30
   sn4^\markup { \italic "rit." } r4 sn8 sn8 sn4 | % 31
   \slashedGrace sn8 sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -1669,7 +1669,7 @@
   r4 sn4 sn4 | % 30
   sn4^\markup { \italic "rit." } sn4 sn4 | % 31
   sn4->\!\mp r4 r4 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 3/4 s1*3/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 s1*3/4 | % 1
   s1*3/4 | % 2
   s1*3/4 | % 3
   s1*3/4 | % 4
@@ -1741,7 +1741,7 @@
   sn4 r4 sn4 sn4 | % 30
   sn4^\markup { \italic "rit." } sn4 sn4 sn4 | % 31
   sn1:32->\!\mp | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -1815,7 +1815,7 @@
   sn4 sn4 sn4 sn4 | % 30
   r8 sn8^\markup { \italic "rit." } r8 sn8 r8 sn8 r8 sn8 | % 31
   \slashedGrace sn8 sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 2/2 s1*2/2 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
   s1*2/2 | % 2
   s1*2/2 | % 3
   s1*2/2 | % 4
@@ -1887,7 +1887,7 @@
   sn4-> r4 sn8 sn8 sn4-> | % 30
   sn8^\markup { \italic "rit." } sn8 sn4-> sn8 sn8 sn4-> | % 31
   sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 bd4 r4 bd4 bd4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd4 r4 bd4 bd4 | % 1
   bd4 bd4 bd4 r4 | % 2
   bd4 r4 bd4 bd4 | % 3
   bd4 r4 r4 bd4 | % 4
@@ -1961,7 +1961,7 @@
   r4 sn4 r4 sn4 | % 30
   sn4^\markup { \italic "rit." } sn4 sn4 sn4 | % 31
   sn1:32->\!\mp | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -2033,7 +2033,7 @@
   r4 sn4 sn8 sn8 sn8 sn8 | % 30
   sn4^\markup { \italic "rit." } r8 sn8 sn4 sn4 | % 31
   \slashedGrace sn8 sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -2107,7 +2107,7 @@
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 30
   sn4^\markup { \italic "rit." } r4 sn4 sn4 | % 31
   sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 2/2 s1*2/2 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
   s1*2/2 | % 2
   s1*2/2 | % 3
   s1*2/2 | % 4
@@ -2179,7 +2179,7 @@
   sn4 r4 sn4 sn4 | % 30
   r4 sn4^\markup { \italic "rit." } sn8 sn8 sn8 sn8 | % 31
   sn1:32->\!\mp | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -2253,7 +2253,7 @@
   sn4 r4 sn4 sn4 | % 30
   sn4^\markup { \italic "rit." } r4 sn8 sn8 sn4 | % 31
   \slashedGrace sn8 sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -2325,7 +2325,7 @@
   sn4 sn4 sn4 sn4 | % 30
   r4 sn4->^\markup { \italic "rit." } r4 sn4-> | % 31
   sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -2399,7 +2399,7 @@
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 30
   r4 sn4^\markup { \italic "rit." } r4 sn4 | % 31
   sn1:32->\!\mp | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -2471,7 +2471,7 @@
   r4 sn4 sn4 | % 30
   sn4^\markup { \italic "rit." } sn4 sn4 | % 31
   \slashedGrace sn8 sn4->\!\mp r4 r4 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 3/4 bd4 bd4 r4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 bd4 bd4 r4 | % 1
   bd4 r8 bd8 r4 | % 2
   bd4 bd4 r4 | % 3
   bd4 r4 r4 | % 4
@@ -2545,7 +2545,7 @@
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 30
   sn4^\markup { \italic "rit." } sn4 sn4 sn4 | % 31
   sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -2617,7 +2617,7 @@
   r4 sn4 sn8 sn8 sn8 sn8 | % 30
   sn4^\markup { \italic "rit." } r4 sn8 sn8 sn4 | % 31
   sn1:32->\!\mp | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -2691,7 +2691,7 @@
   sn4 r4 sn8 sn8 sn4 | % 30
   r4 sn4^\markup { \italic "rit." } r4 sn4 | % 31
   \slashedGrace sn8 sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -2763,7 +2763,7 @@
   sn8 sn8 sn4 sn4 | % 30
   r4 sn4^\markup { \italic "rit." } sn8 sn8 | % 31
   sn4->\!\mp r4 r4 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 3/4 s1*3/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 s1*3/4 | % 1
   s1*3/4 | % 2
   s1*3/4 | % 3
   s1*3/4 | % 4
@@ -2837,7 +2837,7 @@
   sn4 r8 sn8 sn4 sn4 | % 30
   sn4^\markup { \italic "rit." } r4 sn8 sn8 sn4 | % 31
   sn1:32->\!\mp | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -2909,7 +2909,7 @@
   sn4 r4 sn4 sn4 | % 30
   sn4^\markup { \italic "rit." } r8 sn8 sn4 sn4 | % 31
   \slashedGrace sn8 sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 2/2 s1*2/2 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
   s1*2/2 | % 2
   s1*2/2 | % 3
   s1*2/2 | % 4
@@ -2983,7 +2983,7 @@
   sn8-> sn8 sn8 sn8 sn8-> sn8 sn8 sn8 | % 30
   r4 sn4->^\markup { \italic "rit." } r4 sn4-> | % 31
   sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -3055,7 +3055,7 @@
   r4 sn4 sn8 sn8 sn8 sn8 | % 30
   sn4^\markup { \italic "rit." } r4 sn4 sn4 | % 31
   sn1:32->\!\mp | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -3129,7 +3129,7 @@
   sn4 sn4 sn4 | % 30
   r4 sn8^\markup { \italic "rit." } sn8 sn4 | % 31
   \slashedGrace sn8 sn4->\!\mp r4 r4 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 3/4 s1*3/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 s1*3/4 | % 1
   s1*3/4 | % 2
   s1*3/4 | % 3
   s1*3/4 | % 4
@@ -3201,7 +3201,7 @@
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 30
   sn4->^\markup { \italic "rit." } r4 sn8 sn8 sn4-> | % 31
   sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 bd4 bd4 bd4 r4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd4 bd4 bd4 r4 | % 1
   bd4 r4 bd4 bd4 | % 2
   bd4 bd4 bd4 r4 | % 3
   bd4 r4 r2 | % 4
@@ -3275,7 +3275,7 @@
   r4 sn4 r4 sn4 | % 30
   r4 sn4^\markup { \italic "rit." } sn8 sn8 sn8 sn8 | % 31
   sn1:32->\!\mp | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 2/2 s1*2/2 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
   s1*2/2 | % 2
   s1*2/2 | % 3
   s1*2/2 | % 4
@@ -3347,7 +3347,7 @@
   sn4.-> sn8 sn8 sn8 | % 30
   sn8->^\markup { \italic "rit." } sn8 sn8 sn4.-> | % 31
   \slashedGrace sn8 sn4.->\!\mp r4. | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 6/8 bd4. bd4. | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 6/8 bd4. bd4. | % 1
   bd4. bd4 bd8 | % 2
   bd4. bd4. | % 3
   bd4. bd8 bd8 r8 | % 4
@@ -3421,7 +3421,7 @@
   r4 sn4 r4 sn4 | % 30
   r4 sn4^\markup { \italic "rit." } r4 sn4-> | % 31
   sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 bd4 bd4 bd4 bd4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd4 bd4 bd4 bd4 | % 1
   bd4 bd4 bd4 bd4 | % 2
   bd4 bd4 bd4 bd4 | % 3
   bd4 bd4 bd4 bd4 | % 4
@@ -3493,7 +3493,7 @@
   r4 sn4 sn8 sn8 sn8 sn8 | % 30
   sn4^\markup { \italic "rit." } r4 sn4 sn4 | % 31
   sn1:32->\!\mp | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -3567,7 +3567,7 @@
   sn4 r4 sn4 sn4 | % 30
   sn4^\markup { \italic "rit." } r4 sn8 sn8 sn4 | % 31
   \slashedGrace sn8 sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 2/2 s1*2/2 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
   s1*2/2 | % 2
   s1*2/2 | % 3
   s1*2/2 | % 4
@@ -3639,7 +3639,7 @@
   sn4 r8 sn8 sn4 sn4 | % 30
   sn4^\markup { \italic "rit." } r4 sn4 sn4 | % 31
   sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -3713,7 +3713,7 @@
   sn4.-> sn8 sn8 sn8 | % 30
   sn8->^\markup { \italic "rit." } sn8 sn8 sn4.-> | % 31
   sn2.:32->\!\mp | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 6/8 bd4. bd4. | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 6/8 bd4. bd4. | % 1
   bd4. bd4 bd8 | % 2
   bd4. bd4. | % 3
   bd4. bd8 bd8 r8 | % 4
@@ -3785,7 +3785,7 @@
   r4 sn4 r4 sn4 | % 30
   r4 sn4^\markup { \italic "rit." } r4 sn4-> | % 31
   \slashedGrace sn8 sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 bd4 bd4 bd4 bd4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd4 bd4 bd4 bd4 | % 1
   bd4 bd4 bd4 bd4 | % 2
   bd4 bd4 bd4 bd4 | % 3
   bd4 bd4 bd4 bd4 | % 4
@@ -3859,7 +3859,7 @@
   r4 sn4 r4 sn4 | % 30
   r8 sn8^\markup { \italic "rit." } r8 sn8 r8 sn8 r8 sn8 | % 31
   sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -3931,7 +3931,7 @@
   r4 sn8 sn8 | % 30
   sn4^\markup { \italic "rit." } sn4 | % 31
   sn2:32->\!\mp | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 2/4 s1*2/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/4 s1*2/4 | % 1
   s1*2/4 | % 2
   s1*2/4 | % 3
   s1*2/4 | % 4
@@ -4005,7 +4005,7 @@
   sn4 r4 sn8 sn8 sn4 | % 30
   r4 sn4^\markup { \italic "rit." } r4 sn4 | % 31
   \slashedGrace sn8 sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -4077,7 +4077,7 @@
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 30
   sn4^\markup { \italic "rit." } r8 sn8 sn4 sn4 | % 31
   sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 2/2 s1*2/2 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
   s1*2/2 | % 2
   s1*2/2 | % 3
   s1*2/2 | % 4
@@ -4151,7 +4151,7 @@
   sn8-> sn8 sn8 sn8 sn8-> sn8 sn8 sn8 | % 30
   sn4->^\markup { \italic "rit." } r4 sn4 sn4 | % 31
   sn1:32->\!\mp | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 2/2 bd4 r4 bd4 bd4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 bd4 r4 bd4 bd4 | % 1
   bd4 r4 r4 bd4 | % 2
   bd4 r4 bd4 bd4 | % 3
   bd4 bd4 bd4 r4 | % 4
@@ -4223,7 +4223,7 @@
   sn4 r4 sn8 sn8 | % 30
   sn8^\markup { \italic "rit." } sn8 sn4 sn4 | % 31
   \slashedGrace sn8 sn4->\!\mp r4 r4 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 3/4 s1*3/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 s1*3/4 | % 1
   s1*3/4 | % 2
   s1*3/4 | % 3
   s1*3/4 | % 4
@@ -4297,7 +4297,7 @@
   r4 sn4 sn8 sn8 sn8 sn8 | % 30
   r4 sn4^\markup { \italic "rit." } r4 sn4 | % 31
   sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -4369,7 +4369,7 @@
   r4 sn4 r4 sn4 | % 30
   r4 sn4^\markup { \italic "rit." } r4 sn4-> | % 31
   sn1:32->\!\mp | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 bd4 bd4 bd4 bd4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd4 bd4 bd4 bd4 | % 1
   bd4 bd4 bd4 bd4 | % 2
   bd4 bd4 bd4 bd4 | % 3
   bd4 bd4 bd4 bd4 | % 4
@@ -4443,7 +4443,7 @@
   sn4.-> sn8 sn8 sn8 | % 30
   sn8->^\markup { \italic "rit." } sn8 sn8 sn4.-> | % 31
   \slashedGrace sn8 sn4.->\!\mp r4. | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 6/8 bd4. bd4. | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 6/8 bd4. bd4. | % 1
   bd4. bd4 bd8 | % 2
   bd4. bd4. | % 3
   bd4. bd8 bd8 r8 | % 4
@@ -4515,7 +4515,7 @@
   r4 sn8 sn8 sn4 | % 30
   sn4^\markup { \italic "rit." } r4 sn8 sn8 | % 31
   sn4->\!\mp r4 r4 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 3/4 bd4 r4 r4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 bd4 r4 r4 | % 1
   bd4 r4 bd4 | % 2
   bd4 r4 r4 | % 3
   bd4 r8 bd8 r4 | % 4
@@ -4589,7 +4589,7 @@
   r4 sn4 sn4 | % 30
   sn4^\markup { \italic "rit." } sn4 sn4 | % 31
   sn2.:32->\!\mp | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 3/4 s1*3/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 s1*3/4 | % 1
   s1*3/4 | % 2
   s1*3/4 | % 3
   s1*3/4 | % 4
@@ -4661,7 +4661,7 @@
   r4 ss4 ss4 r4 | % 30
   ss4^\markup { \italic "rit." } r8 ss8 r4 ss4 | % 31
   \slashedGrace sn8 sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 bd4 r8 bd8 bd4 r8 bd8 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd4 r8 bd8 bd4 r8 bd8 | % 1
   bd4 r8 bd8 bd4 bd4 | % 2
   bd4 r8 bd8 bd4 r8 bd8 | % 3
   bd4 r8 bd8 bd4 bd4 | % 4
@@ -4735,7 +4735,7 @@
   r4 sn4 r4 sn4 | % 30
   sn4^\markup { \italic "rit." } r4 sn8 sn8 sn4 | % 31
   sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 2/2 s1*2/2 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
   s1*2/2 | % 2
   s1*2/2 | % 3
   s1*2/2 | % 4
@@ -4807,7 +4807,7 @@
   r4 sn4 r4 sn4 | % 30
   r4 sn4^\markup { \italic "rit." } r4 sn4-> | % 31
   sn1:32->\!\mp | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 bd4 bd4 bd4 bd4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd4 bd4 bd4 bd4 | % 1
   bd4 bd4 bd4 bd4 | % 2
   bd4 bd4 bd4 bd4 | % 3
   bd4 bd4 bd4 bd4 | % 4
@@ -4881,7 +4881,7 @@
   sn4-> sn8 sn8 | % 30
   sn4^\markup { \italic "rit." } sn4 | % 31
   \slashedGrace sn8 sn4->\!\mp r4 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 2/4 bd4 r4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/4 bd4 r4 | % 1
   bd4 bd4 | % 2
   bd4 r4 | % 3
   bd8 bd8 bd4 | % 4
@@ -4953,7 +4953,7 @@
   r4 sn4 r4 sn4 | % 30
   sn4^\markup { \italic "rit." } r8 sn8 sn4 sn4 | % 31
   sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -5027,7 +5027,7 @@
   r4 sn4 r4 sn4 | % 30
   sn4^\markup { \italic "rit." } r4 sn8 sn8 sn4 | % 31
   sn1:32->\!\mp | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 2/2 s1*2/2 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
   s1*2/2 | % 2
   s1*2/2 | % 3
   s1*2/2 | % 4
@@ -5099,7 +5099,7 @@
   r4 sn4 sn4 | % 30
   sn4^\markup { \italic "rit." } sn4 sn4 | % 31
   \slashedGrace sn8 sn4->\!\mp r4 r4 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 3/4 bd4 r4 r4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 bd4 r4 r4 | % 1
   bd4 r4 r4 | % 2
   bd4 r4 r4 | % 3
   bd4 r4 bd4 | % 4
@@ -5173,7 +5173,7 @@
   r4 ss4 ss4 r4 | % 30
   ss4^\markup { \italic "rit." } r8 ss8 r4 ss4 | % 31
   sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 bd4 r8 bd8 bd4 r8 bd8 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd4 r8 bd8 bd4 r8 bd8 | % 1
   bd4 r8 bd8 bd4 bd4 | % 2
   bd4 r8 bd8 bd4 r8 bd8 | % 3
   bd4 r8 bd8 bd4 bd4 | % 4
@@ -5245,7 +5245,7 @@
   r4 sn4-> r8 sn8 sn4-> | % 30
   r8 sn8^\markup { \italic "rit." } sn4-> sn4 sn4-> | % 31
   sn1:32->\!\mp | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 bd4 r4 bd4 r4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd4 r4 bd4 r4 | % 1
   bd4 r8 bd8 bd4 r4 | % 2
   bd8 bd8 r4 bd4 bd4 | % 3
   bd4 r4 bd8 bd8 r4 | % 4
@@ -5319,7 +5319,7 @@
   r4 sn4 r4 sn4 | % 30
   sn4^\markup { \italic "rit." } r8 sn8 sn4 sn4 | % 31
   \slashedGrace sn8 sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -5391,7 +5391,7 @@
   sn8 sn8 sn4-> sn8 sn8 sn4-> | % 30
   sn8->^\markup { \italic "rit." } sn8 sn8 sn8 sn8-> sn8 sn8 sn8 | % 31
   sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 bd4 r4 bd4 r4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd4 r4 bd4 r4 | % 1
   bd4 r4 bd4 bd4 | % 2
   bd4 r4 bd4 r4 | % 3
   bd4 r4 r2 | % 4
@@ -5465,7 +5465,7 @@
   sn4 r8 sn8 sn4 sn4 | % 30
   sn4^\markup { \italic "rit." } r4 sn8 sn8 sn4 | % 31
   sn1:32->\!\mp | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -5537,7 +5537,7 @@
   sn4 r4 sn8 sn8 | % 30
   r4 sn8^\markup { \italic "rit." } sn8 sn4 | % 31
   \slashedGrace sn8 sn4->\!\mp r4 r4 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 3/4 bd4 r4 r4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 bd4 r4 r4 | % 1
   bd4 r4 bd4 | % 2
   bd4 r4 r4 | % 3
   bd4 r8 bd8 r4 | % 4
@@ -5611,7 +5611,7 @@
   sn8 sn8 sn4-> sn8 sn8 sn4-> | % 30
   r8 sn8^\markup { \italic "rit." } r8 sn8 r8 sn8 r8 sn8 | % 31
   sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 2/2 s1*2/2 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
   s1*2/2 | % 2
   s1*2/2 | % 3
   s1*2/2 | % 4
@@ -5683,7 +5683,7 @@
   sn8 sn8 sn4 sn4 | % 30
   r4 sn4^\markup { \italic "rit." } sn8 sn8 | % 31
   sn2.:32->\!\mp | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 3/4 s1*3/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 s1*3/4 | % 1
   s1*3/4 | % 2
   s1*3/4 | % 3
   s1*3/4 | % 4
@@ -5757,7 +5757,7 @@
   sn4 sn4 sn4 sn4 | % 30
   r4 sn4^\markup { \italic "rit." } sn8 sn8 sn8 sn8 | % 31
   \slashedGrace sn8 sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -5829,7 +5829,7 @@
   r4 sn4-> r8 sn8 sn4-> | % 30
   r8 sn8^\markup { \italic "rit." } sn4-> sn4 sn4-> | % 31
   sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 bd4 r4 bd4 r4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd4 r4 bd4 r4 | % 1
   bd4 r8 bd8 bd4 r4 | % 2
   bd8 bd8 r4 bd4 bd4 | % 3
   bd4 r4 bd8 bd8 r4 | % 4
@@ -5903,7 +5903,7 @@
   sn4-> r4 sn8 sn8 sn4-> | % 30
   sn4->^\markup { \italic "rit." } r4 sn4 sn4 | % 31
   sn1:32->\!\mp | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 2/2 bd4 r4 bd4 r4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 bd4 r4 bd4 r4 | % 1
   bd4 r4 bd4 r4 | % 2
   bd4 r4 bd4 r4 | % 3
   bd4 r4 r4 bd4 | % 4
@@ -5975,7 +5975,7 @@
   sn4 sn4 sn4 sn4 | % 30
   r4 sn4^\markup { \italic "rit." } r4 sn4 | % 31
   \slashedGrace sn8 sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -6049,7 +6049,7 @@
   r4 sn8 sn8 sn4 | % 30
   sn4^\markup { \italic "rit." } sn4 sn4 | % 31
   sn4->\!\mp r4 r4 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 3/4 s1*3/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 s1*3/4 | % 1
   s1*3/4 | % 2
   s1*3/4 | % 3
   s1*3/4 | % 4
@@ -6121,7 +6121,7 @@
   sn8 sn8 sn4-> sn8 sn8 sn4-> | % 30
   sn4->^\markup { \italic "rit." } r4 sn8 sn8 sn4-> | % 31
   sn1:32->\!\mp | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 2/2 s1*2/2 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
   s1*2/2 | % 2
   s1*2/2 | % 3
   s1*2/2 | % 4
@@ -6195,7 +6195,7 @@
   r4 sn4 sn8 sn8 sn8 sn8 | % 30
   sn4^\markup { \italic "rit." } r8 sn8 sn4 sn4 | % 31
   \slashedGrace sn8 sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 2/2 s1*2/2 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
   s1*2/2 | % 2
   s1*2/2 | % 3
   s1*2/2 | % 4
@@ -6267,7 +6267,7 @@
   r4 ss4 ss4 r4 | % 30
   ss4^\markup { \italic "rit." } r8 ss8 r4 ss4 | % 31
   sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 bd4 r8 bd8 bd4 r8 bd8 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd4 r8 bd8 bd4 r8 bd8 | % 1
   bd4 r8 bd8 bd4 bd4 | % 2
   bd4 r8 bd8 bd4 r8 bd8 | % 3
   bd4 r8 bd8 bd4 bd4 | % 4
@@ -6341,7 +6341,7 @@
   r4 sn4-> r8 sn8 sn4-> | % 30
   r8 sn8^\markup { \italic "rit." } sn4-> sn4 sn4-> | % 31
   sn1:32->\!\mp | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 bd4 r4 bd4 r4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd4 r4 bd4 r4 | % 1
   bd4 r8 bd8 bd4 r4 | % 2
   bd8 bd8 r4 bd4 bd4 | % 3
   bd4 r4 bd8 bd8 r4 | % 4
@@ -6413,7 +6413,7 @@
   sn4 r4 sn8 sn8 sn4 | % 30
   r4 sn4^\markup { \italic "rit." } sn8 sn8 sn8 sn8 | % 31
   \slashedGrace sn8 sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -6487,7 +6487,7 @@
   sn4 r4 sn4 sn4 | % 30
   r4 sn4^\markup { \italic "rit." } sn8 sn8 sn8 sn8 | % 31
   sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 2/2 s1*2/2 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
   s1*2/2 | % 2
   s1*2/2 | % 3
   s1*2/2 | % 4
@@ -6559,7 +6559,7 @@
   sn4 r4 sn4 sn4 | % 30
   r4 sn4^\markup { \italic "rit." } r4 sn4 | % 31
   sn1:32->\!\mp | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -6633,7 +6633,7 @@
   r4 sn8 sn8 | % 30
   r4 sn4^\markup { \italic "rit." } | % 31
   \slashedGrace sn8 sn4->\!\mp r4 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 2/4 r4 bd4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/4 r4 bd4 | % 1
   bd4 r4 | % 2
   r4 bd4 | % 3
   bd4 r4 | % 4
@@ -6705,7 +6705,7 @@
   r4 sn4 sn8 sn8 sn8 sn8 | % 30
   sn4^\markup { \italic "rit." } r8 sn8 sn4 sn4 | % 31
   sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -6779,7 +6779,7 @@
   r4 sn4 r4 sn4 | % 30
   sn4^\markup { \italic "rit." } sn4 sn4 sn4 | % 31
   sn1:32->\!\mp | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -6851,7 +6851,7 @@
   sn8-> sn8 sn8 sn8 sn8-> sn8 sn8 sn8 | % 30
   r4 sn4^\markup { \italic "rit." } sn8 sn8 sn8 sn8 | % 31
   \slashedGrace sn8 sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -6925,7 +6925,7 @@
   sn4 sn4 sn4 sn4 | % 30
   r4 sn4^\markup { \italic "rit." } r4 sn4 | % 31
   sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -6997,7 +6997,7 @@
   sn4 sn4 sn4 sn4 | % 30
   r4 sn4^\markup { \italic "rit." } r4 sn4 | % 31
   sn1:32->\!\mp | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 2/2 s1*2/2 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 s1*2/2 | % 1
   s1*2/2 | % 2
   s1*2/2 | % 3
   s1*2/2 | % 4
@@ -7071,7 +7071,7 @@
   r4 ss4 ss4 r4 | % 30
   ss4^\markup { \italic "rit." } r8 ss8 r4 ss4 | % 31
   \slashedGrace sn8 sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 bd4 r8 bd8 bd4 r8 bd8 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd4 r8 bd8 bd4 r8 bd8 | % 1
   bd4 r8 bd8 bd4 bd4 | % 2
   bd4 r8 bd8 bd4 r8 bd8 | % 3
   bd4 r8 bd8 bd4 bd4 | % 4
@@ -7143,7 +7143,7 @@
   r4 sn4 sn4 | % 30
   sn8^\markup { \italic "rit." } sn8 sn4 sn4 | % 31
   sn4->\!\mp r4 r4 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 3/4 s1*3/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 s1*3/4 | % 1
   s1*3/4 | % 2
   s1*3/4 | % 3
   s1*3/4 | % 4
@@ -7217,7 +7217,7 @@
   r4 sn4 r4 sn4 | % 30
   r4 sn4^\markup { \italic "rit." } sn8 sn8 sn8 sn8 | % 31
   sn1:32->\!\mp | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 4/4 s1*4/4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 s1*4/4 | % 1
   s1*4/4 | % 2
   s1*4/4 | % 3
   s1*4/4 | % 4
@@ -7289,7 +7289,7 @@
   r4 sn4 | % 30
   r4 sn8^\markup { \italic "rit." } sn8 | % 31
   \slashedGrace sn8 sn4->\!\mp r4 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-3 \override MultiMeasureRest.staff-position = #-2 \drummode { \time 2/4 r4 bd4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/4 r4 bd4 | % 1
   bd4 r4 | % 2
   r4 bd4 | % 3
   bd4 bd4 | % 4

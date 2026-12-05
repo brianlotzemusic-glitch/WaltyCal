@@ -37,3 +37,6 @@ Title "The Daily Read" (subtitle "Band Sight-Reading"); cover page is page 1 of 
 - "Swing! (two eighths = quarter-eighth triplet)" marking at the start of a swing section; the notes are written straight, as in a drum-set chart.
 - Snare: backbeat on 2 and 4; fills at the end of phrases are written in triplets. Bass drum: feathered quarter notes on every beat.
 - Ride cymbal pattern (quarter, then a pair on 2, quarter, then a pair on 4) is in the Auxiliary Percussion book; the crash that replaces it on a downbeat is marked Cr.
+
+## Rest collision check (snare and bass drum book)
+`_sightread/check_rest_collisions.py` engraves every example and asks LilyPond for the exact outline of every rest, note head and stem, then reports any rest that touches or comes within 0.15 staff-spaces of one (0.4 also passes). Bass-drum-voice rests now sit below the staff, so they can no longer touch the snare hits above them. Result for all 100 examples: 0 collisions.
