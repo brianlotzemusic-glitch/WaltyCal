@@ -282,7 +282,7 @@ def _drum_pair_staff(built, sd_part, bd_part, asg, name="", with_marks=True):
 
 COMBINED = "Snare Drum / Aux"        # the snare and bass drum/cymbals are one player's book: two staves in one system
 
-def part_ly(builts, assigns, part, year_staff=15.5, per_page=2):
+def part_ly(builts, assigns, part, year_staff=15, per_page=2):
     """one LilyPond file: the part book. Each page holds `per_page` examples (one bookpart per page); a new school year starts a new page.
     The snare part is engraved together with the bass drum / cymbals part as one two-staff book."""
     if part.name == COMBINED: year_staff = 14
