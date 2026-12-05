@@ -54,6 +54,28 @@ def part_bars(built, part, asg, concert_view=False):
         bars.append(norm_rests(out, cx) if voice in ("sd", "bd", "tp", "ax") else out)
     return bars
 
+def absorb_long(out, cx):
+    """bass drum only: a hit on beat 1 (or beat 3 of 4/4) that is followed by silent beats is written as one longer note instead of a quarter plus rests
+    (half note, dotted half or whole note), because that is the simpler thing to read: the quarter-note rests between the hits disappear"""
+    T = cx.meter.ticks; cells = rest_cells(cx); even = all(g == 12 for s, g in cells)
+    hits = [x for x in out if x.drum]
+    if not hits or any(x.roll for x in hits): return out
+    new = []
+    for i, x in enumerate(hits):
+        nxt = hits[i + 1].t if i + 1 < len(hits) else T; gap = nxt - x.t; d = x.dur
+        if even and cells:
+            if x.t == 0 and gap >= 48 and T == 48: d = 48
+            elif x.t == 0 and gap >= 36 and T in (36, 48): d = 36
+            elif x.t % 24 == 0 and gap >= 24: d = 24
+        elif x.t == 0 and gap >= 36 and T == 36: d = 36
+        new.append(PE(x.t, max(d, x.dur) if d != x.dur else x.dur, drum=x.drum, art=x.art, stk=x.stk))
+    res = []; t = 0
+    for x in new:
+        if x.t > t: res.append(PE(t, x.t - t))
+        res.append(x); t = x.t + x.dur
+    if t < T: res.append(PE(t, T - t))
+    return res
+
 def rest_cells(cx):
     """the grid rests and hits are written on: quarter notes in simple meters (cut time included), the meter's own groups in compound / irregular meters"""
     T = cx.meter.ticks
@@ -322,7 +344,7 @@ def merge_percussion(built, sd_part, bd_part, asg):
         def mk(ht, d, h):
             if isinstance(h, PE): return PE(ht, d, drum=h.drum, art=h.art, grace=h.grace, stk=h.stk)
             return PE(ht, d, drum="+".join(sorted(set(h["n"]), key=lambda x: ["sn", "rim", "cym", "cymr"].index(x) if x in ("sn", "rim", "cym", "cymr") else 9)), art=h["art"], roll=h["roll"], grace=h.get("grace", 0), lbl=h.get("lbl", ""), stk=h.get("stk", ""))
-        def line(hits):
+        def line(hits, absorb=False):
             """simple, legible drum rhythm: there is no sustain, so a hit is written as the beat unit (quarter note on a beat, eighths when the beat is divided,
             an eighth after an eighth rest on an offbeat); rests only fill whole silent beats and the offbeat before a hit, never the tail of a note.
             Rolls keep their written length."""
@@ -356,8 +378,9 @@ def merge_percussion(built, sd_part, bd_part, asg):
                     d = next(x for x in ((18, 12, 6, 3) if g == 18 else (12, 6, 3)) if x <= room and o % x == 0)
                     out.append(mk(t, d, hits[t]))
                     if room > d: out.append(PE(t + d, room - d))
+            if absorb and out: out = absorb_long(out, cx)
             return norm_rests(out, cx) if out else [PE(0, T)]
-        upper.append(line(up)); lower.append(line(dn))
+        upper.append(line(up)); lower.append(line(dn, True))
     return upper, lower
 
 def _pair_music(built, sd_part, bd_part, asg, with_marks=True):
