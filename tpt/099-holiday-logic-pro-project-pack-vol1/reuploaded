@@ -1,0 +1,92 @@
+{
+  "at": "2026-12-05T01:36:14.504Z",
+  "tool": "tools/tpt.js reupload",
+  "url": "https://www.teacherspayteachers.com/Product/Logic-Pro-Project-Pack-Volume-1-8-Music-Production-Projects-High-School-18568638",
+  "marker_sha256": "b50df1e237655e344b15bfa9e5fa345914ea53b32f280f4ade9f51c9d23aa550",
+  "files": [
+    {
+      "slot": "product",
+      "file": "holiday-logic-pro-project-pack-vol1.zip",
+      "bytes": 17631570,
+      "sha256": "26a78ff72b271393e592d642ec230ab7a3b72ab47eee53701965f0af40c5a06a"
+    },
+    {
+      "slot": "preview",
+      "file": "holiday-logic-pro-project-pack-vol1-PREVIEW.pdf",
+      "bytes": 137702,
+      "sha256": "7aff9df705df1d27bcd36c097c659f8349e9b2a4cc189b1c3d79ebadda77c28e",
+      "not_uploaded": "TpT already had a file of exactly this size"
+    },
+    {
+      "slot": "thumb1",
+      "file": "cover.png",
+      "bytes": 507511,
+      "sha256": "f8548ca2f9558555721c2d2e1795042f81f95db36b48bd95b7966b6ca61a9848"
+    },
+    {
+      "slot": "thumb2",
+      "file": "preview-1.png",
+      "bytes": 209192,
+      "sha256": "226ebc958673885b48a31a5b28066a7a6edc913f5e59ee13c77fe12f2ae3b04c"
+    },
+    {
+      "slot": "thumb3",
+      "file": "preview-2.png",
+      "bytes": 554432,
+      "sha256": "b6eb6734a9e4664d974059e148cfa79edd16a2a7be1aca0bc806b28bde28b72b"
+    },
+    {
+      "slot": "thumb4",
+      "file": "preview-3.png",
+      "bytes": 618800,
+      "sha256": "02c37567891f5f2c5245233b20f7703992bab008d1ddef84dd17fae62c72662b"
+    }
+  ],
+  "fix": [],
+  "verified_by": "file cards on the edit page",
+  "verdicts": [
+    {
+      "slot": "product",
+      "file": "holiday-logic-pro-project-pack-vol1.zip",
+      "verdict": "match",
+      "before": "LogicProProjectPackVolume18MusicProductionProjectsHighSchool.zip Last updated: Nov 30, 2026 at 8:25 AM EST See Revision History 14.89 MB",
+      "after": "holidaylogicproprojectpackvol1.zip Last updated: Dec 4, 2026 at 8:36 PM EST See Revision History 16.81 MB"
+    },
+    {
+      "slot": "preview",
+      "file": "holiday-logic-pro-project-pack-vol1-PREVIEW.pdf",
+      "verdict": "match",
+      "before": "Preview demoLogicProProjectPackVolume18MusicProductionProjectsHighSchool18568638.pdf (134.48 kB) Last updated: Nov 30, 2026 at 8:25 AM EST See Revision History",
+      "after": "Preview demoLogicProProjectPackVolume18MusicProductionProjectsHighSchool18568638.pdf (134.48 kB) Last updated: Nov 30, 2026 at 8:25 AM EST See Revision History"
+    },
+    {
+      "slot": "thumb1",
+      "file": "cover.png",
+      "verdict": "match",
+      "before": "Main Cover cover.png (55.24 kB) Last updated: Nov 30, 2026 at 9:25 AM EST",
+      "after": "Cancel Main Cover cover.png (55.24 kB) Last updated: Dec 4, 2026 at 9:36 PM EST"
+    },
+    {
+      "slot": "thumb2",
+      "file": "preview-1.png",
+      "verdict": "match",
+      "before": "Thumbnail (Optional) preview1.png (39.88 kB) Last updated: Nov 30, 2026 at 9:25 AM EST",
+      "after": "Cancel Thumbnail (Optional) preview1.png (39.88 kB) Last updated: Dec 4, 2026 at 9:36 PM EST"
+    },
+    {
+      "slot": "thumb3",
+      "file": "preview-2.png",
+      "verdict": "match",
+      "before": "Thumbnail (Optional) preview2.png (39.04 kB) Last updated: Nov 30, 2026 at 9:25 AM EST",
+      "after": "Cancel Thumbnail (Optional) preview2.png (39.04 kB) Last updated: Dec 4, 2026 at 9:36 PM EST"
+    },
+    {
+      "slot": "thumb4",
+      "file": "preview-3.png",
+      "verdict": "match",
+      "before": "Thumbnail (Optional) preview3.png (43.75 kB) Last updated: Nov 30, 2026 at 9:25 AM EST",
+      "after": "Cancel Thumbnail (Optional) preview3.png (43.75 kB) Last updated: Dec 4, 2026 at 9:36 PM EST"
+    }
+  ],
+  "save": "TpT answered the save (POST 302 https://www.teacherspayteachers.com/itemsDigital/editNext/18568638)"
+}
