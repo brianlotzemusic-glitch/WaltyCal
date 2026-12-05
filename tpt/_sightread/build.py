@@ -1,3 +1,4 @@
+import dataclasses
 """Piece = sections (each with key, meter, tune, chords, style, plan). build() turns it into ONE concert-pitch data set (voices x bars)."""
 from dataclasses import dataclass, field
 from core import *
@@ -5,6 +6,21 @@ from compose import *
 
 DEFAULT_WIN = {1: dict(bass=(37, 48), h2=(46, 58), h1=(53, 66)), 2: dict(bass=(36, 49), h2=(45, 59), h1=(52, 68)),
                3: dict(bass=(31, 52), h2=(43, 60), h1=(50, 70)), 4: dict(bass=(29, 52), h2=(41, 62), h1=(48, 72))}
+
+_WRITABLE = (72, 48, 36, 24, 18, 12, 9, 6, 3)
+
+def split_writable(bar):
+    """a held note whose length has no single note value (e.g. a whole bar of 5/4) becomes tied pieces, longest first"""
+    out = []
+    for e in bar:
+        if (e.midi is None and not e.drum) or e.dur in _WRITABLE or e.dur in (8, 4): out.append(e); continue
+        t, left, first = e.t, e.dur, True
+        while left:
+            d = next(x for x in _WRITABLE if x <= left)
+            piece = dataclasses.replace(e, t=t, dur=d, tie=(left > d) or e.tie)
+            if not first: piece.art = ""
+            out.append(piece); t += d; left -= d; first = False
+    return out
 
 @dataclass
 class Section:
@@ -77,6 +93,8 @@ def build(piece):
         gen["ctr"] = parse_bars(sec.ctr, cxs, sec.regs.get("ctr", sec.reg), who + " ctr") if sec.ctr else [[Ev(0, cx.meter.ticks)] for cx in cxs]
         for v in VOICES: voices[v] += gen[v]
         secs.append((sec, cxs[0].n, cxs[-1].n, win))
+    for v in ("h1", "h2", "bass", "mel", "sd", "bd", "tp"):
+        voices[v] = [split_writable(bar) for bar in voices[v]]
     b = Built(piece, bars, slots, voices, secs)
     b.nct = {(cx.n, e.t) for bi, cx in enumerate(bars) for e in voices['mel'][bi] if e.tag == 'nct'}
     return b

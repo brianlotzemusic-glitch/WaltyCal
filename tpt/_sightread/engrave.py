@@ -118,7 +118,7 @@ def ly_events(evs, cx, drum_staff, dyn_pending, extra):
         if drum_staff:
             if e.w is None and not e.drum: return f"r{d}"
             name = {"sn": "sn", "bd": "bd", "cym": "cymc", "bd+cym": "<bd cymc>"}[e.drum]
-            s = f"{name}{d}" + (":32" if e.roll else "") + (ART[e.art] if e.art else "") + attach()
+            s = f"{name}{d}" + (":32" if e.roll else "") + ("~" if e.tie else "") + (ART[e.art] if e.art else "") + attach()
             return s
         if e.w is None: return f"r{d}"
         s = lily_pitch(e.letter, e.alter, e.w) + d
@@ -214,7 +214,7 @@ FOOTER = "Hudson Beat · Band Sight-Reading · licensed for one director's own e
 def instrument_markup(name):
     return name.replace(" in Bb", " in B\\flat").replace(", Bb)", ", B\\flat)").replace("(", " (").replace("  ", " ")
 
-def part_ly(builts, assigns, part, year_staff=19):
+def part_ly(builts, assigns, part, year_staff=18):
     """one LilyPond file: the part book (one example per page)."""
     s = ['\\version "2.24.3"', f"#(set-global-staff-size {year_staff})", PARTS_PAPER, "\\header { tagline = ##f }", ""]
     for built, asg in zip(builts, assigns):

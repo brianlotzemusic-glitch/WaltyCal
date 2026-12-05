@@ -1,0 +1,45 @@
+# Band sight-reading pilot: what is here, what is automated, what is not
+
+## Contents
+- `Score.pdf`: full score, 8 bars per page (4 pages per example, 24 pages): Year 1 #1, #25, #50, #75, #100 and Year 4 #100. Concert pitch, all 19 parts.
+- `parts/*.pdf`: one PDF per part, one example per page (6 pages), 4 systems of 8 bars, rehearsal marks, a bar number on every bar.
+- `RANGES.md`: draft written-range table per instrument per year, plus draft Year 1 and Year 4 rhythm / meter / key ladders.
+- `CHECKS.md`: the automatic check report for these six examples (generated).
+- `source/`: the LilyPond files the PDFs came from. `tpt/_sightread/gen.py` rebuilds everything (about 25 s); it refuses to engrave if any check fails.
+- No `release` file: nothing here is queued for TpT.
+
+## The six examples
+| # | Title | What it shows |
+|---|---|---|
+| Y1 #1 | First Light | slow chorale, four independent voices, whole/half/quarter notes only |
+| Y1 #25 | Harvest Waltz | waltz accompaniment, contrasting soft middle section in another key, tempo changes |
+| Y1 #50 | Parade Ground | march, 5 sections, trio with trombone/euphonium countermelody, snare and bass drum pattern |
+| Y1 #75 | Blue Lantern | medium swing in C minor, walking-style bass, relative-major bridge |
+| Y1 #100 | Harbor Lights | jig (6/8), hymn, maestoso in 2/2, four keys and four tempi |
+| Y4 #100 | Crossroads | 7/8 (2+2+3), 5/4 (3+2), concert B major finale (alto and baritone sax read it respelled in Ab, 4 flats, not G# with 8 sharps) |
+
+## Engraver: LilyPond 2.24 (installed from apt, runs offline)
+Chosen over MuseScore (GUI-first, scripting is fragile and version-dependent) and music21/Verovio (weaker layout of parts). LilyPond is plain text in, vector PDF out,
+fully scriptable, free, and lets my code decide every pitch spelling and key signature per part (needed for the 7-accidental rule). Scores and parts are separate
+runs from the same data, so they cannot disagree.
+
+## Automated (checked by the code on every example)
+- One source of truth: the tune and the chord plan are stored once in concert pitch; score and all 19 parts are generated from it.
+- Measure sums for every part and every bar, whatever the meter; held notes that have no single note value are split and tied.
+- Written ranges per instrument and year (RANGES.md); players are never given a note outside their range; low instruments are shifted by octaves automatically.
+- Transposition for every part, re-verified by reading the engraved LilyPond pitches back and comparing with the source.
+- Key signatures per part, 7 accidentals at most, with enharmonic respelling (shown in Crossroads).
+- Chord rules: chord tones, no voice crossing, no parallel fifths or octaves within a section, third present, no doubled leading tone; the tune sits on chord tones at the beat unless flagged.
+- No semitone/major-7th clashes between any two parts at chord changes unless both are chord tones.
+- Playing time: every part plays at least 50% of the bars in Year 1 and never rests longer than 8 bars.
+- Layout: page counts, no LilyPond warnings, nothing printed within 9 mm of a page edge (so no clipping).
+- Rule-based accompaniments: waltz, march, swing, jig, 7/8 drive, chorale; bass lines from chord tones; snare/bass drum/timpani patterns; breath marks for winds.
+
+## Not automated yet (honest list)
+- **The tunes.** All six melodies, their chord plans and their dynamics are hand-written for this pilot. The 400-example melody generator (rhythm and meter ladders, rotating styles,
+  contrasting sections, a tune that "sings") is the main remaining work and the biggest risk to quality. The pilot shows the machinery, not yet the volume.
+- Dynamic and articulation design per style is basic. Percussion fills are placed by the author, not generated.
+- Ranges and ladders are my drafts and need the owner's or a band director's correction.
+- No audio and no human playthrough. The checks catch notation and harmony errors, not whether a tune is interesting; someone should sight-read them.
+- The `drive` style repeats chord tones in the inner voices (accents on every note), which is rhythmic but plain.
+- The spec says 21 parts but lists 19 (14 winds/brass, string bass, 4 percussion). I built the 19 listed; the part table is data-driven, so adding two more is a table edit.
