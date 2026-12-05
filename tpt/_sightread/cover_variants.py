@@ -37,7 +37,7 @@ def B(book, inst, kind):  # full-bleed rising bars behind; text stacked at top; 
 .foot{{position:absolute;left:.7in;bottom:.45in;font-weight:300;font-size:10pt;letter-spacing:2pt}}</style>
 <div class="bars">{bars}</div><div class="top">100 examples · Full concert band</div>
 <div class="t">Band<small>Sight-<br>Reading</small></div><div class="book">{h}</div><div class="lvl">{lvl}</div>
-<div class="inst">{inst}</div><div class="foot">&copy; 2026 Brian Lotze · {kind}</div>"""
+<div class="inst">{inst}</div><div class="foot">&copy; 2026 Brian Lotze</div>"""
 
 def C(book, inst, kind):  # centred inside a white keyline frame, bars along the bottom of the frame
     h, lvl, col, dark = BOOKS[book]; bars = "".join(f'<i style="height:{b}%"></i>' for b in BARS)
