@@ -466,7 +466,8 @@ def part_ly(builts, assigns, part, year_staff=14.5, per_page=2, tight=None):
     if cur: pages.append(cur)
     title = "Snare Drum & Bass Drum" if part.name == COMBINED else instrument_markup(part.name)
     TIGHT = {1: "\\paper { system-system-spacing = #'((basic-distance . 11.5) (minimum-distance . 8) (padding . 1.5) (stretchability . 1)) }",
-             2: "\\paper { system-system-spacing = #'((basic-distance . 9) (minimum-distance . 6) (padding . 1) (stretchability . 0)) markup-system-spacing = #'((basic-distance . 4) (minimum-distance . 3) (padding . 0.5) (stretchability . 0)) }"}
+             2: "\\paper { system-system-spacing = #'((basic-distance . 9) (minimum-distance . 6) (padding . 1) (stretchability . 0)) markup-system-spacing = #'((basic-distance . 4) (minimum-distance . 3) (padding . 0.5) (stretchability . 0)) }",
+             3: "\\paper { system-system-spacing = #'((basic-distance . 7) (minimum-distance . 4.5) (padding . 0.5) (stretchability . 0)) markup-system-spacing = #'((basic-distance . 3) (minimum-distance . 2) (padding . 0.3) (stretchability . 0)) score-markup-spacing = #'((basic-distance . 5) (minimum-distance . 3) (padding . 0.3) (stretchability . 0)) }"}
     for pi, pg in enumerate(pages):
         scores = []
         for built, asg in pg:

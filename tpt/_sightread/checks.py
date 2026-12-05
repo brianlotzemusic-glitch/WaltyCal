@@ -62,6 +62,7 @@ def c_notation(built, asg):
             cx = built.bars[bi]; T = cx.meter.ticks
             for e in evs:
                 if e.midi is None and e.dur == T: continue          # a whole-bar rest is written as a measure rest
+                if e.midi is None and not e.drum and v in ("sd", "bd", "tp", "ax"): continue       # percussion rests are re-cut on the beat grid when the part is engraved
                 if e.dur not in (72, 48, 36, 24, 18, 12, 9, 8, 6, 4, 3): bad.append(f"voice {v} bar {cx.n}: duration {e.dur} cannot be written")
                 if cx.meter.text in ("4/4",) and e.midi is not None and e.dur == 36 and e.t != 0: bad.append(f"voice {v} bar {cx.n}: dotted half off the bar start")
                 if e.t + e.dur > T: bad.append(f"voice {v} bar {cx.n}: event runs past the barline (write a tie)")

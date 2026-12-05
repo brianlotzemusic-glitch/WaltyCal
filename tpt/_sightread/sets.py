@@ -30,11 +30,20 @@ def get_set(name):
 
 SETS["foundation100"] = (None, "111-band-sight-reading-foundation")     # all 100 Foundation examples: 1-10 from foundation.py, 11-100 from gen2.py (cached in /tmp/found_*.pkl)
 _get = get_set
+SETS["book1"] = (None, "114-band-sight-reading-book-1")          # all 100 Upper Book 1 examples from gen_up.py (cached in cache/book1.pkl)
 def get_set(name):
+    if name == "book1":
+        import pickle, os
+        P = pickle.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "cache", "book1.pkl"), "rb"))
+        return [P[n] for n in sorted(P)], SETS[name][1]
     if name == "foundation100":
         import pickle, glob
         from foundation import step1
         pieces = list(step1()); extra = {}
-        for f in glob.glob("/tmp/found_*.pkl"): extra.update(pickle.load(open(f, "rb")))
+        import os
+        cf = os.path.join(os.path.dirname(os.path.abspath(__file__)), "cache", "foundation_11_100.pkl")
+        if os.path.exists(cf): extra.update(pickle.load(open(cf, "rb")))
+        else:
+            for f in glob.glob("/tmp/found_*.pkl"): extra.update(pickle.load(open(f, "rb")))
         return pieces + [extra[n] for n in sorted(extra)], SETS[name][1]
     return _get(name)

@@ -91,9 +91,9 @@ STYLE_NOTES = {
   mal="Sparkling figures that grow with the band; keep them even and bright through the loud ending."),
 }
 def note_for(piece, part_name, default):
-    if piece.title.startswith("Foundation") and part_name in ("Snare Drum", "Bass Drum", "Auxiliary Percussion"):
+    if piece.title.startswith(("Foundation", "Book")) and part_name in ("Snare Drum", "Bass Drum", "Auxiliary Percussion"):
         from drums import drum_note
         return drum_note(piece, "aux" if part_name.startswith("Aux") else "snd")
     key = TITLE_KEY.get(piece.title)
-    if key is None and piece.title.startswith("Foundation"): return STYLE_NOTES.get(piece.style, NOTES[(1, 1)]).get(KEY.get(part_name), default)
+    if key is None and piece.title.startswith(("Foundation", "Book")): return STYLE_NOTES.get(piece.style, NOTES[(1, 1)]).get(KEY.get(part_name), default)
     return NOTES.get(key, {}).get(KEY.get(part_name), default)

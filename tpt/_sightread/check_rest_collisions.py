@@ -40,7 +40,7 @@ def run(n, piece, tol):
     err = [l for l in r.stderr.splitlines() if 'error' in l.lower()]
     return n, hits, err
 if __name__ == "__main__":
-    P, _ = sets.get_set('foundation100')
+    P, _ = sets.get_set(os.environ.get('SET', 'foundation100'))
     sel = [p for p in P if (len(sys.argv) < 2 or p.num in map(int, sys.argv[1:]))]
     with ThreadPoolExecutor(4) as ex:
         res = list(ex.map(lambda p: run(p.num, p, TOL), sel))
