@@ -305,9 +305,13 @@ def character(n):
     if minor: extra += " It is in a minor key, so listen for the darker colour and watch for accidentals."
     if mod and i % 3 == 0 and form == "motif": extra += " Watch for the key change in the second phrase."
     if mchg and i % 3 == 1 and form == "motif" and meter == "4/4": extra += " The meter changes in the second phrase: keep the beat steady through the change."
+    focus = sent
+    for e in [x for x in (extra.split(". ")) if x]:
+        add = (" " if focus else "") + (e if e.endswith(".") else e + ".")
+        if len(focus + add) <= 215: focus += add
     return dict(n=n, step=s, form=form, family=fam, meter=meter, key=key, minor=minor, tempo=(tname, bpm, unit), feats=feats, art=fm[4], dyn=fm[3],
                 kind="slow" if fam in ("Hymn", "Lullaby") else "lively" if fam in ("March", "Dance", "Latin", "Rock", "Jig") else "mid",
-                textures=(fm[1][0] if fm[1] else None), orch=ORCH[(n + s) % len(ORCH)], focus=(sent + extra).strip(),
+                textures=(fm[1][0] if fm[1] else None), orch=ORCH[(n + s) % len(ORCH)], focus=focus.strip(),
                 modulate=bool(mod and i % 3 == 0 and form == "motif"), metchg=bool(mchg and i % 3 == 1 and form == "motif" and meter == "4/4"), tchg=bool(tchg and i % 2 == 1))
 
 def make_example(n, why=None, want=10, nomod=False):
