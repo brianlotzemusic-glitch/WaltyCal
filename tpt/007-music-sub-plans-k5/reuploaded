@@ -1,20 +1,21 @@
 {
-  "at": "2026-11-17T20:54:09.392Z",
+  "at": "2026-12-05T14:47:56.158Z",
   "tool": "tools/tpt.js reupload",
   "url": "https://www.teacherspayteachers.com/Product/Music-Sub-Plans-K-5-5-No-Prep-Emergency-Days-No-Tech-Worksheets-Games-17914739",
-  "marker_sha256": "2a19bd1c6f2efa22a82c84a2de54c7507658d60f9fe0a2585c6e8300eed7fa99",
+  "marker_sha256": "87d33ecfb29b76c4e7e41d3d0a236f18f6d8cc589028f08a070057f5141f4ab3",
   "files": [
     {
       "slot": "product",
       "file": "music-sub-plans-k5.pdf",
-      "bytes": 424213,
-      "sha256": "ff294bd1646b10897a892bba991823a62e9376015950333634c20944abcb1e75"
+      "bytes": 423933,
+      "sha256": "14cf5421ce2fcca40744cfc4db61ef343b41d5290003549af03e5618a252e8ed"
     },
     {
       "slot": "preview",
       "file": "music-sub-plans-k5-PREVIEW.pdf",
-      "bytes": 117886,
-      "sha256": "6208b08600e6e86c3d56519225d14baef5825ab680e435813270a76e5b0a5ca6"
+      "bytes": 117888,
+      "sha256": "ed85c07f5086cf9eee6e0db9e3759ee2c8185357c637904f5732597496d38204",
+      "not_uploaded": "TpT already had a file of exactly this size"
     },
     {
       "slot": "thumb1",
@@ -41,50 +42,57 @@
       "sha256": "d8572a3e0ed6e94f35c8b25c4f059db9f76554b8997be64fa983383fd6ded37f"
     }
   ],
-  "fix": [],
+  "fix": [
+    "description"
+  ],
+  "fix_verified": {
+    "description_chars": 2645,
+    "description_sha256": "a875ef2a305aff3247efacc94b7dbd0527d21758395ca983b7e89256c4782854",
+    "verified_on_public_page": true
+  },
   "verified_by": "file cards on the edit page",
   "verdicts": [
     {
       "slot": "product",
       "file": "music-sub-plans-k5.pdf",
       "verdict": "match",
-      "before": "MusicSubPlansK55NoPrepEmergencyDaysNoTechWorksheetsGames.pdf Last updated: Oct 11, 2026 at 9:07 AM EST See Revision History 445.49 kB",
-      "after": "musicsubplansk5.pdf Last updated: Oct 11, 2026 at 9:07 AM EST See Revision History 414.27 kB"
+      "before": "MusicSubPlansK55NoPrepEmergencyDaysNoTechWorksheetsGames.pdf Last updated: Nov 17, 2026 at 3:54 PM EST See Revision History 414.27 kB",
+      "after": "musicsubplansk5.pdf Last updated: Nov 17, 2026 at 3:54 PM EST See Revision History 414 kB"
     },
     {
       "slot": "preview",
       "file": "music-sub-plans-k5-PREVIEW.pdf",
       "verdict": "match",
-      "before": "Preview demoMusicSubPlansK55NoPrepEmergencyDaysNoTechWorksheetsGames17914739.pdf (133.79 kB) Last updated: Oct 11, 2026 at 9:07 AM EST See Revision History",
-      "after": "Preview musicsubplansk5PREVIEW.pdf (115.12 kB) Last updated: Nov 17, 2026 at 3:54 PM EST See Revision History"
+      "before": "Preview demoMusicSubPlansK55NoPrepEmergencyDaysNoTechWorksheetsGames17914739.pdf (115.12 kB) Last updated: Nov 17, 2026 at 3:54 PM EST See Revision History",
+      "after": "Preview demoMusicSubPlansK55NoPrepEmergencyDaysNoTechWorksheetsGames17914739.pdf (115.12 kB) Last updated: Nov 17, 2026 at 3:54 PM EST See Revision History"
     },
     {
       "slot": "thumb1",
       "file": "cover.png",
       "verdict": "match",
-      "before": "Main Cover cover.png (28.65 kB) Last updated: Oct 11, 2026 at 9:07 AM EST",
-      "after": "Cancel Main Cover cover.png (28.78 kB) Last updated: Nov 17, 2026 at 4:53 PM EST"
+      "before": "Main Cover cover.png (28.78 kB) Last updated: Nov 17, 2026 at 4:53 PM EST",
+      "after": "Cancel Main Cover cover.png (28.78 kB) Last updated: Dec 5, 2026 at 10:47 AM EST"
     },
     {
       "slot": "thumb2",
       "file": "preview-1.png",
       "verdict": "match",
-      "before": "Thumbnail (Optional) preview1.png (32.17 kB) Last updated: Oct 11, 2026 at 9:07 AM EST",
-      "after": "Cancel Thumbnail (Optional) preview1.png (32.17 kB) Last updated: Nov 17, 2026 at 4:53 PM EST"
+      "before": "Thumbnail (Optional) preview1.png (32.17 kB) Last updated: Nov 17, 2026 at 4:53 PM EST",
+      "after": "Cancel Thumbnail (Optional) preview1.png (32.17 kB) Last updated: Dec 5, 2026 at 10:47 AM EST"
     },
     {
       "slot": "thumb3",
       "file": "preview-2.png",
       "verdict": "match",
-      "before": "Thumbnail (Optional) preview2.png (37.51 kB) Last updated: Oct 11, 2026 at 9:07 AM EST",
-      "after": "Cancel Thumbnail (Optional) preview2.png (37.48 kB) Last updated: Nov 17, 2026 at 4:53 PM EST"
+      "before": "Thumbnail (Optional) preview2.png (37.48 kB) Last updated: Nov 17, 2026 at 4:53 PM EST",
+      "after": "Cancel Thumbnail (Optional) preview2.png (37.48 kB) Last updated: Dec 5, 2026 at 10:47 AM EST"
     },
     {
       "slot": "thumb4",
       "file": "preview-3.png",
       "verdict": "match",
-      "before": "Thumbnail (Optional) preview3.png (35.44 kB) Last updated: Oct 11, 2026 at 9:07 AM EST",
-      "after": "Cancel Thumbnail (Optional) preview3.png (35.46 kB) Last updated: Nov 17, 2026 at 4:54 PM EST"
+      "before": "Thumbnail (Optional) preview3.png (35.46 kB) Last updated: Nov 17, 2026 at 4:54 PM EST",
+      "after": "Cancel Thumbnail (Optional) preview3.png (35.46 kB) Last updated: Dec 5, 2026 at 10:47 AM EST"
     }
   ],
   "save": "TpT answered the save (POST 302 https://www.teacherspayteachers.com/itemsDigital/editNext/17914739)"
