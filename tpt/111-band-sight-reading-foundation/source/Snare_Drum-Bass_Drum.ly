@@ -72,32 +72,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 r4 r4 bd4 | % 9
-  bd4 r4 bd4 r4 | % 10
-  bd4 r4 r4 bd4 | % 11
-  bd4 bd4 bd4 r4 | % 12
-  bd4 r4 bd4 r4 | % 13
-  bd4 r4 bd4 r4 | % 14
-  bd4 r4 bd4 r4 | % 15
-  bd4 bd4 bd4 r4 | % 16
+  bd2. bd4 | % 9
+  bd2 bd2 | % 10
+  bd2. bd4 | % 11
+  bd4 bd4 bd2 | % 12
+  bd2 bd2 | % 13
+  bd2 bd2 | % 14
+  bd2 bd2 | % 15
+  bd4 bd4 bd2 | % 16
   
   s1*4/4 | % 17
-  bd4 r4 bd4 r4 | % 18
-  bd4 r4 bd4 bd4 | % 19
-  bd4 r4 r4 bd4 | % 20
-  bd4 bd4 bd4 r4 | % 21
-  bd4 r4 r4 bd4 | % 22
-  bd4 bd4 bd4 r4 | % 23
-  bd4 r4 bd4 r4 | % 24
+  bd2 bd2 | % 18
+  bd2 bd4 bd4 | % 19
+  bd2. bd4 | % 20
+  bd4 bd4 bd2 | % 21
+  bd2. bd4 | % 22
+  bd4 bd4 bd2 | % 23
+  bd2 bd2 | % 24
   
-  bd4 r4 r2 | % 25
-  bd4 r4 bd4 bd4 | % 26
-  bd4 r4 r2 | % 27
-  bd4 r4 r4 bd4 | % 28
-  bd4 bd4 bd4 r4 | % 29
-  bd4 r4 r2 | % 30
-  bd4 bd4 bd4 r4 | % 31
-  bd4 r4 r2 | % 32
+  bd1 | % 25
+  bd2 bd4 bd4 | % 26
+  bd1 | % 27
+  bd2. bd4 | % 28
+  bd4 bd4 bd2 | % 29
+  bd1 | % 30
+  bd4 bd4 bd2 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 2" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Adagio" 4 = 58 \mark \default R1*4/4 | % 1
@@ -144,32 +144,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 r4 bd4 r4 | % 9
-  bd4 r4 bd4 r4 | % 10
-  bd4 r4 bd4 r4 | % 11
-  bd4 r4 bd4 bd4 | % 12
-  bd4 r4 r2 | % 13
-  bd4 r4 bd4 r4 | % 14
-  bd4 r4 r2 | % 15
-  bd4 r4 bd4 bd4 | % 16
+  bd2 bd2 | % 9
+  bd2 bd2 | % 10
+  bd2 bd2 | % 11
+  bd2 bd4 bd4 | % 12
+  bd1 | % 13
+  bd2 bd2 | % 14
+  bd1 | % 15
+  bd2 bd4 bd4 | % 16
   
   s1*4/4 | % 17
-  bd4 r4 bd4 bd4 | % 18
-  bd4 r4 bd4 r4 | % 19
-  bd4 r4 bd4 r4 | % 20
-  bd4 r4 bd4 r4 | % 21
-  bd4 r4 r4 bd4 | % 22
-  bd4 r4 bd4 r4 | % 23
-  bd4 bd4 bd4 r4 | % 24
+  bd2 bd4 bd4 | % 18
+  bd2 bd2 | % 19
+  bd2 bd2 | % 20
+  bd2 bd2 | % 21
+  bd2. bd4 | % 22
+  bd2 bd2 | % 23
+  bd4 bd4 bd2 | % 24
   
-  bd4 r4 bd4 r4 | % 25
-  bd4 r4 r2 | % 26
-  bd4 r4 bd4 r4 | % 27
-  bd4 r4 bd4 r4 | % 28
-  bd4 r4 r2 | % 29
-  bd4 r4 bd4 r4 | % 30
-  bd4 r4 r2 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd2 | % 25
+  bd1 | % 26
+  bd2 bd2 | % 27
+  bd2 bd2 | % 28
+  bd1 | % 29
+  bd2 bd2 | % 30
+  bd1 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  } }
 
@@ -218,32 +218,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 r4 bd4 r4 | % 9
-  bd4 r4 r2 | % 10
-  bd4 r4 bd4 r4 | % 11
-  bd4 r4 bd4 bd4 | % 12
-  bd4 r4 bd4 bd4 | % 13
-  bd4 r4 r2 | % 14
-  bd4 r4 bd4 bd4 | % 15
-  bd4 r4 bd4 r4 | % 16
+  bd2 bd2 | % 9
+  bd1 | % 10
+  bd2 bd2 | % 11
+  bd2 bd4 bd4 | % 12
+  bd2 bd4 bd4 | % 13
+  bd1 | % 14
+  bd2 bd4 bd4 | % 15
+  bd2 bd2 | % 16
   
   s1*4/4 | % 17
-  bd4 r4 r2 | % 18
-  bd4 r4 r4 bd4 | % 19
-  bd4 bd4 bd4 r4 | % 20
-  bd4 r4 r4 bd4 | % 21
-  bd4 r4 r2 | % 22
-  bd4 r4 r4 bd4 | % 23
-  bd4 r4 bd4 bd4 | % 24
+  bd1 | % 18
+  bd2. bd4 | % 19
+  bd4 bd4 bd2 | % 20
+  bd2. bd4 | % 21
+  bd1 | % 22
+  bd2. bd4 | % 23
+  bd2 bd4 bd4 | % 24
   
-  bd4 r4 bd4 bd4 | % 25
-  bd4 r4 bd4 r4 | % 26
-  bd4 r4 bd4 bd4 | % 27
-  bd4 r4 bd4 r4 | % 28
-  bd4 bd4 bd4 r4 | % 29
-  bd4 r4 bd4 r4 | % 30
-  bd4 bd4 bd4 r4 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd4 bd4 | % 25
+  bd2 bd2 | % 26
+  bd2 bd4 bd4 | % 27
+  bd2 bd2 | % 28
+  bd4 bd4 bd2 | % 29
+  bd2 bd2 | % 30
+  bd4 bd4 bd2 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 4" opus = "Snare: a steady two-step pulse. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "March" 2 = 54 \mark \default r8 sn8\mf r8 sn8 r8 sn8 r8 sn8 | % 1
@@ -281,41 +281,41 @@
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 30
   sn8->^\markup { \italic "rit." } sn8 sn8 sn8 sn8-> sn8 sn8 sn8 | % 31
   sn1:32->\!\mp | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 bd4 r4 bd4 r4 | % 1
-  bd4 r4 r2 | % 2
-  bd4 r4 bd4 r4 | % 3
-  bd4 r4 bd4 bd4 | % 4
-  bd4 bd4 bd4 r4 | % 5
-  bd4 r4 bd4 bd4 | % 6
-  bd4 bd4 bd4 r4 | % 7
-  bd4 r4 bd4 r4 | % 8
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 bd2 bd2 | % 1
+  bd1 | % 2
+  bd2 bd2 | % 3
+  bd2 bd4 bd4 | % 4
+  bd4 bd4 bd2 | % 5
+  bd2 bd4 bd4 | % 6
+  bd4 bd4 bd2 | % 7
+  bd2 bd2 | % 8
   
-  bd4 r4 bd4 r4 | % 9
-  bd4 r4 bd4 r4 | % 10
-  bd4 bd4 bd4 r4 | % 11
-  bd4 r4 r2 | % 12
-  bd4 r4 bd4 r4 | % 13
-  bd4 r4 bd4 r4 | % 14
-  bd4 r4 bd4 r4 | % 15
-  bd4 r4 r4 bd4 | % 16
+  bd2 bd2 | % 9
+  bd2 bd2 | % 10
+  bd4 bd4 bd2 | % 11
+  bd1 | % 12
+  bd2 bd2 | % 13
+  bd2 bd2 | % 14
+  bd2 bd2 | % 15
+  bd2. bd4 | % 16
   
-  bd4 r4 bd4 r4 | % 17
-  bd4 r4 bd4 bd4 | % 18
-  bd4 r4 r4 bd4 | % 19
-  bd4 r4 bd4 r4 | % 20
-  bd4 bd4 bd4 r4 | % 21
-  bd4 r4 bd4 r4 | % 22
-  bd4 bd4 bd4 r4 | % 23
-  bd4 r4 bd4 bd4 | % 24
+  bd2 bd2 | % 17
+  bd2 bd4 bd4 | % 18
+  bd2. bd4 | % 19
+  bd2 bd2 | % 20
+  bd4 bd4 bd2 | % 21
+  bd2 bd2 | % 22
+  bd4 bd4 bd2 | % 23
+  bd2 bd4 bd4 | % 24
   
-  bd4 r4 bd4 r4 | % 25
-  bd4 r4 bd4 bd4 | % 26
-  bd4 r4 bd4 r4 | % 27
-  bd4 r4 r2 | % 28
-  bd4 r4 bd4 bd4 | % 29
-  bd4 r4 bd4 r4 | % 30
-  bd4 r4 bd4 bd4 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd2 | % 25
+  bd2 bd4 bd4 | % 26
+  bd2 bd2 | % 27
+  bd1 | % 28
+  bd2 bd4 bd4 | % 29
+  bd2 bd2 | % 30
+  bd2 bd4 bd4 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  } }
 
@@ -364,32 +364,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 bd4 bd4 r4 | % 9
-  bd4 r4 bd4 r4 | % 10
-  bd4 bd4 bd4 r4 | % 11
-  bd4 r4 r2 | % 12
-  bd4 bd4 bd4 r4 | % 13
-  bd4 r4 bd4 r4 | % 14
-  bd4 bd4 bd4 r4 | % 15
-  bd4 r4 r2 | % 16
+  bd4 bd4 bd2 | % 9
+  bd2 bd2 | % 10
+  bd4 bd4 bd2 | % 11
+  bd1 | % 12
+  bd4 bd4 bd2 | % 13
+  bd2 bd2 | % 14
+  bd4 bd4 bd2 | % 15
+  bd1 | % 16
   
   s1*4/4 | % 17
-  bd4 bd4 bd4 r4 | % 18
-  bd4 r4 bd4 r4 | % 19
-  bd4 r4 bd4 r4 | % 20
-  bd4 r4 bd4 bd4 | % 21
-  bd4 r4 r4 bd4 | % 22
-  bd4 r4 bd4 bd4 | % 23
-  bd4 r4 bd4 r4 | % 24
+  bd4 bd4 bd2 | % 18
+  bd2 bd2 | % 19
+  bd2 bd2 | % 20
+  bd2 bd4 bd4 | % 21
+  bd2. bd4 | % 22
+  bd2 bd4 bd4 | % 23
+  bd2 bd2 | % 24
   
-  bd4 r4 bd4 r4 | % 25
-  bd4 r4 r2 | % 26
-  bd4 r4 bd4 r4 | % 27
-  bd4 r4 bd4 bd4 | % 28
-  bd4 bd4 bd4 r4 | % 29
-  bd4 r4 bd4 r4 | % 30
-  bd4 bd4 bd4 r4 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd2 | % 25
+  bd1 | % 26
+  bd2 bd2 | % 27
+  bd2 bd4 bd4 | % 28
+  bd4 bd4 bd2 | % 29
+  bd2 bd2 | % 30
+  bd4 bd4 bd2 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 6" opus = "Snare: a syncopated, offbeat pulse. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Allegretto" 4 = 104 \mark \default R1*4/4 | % 1
@@ -436,32 +436,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 r4 bd4 bd4 | % 9
-  bd4 bd4 bd4 r4 | % 10
-  bd4 r4 bd4 bd4 | % 11
-  bd4 r4 r4 bd4 | % 12
-  bd4 bd4 bd4 r4 | % 13
-  bd4 r4 bd4 r4 | % 14
-  bd4 bd4 bd4 r4 | % 15
-  bd4 r4 bd4 bd4 | % 16
+  bd2 bd4 bd4 | % 9
+  bd4 bd4 bd2 | % 10
+  bd2 bd4 bd4 | % 11
+  bd2. bd4 | % 12
+  bd4 bd4 bd2 | % 13
+  bd2 bd2 | % 14
+  bd4 bd4 bd2 | % 15
+  bd2 bd4 bd4 | % 16
   
   s1*4/4 | % 17
-  bd4 bd4 bd4 r4 | % 18
-  bd4 r4 bd4 r4 | % 19
-  bd4 r4 bd4 bd4 | % 20
-  bd4 r4 r2 | % 21
-  bd4 r4 bd4 r4 | % 22
-  bd4 r4 r2 | % 23
-  bd4 r4 bd4 bd4 | % 24
+  bd4 bd4 bd2 | % 18
+  bd2 bd2 | % 19
+  bd2 bd4 bd4 | % 20
+  bd1 | % 21
+  bd2 bd2 | % 22
+  bd1 | % 23
+  bd2 bd4 bd4 | % 24
   
-  bd4 r4 bd4 r4 | % 25
-  bd4 r4 r4 bd4 | % 26
-  bd4 r4 bd4 r4 | % 27
-  bd4 r4 bd4 r4 | % 28
-  bd4 r4 bd4 r4 | % 29
-  bd4 bd4 bd4 r4 | % 30
-  bd4 r4 bd4 r4 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd2 | % 25
+  bd2. bd4 | % 26
+  bd2 bd2 | % 27
+  bd2 bd2 | % 28
+  bd2 bd2 | % 29
+  bd4 bd4 bd2 | % 30
+  bd2 bd2 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  } }
 
@@ -510,32 +510,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 r4 bd4 r4 | % 9
-  bd4 bd4 bd4 r4 | % 10
-  bd4 r4 bd4 r4 | % 11
-  bd4 r4 bd4 r4 | % 12
-  bd4 r4 r4 bd4 | % 13
-  bd4 bd4 bd4 r4 | % 14
-  bd4 r4 r4 bd4 | % 15
-  bd4 r4 bd4 r4 | % 16
+  bd2 bd2 | % 9
+  bd4 bd4 bd2 | % 10
+  bd2 bd2 | % 11
+  bd2 bd2 | % 12
+  bd2. bd4 | % 13
+  bd4 bd4 bd2 | % 14
+  bd2. bd4 | % 15
+  bd2 bd2 | % 16
   
   s1*4/4 | % 17
-  bd4 r4 bd4 bd4 | % 18
-  bd4 r4 r2 | % 19
-  bd4 r4 bd4 r4 | % 20
-  bd4 r4 bd4 r4 | % 21
-  bd4 r4 r4 bd4 | % 22
-  bd4 r4 bd4 r4 | % 23
-  bd4 r4 bd4 bd4 | % 24
+  bd2 bd4 bd4 | % 18
+  bd1 | % 19
+  bd2 bd2 | % 20
+  bd2 bd2 | % 21
+  bd2. bd4 | % 22
+  bd2 bd2 | % 23
+  bd2 bd4 bd4 | % 24
   
-  bd4 r4 r2 | % 25
-  bd4 r4 bd4 r4 | % 26
-  bd4 r4 r2 | % 27
-  bd4 bd4 bd4 r4 | % 28
-  bd4 r4 r2 | % 29
-  bd4 r4 bd4 r4 | % 30
-  bd4 r4 r2 | % 31
-  bd4 r4 r2 | % 32
+  bd1 | % 25
+  bd2 bd2 | % 26
+  bd1 | % 27
+  bd4 bd4 bd2 | % 28
+  bd1 | % 29
+  bd2 bd2 | % 30
+  bd1 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 8" opus = "Snare: a steady two-step pulse. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "Maestoso" 2 = 50 \mark \default R1*2/2 | % 1
@@ -582,32 +582,32 @@
   s1*2/2 | % 7
   s1*2/2 | % 8
   
-  bd4 r4 bd4 r4 | % 9
-  bd4 r4 bd4 bd4 | % 10
-  bd4 r4 bd4 r4 | % 11
-  bd4 r4 bd4 r4 | % 12
-  bd4 r4 bd4 bd4 | % 13
-  bd4 r4 r2 | % 14
-  bd4 r4 bd4 bd4 | % 15
-  bd4 r4 bd4 r4 | % 16
+  bd2 bd2 | % 9
+  bd2 bd4 bd4 | % 10
+  bd2 bd2 | % 11
+  bd2 bd2 | % 12
+  bd2 bd4 bd4 | % 13
+  bd1 | % 14
+  bd2 bd4 bd4 | % 15
+  bd2 bd2 | % 16
   
   s1*2/2 | % 17
-  bd4 r4 bd4 bd4 | % 18
-  bd4 r4 r2 | % 19
-  bd4 bd4 bd4 r4 | % 20
-  bd4 bd4 bd4 r4 | % 21
-  bd4 r4 r2 | % 22
-  bd4 bd4 bd4 r4 | % 23
-  bd4 r4 bd4 bd4 | % 24
+  bd2 bd4 bd4 | % 18
+  bd1 | % 19
+  bd4 bd4 bd2 | % 20
+  bd4 bd4 bd2 | % 21
+  bd1 | % 22
+  bd4 bd4 bd2 | % 23
+  bd2 bd4 bd4 | % 24
   
-  bd4 r4 bd4 r4 | % 25
-  bd4 r4 bd4 bd4 | % 26
-  bd4 bd4 bd4 r4 | % 27
-  bd4 r4 bd4 r4 | % 28
-  bd4 r4 bd4 r4 | % 29
-  bd4 bd4 bd4 r4 | % 30
-  bd4 r4 bd4 r4 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd2 | % 25
+  bd2 bd4 bd4 | % 26
+  bd4 bd4 bd2 | % 27
+  bd2 bd2 | % 28
+  bd2 bd2 | % 29
+  bd4 bd4 bd2 | % 30
+  bd2 bd2 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  } }
 
@@ -656,32 +656,32 @@
   s1*2/2 | % 7
   s1*2/2 | % 8
   
-  bd4 r4 r4 bd4 | % 9
-  bd4 r4 bd4 r4 | % 10
-  bd4 r4 r4 bd4 | % 11
-  bd4 bd4 bd4 r4 | % 12
-  bd4 r4 bd4 bd4 | % 13
-  bd4 r4 bd4 r4 | % 14
-  bd4 r4 bd4 bd4 | % 15
-  bd4 r4 bd4 r4 | % 16
+  bd2. bd4 | % 9
+  bd2 bd2 | % 10
+  bd2. bd4 | % 11
+  bd4 bd4 bd2 | % 12
+  bd2 bd4 bd4 | % 13
+  bd2 bd2 | % 14
+  bd2 bd4 bd4 | % 15
+  bd2 bd2 | % 16
   
   s1*2/2 | % 17
-  bd4 bd4 bd4 r4 | % 18
-  bd4 r4 bd4 r4 | % 19
-  bd4 r4 r2 | % 20
-  bd4 r4 bd4 r4 | % 21
-  bd4 r4 bd4 r4 | % 22
-  bd4 r4 bd4 r4 | % 23
-  bd4 r4 r2 | % 24
+  bd4 bd4 bd2 | % 18
+  bd2 bd2 | % 19
+  bd1 | % 20
+  bd2 bd2 | % 21
+  bd2 bd2 | % 22
+  bd2 bd2 | % 23
+  bd1 | % 24
   
-  bd4 r4 bd4 r4 | % 25
-  bd4 r4 r2 | % 26
-  bd4 r4 bd4 r4 | % 27
-  bd4 r4 bd4 bd4 | % 28
-  bd4 bd4 bd4 r4 | % 29
-  bd4 r4 r2 | % 30
-  bd4 bd4 bd4 r4 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd2 | % 25
+  bd1 | % 26
+  bd2 bd2 | % 27
+  bd2 bd4 bd4 | % 28
+  bd4 bd4 bd2 | % 29
+  bd1 | % 30
+  bd4 bd4 bd2 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 10" opus = "Snare: a steady two-step pulse. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 4 = 92 \mark \default R1*4/4 | % 1
@@ -728,32 +728,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 r4 bd4 r4 | % 9
-  bd4 r4 bd4 r4 | % 10
-  bd4 r4 bd4 r4 | % 11
-  bd4 bd4 bd4 r4 | % 12
-  bd4 r4 r2 | % 13
-  bd4 r4 r4 bd4 | % 14
-  bd4 r4 r2 | % 15
-  bd4 bd4 bd4 r4 | % 16
+  bd2 bd2 | % 9
+  bd2 bd2 | % 10
+  bd2 bd2 | % 11
+  bd4 bd4 bd2 | % 12
+  bd1 | % 13
+  bd2. bd4 | % 14
+  bd1 | % 15
+  bd4 bd4 bd2 | % 16
   
-  bd4 r4 bd4 r4 | % 17
-  bd4 r4 r2 | % 18
-  bd4 bd4 bd4 r4 | % 19
-  bd4 r4 bd4 bd4 | % 20
-  bd4 r4 bd4 r4 | % 21
-  bd4 r4 r4 bd4 | % 22
-  bd4 r4 bd4 r4 | % 23
-  bd4 r4 bd4 r4 | % 24
+  bd2 bd2 | % 17
+  bd1 | % 18
+  bd4 bd4 bd2 | % 19
+  bd2 bd4 bd4 | % 20
+  bd2 bd2 | % 21
+  bd2. bd4 | % 22
+  bd2 bd2 | % 23
+  bd2 bd2 | % 24
   
-  bd4 r4 bd4 r4 | % 25
-  bd4 r4 r4 bd4 | % 26
-  bd4 r4 bd4 r4 | % 27
-  bd4 r4 bd4 r4 | % 28
-  bd4 bd4 bd4 r4 | % 29
-  bd4 r4 r2 | % 30
-  bd4 bd4 bd4 r4 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd2 | % 25
+  bd2. bd4 | % 26
+  bd2 bd2 | % 27
+  bd2 bd2 | % 28
+  bd4 bd4 bd2 | % 29
+  bd1 | % 30
+  bd4 bd4 bd2 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  } }
 
@@ -802,32 +802,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 r4 bd4 r4 | % 9
-  bd4 r4 r4 bd4 | % 10
-  bd4 r4 bd4 r4 | % 11
-  bd4 r4 r2 | % 12
-  bd4 r4 bd4 bd4 | % 13
-  bd4 r4 r2 | % 14
-  bd4 r4 bd4 bd4 | % 15
-  bd4 r4 r4 bd4 | % 16
+  bd2 bd2 | % 9
+  bd2. bd4 | % 10
+  bd2 bd2 | % 11
+  bd1 | % 12
+  bd2 bd4 bd4 | % 13
+  bd1 | % 14
+  bd2 bd4 bd4 | % 15
+  bd2. bd4 | % 16
   
   s1*4/4 | % 17
-  bd4 r4 bd4 bd4 | % 18
-  bd4 r4 r2 | % 19
-  bd4 r4 bd4 r4 | % 20
-  bd4 r4 bd4 bd4 | % 21
-  bd4 r4 r2 | % 22
-  bd4 r4 bd4 bd4 | % 23
-  bd4 bd4 bd4 r4 | % 24
+  bd2 bd4 bd4 | % 18
+  bd1 | % 19
+  bd2 bd2 | % 20
+  bd2 bd4 bd4 | % 21
+  bd1 | % 22
+  bd2 bd4 bd4 | % 23
+  bd4 bd4 bd2 | % 24
   
-  bd4 bd4 bd4 r4 | % 25
-  bd4 r4 bd4 bd4 | % 26
-  bd4 bd4 bd4 r4 | % 27
-  bd4 r4 bd4 r4 | % 28
-  bd4 bd4 bd4 r4 | % 29
-  bd4 r4 bd4 r4 | % 30
-  bd4 bd4 bd4 r4 | % 31
-  bd4 r4 r2 | % 32
+  bd4 bd4 bd2 | % 25
+  bd2 bd4 bd4 | % 26
+  bd4 bd4 bd2 | % 27
+  bd2 bd2 | % 28
+  bd4 bd4 bd2 | % 29
+  bd2 bd2 | % 30
+  bd4 bd4 bd2 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 12" opus = "Snare: a gentle lilt on beats 2 and 3. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: soft and round on beat 1 of every bar." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 3/4 \tempo "Waltz" 4 = 116 \mark \default r4 sn4\mp sn4 | % 1
@@ -865,41 +865,41 @@
   r4 sn8 sn8 sn4 | % 30
   sn8^\markup { \italic "rit." } sn8 sn4 sn4 | % 31
   sn2.:32->\!\mp | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 bd4 r4 r4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 bd2. | % 1
   bd4 bd4 r4 | % 2
-  bd4 r4 r4 | % 3
-  bd4 r4 r4 | % 4
+  bd2. | % 3
+  bd2. | % 4
   bd4 r8 bd8 r4 | % 5
-  bd4 r4 r4 | % 6
+  bd2. | % 6
   bd4 r8 bd8 r4 | % 7
   bd4 bd4 r4 | % 8
   
-  bd4 r4 r4 | % 9
+  bd2. | % 9
   bd4 bd4 r4 | % 10
   bd4 r8 bd8 r4 | % 11
-  bd4 r4 bd4 | % 12
+  bd2 bd4 | % 12
   bd4 bd4 r4 | % 13
-  bd4 r4 r4 | % 14
+  bd2. | % 14
   bd4 bd4 r4 | % 15
-  bd4 r4 r4 | % 16
+  bd2. | % 16
   
-  bd4 r4 r4 | % 17
-  bd4 r4 r4 | % 18
+  bd2. | % 17
+  bd2. | % 18
   bd4 bd4 r4 | % 19
   bd4 r8 bd8 r4 | % 20
-  bd4 r4 r4 | % 21
+  bd2. | % 21
   bd4 r8 bd8 r4 | % 22
-  bd4 r4 r4 | % 23
+  bd2. | % 23
   bd4 bd4 r4 | % 24
   
-  bd4 r4 r4 | % 25
-  bd4 r4 r4 | % 26
-  bd4 r4 r4 | % 27
+  bd2. | % 25
+  bd2. | % 26
+  bd2. | % 27
   bd4 bd4 r4 | % 28
   bd4 r8 bd8 r4 | % 29
-  bd4 r4 r4 | % 30
+  bd2. | % 30
   bd4 r8 bd8 r4 | % 31
-  bd4 r4 r4 | % 32
+  bd2. | % 32
  \bar "|." } } >>
  } }
 
@@ -948,32 +948,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 r4 bd4 r4 | % 9
-  bd4 r4 bd4 bd4 | % 10
-  bd4 r4 bd4 r4 | % 11
-  bd4 r4 r4 bd4 | % 12
-  bd4 r4 bd4 r4 | % 13
-  bd4 bd4 bd4 r4 | % 14
-  bd4 r4 bd4 r4 | % 15
-  bd4 r4 r4 bd4 | % 16
+  bd2 bd2 | % 9
+  bd2 bd4 bd4 | % 10
+  bd2 bd2 | % 11
+  bd2. bd4 | % 12
+  bd2 bd2 | % 13
+  bd4 bd4 bd2 | % 14
+  bd2 bd2 | % 15
+  bd2. bd4 | % 16
   
   s1*4/4 | % 17
-  bd4 r4 r2 | % 18
-  bd4 r4 bd4 r4 | % 19
-  bd4 r4 bd4 bd4 | % 20
-  bd4 r4 bd4 bd4 | % 21
-  bd4 r4 bd4 r4 | % 22
-  bd4 r4 bd4 bd4 | % 23
-  bd4 r4 r4 bd4 | % 24
+  bd1 | % 18
+  bd2 bd2 | % 19
+  bd2 bd4 bd4 | % 20
+  bd2 bd4 bd4 | % 21
+  bd2 bd2 | % 22
+  bd2 bd4 bd4 | % 23
+  bd2. bd4 | % 24
   
-  bd4 r4 bd4 r4 | % 25
-  bd4 r4 r2 | % 26
-  bd4 r4 bd4 r4 | % 27
-  bd4 r4 r4 bd4 | % 28
-  bd4 r4 bd4 bd4 | % 29
-  bd4 r4 bd4 r4 | % 30
-  bd4 r4 bd4 bd4 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd2 | % 25
+  bd1 | % 26
+  bd2 bd2 | % 27
+  bd2. bd4 | % 28
+  bd2 bd4 bd4 | % 29
+  bd2 bd2 | % 30
+  bd2 bd4 bd4 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 14" opus = "Snare: a syncopated, offbeat pulse. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Vivace" 4 = 108 \mark \default R1*4/4 | % 1
@@ -1020,32 +1020,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 r4 bd4 r4 | % 9
-  bd4 r4 r2 | % 10
-  bd4 r4 bd4 r4 | % 11
-  bd4 r4 r4 bd4 | % 12
-  bd4 r4 r2 | % 13
-  bd4 r4 r4 bd4 | % 14
-  bd4 r4 r2 | % 15
-  bd4 bd4 bd4 r4 | % 16
+  bd2 bd2 | % 9
+  bd1 | % 10
+  bd2 bd2 | % 11
+  bd2. bd4 | % 12
+  bd1 | % 13
+  bd2. bd4 | % 14
+  bd1 | % 15
+  bd4 bd4 bd2 | % 16
   
   s1*4/4 | % 17
-  bd4 r4 bd4 r4 | % 18
-  bd4 r4 bd4 bd4 | % 19
-  bd4 r4 bd4 r4 | % 20
-  bd4 r4 r4 bd4 | % 21
-  bd4 r4 r2 | % 22
-  bd4 r4 r4 bd4 | % 23
-  bd4 r4 bd4 r4 | % 24
+  bd2 bd2 | % 18
+  bd2 bd4 bd4 | % 19
+  bd2 bd2 | % 20
+  bd2. bd4 | % 21
+  bd1 | % 22
+  bd2. bd4 | % 23
+  bd2 bd2 | % 24
   
-  bd4 r4 r2 | % 25
-  bd4 bd4 bd4 r4 | % 26
-  bd4 r4 r2 | % 27
-  bd4 r4 bd4 r4 | % 28
-  bd4 r4 r2 | % 29
-  bd4 r4 r4 bd4 | % 30
-  bd4 r4 r2 | % 31
-  bd4 r4 r2 | % 32
+  bd1 | % 25
+  bd4 bd4 bd2 | % 26
+  bd1 | % 27
+  bd2 bd2 | % 28
+  bd1 | % 29
+  bd2. bd4 | % 30
+  bd1 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  } }
 
@@ -1094,32 +1094,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 r4 bd4 r4 | % 9
-  bd4 r4 bd4 r4 | % 10
-  bd4 r4 bd4 r4 | % 11
-  bd4 r4 r4 bd4 | % 12
-  bd4 r4 bd4 r4 | % 13
-  bd4 r4 bd4 bd4 | % 14
-  bd4 r4 bd4 r4 | % 15
-  bd4 r4 r4 bd4 | % 16
+  bd2 bd2 | % 9
+  bd2 bd2 | % 10
+  bd2 bd2 | % 11
+  bd2. bd4 | % 12
+  bd2 bd2 | % 13
+  bd2 bd4 bd4 | % 14
+  bd2 bd2 | % 15
+  bd2. bd4 | % 16
   
   s1*4/4 | % 17
-  bd4 r4 r4 bd4 | % 18
-  bd4 bd4 bd4 r4 | % 19
-  bd4 r4 bd4 r4 | % 20
-  bd4 bd4 bd4 r4 | % 21
-  bd4 r4 r2 | % 22
-  bd4 bd4 bd4 r4 | % 23
-  bd4 r4 bd4 r4 | % 24
+  bd2. bd4 | % 18
+  bd4 bd4 bd2 | % 19
+  bd2 bd2 | % 20
+  bd4 bd4 bd2 | % 21
+  bd1 | % 22
+  bd4 bd4 bd2 | % 23
+  bd2 bd2 | % 24
   
-  bd4 r4 bd4 bd4 | % 25
-  bd4 r4 bd4 r4 | % 26
-  bd4 r4 bd4 bd4 | % 27
-  bd4 bd4 bd4 r4 | % 28
-  bd4 r4 bd4 bd4 | % 29
-  bd4 r4 bd4 r4 | % 30
-  bd4 r4 bd4 bd4 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd4 bd4 | % 25
+  bd2 bd2 | % 26
+  bd2 bd4 bd4 | % 27
+  bd4 bd4 bd2 | % 28
+  bd2 bd4 bd4 | % 29
+  bd2 bd2 | % 30
+  bd2 bd4 bd4 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 16" opus = "Snare: an even pulse that never rushes. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Andante" 4 = 92 \mark \default R1*4/4 | % 1
@@ -1166,32 +1166,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 r4 r4 bd4 | % 9
-  bd4 r4 bd4 r4 | % 10
-  bd4 r4 r4 bd4 | % 11
-  bd4 r4 r2 | % 12
-  bd4 r4 bd4 r4 | % 13
-  bd4 r4 bd4 r4 | % 14
-  bd4 r4 bd4 r4 | % 15
-  bd4 r4 r4 bd4 | % 16
+  bd2. bd4 | % 9
+  bd2 bd2 | % 10
+  bd2. bd4 | % 11
+  bd1 | % 12
+  bd2 bd2 | % 13
+  bd2 bd2 | % 14
+  bd2 bd2 | % 15
+  bd2. bd4 | % 16
   
   s1*4/4 | % 17
-  bd4 r4 r4 bd4 | % 18
-  bd4 r4 r2 | % 19
-  bd4 r4 bd4 r4 | % 20
-  bd4 r4 bd4 r4 | % 21
-  bd4 r4 r4 bd4 | % 22
-  bd4 r4 bd4 r4 | % 23
-  bd4 r4 r2 | % 24
+  bd2. bd4 | % 18
+  bd1 | % 19
+  bd2 bd2 | % 20
+  bd2 bd2 | % 21
+  bd2. bd4 | % 22
+  bd2 bd2 | % 23
+  bd1 | % 24
   
-  bd4 r4 bd4 r4 | % 25
-  bd4 r4 r2 | % 26
-  bd4 r4 bd4 r4 | % 27
-  bd4 r4 r4 bd4 | % 28
-  bd4 r4 bd4 bd4 | % 29
-  bd4 r4 r4 bd4 | % 30
-  bd4 r4 bd4 bd4 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd2 | % 25
+  bd1 | % 26
+  bd2 bd2 | % 27
+  bd2. bd4 | % 28
+  bd2 bd4 bd4 | % 29
+  bd2. bd4 | % 30
+  bd2 bd4 bd4 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  } }
 
@@ -1240,32 +1240,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 r4 r2 | % 9
-  bd4 bd4 bd4 r4 | % 10
-  bd4 r4 r2 | % 11
-  bd4 r4 bd4 r4 | % 12
-  bd4 r4 r4 bd4 | % 13
-  bd4 bd4 bd4 r4 | % 14
-  bd4 r4 r4 bd4 | % 15
-  bd4 r4 r2 | % 16
+  bd1 | % 9
+  bd4 bd4 bd2 | % 10
+  bd1 | % 11
+  bd2 bd2 | % 12
+  bd2. bd4 | % 13
+  bd4 bd4 bd2 | % 14
+  bd2. bd4 | % 15
+  bd1 | % 16
   
   s1*4/4 | % 17
-  bd4 r4 bd4 r4 | % 18
-  bd4 r4 r2 | % 19
-  bd4 bd4 bd4 r4 | % 20
-  bd4 r4 r2 | % 21
-  bd4 r4 bd4 r4 | % 22
-  bd4 r4 r2 | % 23
-  bd4 bd4 bd4 r4 | % 24
+  bd2 bd2 | % 18
+  bd1 | % 19
+  bd4 bd4 bd2 | % 20
+  bd1 | % 21
+  bd2 bd2 | % 22
+  bd1 | % 23
+  bd4 bd4 bd2 | % 24
   
-  bd4 r4 bd4 r4 | % 25
-  bd4 r4 bd4 r4 | % 26
-  bd4 r4 bd4 r4 | % 27
-  bd4 r4 r2 | % 28
-  bd4 r4 bd4 r4 | % 29
-  bd4 bd4 bd4 r4 | % 30
-  bd4 r4 bd4 r4 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd2 | % 25
+  bd2 bd2 | % 26
+  bd2 bd2 | % 27
+  bd1 | % 28
+  bd2 bd2 | % 29
+  bd4 bd4 bd2 | % 30
+  bd2 bd2 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 18" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 3/4 \tempo "Adagio" 4 = 64 \mark \default R1*3/4 | % 1
@@ -1312,32 +1312,32 @@
   s1*3/4 | % 7
   s1*3/4 | % 8
   
-  bd4 r4 r4 | % 9
+  bd2. | % 9
   bd4 r8 bd8 r4 | % 10
-  bd4 r4 r4 | % 11
+  bd2. | % 11
   bd4 bd4 r4 | % 12
-  bd4 r4 r4 | % 13
-  bd4 r4 r4 | % 14
-  bd4 r4 r4 | % 15
-  bd4 r4 r4 | % 16
+  bd2. | % 13
+  bd2. | % 14
+  bd2. | % 15
+  bd2. | % 16
   
   s1*3/4 | % 17
   bd4 bd4 r4 | % 18
-  bd4 r4 bd4 | % 19
+  bd2 bd4 | % 19
   bd4 r8 bd8 r4 | % 20
-  bd4 r4 r4 | % 21
-  bd4 r4 r4 | % 22
-  bd4 r4 r4 | % 23
+  bd2. | % 21
+  bd2. | % 22
+  bd2. | % 23
   bd4 bd4 r4 | % 24
   
   bd4 r8 bd8 r4 | % 25
-  bd4 r4 r4 | % 26
+  bd2. | % 26
   bd4 r8 bd8 r4 | % 27
-  bd4 r4 bd4 | % 28
-  bd4 r4 r4 | % 29
-  bd4 r4 bd4 | % 30
-  bd4 r4 r4 | % 31
-  bd4 r4 r4 | % 32
+  bd2 bd4 | % 28
+  bd2. | % 29
+  bd2 bd4 | % 30
+  bd2. | % 31
+  bd2. | % 32
  \bar "|." } } >>
  } }
 
@@ -1386,32 +1386,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 r4 bd4 r4 | % 9
-  bd4 r4 r4 bd4 | % 10
-  bd4 r4 bd4 r4 | % 11
-  bd4 bd4 bd4 r4 | % 12
-  bd4 r4 r2 | % 13
-  bd4 r4 bd4 r4 | % 14
-  bd4 r4 r2 | % 15
-  bd4 r4 r4 bd4 | % 16
+  bd2 bd2 | % 9
+  bd2. bd4 | % 10
+  bd2 bd2 | % 11
+  bd4 bd4 bd2 | % 12
+  bd1 | % 13
+  bd2 bd2 | % 14
+  bd1 | % 15
+  bd2. bd4 | % 16
   
   s1*4/4 | % 17
-  bd4 r4 r2 | % 18
-  bd4 r4 bd4 bd4 | % 19
-  bd4 r4 bd4 r4 | % 20
-  bd4 r4 bd4 bd4 | % 21
-  bd4 bd4 bd4 r4 | % 22
-  bd4 r4 bd4 bd4 | % 23
-  bd4 r4 r4 bd4 | % 24
+  bd1 | % 18
+  bd2 bd4 bd4 | % 19
+  bd2 bd2 | % 20
+  bd2 bd4 bd4 | % 21
+  bd4 bd4 bd2 | % 22
+  bd2 bd4 bd4 | % 23
+  bd2. bd4 | % 24
   
-  bd4 r4 bd4 bd4 | % 25
-  bd4 r4 r4 bd4 | % 26
-  bd4 r4 bd4 bd4 | % 27
-  bd4 bd4 bd4 r4 | % 28
-  bd4 r4 r4 bd4 | % 29
-  bd4 r4 bd4 bd4 | % 30
-  bd4 r4 r4 bd4 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd4 bd4 | % 25
+  bd2. bd4 | % 26
+  bd2 bd4 bd4 | % 27
+  bd4 bd4 bd2 | % 28
+  bd2. bd4 | % 29
+  bd2 bd4 bd4 | % 30
+  bd2. bd4 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 20" opus = "Snare: a syncopated, offbeat pulse. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Vivace" 4 = 98 \mark \default R1*4/4 | % 1
@@ -1458,32 +1458,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 r4 bd4 r4 | % 9
-  bd4 r4 bd4 r4 | % 10
-  bd4 r4 bd4 r4 | % 11
-  bd4 bd4 bd4 r4 | % 12
-  bd4 bd4 bd4 r4 | % 13
-  bd4 r4 bd4 r4 | % 14
-  bd4 bd4 bd4 r4 | % 15
-  bd4 r4 r2 | % 16
+  bd2 bd2 | % 9
+  bd2 bd2 | % 10
+  bd2 bd2 | % 11
+  bd4 bd4 bd2 | % 12
+  bd4 bd4 bd2 | % 13
+  bd2 bd2 | % 14
+  bd4 bd4 bd2 | % 15
+  bd1 | % 16
   
   s1*4/4 | % 17
-  bd4 r4 r2 | % 18
-  bd4 bd4 bd4 r4 | % 19
-  bd4 r4 bd4 r4 | % 20
-  bd4 r4 r2 | % 21
-  bd4 r4 bd4 bd4 | % 22
-  bd4 r4 r2 | % 23
-  bd4 r4 r4 bd4 | % 24
+  bd1 | % 18
+  bd4 bd4 bd2 | % 19
+  bd2 bd2 | % 20
+  bd1 | % 21
+  bd2 bd4 bd4 | % 22
+  bd1 | % 23
+  bd2. bd4 | % 24
   
-  bd4 r4 bd4 r4 | % 25
-  bd4 r4 r2 | % 26
-  bd4 r4 bd4 r4 | % 27
-  bd4 r4 bd4 bd4 | % 28
-  bd4 bd4 bd4 r4 | % 29
-  bd4 r4 r4 bd4 | % 30
-  bd4 bd4 bd4 r4 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd2 | % 25
+  bd1 | % 26
+  bd2 bd2 | % 27
+  bd2 bd4 bd4 | % 28
+  bd4 bd4 bd2 | % 29
+  bd2. bd4 | % 30
+  bd4 bd4 bd2 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  } }
 
@@ -1532,32 +1532,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 r4 r4 bd4 | % 9
-  bd4 bd4 bd4 r4 | % 10
-  bd4 r4 r4 bd4 | % 11
-  bd4 r4 r2 | % 12
-  bd4 r4 bd4 r4 | % 13
-  bd4 r4 bd4 r4 | % 14
-  bd4 r4 bd4 r4 | % 15
-  bd4 r4 r4 bd4 | % 16
+  bd2. bd4 | % 9
+  bd4 bd4 bd2 | % 10
+  bd2. bd4 | % 11
+  bd1 | % 12
+  bd2 bd2 | % 13
+  bd2 bd2 | % 14
+  bd2 bd2 | % 15
+  bd2. bd4 | % 16
   
   s1*4/4 | % 17
-  bd4 r4 r2 | % 18
-  bd4 bd4 bd4 r4 | % 19
-  bd4 r4 bd4 bd4 | % 20
-  bd4 r4 bd4 bd4 | % 21
-  bd4 bd4 bd4 r4 | % 22
-  bd4 r4 bd4 bd4 | % 23
-  bd4 r4 bd4 r4 | % 24
+  bd1 | % 18
+  bd4 bd4 bd2 | % 19
+  bd2 bd4 bd4 | % 20
+  bd2 bd4 bd4 | % 21
+  bd4 bd4 bd2 | % 22
+  bd2 bd4 bd4 | % 23
+  bd2 bd2 | % 24
   
-  bd4 r4 r4 bd4 | % 25
-  bd4 r4 bd4 r4 | % 26
-  bd4 r4 r4 bd4 | % 27
-  bd4 r4 bd4 bd4 | % 28
-  bd4 r4 r2 | % 29
-  bd4 r4 bd4 r4 | % 30
-  bd4 r4 r2 | % 31
-  bd4 r4 r2 | % 32
+  bd2. bd4 | % 25
+  bd2 bd2 | % 26
+  bd2. bd4 | % 27
+  bd2 bd4 bd4 | % 28
+  bd1 | % 29
+  bd2 bd2 | % 30
+  bd1 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 22" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Also in this example: a flam. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Adagio" 4 = 50 \mark \default R1*4/4 | % 1
@@ -1604,32 +1604,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 r4 bd4 r4 | % 9
-  bd4 r4 r2 | % 10
-  bd4 r4 bd4 r4 | % 11
-  bd4 r4 bd4 bd4 | % 12
-  bd4 r4 bd4 r4 | % 13
-  bd4 r4 r2 | % 14
-  bd4 r4 bd4 r4 | % 15
-  bd4 r4 bd4 r4 | % 16
+  bd2 bd2 | % 9
+  bd1 | % 10
+  bd2 bd2 | % 11
+  bd2 bd4 bd4 | % 12
+  bd2 bd2 | % 13
+  bd1 | % 14
+  bd2 bd2 | % 15
+  bd2 bd2 | % 16
   
   s1*4/4 | % 17
-  bd4 bd4 bd4 r4 | % 18
-  bd4 r4 r4 bd4 | % 19
-  bd4 r4 r2 | % 20
-  bd4 r4 bd4 bd4 | % 21
-  bd4 r4 bd4 r4 | % 22
-  bd4 r4 bd4 bd4 | % 23
-  bd4 r4 r4 bd4 | % 24
+  bd4 bd4 bd2 | % 18
+  bd2. bd4 | % 19
+  bd1 | % 20
+  bd2 bd4 bd4 | % 21
+  bd2 bd2 | % 22
+  bd2 bd4 bd4 | % 23
+  bd2. bd4 | % 24
   
-  bd4 r4 r2 | % 25
-  bd4 r4 bd4 r4 | % 26
-  bd4 r4 r2 | % 27
-  bd4 r4 r4 bd4 | % 28
-  bd4 r4 r4 bd4 | % 29
-  bd4 bd4 bd4 r4 | % 30
-  bd4 r4 r4 bd4 | % 31
-  bd4 r4 r2 | % 32
+  bd1 | % 25
+  bd2 bd2 | % 26
+  bd1 | % 27
+  bd2. bd4 | % 28
+  bd2. bd4 | % 29
+  bd4 bd4 bd2 | % 30
+  bd2. bd4 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  } }
 
@@ -1679,31 +1679,31 @@
   s1*3/4 | % 8
   
   bd4 r8 bd8 r4 | % 9
-  bd4 r4 r4 | % 10
+  bd2. | % 10
   bd4 r8 bd8 r4 | % 11
-  bd4 r4 r4 | % 12
+  bd2. | % 12
   bd4 r8 bd8 r4 | % 13
-  bd4 r4 bd4 | % 14
+  bd2 bd4 | % 14
   bd4 r8 bd8 r4 | % 15
-  bd4 r4 r4 | % 16
+  bd2. | % 16
   
   s1*3/4 | % 17
-  bd4 r4 r4 | % 18
+  bd2. | % 18
   bd4 r8 bd8 r4 | % 19
-  bd4 r4 r4 | % 20
+  bd2. | % 20
   bd4 r8 bd8 r4 | % 21
-  bd4 r4 r4 | % 22
+  bd2. | % 22
   bd4 r8 bd8 r4 | % 23
-  bd4 r4 bd4 | % 24
+  bd2 bd4 | % 24
   
   bd4 r8 bd8 r4 | % 25
-  bd4 r4 bd4 | % 26
+  bd2 bd4 | % 26
   bd4 r8 bd8 r4 | % 27
-  bd4 r4 r4 | % 28
+  bd2. | % 28
   bd4 bd4 r4 | % 29
-  bd4 r4 r4 | % 30
+  bd2. | % 30
   bd4 bd4 r4 | % 31
-  bd4 r4 r4 | % 32
+  bd2. | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 24" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Also in this example: a flam. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Andante" 4 = 72 \mark \default R1*4/4 | % 1
@@ -1750,32 +1750,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 r4 bd4 r4 | % 9
-  bd4 r4 bd4 bd4 | % 10
-  bd4 r4 bd4 r4 | % 11
-  bd4 r4 r2 | % 12
-  bd4 r4 bd4 bd4 | % 13
-  bd4 r4 r2 | % 14
-  bd4 r4 bd4 bd4 | % 15
-  bd4 r4 bd4 r4 | % 16
+  bd2 bd2 | % 9
+  bd2 bd4 bd4 | % 10
+  bd2 bd2 | % 11
+  bd1 | % 12
+  bd2 bd4 bd4 | % 13
+  bd1 | % 14
+  bd2 bd4 bd4 | % 15
+  bd2 bd2 | % 16
   
   s1*4/4 | % 17
-  bd4 r4 bd4 bd4 | % 18
-  bd4 r4 r4 bd4 | % 19
-  bd4 r4 r2 | % 20
-  bd4 r4 bd4 bd4 | % 21
-  bd4 r4 bd4 r4 | % 22
-  bd4 r4 bd4 bd4 | % 23
-  bd4 r4 r2 | % 24
+  bd2 bd4 bd4 | % 18
+  bd2. bd4 | % 19
+  bd1 | % 20
+  bd2 bd4 bd4 | % 21
+  bd2 bd2 | % 22
+  bd2 bd4 bd4 | % 23
+  bd1 | % 24
   
-  bd4 r4 r2 | % 25
-  bd4 r4 bd4 bd4 | % 26
-  bd4 r4 r2 | % 27
-  bd4 r4 bd4 r4 | % 28
-  bd4 r4 bd4 bd4 | % 29
-  bd4 r4 r4 bd4 | % 30
-  bd4 r4 bd4 bd4 | % 31
-  bd4 r4 r2 | % 32
+  bd1 | % 25
+  bd2 bd4 bd4 | % 26
+  bd1 | % 27
+  bd2 bd2 | % 28
+  bd2 bd4 bd4 | % 29
+  bd2. bd4 | % 30
+  bd2 bd4 bd4 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  } }
 
@@ -1824,32 +1824,32 @@
   s1*2/2 | % 7
   s1*2/2 | % 8
   
-  bd4 r4 bd4 bd4 | % 9
-  bd4 bd4 bd4 r4 | % 10
-  bd4 r4 bd4 bd4 | % 11
-  bd4 r4 r4 bd4 | % 12
-  bd4 r4 bd4 r4 | % 13
-  bd4 r4 r2 | % 14
-  bd4 r4 bd4 r4 | % 15
-  bd4 bd4 bd4 r4 | % 16
+  bd2 bd4 bd4 | % 9
+  bd4 bd4 bd2 | % 10
+  bd2 bd4 bd4 | % 11
+  bd2. bd4 | % 12
+  bd2 bd2 | % 13
+  bd1 | % 14
+  bd2 bd2 | % 15
+  bd4 bd4 bd2 | % 16
   
   s1*2/2 | % 17
-  bd4 r4 bd4 r4 | % 18
-  bd4 r4 r2 | % 19
-  bd4 r4 r4 bd4 | % 20
-  bd4 r4 r2 | % 21
-  bd4 r4 bd4 r4 | % 22
-  bd4 r4 r2 | % 23
-  bd4 r4 r4 bd4 | % 24
+  bd2 bd2 | % 18
+  bd1 | % 19
+  bd2. bd4 | % 20
+  bd1 | % 21
+  bd2 bd2 | % 22
+  bd1 | % 23
+  bd2. bd4 | % 24
   
-  bd4 bd4 bd4 r4 | % 25
-  bd4 r4 r4 bd4 | % 26
-  bd4 bd4 bd4 r4 | % 27
-  bd4 r4 r2 | % 28
-  bd4 r4 bd4 r4 | % 29
-  bd4 r4 r2 | % 30
-  bd4 r4 bd4 r4 | % 31
-  bd4 r4 r2 | % 32
+  bd4 bd4 bd2 | % 25
+  bd2. bd4 | % 26
+  bd4 bd4 bd2 | % 27
+  bd1 | % 28
+  bd2 bd2 | % 29
+  bd1 | % 30
+  bd2 bd2 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 26" opus = "Snare: a steady two-step pulse. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Also in this example: a flam. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Tempo di marcia" 4 = 100 \mark \default sn4->\mf r4 sn4 sn4 | % 1
@@ -1887,41 +1887,41 @@
   sn4-> r4 sn8 sn8 sn4-> | % 30
   sn8^\markup { \italic "rit." } sn8 sn4-> sn8 sn8 sn4-> | % 31
   sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd4 r4 bd4 bd4 | % 1
-  bd4 bd4 bd4 r4 | % 2
-  bd4 r4 bd4 bd4 | % 3
-  bd4 r4 r4 bd4 | % 4
-  bd4 r4 bd4 r4 | % 5
-  bd4 r4 r4 bd4 | % 6
-  bd4 r4 bd4 r4 | % 7
-  bd4 r4 bd4 bd4 | % 8
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd2 bd4 bd4 | % 1
+  bd4 bd4 bd2 | % 2
+  bd2 bd4 bd4 | % 3
+  bd2. bd4 | % 4
+  bd2 bd2 | % 5
+  bd2. bd4 | % 6
+  bd2 bd2 | % 7
+  bd2 bd4 bd4 | % 8
   
-  bd4 r4 bd4 r4 | % 9
-  bd4 r4 r4 bd4 | % 10
-  bd4 bd4 bd4 r4 | % 11
-  bd4 r4 r2 | % 12
-  bd4 r4 r4 bd4 | % 13
-  bd4 r4 bd4 r4 | % 14
-  bd4 r4 r4 bd4 | % 15
-  bd4 r4 bd4 bd4 | % 16
+  bd2 bd2 | % 9
+  bd2. bd4 | % 10
+  bd4 bd4 bd2 | % 11
+  bd1 | % 12
+  bd2. bd4 | % 13
+  bd2 bd2 | % 14
+  bd2. bd4 | % 15
+  bd2 bd4 bd4 | % 16
   
-  bd4 r4 bd4 r4 | % 17
-  bd4 r4 bd4 r4 | % 18
-  bd4 r4 r2 | % 19
-  bd4 r4 bd4 r4 | % 20
-  bd4 r4 bd4 bd4 | % 21
-  bd4 r4 bd4 r4 | % 22
-  bd4 r4 bd4 bd4 | % 23
-  bd4 r4 bd4 r4 | % 24
+  bd2 bd2 | % 17
+  bd2 bd2 | % 18
+  bd1 | % 19
+  bd2 bd2 | % 20
+  bd2 bd4 bd4 | % 21
+  bd2 bd2 | % 22
+  bd2 bd4 bd4 | % 23
+  bd2 bd2 | % 24
   
-  bd4 r4 bd4 r4 | % 25
-  bd4 r4 bd4 r4 | % 26
-  bd4 bd4 bd4 r4 | % 27
-  bd4 r4 r2 | % 28
-  bd4 r4 bd4 r4 | % 29
-  bd4 r4 bd4 r4 | % 30
-  bd4 r4 bd4 r4 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd2 | % 25
+  bd2 bd2 | % 26
+  bd4 bd4 bd2 | % 27
+  bd1 | % 28
+  bd2 bd2 | % 29
+  bd2 bd2 | % 30
+  bd2 bd2 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  } }
 
@@ -1970,32 +1970,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 bd4 bd4 r4 | % 9
-  bd4 r4 bd4 r4 | % 10
-  bd4 bd4 bd4 r4 | % 11
-  bd4 r4 bd4 r4 | % 12
-  bd4 bd4 bd4 r4 | % 13
-  bd4 r4 bd4 r4 | % 14
-  bd4 bd4 bd4 r4 | % 15
-  bd4 r4 r4 bd4 | % 16
+  bd4 bd4 bd2 | % 9
+  bd2 bd2 | % 10
+  bd4 bd4 bd2 | % 11
+  bd2 bd2 | % 12
+  bd4 bd4 bd2 | % 13
+  bd2 bd2 | % 14
+  bd4 bd4 bd2 | % 15
+  bd2. bd4 | % 16
   
   s1*4/4 | % 17
-  bd4 r4 r4 bd4 | % 18
-  bd4 r4 r2 | % 19
-  bd4 bd4 bd4 r4 | % 20
-  bd4 r4 r2 | % 21
-  bd4 r4 r4 bd4 | % 22
-  bd4 r4 r2 | % 23
-  bd4 bd4 bd4 r4 | % 24
+  bd2. bd4 | % 18
+  bd1 | % 19
+  bd4 bd4 bd2 | % 20
+  bd1 | % 21
+  bd2. bd4 | % 22
+  bd1 | % 23
+  bd4 bd4 bd2 | % 24
   
-  bd4 r4 bd4 bd4 | % 25
-  bd4 r4 bd4 r4 | % 26
-  bd4 r4 bd4 bd4 | % 27
-  bd4 r4 r2 | % 28
-  bd4 r4 bd4 r4 | % 29
-  bd4 bd4 bd4 r4 | % 30
-  bd4 r4 bd4 r4 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd4 bd4 | % 25
+  bd2 bd2 | % 26
+  bd2 bd4 bd4 | % 27
+  bd1 | % 28
+  bd2 bd2 | % 29
+  bd4 bd4 bd2 | % 30
+  bd2 bd2 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 28" opus = "Snare: quiet, long strokes under the melody. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Andante" 4 = 66 \mark \default R1*4/4 | % 1
@@ -2042,32 +2042,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 r4 r2 | % 9
-  bd4 bd4 bd4 r4 | % 10
-  bd4 r4 r2 | % 11
-  bd4 r4 bd4 r4 | % 12
-  bd4 r4 r2 | % 13
-  bd4 r4 r4 bd4 | % 14
-  bd4 r4 r2 | % 15
-  bd4 r4 bd4 r4 | % 16
+  bd1 | % 9
+  bd4 bd4 bd2 | % 10
+  bd1 | % 11
+  bd2 bd2 | % 12
+  bd1 | % 13
+  bd2. bd4 | % 14
+  bd1 | % 15
+  bd2 bd2 | % 16
   
   s1*4/4 | % 17
-  bd4 bd4 bd4 r4 | % 18
-  bd4 r4 bd4 r4 | % 19
-  bd4 r4 r2 | % 20
-  bd4 r4 bd4 bd4 | % 21
-  bd4 bd4 bd4 r4 | % 22
-  bd4 r4 bd4 bd4 | % 23
-  bd4 r4 bd4 r4 | % 24
+  bd4 bd4 bd2 | % 18
+  bd2 bd2 | % 19
+  bd1 | % 20
+  bd2 bd4 bd4 | % 21
+  bd4 bd4 bd2 | % 22
+  bd2 bd4 bd4 | % 23
+  bd2 bd2 | % 24
   
-  bd4 bd4 bd4 r4 | % 25
-  bd4 r4 bd4 r4 | % 26
-  bd4 bd4 bd4 r4 | % 27
-  bd4 r4 bd4 r4 | % 28
-  bd4 r4 bd4 bd4 | % 29
-  bd4 bd4 bd4 r4 | % 30
-  bd4 r4 bd4 bd4 | % 31
-  bd4 r4 r2 | % 32
+  bd4 bd4 bd2 | % 25
+  bd2 bd2 | % 26
+  bd4 bd4 bd2 | % 27
+  bd2 bd2 | % 28
+  bd2 bd4 bd4 | % 29
+  bd4 bd4 bd2 | % 30
+  bd2 bd4 bd4 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  } }
 
@@ -2116,32 +2116,32 @@
   s1*2/2 | % 7
   s1*2/2 | % 8
   
-  bd4 r4 bd4 bd4 | % 9
-  bd4 r4 bd4 r4 | % 10
-  bd4 r4 bd4 bd4 | % 11
-  bd4 r4 r4 bd4 | % 12
-  bd4 r4 bd4 r4 | % 13
-  bd4 r4 bd4 bd4 | % 14
-  bd4 r4 bd4 r4 | % 15
-  bd4 bd4 bd4 r4 | % 16
+  bd2 bd4 bd4 | % 9
+  bd2 bd2 | % 10
+  bd2 bd4 bd4 | % 11
+  bd2. bd4 | % 12
+  bd2 bd2 | % 13
+  bd2 bd4 bd4 | % 14
+  bd2 bd2 | % 15
+  bd4 bd4 bd2 | % 16
   
   s1*2/2 | % 17
-  bd4 bd4 bd4 r4 | % 18
-  bd4 r4 r4 bd4 | % 19
-  bd4 r4 bd4 bd4 | % 20
-  bd4 bd4 bd4 r4 | % 21
-  bd4 r4 bd4 r4 | % 22
-  bd4 bd4 bd4 r4 | % 23
-  bd4 r4 bd4 bd4 | % 24
+  bd4 bd4 bd2 | % 18
+  bd2. bd4 | % 19
+  bd2 bd4 bd4 | % 20
+  bd4 bd4 bd2 | % 21
+  bd2 bd2 | % 22
+  bd4 bd4 bd2 | % 23
+  bd2 bd4 bd4 | % 24
   
-  bd4 r4 r4 bd4 | % 25
-  bd4 r4 bd4 r4 | % 26
-  bd4 r4 r4 bd4 | % 27
-  bd4 r4 bd4 bd4 | % 28
-  bd4 r4 bd4 r4 | % 29
-  bd4 bd4 bd4 r4 | % 30
-  bd4 r4 bd4 r4 | % 31
-  bd4 r4 r2 | % 32
+  bd2. bd4 | % 25
+  bd2 bd2 | % 26
+  bd2. bd4 | % 27
+  bd2 bd4 bd4 | % 28
+  bd2 bd2 | % 29
+  bd4 bd4 bd2 | % 30
+  bd2 bd2 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 30" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Also in this example: a flam. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Andante" 4 = 76 \mark \default R1*4/4 | % 1
@@ -2188,32 +2188,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 bd4 bd4 r4 | % 9
-  bd4 r4 r2 | % 10
-  bd4 bd4 bd4 r4 | % 11
-  bd4 r4 bd4 r4 | % 12
-  bd4 r4 r4 bd4 | % 13
-  bd4 bd4 bd4 r4 | % 14
-  bd4 r4 r4 bd4 | % 15
-  bd4 r4 bd4 r4 | % 16
+  bd4 bd4 bd2 | % 9
+  bd1 | % 10
+  bd4 bd4 bd2 | % 11
+  bd2 bd2 | % 12
+  bd2. bd4 | % 13
+  bd4 bd4 bd2 | % 14
+  bd2. bd4 | % 15
+  bd2 bd2 | % 16
   
   s1*4/4 | % 17
-  bd4 r4 bd4 bd4 | % 18
-  bd4 bd4 bd4 r4 | % 19
-  bd4 r4 bd4 r4 | % 20
-  bd4 r4 bd4 r4 | % 21
-  bd4 r4 r4 bd4 | % 22
-  bd4 r4 bd4 r4 | % 23
-  bd4 bd4 bd4 r4 | % 24
+  bd2 bd4 bd4 | % 18
+  bd4 bd4 bd2 | % 19
+  bd2 bd2 | % 20
+  bd2 bd2 | % 21
+  bd2. bd4 | % 22
+  bd2 bd2 | % 23
+  bd4 bd4 bd2 | % 24
   
-  bd4 r4 bd4 bd4 | % 25
-  bd4 r4 r4 bd4 | % 26
-  bd4 r4 bd4 bd4 | % 27
-  bd4 r4 bd4 r4 | % 28
-  bd4 r4 r2 | % 29
-  bd4 r4 bd4 r4 | % 30
-  bd4 r4 r2 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd4 bd4 | % 25
+  bd2. bd4 | % 26
+  bd2 bd4 bd4 | % 27
+  bd2 bd2 | % 28
+  bd1 | % 29
+  bd2 bd2 | % 30
+  bd1 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  } }
 
@@ -2262,32 +2262,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 bd4 bd4 r4 | % 9
-  bd4 r4 bd4 r4 | % 10
-  bd4 bd4 bd4 r4 | % 11
-  bd4 r4 bd4 r4 | % 12
-  bd4 r4 bd4 r4 | % 13
-  bd4 r4 bd4 bd4 | % 14
-  bd4 r4 bd4 r4 | % 15
-  bd4 r4 r4 bd4 | % 16
+  bd4 bd4 bd2 | % 9
+  bd2 bd2 | % 10
+  bd4 bd4 bd2 | % 11
+  bd2 bd2 | % 12
+  bd2 bd2 | % 13
+  bd2 bd4 bd4 | % 14
+  bd2 bd2 | % 15
+  bd2. bd4 | % 16
   
   s1*4/4 | % 17
-  bd4 bd4 bd4 r4 | % 18
-  bd4 r4 r4 bd4 | % 19
-  bd4 r4 bd4 r4 | % 20
-  bd4 r4 r4 bd4 | % 21
-  bd4 r4 bd4 r4 | % 22
-  bd4 r4 r4 bd4 | % 23
-  bd4 r4 bd4 bd4 | % 24
+  bd4 bd4 bd2 | % 18
+  bd2. bd4 | % 19
+  bd2 bd2 | % 20
+  bd2. bd4 | % 21
+  bd2 bd2 | % 22
+  bd2. bd4 | % 23
+  bd2 bd4 bd4 | % 24
   
-  bd4 r4 bd4 r4 | % 25
-  bd4 r4 r2 | % 26
-  bd4 r4 bd4 r4 | % 27
-  bd4 r4 bd4 bd4 | % 28
-  bd4 r4 r2 | % 29
-  bd4 bd4 bd4 r4 | % 30
-  bd4 r4 r2 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd2 | % 25
+  bd1 | % 26
+  bd2 bd2 | % 27
+  bd2 bd4 bd4 | % 28
+  bd1 | % 29
+  bd4 bd4 bd2 | % 30
+  bd1 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 32" opus = "Snare: a steady two-step pulse. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Also in this example: a flam. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 2 = 50 \mark \default R1*4/4 | % 1
@@ -2334,32 +2334,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 bd4 bd4 r4 | % 9
-  bd4 r4 r4 bd4 | % 10
-  bd4 bd4 bd4 r4 | % 11
-  bd4 r4 r2 | % 12
-  bd4 r4 r2 | % 13
-  bd4 r4 bd4 bd4 | % 14
-  bd4 r4 r2 | % 15
-  bd4 r4 bd4 r4 | % 16
+  bd4 bd4 bd2 | % 9
+  bd2. bd4 | % 10
+  bd4 bd4 bd2 | % 11
+  bd1 | % 12
+  bd1 | % 13
+  bd2 bd4 bd4 | % 14
+  bd1 | % 15
+  bd2 bd2 | % 16
   
   s1*4/4 | % 17
-  bd4 r4 bd4 r4 | % 18
-  bd4 r4 r2 | % 19
-  bd4 r4 bd4 r4 | % 20
-  bd4 r4 bd4 r4 | % 21
-  bd4 r4 bd4 bd4 | % 22
-  bd4 r4 bd4 r4 | % 23
-  bd4 r4 r4 bd4 | % 24
+  bd2 bd2 | % 18
+  bd1 | % 19
+  bd2 bd2 | % 20
+  bd2 bd2 | % 21
+  bd2 bd4 bd4 | % 22
+  bd2 bd2 | % 23
+  bd2. bd4 | % 24
   
-  bd4 r4 bd4 r4 | % 25
-  bd4 r4 bd4 r4 | % 26
-  bd4 r4 r4 bd4 | % 27
-  bd4 r4 bd4 r4 | % 28
-  bd4 r4 bd4 bd4 | % 29
-  bd4 r4 bd4 r4 | % 30
-  bd4 r4 bd4 bd4 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd2 | % 25
+  bd2 bd2 | % 26
+  bd2. bd4 | % 27
+  bd2 bd2 | % 28
+  bd2 bd4 bd4 | % 29
+  bd2 bd2 | % 30
+  bd2 bd4 bd4 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  } }
 
@@ -2408,32 +2408,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 r4 bd4 r4 | % 9
-  bd4 r4 r4 bd4 | % 10
-  bd4 r4 bd4 r4 | % 11
-  bd4 r4 r2 | % 12
-  bd4 r4 bd4 r4 | % 13
-  bd4 r4 r4 bd4 | % 14
-  bd4 r4 bd4 r4 | % 15
-  bd4 r4 bd4 bd4 | % 16
+  bd2 bd2 | % 9
+  bd2. bd4 | % 10
+  bd2 bd2 | % 11
+  bd1 | % 12
+  bd2 bd2 | % 13
+  bd2. bd4 | % 14
+  bd2 bd2 | % 15
+  bd2 bd4 bd4 | % 16
   
   s1*4/4 | % 17
-  bd4 r4 bd4 r4 | % 18
-  bd4 r4 r4 bd4 | % 19
-  bd4 bd4 bd4 r4 | % 20
-  bd4 r4 bd4 r4 | % 21
-  bd4 r4 bd4 r4 | % 22
-  bd4 r4 bd4 r4 | % 23
-  bd4 r4 bd4 bd4 | % 24
+  bd2 bd2 | % 18
+  bd2. bd4 | % 19
+  bd4 bd4 bd2 | % 20
+  bd2 bd2 | % 21
+  bd2 bd2 | % 22
+  bd2 bd2 | % 23
+  bd2 bd4 bd4 | % 24
   
-  bd4 r4 r2 | % 25
-  bd4 r4 r4 bd4 | % 26
-  bd4 r4 r2 | % 27
-  bd4 r4 bd4 r4 | % 28
-  bd4 r4 r2 | % 29
-  bd4 r4 r4 bd4 | % 30
-  bd4 r4 r2 | % 31
-  bd4 r4 r2 | % 32
+  bd1 | % 25
+  bd2. bd4 | % 26
+  bd1 | % 27
+  bd2 bd2 | % 28
+  bd1 | % 29
+  bd2. bd4 | % 30
+  bd1 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 34" opus = "Snare: a gentle lilt on beats 2 and 3. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Bass drum: soft and round on beat 1 of every bar." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 3/4 \tempo "Moderato waltz" 4 = 132 \mark \default r4 sn4\mp sn4 | % 1
@@ -2474,38 +2474,38 @@
  \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 bd4 bd4 r4 | % 1
   bd4 r8 bd8 r4 | % 2
   bd4 bd4 r4 | % 3
-  bd4 r4 r4 | % 4
+  bd2. | % 4
   bd4 bd4 r4 | % 5
-  bd4 r4 r4 | % 6
+  bd2. | % 6
   bd4 bd4 r4 | % 7
-  bd4 r4 r4 | % 8
+  bd2. | % 8
   
-  bd4 r4 r4 | % 9
-  bd4 r4 r4 | % 10
-  bd4 r4 r4 | % 11
-  bd4 r4 bd4 | % 12
+  bd2. | % 9
+  bd2. | % 10
+  bd2. | % 11
+  bd2 bd4 | % 12
   bd4 bd4 r4 | % 13
-  bd4 r4 r4 | % 14
+  bd2. | % 14
   bd4 bd4 r4 | % 15
   bd4 r8 bd8 r4 | % 16
   
-  bd4 r4 r4 | % 17
+  bd2. | % 17
   bd4 bd4 r4 | % 18
-  bd4 r4 r4 | % 19
-  bd4 r4 bd4 | % 20
-  bd4 r4 r4 | % 21
+  bd2. | % 19
+  bd2 bd4 | % 20
+  bd2. | % 21
   bd4 r8 bd8 r4 | % 22
-  bd4 r4 r4 | % 23
-  bd4 r4 r4 | % 24
+  bd2. | % 23
+  bd2. | % 24
   
-  bd4 r4 r4 | % 25
+  bd2. | % 25
   bd4 bd4 r4 | % 26
-  bd4 r4 r4 | % 27
-  bd4 r4 bd4 | % 28
-  bd4 r4 r4 | % 29
+  bd2. | % 27
+  bd2 bd4 | % 28
+  bd2. | % 29
   bd4 bd4 r4 | % 30
-  bd4 r4 r4 | % 31
-  bd4 r4 r4 | % 32
+  bd2. | % 31
+  bd2. | % 32
  \bar "|." } } >>
  } }
 
@@ -2554,32 +2554,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 r4 bd4 bd4 | % 9
-  bd4 r4 bd4 r4 | % 10
-  bd4 r4 bd4 bd4 | % 11
-  bd4 bd4 bd4 r4 | % 12
-  bd4 r4 r2 | % 13
-  bd4 r4 bd4 bd4 | % 14
-  bd4 r4 r2 | % 15
-  bd4 r4 bd4 r4 | % 16
+  bd2 bd4 bd4 | % 9
+  bd2 bd2 | % 10
+  bd2 bd4 bd4 | % 11
+  bd4 bd4 bd2 | % 12
+  bd1 | % 13
+  bd2 bd4 bd4 | % 14
+  bd1 | % 15
+  bd2 bd2 | % 16
   
   s1*4/4 | % 17
-  bd4 r4 bd4 r4 | % 18
-  bd4 r4 r4 bd4 | % 19
-  bd4 r4 r2 | % 20
-  bd4 bd4 bd4 r4 | % 21
-  bd4 r4 bd4 r4 | % 22
-  bd4 bd4 bd4 r4 | % 23
-  bd4 r4 bd4 r4 | % 24
+  bd2 bd2 | % 18
+  bd2. bd4 | % 19
+  bd1 | % 20
+  bd4 bd4 bd2 | % 21
+  bd2 bd2 | % 22
+  bd4 bd4 bd2 | % 23
+  bd2 bd2 | % 24
   
-  bd4 r4 bd4 r4 | % 25
-  bd4 r4 r2 | % 26
-  bd4 r4 bd4 r4 | % 27
-  bd4 r4 bd4 r4 | % 28
-  bd4 r4 bd4 bd4 | % 29
-  bd4 bd4 bd4 r4 | % 30
-  bd4 r4 bd4 bd4 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd2 | % 25
+  bd1 | % 26
+  bd2 bd2 | % 27
+  bd2 bd2 | % 28
+  bd2 bd4 bd4 | % 29
+  bd4 bd4 bd2 | % 30
+  bd2 bd4 bd4 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 36" opus = "Snare: a syncopated, offbeat pulse. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Also in this example: a flam. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Allegretto" 4 = 106 \mark \default R1*4/4 | % 1
@@ -2626,32 +2626,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 bd4 bd4 r4 | % 9
-  bd4 r4 bd4 r4 | % 10
-  bd4 bd4 bd4 r4 | % 11
-  bd4 r4 r4 bd4 | % 12
-  bd4 r4 r2 | % 13
-  bd4 r4 bd4 r4 | % 14
-  bd4 r4 r2 | % 15
-  bd4 r4 bd4 r4 | % 16
+  bd4 bd4 bd2 | % 9
+  bd2 bd2 | % 10
+  bd4 bd4 bd2 | % 11
+  bd2. bd4 | % 12
+  bd1 | % 13
+  bd2 bd2 | % 14
+  bd1 | % 15
+  bd2 bd2 | % 16
   
   s1*4/4 | % 17
-  bd4 r4 bd4 bd4 | % 18
-  bd4 r4 r2 | % 19
-  bd4 bd4 bd4 r4 | % 20
-  bd4 r4 bd4 bd4 | % 21
-  bd4 bd4 bd4 r4 | % 22
-  bd4 r4 bd4 bd4 | % 23
-  bd4 r4 r2 | % 24
+  bd2 bd4 bd4 | % 18
+  bd1 | % 19
+  bd4 bd4 bd2 | % 20
+  bd2 bd4 bd4 | % 21
+  bd4 bd4 bd2 | % 22
+  bd2 bd4 bd4 | % 23
+  bd1 | % 24
   
-  bd4 r4 bd4 bd4 | % 25
-  bd4 r4 r2 | % 26
-  bd4 r4 bd4 bd4 | % 27
-  bd4 r4 bd4 r4 | % 28
-  bd4 r4 bd4 bd4 | % 29
-  bd4 r4 r2 | % 30
-  bd4 r4 bd4 bd4 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd4 bd4 | % 25
+  bd1 | % 26
+  bd2 bd4 bd4 | % 27
+  bd2 bd2 | % 28
+  bd2 bd4 bd4 | % 29
+  bd1 | % 30
+  bd2 bd4 bd4 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  } }
 
@@ -2700,32 +2700,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 r4 r4 bd4 | % 9
-  bd4 r4 r2 | % 10
-  bd4 r4 r4 bd4 | % 11
-  bd4 r4 bd4 r4 | % 12
-  bd4 r4 bd4 bd4 | % 13
-  bd4 r4 bd4 r4 | % 14
-  bd4 r4 bd4 bd4 | % 15
-  bd4 bd4 bd4 r4 | % 16
+  bd2. bd4 | % 9
+  bd1 | % 10
+  bd2. bd4 | % 11
+  bd2 bd2 | % 12
+  bd2 bd4 bd4 | % 13
+  bd2 bd2 | % 14
+  bd2 bd4 bd4 | % 15
+  bd4 bd4 bd2 | % 16
   
   s1*4/4 | % 17
-  bd4 r4 bd4 r4 | % 18
-  bd4 r4 bd4 r4 | % 19
-  bd4 r4 r2 | % 20
-  bd4 r4 bd4 bd4 | % 21
-  bd4 r4 bd4 r4 | % 22
-  bd4 r4 bd4 bd4 | % 23
-  bd4 r4 bd4 r4 | % 24
+  bd2 bd2 | % 18
+  bd2 bd2 | % 19
+  bd1 | % 20
+  bd2 bd4 bd4 | % 21
+  bd2 bd2 | % 22
+  bd2 bd4 bd4 | % 23
+  bd2 bd2 | % 24
   
-  bd4 bd4 bd4 r4 | % 25
-  bd4 r4 r4 bd4 | % 26
-  bd4 bd4 bd4 r4 | % 27
-  bd4 r4 bd4 r4 | % 28
-  bd4 r4 bd4 r4 | % 29
-  bd4 r4 bd4 bd4 | % 30
-  bd4 r4 bd4 r4 | % 31
-  bd4 r4 r2 | % 32
+  bd4 bd4 bd2 | % 25
+  bd2. bd4 | % 26
+  bd4 bd4 bd2 | % 27
+  bd2 bd2 | % 28
+  bd2 bd2 | % 29
+  bd2 bd4 bd4 | % 30
+  bd2 bd2 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 38" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Also in this example: a flam. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 3/4 \tempo "Moderato" 4 = 58 \mark \default R1*3/4 | % 1
@@ -2772,32 +2772,32 @@
   s1*3/4 | % 7
   s1*3/4 | % 8
   
-  bd4 r4 r4 | % 9
+  bd2. | % 9
   bd4 bd4 r4 | % 10
-  bd4 r4 r4 | % 11
-  bd4 r4 bd4 | % 12
+  bd2. | % 11
+  bd2 bd4 | % 12
   bd4 r8 bd8 r4 | % 13
-  bd4 r4 r4 | % 14
+  bd2. | % 14
   bd4 r8 bd8 r4 | % 15
-  bd4 r4 r4 | % 16
+  bd2. | % 16
   
   s1*3/4 | % 17
-  bd4 r4 r4 | % 18
-  bd4 r4 bd4 | % 19
+  bd2. | % 18
+  bd2 bd4 | % 19
   bd4 bd4 r4 | % 20
-  bd4 r4 r4 | % 21
+  bd2. | % 21
   bd4 bd4 r4 | % 22
-  bd4 r4 r4 | % 23
-  bd4 r4 bd4 | % 24
+  bd2. | % 23
+  bd2 bd4 | % 24
   
-  bd4 r4 r4 | % 25
-  bd4 r4 r4 | % 26
-  bd4 r4 r4 | % 27
+  bd2. | % 25
+  bd2. | % 26
+  bd2. | % 27
   bd4 r8 bd8 r4 | % 28
-  bd4 r4 r4 | % 29
+  bd2. | % 29
   bd4 r8 bd8 r4 | % 30
-  bd4 r4 r4 | % 31
-  bd4 r4 r4 | % 32
+  bd2. | % 31
+  bd2. | % 32
  \bar "|." } } >>
  } }
 
@@ -2846,32 +2846,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 r4 bd4 r4 | % 9
-  bd4 r4 bd4 r4 | % 10
-  bd4 r4 bd4 r4 | % 11
-  bd4 r4 r2 | % 12
-  bd4 r4 r4 bd4 | % 13
-  bd4 r4 bd4 r4 | % 14
-  bd4 r4 r4 bd4 | % 15
-  bd4 r4 r2 | % 16
+  bd2 bd2 | % 9
+  bd2 bd2 | % 10
+  bd2 bd2 | % 11
+  bd1 | % 12
+  bd2. bd4 | % 13
+  bd2 bd2 | % 14
+  bd2. bd4 | % 15
+  bd1 | % 16
   
   s1*4/4 | % 17
-  bd4 r4 r4 bd4 | % 18
-  bd4 bd4 bd4 r4 | % 19
-  bd4 r4 r2 | % 20
-  bd4 r4 bd4 r4 | % 21
-  bd4 r4 r2 | % 22
-  bd4 r4 bd4 r4 | % 23
-  bd4 bd4 bd4 r4 | % 24
+  bd2. bd4 | % 18
+  bd4 bd4 bd2 | % 19
+  bd1 | % 20
+  bd2 bd2 | % 21
+  bd1 | % 22
+  bd2 bd2 | % 23
+  bd4 bd4 bd2 | % 24
   
-  bd4 r4 bd4 r4 | % 25
-  bd4 bd4 bd4 r4 | % 26
-  bd4 r4 bd4 r4 | % 27
-  bd4 r4 bd4 bd4 | % 28
-  bd4 r4 bd4 r4 | % 29
-  bd4 r4 r2 | % 30
-  bd4 r4 bd4 r4 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd2 | % 25
+  bd4 bd4 bd2 | % 26
+  bd2 bd2 | % 27
+  bd2 bd4 bd4 | % 28
+  bd2 bd2 | % 29
+  bd1 | % 30
+  bd2 bd2 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 40" opus = "Snare: quiet, long strokes under the melody. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "Adagio" 4 = 64 \mark \default R1*2/2 | % 1
@@ -2918,32 +2918,32 @@
   s1*2/2 | % 7
   s1*2/2 | % 8
   
-  bd4 r4 bd4 bd4 | % 9
-  bd4 bd4 bd4 r4 | % 10
-  bd4 r4 bd4 bd4 | % 11
-  bd4 r4 r2 | % 12
-  bd4 bd4 bd4 r4 | % 13
-  bd4 r4 bd4 r4 | % 14
-  bd4 bd4 bd4 r4 | % 15
-  bd4 r4 bd4 bd4 | % 16
+  bd2 bd4 bd4 | % 9
+  bd4 bd4 bd2 | % 10
+  bd2 bd4 bd4 | % 11
+  bd1 | % 12
+  bd4 bd4 bd2 | % 13
+  bd2 bd2 | % 14
+  bd4 bd4 bd2 | % 15
+  bd2 bd4 bd4 | % 16
   
   s1*2/2 | % 17
-  bd4 r4 r2 | % 18
-  bd4 bd4 bd4 r4 | % 19
-  bd4 r4 r4 bd4 | % 20
-  bd4 r4 r2 | % 21
-  bd4 r4 bd4 r4 | % 22
-  bd4 r4 r2 | % 23
-  bd4 r4 r4 bd4 | % 24
+  bd1 | % 18
+  bd4 bd4 bd2 | % 19
+  bd2. bd4 | % 20
+  bd1 | % 21
+  bd2 bd2 | % 22
+  bd1 | % 23
+  bd2. bd4 | % 24
   
-  bd4 r4 bd4 r4 | % 25
-  bd4 r4 r4 bd4 | % 26
-  bd4 r4 bd4 r4 | % 27
-  bd4 r4 bd4 r4 | % 28
-  bd4 r4 r2 | % 29
-  bd4 r4 bd4 r4 | % 30
-  bd4 r4 r2 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd2 | % 25
+  bd2. bd4 | % 26
+  bd2 bd2 | % 27
+  bd2 bd2 | % 28
+  bd1 | % 29
+  bd2 bd2 | % 30
+  bd1 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  } }
 
@@ -2992,32 +2992,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 r4 bd4 r4 | % 9
-  bd4 bd4 bd4 r4 | % 10
-  bd4 r4 bd4 r4 | % 11
-  bd4 r4 r2 | % 12
-  bd4 r4 bd4 bd4 | % 13
-  bd4 r4 r4 bd4 | % 14
-  bd4 r4 bd4 bd4 | % 15
-  bd4 bd4 bd4 r4 | % 16
+  bd2 bd2 | % 9
+  bd4 bd4 bd2 | % 10
+  bd2 bd2 | % 11
+  bd1 | % 12
+  bd2 bd4 bd4 | % 13
+  bd2. bd4 | % 14
+  bd2 bd4 bd4 | % 15
+  bd4 bd4 bd2 | % 16
   
   s1*4/4 | % 17
-  bd4 r4 r4 bd4 | % 18
-  bd4 r4 bd4 r4 | % 19
-  bd4 bd4 bd4 r4 | % 20
-  bd4 bd4 bd4 r4 | % 21
-  bd4 r4 bd4 r4 | % 22
-  bd4 bd4 bd4 r4 | % 23
-  bd4 r4 bd4 bd4 | % 24
+  bd2. bd4 | % 18
+  bd2 bd2 | % 19
+  bd4 bd4 bd2 | % 20
+  bd4 bd4 bd2 | % 21
+  bd2 bd2 | % 22
+  bd4 bd4 bd2 | % 23
+  bd2 bd4 bd4 | % 24
   
-  bd4 r4 bd4 r4 | % 25
-  bd4 r4 r2 | % 26
-  bd4 bd4 bd4 r4 | % 27
-  bd4 r4 bd4 r4 | % 28
-  bd4 bd4 bd4 r4 | % 29
-  bd4 r4 r2 | % 30
-  bd4 bd4 bd4 r4 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd2 | % 25
+  bd1 | % 26
+  bd4 bd4 bd2 | % 27
+  bd2 bd2 | % 28
+  bd4 bd4 bd2 | % 29
+  bd1 | % 30
+  bd4 bd4 bd2 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 42" opus = "Snare: quiet, long strokes under the melody. Focus: a 5-stroke roll: two double strokes and an accented final note, written as four sixteenths and an accent. Also in this example: a smooth, closed (buzz) roll, a drag. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Andante" 4 = 62 \mark \default R1*4/4 | % 1
@@ -3064,32 +3064,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 r4 bd4 r4 | % 9
-  bd4 bd4 bd4 r4 | % 10
-  bd4 r4 bd4 r4 | % 11
-  bd4 r4 bd4 r4 | % 12
-  bd4 r4 bd4 bd4 | % 13
-  bd4 r4 bd4 r4 | % 14
-  bd4 r4 bd4 bd4 | % 15
-  bd4 r4 r2 | % 16
+  bd2 bd2 | % 9
+  bd4 bd4 bd2 | % 10
+  bd2 bd2 | % 11
+  bd2 bd2 | % 12
+  bd2 bd4 bd4 | % 13
+  bd2 bd2 | % 14
+  bd2 bd4 bd4 | % 15
+  bd1 | % 16
   
   s1*4/4 | % 17
-  bd4 r4 r4 bd4 | % 18
-  bd4 r4 bd4 r4 | % 19
-  bd4 r4 r2 | % 20
-  bd4 r4 bd4 r4 | % 21
-  bd4 r4 bd4 r4 | % 22
-  bd4 r4 bd4 r4 | % 23
-  bd4 r4 r2 | % 24
+  bd2. bd4 | % 18
+  bd2 bd2 | % 19
+  bd1 | % 20
+  bd2 bd2 | % 21
+  bd2 bd2 | % 22
+  bd2 bd2 | % 23
+  bd1 | % 24
   
-  bd4 r4 bd4 r4 | % 25
-  bd4 r4 r2 | % 26
-  bd4 r4 bd4 r4 | % 27
-  bd4 r4 bd4 r4 | % 28
-  bd4 r4 bd4 bd4 | % 29
-  bd4 r4 bd4 r4 | % 30
-  bd4 r4 bd4 bd4 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd2 | % 25
+  bd1 | % 26
+  bd2 bd2 | % 27
+  bd2 bd2 | % 28
+  bd2 bd4 bd4 | % 29
+  bd2 bd2 | % 30
+  bd2 bd4 bd4 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  } }
 
@@ -3138,32 +3138,32 @@
   s1*3/4 | % 7
   s1*3/4 | % 8
   
-  bd4 r4 bd4 | % 9
-  bd4 r4 r4 | % 10
-  bd4 r4 bd4 | % 11
+  bd2 bd4 | % 9
+  bd2. | % 10
+  bd2 bd4 | % 11
   bd4 bd4 r4 | % 12
-  bd4 r4 bd4 | % 13
-  bd4 r4 r4 | % 14
-  bd4 r4 bd4 | % 15
-  bd4 r4 r4 | % 16
+  bd2 bd4 | % 13
+  bd2. | % 14
+  bd2 bd4 | % 15
+  bd2. | % 16
   
   s1*3/4 | % 17
-  bd4 r4 r4 | % 18
-  bd4 r4 r4 | % 19
-  bd4 r4 r4 | % 20
-  bd4 r4 r4 | % 21
-  bd4 r4 r4 | % 22
-  bd4 r4 r4 | % 23
-  bd4 r4 r4 | % 24
+  bd2. | % 18
+  bd2. | % 19
+  bd2. | % 20
+  bd2. | % 21
+  bd2. | % 22
+  bd2. | % 23
+  bd2. | % 24
   
-  bd4 r4 r4 | % 25
+  bd2. | % 25
   bd4 r8 bd8 r4 | % 26
-  bd4 r4 r4 | % 27
-  bd4 r4 bd4 | % 28
-  bd4 r4 r4 | % 29
+  bd2. | % 27
+  bd2 bd4 | % 28
+  bd2. | % 29
   bd4 bd4 r4 | % 30
-  bd4 r4 r4 | % 31
-  bd4 r4 r4 | % 32
+  bd2. | % 31
+  bd2. | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 44" opus = "Snare: a steady two-step pulse. Focus: a drag: two quick grace notes before the main note; keep the two small notes soft and close, then play the main note strongly. Also in this example: a 5-stroke roll. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Tempo di marcia" 4 = 112 \mark \default sn8\mf sn8 sn4-> sn8 sn8 sn4-> | % 1
@@ -3201,41 +3201,41 @@
   r8 sn8 r8 sn8 r8 sn8 r8 sn8 | % 30
   sn4->^\markup { \italic "rit." } r4 sn8 sn8 sn4-> | % 31
   sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd4 bd4 bd4 r4 | % 1
-  bd4 r4 bd4 bd4 | % 2
-  bd4 bd4 bd4 r4 | % 3
-  bd4 r4 r2 | % 4
-  bd4 r4 bd4 bd4 | % 5
-  bd4 bd4 bd4 r4 | % 6
-  bd4 r4 bd4 bd4 | % 7
-  bd4 r4 r2 | % 8
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd4 bd4 bd2 | % 1
+  bd2 bd4 bd4 | % 2
+  bd4 bd4 bd2 | % 3
+  bd1 | % 4
+  bd2 bd4 bd4 | % 5
+  bd4 bd4 bd2 | % 6
+  bd2 bd4 bd4 | % 7
+  bd1 | % 8
   
-  bd4 r4 bd4 r4 | % 9
-  bd4 r4 bd4 r4 | % 10
-  bd4 r4 r4 bd4 | % 11
-  bd4 r4 r2 | % 12
-  bd4 r4 r4 bd4 | % 13
-  bd4 bd4 bd4 r4 | % 14
-  bd4 r4 r4 bd4 | % 15
-  bd4 r4 bd4 bd4 | % 16
+  bd2 bd2 | % 9
+  bd2 bd2 | % 10
+  bd2. bd4 | % 11
+  bd1 | % 12
+  bd2. bd4 | % 13
+  bd4 bd4 bd2 | % 14
+  bd2. bd4 | % 15
+  bd2 bd4 bd4 | % 16
   
-  bd4 r4 bd4 r4 | % 17
-  bd4 r4 bd4 r4 | % 18
-  bd4 r4 r2 | % 19
-  bd4 bd4 bd4 r4 | % 20
-  bd4 r4 r2 | % 21
-  bd4 bd4 bd4 r4 | % 22
-  bd4 r4 r2 | % 23
-  bd4 r4 bd4 r4 | % 24
+  bd2 bd2 | % 17
+  bd2 bd2 | % 18
+  bd1 | % 19
+  bd4 bd4 bd2 | % 20
+  bd1 | % 21
+  bd4 bd4 bd2 | % 22
+  bd1 | % 23
+  bd2 bd2 | % 24
   
-  bd4 r4 bd4 r4 | % 25
-  bd4 bd4 bd4 r4 | % 26
-  bd4 r4 bd4 r4 | % 27
-  bd4 r4 r2 | % 28
-  bd4 r4 bd4 r4 | % 29
-  bd4 r4 bd4 bd4 | % 30
-  bd4 r4 bd4 r4 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd2 | % 25
+  bd4 bd4 bd2 | % 26
+  bd2 bd2 | % 27
+  bd1 | % 28
+  bd2 bd2 | % 29
+  bd2 bd4 bd4 | % 30
+  bd2 bd2 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  } }
 
@@ -3284,32 +3284,32 @@
   s1*2/2 | % 7
   s1*2/2 | % 8
   
-  bd4 bd4 bd4 r4 | % 9
-  bd4 r4 bd4 r4 | % 10
-  bd4 bd4 bd4 r4 | % 11
-  bd4 r4 bd4 bd4 | % 12
-  bd4 bd4 bd4 r4 | % 13
-  bd4 r4 bd4 r4 | % 14
-  bd4 bd4 bd4 r4 | % 15
-  bd4 r4 r2 | % 16
+  bd4 bd4 bd2 | % 9
+  bd2 bd2 | % 10
+  bd4 bd4 bd2 | % 11
+  bd2 bd4 bd4 | % 12
+  bd4 bd4 bd2 | % 13
+  bd2 bd2 | % 14
+  bd4 bd4 bd2 | % 15
+  bd1 | % 16
   
   s1*2/2 | % 17
-  bd4 r4 r4 bd4 | % 18
-  bd4 bd4 bd4 r4 | % 19
-  bd4 r4 r2 | % 20
-  bd4 bd4 bd4 r4 | % 21
-  bd4 r4 bd4 r4 | % 22
-  bd4 bd4 bd4 r4 | % 23
-  bd4 r4 r4 bd4 | % 24
+  bd2. bd4 | % 18
+  bd4 bd4 bd2 | % 19
+  bd1 | % 20
+  bd4 bd4 bd2 | % 21
+  bd2 bd2 | % 22
+  bd4 bd4 bd2 | % 23
+  bd2. bd4 | % 24
   
-  bd4 r4 bd4 r4 | % 25
-  bd4 bd4 bd4 r4 | % 26
-  bd4 r4 bd4 r4 | % 27
-  bd4 r4 r2 | % 28
-  bd4 r4 r2 | % 29
-  bd4 bd4 bd4 r4 | % 30
-  bd4 r4 r2 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd2 | % 25
+  bd4 bd4 bd2 | % 26
+  bd2 bd2 | % 27
+  bd1 | % 28
+  bd1 | % 29
+  bd4 bd4 bd2 | % 30
+  bd1 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 46" opus = "Snare: a bouncy, dancing pulse. Focus: a drag: two quick grace notes before the main note; keep the two small notes soft and close, then play the main note strongly. Also in this example: a 5-stroke roll, a flam. Bass drum: the first beat of each group." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 6/8 \tempo "Allegro" 4. = 68 \mark \default sn8->\mf sn8 sn8 sn8-> sn8 sn8 | % 1
@@ -3356,13 +3356,13 @@
   bd4. bd4. | % 7
   bd4. bd8 bd8 r8 | % 8
   
-  bd4. r4. | % 9
+  bd2. | % 9
   bd4. bd4. | % 10
-  bd4. r4. | % 11
+  bd2. | % 11
   bd4. bd8 bd8 r8 | % 12
-  bd4. r4. | % 13
+  bd2. | % 13
   bd4. bd4. | % 14
-  bd4. r4. | % 15
+  bd2. | % 15
   bd4. bd8 bd8 r8 | % 16
   
   bd4. bd4. | % 17
@@ -3381,7 +3381,7 @@
   bd4. bd4. | % 29
   bd4. bd4 bd8 | % 30
   bd4. bd4. | % 31
-  bd4. r4. | % 32
+  bd2. | % 32
  \bar "|." } } >>
  } }
 
@@ -3455,7 +3455,7 @@
   bd4 bd4 bd4 bd4 | % 29
   bd4 bd4 bd4 bd4 | % 30
   bd4 bd4 bd4 bd4 | % 31
-  bd4 r4 r2 | % 32
+  bd1 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 48" opus = "Snare: quiet, long strokes under the melody. Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Also in this example: a drag. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Adagio" 4 = 62 \mark \default R1*4/4 | % 1
@@ -3502,32 +3502,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 r4 bd4 r4 | % 9
-  bd4 r4 r4 bd4 | % 10
-  bd4 r4 bd4 r4 | % 11
-  bd4 r4 bd4 r4 | % 12
-  bd4 r4 r2 | % 13
-  bd4 r4 bd4 bd4 | % 14
-  bd4 r4 r2 | % 15
-  bd4 r4 bd4 r4 | % 16
+  bd2 bd2 | % 9
+  bd2. bd4 | % 10
+  bd2 bd2 | % 11
+  bd2 bd2 | % 12
+  bd1 | % 13
+  bd2 bd4 bd4 | % 14
+  bd1 | % 15
+  bd2 bd2 | % 16
   
   s1*4/4 | % 17
-  bd4 r4 bd4 bd4 | % 18
-  bd4 r4 r2 | % 19
-  bd4 r4 r4 bd4 | % 20
-  bd4 bd4 bd4 r4 | % 21
-  bd4 r4 bd4 r4 | % 22
-  bd4 bd4 bd4 r4 | % 23
-  bd4 r4 r2 | % 24
+  bd2 bd4 bd4 | % 18
+  bd1 | % 19
+  bd2. bd4 | % 20
+  bd4 bd4 bd2 | % 21
+  bd2 bd2 | % 22
+  bd4 bd4 bd2 | % 23
+  bd1 | % 24
   
-  bd4 r4 bd4 bd4 | % 25
-  bd4 r4 bd4 r4 | % 26
-  bd4 r4 bd4 bd4 | % 27
-  bd4 r4 bd4 r4 | % 28
-  bd4 bd4 bd4 r4 | % 29
-  bd4 r4 bd4 bd4 | % 30
-  bd4 bd4 bd4 r4 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd4 bd4 | % 25
+  bd2 bd2 | % 26
+  bd2 bd4 bd4 | % 27
+  bd2 bd2 | % 28
+  bd4 bd4 bd2 | % 29
+  bd2 bd4 bd4 | % 30
+  bd4 bd4 bd2 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  } }
 
@@ -3576,32 +3576,32 @@
   s1*2/2 | % 7
   s1*2/2 | % 8
   
-  bd4 bd4 bd4 r4 | % 9
-  bd4 r4 bd4 r4 | % 10
-  bd4 bd4 bd4 r4 | % 11
-  bd4 r4 r4 bd4 | % 12
-  bd4 r4 r2 | % 13
-  bd4 r4 bd4 bd4 | % 14
-  bd4 r4 r2 | % 15
-  bd4 bd4 bd4 r4 | % 16
+  bd4 bd4 bd2 | % 9
+  bd2 bd2 | % 10
+  bd4 bd4 bd2 | % 11
+  bd2. bd4 | % 12
+  bd1 | % 13
+  bd2 bd4 bd4 | % 14
+  bd1 | % 15
+  bd4 bd4 bd2 | % 16
   
   s1*2/2 | % 17
-  bd4 r4 bd4 r4 | % 18
-  bd4 r4 bd4 r4 | % 19
-  bd4 r4 r2 | % 20
-  bd4 r4 bd4 bd4 | % 21
-  bd4 r4 r2 | % 22
-  bd4 r4 bd4 bd4 | % 23
-  bd4 r4 r4 bd4 | % 24
+  bd2 bd2 | % 18
+  bd2 bd2 | % 19
+  bd1 | % 20
+  bd2 bd4 bd4 | % 21
+  bd1 | % 22
+  bd2 bd4 bd4 | % 23
+  bd2. bd4 | % 24
   
-  bd4 bd4 bd4 r4 | % 25
-  bd4 r4 bd4 r4 | % 26
-  bd4 bd4 bd4 r4 | % 27
-  bd4 r4 bd4 r4 | % 28
-  bd4 r4 bd4 bd4 | % 29
-  bd4 r4 r4 bd4 | % 30
-  bd4 r4 bd4 bd4 | % 31
-  bd4 r4 r2 | % 32
+  bd4 bd4 bd2 | % 25
+  bd2 bd2 | % 26
+  bd4 bd4 bd2 | % 27
+  bd2 bd2 | % 28
+  bd2 bd4 bd4 | % 29
+  bd2. bd4 | % 30
+  bd2 bd4 bd4 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 50" opus = "Snare: quiet, long strokes under the melody. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Also in this example: a smooth, closed (buzz) roll, a drag. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 4 = 64 \mark \default R1*4/4 | % 1
@@ -3648,32 +3648,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 r4 bd4 r4 | % 9
-  bd4 r4 r2 | % 10
-  bd4 r4 bd4 r4 | % 11
-  bd4 bd4 bd4 r4 | % 12
-  bd4 bd4 bd4 r4 | % 13
-  bd4 r4 bd4 r4 | % 14
-  bd4 bd4 bd4 r4 | % 15
-  bd4 r4 r2 | % 16
+  bd2 bd2 | % 9
+  bd1 | % 10
+  bd2 bd2 | % 11
+  bd4 bd4 bd2 | % 12
+  bd4 bd4 bd2 | % 13
+  bd2 bd2 | % 14
+  bd4 bd4 bd2 | % 15
+  bd1 | % 16
   
   s1*4/4 | % 17
-  bd4 r4 r4 bd4 | % 18
-  bd4 r4 bd4 r4 | % 19
-  bd4 bd4 bd4 r4 | % 20
-  bd4 r4 r4 bd4 | % 21
-  bd4 bd4 bd4 r4 | % 22
-  bd4 r4 r4 bd4 | % 23
-  bd4 r4 r2 | % 24
+  bd2. bd4 | % 18
+  bd2 bd2 | % 19
+  bd4 bd4 bd2 | % 20
+  bd2. bd4 | % 21
+  bd4 bd4 bd2 | % 22
+  bd2. bd4 | % 23
+  bd1 | % 24
   
-  bd4 r4 r2 | % 25
-  bd4 r4 bd4 bd4 | % 26
-  bd4 r4 r2 | % 27
-  bd4 r4 bd4 r4 | % 28
-  bd4 r4 bd4 r4 | % 29
-  bd4 r4 r4 bd4 | % 30
-  bd4 r4 bd4 r4 | % 31
-  bd4 r4 r2 | % 32
+  bd1 | % 25
+  bd2 bd4 bd4 | % 26
+  bd1 | % 27
+  bd2 bd2 | % 28
+  bd2 bd2 | % 29
+  bd2. bd4 | % 30
+  bd2 bd2 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  } }
 
@@ -3722,13 +3722,13 @@
   bd4. bd4. | % 7
   bd4. bd8 bd8 r8 | % 8
   
-  bd4. r4. | % 9
+  bd2. | % 9
   bd4. bd4. | % 10
-  bd4. r4. | % 11
+  bd2. | % 11
   bd4. bd8 bd8 r8 | % 12
-  bd4. r4. | % 13
+  bd2. | % 13
   bd4. bd4. | % 14
-  bd4. r4. | % 15
+  bd2. | % 15
   bd4. bd8 bd8 r8 | % 16
   
   bd4. bd4. | % 17
@@ -3747,7 +3747,7 @@
   bd4. bd4. | % 29
   bd4. bd4 bd8 | % 30
   bd4. bd4. | % 31
-  bd4. r4. | % 32
+  bd2. | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 52" opus = "Snare: a light, rolling pulse (swing the eighth notes). Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Bass drum: feather the beats, very light." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Easy swing" 4 = 124 \mark \default r4 sn4\mf r4 sn4 | % 1
@@ -3819,7 +3819,7 @@
   bd4 bd4 bd4 bd4 | % 29
   bd4 bd4 bd4 bd4 | % 30
   bd4 bd4 bd4 bd4 | % 31
-  bd4 r4 r2 | % 32
+  bd1 | % 32
  \bar "|." } } >>
  } }
 
@@ -3868,32 +3868,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 r4 r2 | % 9
-  bd4 r4 bd4 bd4 | % 10
-  bd4 r4 r2 | % 11
-  bd4 r4 bd4 r4 | % 12
-  bd4 r4 bd4 r4 | % 13
-  bd4 r4 bd4 bd4 | % 14
-  bd4 r4 bd4 r4 | % 15
-  bd4 r4 bd4 r4 | % 16
+  bd1 | % 9
+  bd2 bd4 bd4 | % 10
+  bd1 | % 11
+  bd2 bd2 | % 12
+  bd2 bd2 | % 13
+  bd2 bd4 bd4 | % 14
+  bd2 bd2 | % 15
+  bd2 bd2 | % 16
   
   s1*4/4 | % 17
-  bd4 r4 bd4 r4 | % 18
-  bd4 r4 r4 bd4 | % 19
-  bd4 r4 r2 | % 20
-  bd4 r4 bd4 bd4 | % 21
-  bd4 r4 r4 bd4 | % 22
-  bd4 r4 bd4 bd4 | % 23
-  bd4 r4 r2 | % 24
+  bd2 bd2 | % 18
+  bd2. bd4 | % 19
+  bd1 | % 20
+  bd2 bd4 bd4 | % 21
+  bd2. bd4 | % 22
+  bd2 bd4 bd4 | % 23
+  bd1 | % 24
   
-  bd4 r4 bd4 r4 | % 25
-  bd4 bd4 bd4 r4 | % 26
-  bd4 r4 bd4 r4 | % 27
-  bd4 r4 bd4 r4 | % 28
-  bd4 r4 r4 bd4 | % 29
-  bd4 r4 bd4 r4 | % 30
-  bd4 r4 r4 bd4 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd2 | % 25
+  bd4 bd4 bd2 | % 26
+  bd2 bd2 | % 27
+  bd2 bd2 | % 28
+  bd2. bd4 | % 29
+  bd2 bd2 | % 30
+  bd2. bd4 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 54" opus = "Snare: an even pulse that never rushes. Focus: a 5-stroke roll: two double strokes and an accented final note, written as four sixteenths and an accent. Also in this example: a smooth, closed (buzz) roll, a drag. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/4 \tempo "Allegretto" 4 = 86 \mark \default R1*2/4 | % 1
@@ -3941,9 +3941,9 @@
   s1*2/4 | % 8
   
   bd4 r8 bd8 | % 9
-  bd4 r4 | % 10
+  bd2 | % 10
   bd4 r8 bd8 | % 11
-  bd4 r4 | % 12
+  bd2 | % 12
   bd8 bd8 bd4 | % 13
   bd4 bd4 | % 14
   bd8 bd8 bd4 | % 15
@@ -3952,20 +3952,20 @@
   s1*2/4 | % 17
   r4 bd4 | % 18
   bd4 r8 bd8 | % 19
-  bd4 r4 | % 20
+  bd2 | % 20
   bd4 bd4 | % 21
   r4 bd4 | % 22
   bd4 bd4 | % 23
   bd4 r8 bd8 | % 24
   
-  bd4 r4 | % 25
+  bd2 | % 25
   bd8 bd8 bd4 | % 26
-  bd4 r4 | % 27
+  bd2 | % 27
   bd4 r8 bd8 | % 28
-  bd4 r4 | % 29
-  bd4 r4 | % 30
-  bd4 r4 | % 31
-  bd4 r4 | % 32
+  bd2 | % 29
+  bd2 | % 30
+  bd2 | % 31
+  bd2 | % 32
  \bar "|." } } >>
  } }
 
@@ -4014,32 +4014,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 r4 bd4 r4 | % 9
-  bd4 r4 r4 bd4 | % 10
-  bd4 r4 bd4 r4 | % 11
-  bd4 r4 bd4 r4 | % 12
-  bd4 r4 bd4 r4 | % 13
-  bd4 r4 bd4 r4 | % 14
-  bd4 r4 bd4 r4 | % 15
-  bd4 r4 r2 | % 16
+  bd2 bd2 | % 9
+  bd2. bd4 | % 10
+  bd2 bd2 | % 11
+  bd2 bd2 | % 12
+  bd2 bd2 | % 13
+  bd2 bd2 | % 14
+  bd2 bd2 | % 15
+  bd1 | % 16
   
   s1*4/4 | % 17
-  bd4 r4 bd4 bd4 | % 18
-  bd4 bd4 bd4 r4 | % 19
-  bd4 r4 bd4 r4 | % 20
-  bd4 bd4 bd4 r4 | % 21
-  bd4 r4 bd4 bd4 | % 22
-  bd4 bd4 bd4 r4 | % 23
-  bd4 r4 r2 | % 24
+  bd2 bd4 bd4 | % 18
+  bd4 bd4 bd2 | % 19
+  bd2 bd2 | % 20
+  bd4 bd4 bd2 | % 21
+  bd2 bd4 bd4 | % 22
+  bd4 bd4 bd2 | % 23
+  bd1 | % 24
   
-  bd4 r4 bd4 bd4 | % 25
-  bd4 r4 r2 | % 26
-  bd4 r4 bd4 bd4 | % 27
-  bd4 bd4 bd4 r4 | % 28
-  bd4 r4 bd4 r4 | % 29
-  bd4 r4 bd4 bd4 | % 30
-  bd4 r4 bd4 r4 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd4 bd4 | % 25
+  bd1 | % 26
+  bd2 bd4 bd4 | % 27
+  bd4 bd4 bd2 | % 28
+  bd2 bd2 | % 29
+  bd2 bd4 bd4 | % 30
+  bd2 bd2 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 56" opus = "Snare: quiet, long strokes under the melody. Focus: a 5-stroke roll: two double strokes and an accented final note, written as four sixteenths and an accent. Also in this example: a drag. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "Moderato" 4 = 60 \mark \default R1*2/2 | % 1
@@ -4086,32 +4086,32 @@
   s1*2/2 | % 7
   s1*2/2 | % 8
   
-  bd4 r4 bd4 r4 | % 9
-  bd4 r4 r2 | % 10
-  bd4 r4 bd4 r4 | % 11
-  bd4 r4 r4 bd4 | % 12
-  bd4 r4 bd4 r4 | % 13
-  bd4 bd4 bd4 r4 | % 14
-  bd4 r4 bd4 r4 | % 15
-  bd4 r4 r4 bd4 | % 16
+  bd2 bd2 | % 9
+  bd1 | % 10
+  bd2 bd2 | % 11
+  bd2. bd4 | % 12
+  bd2 bd2 | % 13
+  bd4 bd4 bd2 | % 14
+  bd2 bd2 | % 15
+  bd2. bd4 | % 16
   
   s1*2/2 | % 17
-  bd4 bd4 bd4 r4 | % 18
-  bd4 r4 bd4 bd4 | % 19
-  bd4 r4 bd4 r4 | % 20
-  bd4 r4 bd4 r4 | % 21
-  bd4 r4 r2 | % 22
-  bd4 r4 bd4 r4 | % 23
-  bd4 r4 r4 bd4 | % 24
+  bd4 bd4 bd2 | % 18
+  bd2 bd4 bd4 | % 19
+  bd2 bd2 | % 20
+  bd2 bd2 | % 21
+  bd1 | % 22
+  bd2 bd2 | % 23
+  bd2. bd4 | % 24
   
-  bd4 r4 r2 | % 25
-  bd4 r4 r4 bd4 | % 26
-  bd4 r4 r2 | % 27
-  bd4 r4 bd4 r4 | % 28
-  bd4 bd4 bd4 r4 | % 29
-  bd4 r4 r4 bd4 | % 30
-  bd4 bd4 bd4 r4 | % 31
-  bd4 r4 r2 | % 32
+  bd1 | % 25
+  bd2. bd4 | % 26
+  bd1 | % 27
+  bd2 bd2 | % 28
+  bd4 bd4 bd2 | % 29
+  bd2. bd4 | % 30
+  bd4 bd4 bd2 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  } }
 
@@ -4151,41 +4151,41 @@
   sn8-> sn8 sn8 sn8 sn8-> sn8 sn8 sn8 | % 30
   sn4->^\markup { \italic "rit." } r4 sn4 sn4 | % 31
   sn1:32->\!\mp | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 bd4 r4 bd4 bd4 | % 1
-  bd4 r4 r4 bd4 | % 2
-  bd4 r4 bd4 bd4 | % 3
-  bd4 bd4 bd4 r4 | % 4
-  bd4 bd4 bd4 r4 | % 5
-  bd4 r4 bd4 r4 | % 6
-  bd4 bd4 bd4 r4 | % 7
-  bd4 r4 bd4 r4 | % 8
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 bd2 bd4 bd4 | % 1
+  bd2. bd4 | % 2
+  bd2 bd4 bd4 | % 3
+  bd4 bd4 bd2 | % 4
+  bd4 bd4 bd2 | % 5
+  bd2 bd2 | % 6
+  bd4 bd4 bd2 | % 7
+  bd2 bd2 | % 8
   
-  bd4 r4 bd4 r4 | % 9
-  bd4 r4 r2 | % 10
-  bd4 bd4 bd4 r4 | % 11
-  bd4 r4 bd4 r4 | % 12
-  bd4 r4 r2 | % 13
-  bd4 r4 r4 bd4 | % 14
-  bd4 r4 r2 | % 15
-  bd4 r4 bd4 bd4 | % 16
+  bd2 bd2 | % 9
+  bd1 | % 10
+  bd4 bd4 bd2 | % 11
+  bd2 bd2 | % 12
+  bd1 | % 13
+  bd2. bd4 | % 14
+  bd1 | % 15
+  bd2 bd4 bd4 | % 16
   
-  bd4 r4 bd4 r4 | % 17
-  bd4 bd4 bd4 r4 | % 18
-  bd4 r4 bd4 r4 | % 19
-  bd4 r4 r4 bd4 | % 20
-  bd4 bd4 bd4 r4 | % 21
-  bd4 r4 r2 | % 22
-  bd4 bd4 bd4 r4 | % 23
-  bd4 r4 r4 bd4 | % 24
+  bd2 bd2 | % 17
+  bd4 bd4 bd2 | % 18
+  bd2 bd2 | % 19
+  bd2. bd4 | % 20
+  bd4 bd4 bd2 | % 21
+  bd1 | % 22
+  bd4 bd4 bd2 | % 23
+  bd2. bd4 | % 24
   
-  bd4 r4 bd4 r4 | % 25
-  bd4 r4 bd4 r4 | % 26
-  bd4 r4 bd4 r4 | % 27
-  bd4 bd4 bd4 r4 | % 28
-  bd4 r4 r2 | % 29
-  bd4 r4 bd4 r4 | % 30
-  bd4 r4 r2 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd2 | % 25
+  bd2 bd2 | % 26
+  bd2 bd2 | % 27
+  bd4 bd4 bd2 | % 28
+  bd1 | % 29
+  bd2 bd2 | % 30
+  bd1 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 58" opus = "Snare: quiet, long strokes under the melody. Focus: a 5-stroke roll: two double strokes and an accented final note, written as four sixteenths and an accent. Also in this example: a smooth, closed (buzz) roll, a drag. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 3/4 \tempo "Andante" 4 = 62 \mark \default R1*3/4 | % 1
@@ -4233,31 +4233,31 @@
   s1*3/4 | % 8
   
   bd4 bd4 r4 | % 9
-  bd4 r4 r4 | % 10
+  bd2. | % 10
   bd4 bd4 r4 | % 11
   bd4 r8 bd8 r4 | % 12
-  bd4 r4 bd4 | % 13
-  bd4 r4 r4 | % 14
-  bd4 r4 bd4 | % 15
+  bd2 bd4 | % 13
+  bd2. | % 14
+  bd2 bd4 | % 15
   bd4 r8 bd8 r4 | % 16
   
   s1*3/4 | % 17
-  bd4 r4 r4 | % 18
-  bd4 r4 bd4 | % 19
+  bd2. | % 18
+  bd2 bd4 | % 19
   bd4 r8 bd8 r4 | % 20
   bd4 r8 bd8 r4 | % 21
-  bd4 r4 r4 | % 22
+  bd2. | % 22
   bd4 r8 bd8 r4 | % 23
   bd4 bd4 r4 | % 24
   
   bd4 bd4 r4 | % 25
-  bd4 r4 r4 | % 26
+  bd2. | % 26
   bd4 bd4 r4 | % 27
   bd4 r8 bd8 r4 | % 28
   bd4 r8 bd8 r4 | % 29
-  bd4 r4 bd4 | % 30
+  bd2 bd4 | % 30
   bd4 r8 bd8 r4 | % 31
-  bd4 r4 r4 | % 32
+  bd2. | % 32
  \bar "|." } } >>
  } }
 
@@ -4306,32 +4306,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 r4 bd4 bd4 | % 9
-  bd4 r4 r2 | % 10
-  bd4 r4 bd4 bd4 | % 11
-  bd4 r4 bd4 r4 | % 12
-  bd4 bd4 bd4 r4 | % 13
-  bd4 r4 bd4 bd4 | % 14
-  bd4 bd4 bd4 r4 | % 15
-  bd4 r4 r4 bd4 | % 16
+  bd2 bd4 bd4 | % 9
+  bd1 | % 10
+  bd2 bd4 bd4 | % 11
+  bd2 bd2 | % 12
+  bd4 bd4 bd2 | % 13
+  bd2 bd4 bd4 | % 14
+  bd4 bd4 bd2 | % 15
+  bd2. bd4 | % 16
   
   s1*4/4 | % 17
-  bd4 r4 r4 bd4 | % 18
-  bd4 bd4 bd4 r4 | % 19
-  bd4 r4 bd4 bd4 | % 20
-  bd4 r4 r4 bd4 | % 21
-  bd4 r4 r2 | % 22
-  bd4 r4 r4 bd4 | % 23
-  bd4 bd4 bd4 r4 | % 24
+  bd2. bd4 | % 18
+  bd4 bd4 bd2 | % 19
+  bd2 bd4 bd4 | % 20
+  bd2. bd4 | % 21
+  bd1 | % 22
+  bd2. bd4 | % 23
+  bd4 bd4 bd2 | % 24
   
-  bd4 r4 bd4 r4 | % 25
-  bd4 bd4 bd4 r4 | % 26
-  bd4 r4 bd4 r4 | % 27
-  bd4 r4 bd4 bd4 | % 28
-  bd4 r4 bd4 r4 | % 29
-  bd4 r4 r2 | % 30
-  bd4 r4 bd4 r4 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd2 | % 25
+  bd4 bd4 bd2 | % 26
+  bd2 bd2 | % 27
+  bd2 bd4 bd4 | % 28
+  bd2 bd2 | % 29
+  bd1 | % 30
+  bd2 bd2 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 60" opus = "Snare: a light, rolling pulse (swing the eighth notes). Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: feather the beats, very light." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Medium swing" 4 = 106 \mark \default r4 sn4\mf r4 sn4 | % 1
@@ -4403,7 +4403,7 @@
   bd4 bd4 bd4 bd4 | % 29
   bd4 bd4 bd4 bd4 | % 30
   bd4 bd4 bd4 bd4 | % 31
-  bd4 r4 r2 | % 32
+  bd1 | % 32
  \bar "|." } } >>
  } }
 
@@ -4452,13 +4452,13 @@
   bd4. bd4. | % 7
   bd4. bd8 bd8 r8 | % 8
   
-  bd4. r4. | % 9
+  bd2. | % 9
   bd4. bd4. | % 10
-  bd4. r4. | % 11
+  bd2. | % 11
   bd4. bd8 bd8 r8 | % 12
-  bd4. r4. | % 13
+  bd2. | % 13
   bd4. bd4. | % 14
-  bd4. r4. | % 15
+  bd2. | % 15
   bd4. bd8 bd8 r8 | % 16
   
   bd4. bd4. | % 17
@@ -4477,7 +4477,7 @@
   bd4. bd4. | % 29
   bd4. bd4 bd8 | % 30
   bd4. bd4. | % 31
-  bd4. r4. | % 32
+  bd2. | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 62" opus = "Snare: a gentle lilt on beats 2 and 3. Focus: flam taps: a flam, then a single tap, with hands alternating; keep the taps lighter than the flams. Also in this example: a flam, a smooth, closed (buzz) roll. Bass drum: soft and round on beat 1 of every bar." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 3/4 \tempo "Tempo di valse" 4 = 108 \mark \default r4 sn4\mp sn4 | % 1
@@ -4515,41 +4515,41 @@
   r4 sn8 sn8 sn4 | % 30
   sn4^\markup { \italic "rit." } r4 sn8 sn8 | % 31
   sn4->\!\mp r4 r4 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 bd4 r4 r4 | % 1
-  bd4 r4 bd4 | % 2
-  bd4 r4 r4 | % 3
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 bd2. | % 1
+  bd2 bd4 | % 2
+  bd2. | % 3
   bd4 r8 bd8 r4 | % 4
   bd4 bd4 r4 | % 5
   bd4 r8 bd8 r4 | % 6
   bd4 bd4 r4 | % 7
-  bd4 r4 r4 | % 8
+  bd2. | % 8
   
-  bd4 r4 r4 | % 9
-  bd4 r4 bd4 | % 10
+  bd2. | % 9
+  bd2 bd4 | % 10
   bd4 bd4 r4 | % 11
-  bd4 r4 r4 | % 12
+  bd2. | % 12
   bd4 r8 bd8 r4 | % 13
-  bd4 r4 r4 | % 14
+  bd2. | % 14
   bd4 r8 bd8 r4 | % 15
-  bd4 r4 r4 | % 16
+  bd2. | % 16
   
-  bd4 r4 r4 | % 17
-  bd4 r4 r4 | % 18
-  bd4 r4 bd4 | % 19
+  bd2. | % 17
+  bd2. | % 18
+  bd2 bd4 | % 19
   bd4 bd4 r4 | % 20
   bd4 bd4 r4 | % 21
-  bd4 r4 r4 | % 22
+  bd2. | % 22
   bd4 bd4 r4 | % 23
-  bd4 r4 r4 | % 24
+  bd2. | % 24
   
-  bd4 r4 r4 | % 25
-  bd4 r4 r4 | % 26
-  bd4 r4 r4 | % 27
-  bd4 r4 bd4 | % 28
-  bd4 r4 r4 | % 29
-  bd4 r4 bd4 | % 30
-  bd4 r4 r4 | % 31
-  bd4 r4 r4 | % 32
+  bd2. | % 25
+  bd2. | % 26
+  bd2. | % 27
+  bd2 bd4 | % 28
+  bd2. | % 29
+  bd2 bd4 | % 30
+  bd2. | % 31
+  bd2. | % 32
  \bar "|." } } >>
  } }
 
@@ -4598,32 +4598,32 @@
   s1*3/4 | % 7
   s1*3/4 | % 8
   
-  bd4 r4 bd4 | % 9
-  bd4 r4 r4 | % 10
-  bd4 r4 bd4 | % 11
+  bd2 bd4 | % 9
+  bd2. | % 10
+  bd2 bd4 | % 11
   bd4 bd4 r4 | % 12
   bd4 r8 bd8 r4 | % 13
-  bd4 r4 bd4 | % 14
+  bd2 bd4 | % 14
   bd4 r8 bd8 r4 | % 15
-  bd4 r4 r4 | % 16
+  bd2. | % 16
   
   s1*3/4 | % 17
-  bd4 r4 bd4 | % 18
-  bd4 r4 r4 | % 19
+  bd2 bd4 | % 18
+  bd2. | % 19
   bd4 r8 bd8 r4 | % 20
   bd4 bd4 r4 | % 21
-  bd4 r4 r4 | % 22
+  bd2. | % 22
   bd4 bd4 r4 | % 23
-  bd4 r4 r4 | % 24
+  bd2. | % 24
   
-  bd4 r4 r4 | % 25
-  bd4 r4 r4 | % 26
-  bd4 r4 r4 | % 27
-  bd4 r4 r4 | % 28
-  bd4 r4 r4 | % 29
-  bd4 r4 r4 | % 30
-  bd4 r4 r4 | % 31
-  bd4 r4 r4 | % 32
+  bd2. | % 25
+  bd2. | % 26
+  bd2. | % 27
+  bd2. | % 28
+  bd2. | % 29
+  bd2. | % 30
+  bd2. | % 31
+  bd2. | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 64" opus = "Snare: a light, even, off-beat dance. Focus: flam taps: a flam, then a single tap, with hands alternating; keep the taps lighter than the flams. Also in this example: a smooth, closed (buzz) roll, a flam. Bass drum: lock with the bass line, soft and short." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Bossa nova" 4 = 104 \mark \default ss4\mf r8 ss8 r4 ss4 | % 1
@@ -4695,7 +4695,7 @@
   bd4 r8 bd8 bd4 r8 bd8 | % 29
   bd4 r8 bd8 bd4 bd4 | % 30
   bd4 r8 bd8 bd4 r8 bd8 | % 31
-  bd4 r4 r2 | % 32
+  bd1 | % 32
  \bar "|." } } >>
  } }
 
@@ -4744,32 +4744,32 @@
   s1*2/2 | % 7
   s1*2/2 | % 8
   
-  bd4 bd4 bd4 r4 | % 9
-  bd4 r4 bd4 bd4 | % 10
-  bd4 bd4 bd4 r4 | % 11
-  bd4 r4 bd4 r4 | % 12
-  bd4 r4 r2 | % 13
-  bd4 r4 bd4 bd4 | % 14
-  bd4 r4 r2 | % 15
-  bd4 bd4 bd4 r4 | % 16
+  bd4 bd4 bd2 | % 9
+  bd2 bd4 bd4 | % 10
+  bd4 bd4 bd2 | % 11
+  bd2 bd2 | % 12
+  bd1 | % 13
+  bd2 bd4 bd4 | % 14
+  bd1 | % 15
+  bd4 bd4 bd2 | % 16
   
   s1*2/2 | % 17
-  bd4 r4 r4 bd4 | % 18
-  bd4 r4 bd4 r4 | % 19
-  bd4 r4 r2 | % 20
-  bd4 bd4 bd4 r4 | % 21
-  bd4 r4 bd4 r4 | % 22
-  bd4 bd4 bd4 r4 | % 23
-  bd4 r4 r2 | % 24
+  bd2. bd4 | % 18
+  bd2 bd2 | % 19
+  bd1 | % 20
+  bd4 bd4 bd2 | % 21
+  bd2 bd2 | % 22
+  bd4 bd4 bd2 | % 23
+  bd1 | % 24
   
-  bd4 bd4 bd4 r4 | % 25
-  bd4 r4 r2 | % 26
-  bd4 bd4 bd4 r4 | % 27
-  bd4 r4 bd4 r4 | % 28
-  bd4 r4 bd4 bd4 | % 29
-  bd4 r4 r2 | % 30
-  bd4 r4 bd4 bd4 | % 31
-  bd4 r4 r2 | % 32
+  bd4 bd4 bd2 | % 25
+  bd1 | % 26
+  bd4 bd4 bd2 | % 27
+  bd2 bd2 | % 28
+  bd2 bd4 bd4 | % 29
+  bd1 | % 30
+  bd2 bd4 bd4 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 66" opus = "Snare: a light, rolling pulse (swing the eighth notes). Focus: a smooth, closed (buzz) roll: press the sticks lightly and let the sound stay even from start to finish. Bass drum: feather the beats, very light." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Medium swing" 4 = 124 \mark \default r4 sn4\mf r4 sn4 | % 1
@@ -4841,7 +4841,7 @@
   bd4 bd4 bd4 bd4 | % 29
   bd4 bd4 bd4 bd4 | % 30
   bd4 bd4 bd4 bd4 | % 31
-  bd4 r4 r2 | % 32
+  bd1 | % 32
  \bar "|." } } >>
  } }
 
@@ -4881,9 +4881,9 @@
   sn4-> sn8 sn8 | % 30
   sn4^\markup { \italic "rit." } sn4 | % 31
   \slashedGrace sn8 sn4->\!\mp r4 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/4 bd4 r4 | % 1
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/4 bd2 | % 1
   bd4 bd4 | % 2
-  bd4 r4 | % 3
+  bd2 | % 3
   bd8 bd8 bd4 | % 4
   r4 bd4 | % 5
   bd4 bd4 | % 6
@@ -4894,14 +4894,14 @@
   bd8 bd8 bd4 | % 10
   bd4 bd4 | % 11
   r4 bd4 | % 12
-  bd4 r4 | % 13
+  bd2 | % 13
   bd8 bd8 bd4 | % 14
-  bd4 r4 | % 15
-  bd4 r4 | % 16
+  bd2 | % 15
+  bd2 | % 16
   
   bd4 bd4 | % 17
-  bd4 r4 | % 18
-  bd4 r4 | % 19
+  bd2 | % 18
+  bd2 | % 19
   bd4 bd4 | % 20
   bd4 bd4 | % 21
   bd4 r8 bd8 | % 22
@@ -4910,12 +4910,12 @@
   
   bd4 bd4 | % 25
   r4 bd4 | % 26
-  bd4 r4 | % 27
+  bd2 | % 27
   bd8 bd8 bd4 | % 28
   bd4 bd4 | % 29
-  bd4 r4 | % 30
+  bd2 | % 30
   bd4 bd4 | % 31
-  bd4 r4 | % 32
+  bd2 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 68" opus = "Snare: quiet, long strokes under the melody. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Also in this example: flam taps. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 4 = 64 \mark \default R1*4/4 | % 1
@@ -4962,32 +4962,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 r4 r2 | % 9
-  bd4 r4 bd4 r4 | % 10
-  bd4 r4 r2 | % 11
-  bd4 bd4 bd4 r4 | % 12
-  bd4 r4 bd4 bd4 | % 13
-  bd4 r4 bd4 r4 | % 14
-  bd4 r4 bd4 bd4 | % 15
-  bd4 r4 r2 | % 16
+  bd1 | % 9
+  bd2 bd2 | % 10
+  bd1 | % 11
+  bd4 bd4 bd2 | % 12
+  bd2 bd4 bd4 | % 13
+  bd2 bd2 | % 14
+  bd2 bd4 bd4 | % 15
+  bd1 | % 16
   
   s1*4/4 | % 17
-  bd4 r4 bd4 bd4 | % 18
-  bd4 r4 bd4 r4 | % 19
-  bd4 r4 r2 | % 20
-  bd4 r4 bd4 r4 | % 21
-  bd4 r4 r2 | % 22
-  bd4 r4 bd4 r4 | % 23
-  bd4 r4 bd4 r4 | % 24
+  bd2 bd4 bd4 | % 18
+  bd2 bd2 | % 19
+  bd1 | % 20
+  bd2 bd2 | % 21
+  bd1 | % 22
+  bd2 bd2 | % 23
+  bd2 bd2 | % 24
   
-  bd4 r4 r4 bd4 | % 25
-  bd4 bd4 bd4 r4 | % 26
-  bd4 r4 r4 bd4 | % 27
-  bd4 r4 bd4 bd4 | % 28
-  bd4 r4 r4 bd4 | % 29
-  bd4 r4 r2 | % 30
-  bd4 r4 r4 bd4 | % 31
-  bd4 r4 r2 | % 32
+  bd2. bd4 | % 25
+  bd4 bd4 bd2 | % 26
+  bd2. bd4 | % 27
+  bd2 bd4 bd4 | % 28
+  bd2. bd4 | % 29
+  bd1 | % 30
+  bd2. bd4 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  } }
 
@@ -5036,32 +5036,32 @@
   s1*2/2 | % 7
   s1*2/2 | % 8
   
-  bd4 r4 r2 | % 9
-  bd4 r4 bd4 bd4 | % 10
-  bd4 r4 r2 | % 11
-  bd4 r4 bd4 r4 | % 12
-  bd4 r4 bd4 bd4 | % 13
-  bd4 r4 r2 | % 14
-  bd4 r4 bd4 bd4 | % 15
-  bd4 r4 bd4 r4 | % 16
+  bd1 | % 9
+  bd2 bd4 bd4 | % 10
+  bd1 | % 11
+  bd2 bd2 | % 12
+  bd2 bd4 bd4 | % 13
+  bd1 | % 14
+  bd2 bd4 bd4 | % 15
+  bd2 bd2 | % 16
   
   s1*2/2 | % 17
-  bd4 r4 bd4 bd4 | % 18
-  bd4 r4 bd4 r4 | % 19
-  bd4 bd4 bd4 r4 | % 20
-  bd4 r4 bd4 r4 | % 21
-  bd4 r4 bd4 r4 | % 22
-  bd4 r4 bd4 r4 | % 23
-  bd4 r4 r2 | % 24
+  bd2 bd4 bd4 | % 18
+  bd2 bd2 | % 19
+  bd4 bd4 bd2 | % 20
+  bd2 bd2 | % 21
+  bd2 bd2 | % 22
+  bd2 bd2 | % 23
+  bd1 | % 24
   
-  bd4 r4 r2 | % 25
-  bd4 r4 r4 bd4 | % 26
-  bd4 r4 r2 | % 27
-  bd4 r4 bd4 r4 | % 28
-  bd4 r4 r4 bd4 | % 29
-  bd4 r4 bd4 bd4 | % 30
-  bd4 r4 r4 bd4 | % 31
-  bd4 r4 r2 | % 32
+  bd1 | % 25
+  bd2. bd4 | % 26
+  bd1 | % 27
+  bd2 bd2 | % 28
+  bd2. bd4 | % 29
+  bd2 bd4 bd4 | % 30
+  bd2. bd4 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 70" opus = "Snare: a gentle lilt on beats 2 and 3. Focus: flam taps: a flam, then a single tap, with hands alternating; keep the taps lighter than the flams. Also in this example: a drag, a smooth, closed (buzz) roll. Bass drum: soft and round on beat 1 of every bar." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 3/4 \tempo "Moderato waltz" 4 = 116 \mark \default sn4->\mp r4 sn8 sn8 | % 1
@@ -5099,41 +5099,41 @@
   r4 sn4 sn4 | % 30
   sn4^\markup { \italic "rit." } sn4 sn4 | % 31
   \slashedGrace sn8 sn4->\!\mp r4 r4 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 bd4 r4 r4 | % 1
-  bd4 r4 r4 | % 2
-  bd4 r4 r4 | % 3
-  bd4 r4 bd4 | % 4
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 bd2. | % 1
+  bd2. | % 2
+  bd2. | % 3
+  bd2 bd4 | % 4
   bd4 bd4 r4 | % 5
-  bd4 r4 r4 | % 6
+  bd2. | % 6
   bd4 bd4 r4 | % 7
-  bd4 r4 bd4 | % 8
+  bd2 bd4 | % 8
   
-  bd4 r4 r4 | % 9
-  bd4 r4 r4 | % 10
-  bd4 r4 r4 | % 11
-  bd4 r4 r4 | % 12
-  bd4 r4 r4 | % 13
+  bd2. | % 9
+  bd2. | % 10
+  bd2. | % 11
+  bd2. | % 12
+  bd2. | % 13
   bd4 r8 bd8 r4 | % 14
-  bd4 r4 r4 | % 15
-  bd4 r4 r4 | % 16
+  bd2. | % 15
+  bd2. | % 16
   
-  bd4 r4 r4 | % 17
-  bd4 r4 r4 | % 18
-  bd4 r4 r4 | % 19
+  bd2. | % 17
+  bd2. | % 18
+  bd2. | % 19
   bd4 bd4 r4 | % 20
-  bd4 r4 r4 | % 21
-  bd4 r4 r4 | % 22
-  bd4 r4 r4 | % 23
+  bd2. | % 21
+  bd2. | % 22
+  bd2. | % 23
   bd4 bd4 r4 | % 24
   
-  bd4 r4 r4 | % 25
-  bd4 r4 bd4 | % 26
-  bd4 r4 r4 | % 27
-  bd4 r4 r4 | % 28
-  bd4 r4 r4 | % 29
-  bd4 r4 bd4 | % 30
-  bd4 r4 r4 | % 31
-  bd4 r4 r4 | % 32
+  bd2. | % 25
+  bd2 bd4 | % 26
+  bd2. | % 27
+  bd2. | % 28
+  bd2. | % 29
+  bd2 bd4 | % 30
+  bd2. | % 31
+  bd2. | % 32
  \bar "|." } } >>
  } }
 
@@ -5207,7 +5207,7 @@
   bd4 r8 bd8 bd4 r8 bd8 | % 29
   bd4 r8 bd8 bd4 bd4 | % 30
   bd4 r8 bd8 bd4 r8 bd8 | % 31
-  bd4 r4 r2 | % 32
+  bd1 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 72" opus = "Snare: a steady backbeat. Focus: flam taps: a flam, then a single tap, with hands alternating; keep the taps lighter than the flams. Also in this example: a flam, a smooth, closed (buzz) roll. Bass drum: lock with the bass line." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Driving rock" 4 = 126 \mark \default r4 sn4->\mf r4 sn4-> | % 1
@@ -5245,41 +5245,41 @@
   r4 sn4-> r8 sn8 sn4-> | % 30
   r8 sn8^\markup { \italic "rit." } sn4-> sn4 sn4-> | % 31
   sn1:32->\!\mp | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd4 r4 bd4 r4 | % 1
-  bd4 r8 bd8 bd4 r4 | % 2
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd2 bd2 | % 1
+  bd4 r8 bd8 bd2 | % 2
   bd8 bd8 r4 bd4 bd4 | % 3
-  bd4 r4 bd8 bd8 r4 | % 4
-  bd4 r4 bd4 r4 | % 5
-  bd4 r8 bd8 bd4 r4 | % 6
+  bd2 bd8 bd8 r4 | % 4
+  bd2 bd2 | % 5
+  bd4 r8 bd8 bd2 | % 6
   bd8 bd8 r4 bd4 bd4 | % 7
-  bd4 r4 bd8 bd8 r4 | % 8
+  bd2 bd8 bd8 r4 | % 8
   
-  \time 3/4 bd4 r4 r4 | % 9
-  bd4 r4 bd4 | % 10
-  bd4 r4 r4 | % 11
-  bd4 r4 r4 | % 12
-  bd4 r4 r4 | % 13
+  \time 3/4 bd2. | % 9
+  bd2 bd4 | % 10
+  bd2. | % 11
+  bd2. | % 12
+  bd2. | % 13
   bd4 r8 bd8 r4 | % 14
-  bd4 r4 r4 | % 15
-  bd4 r4 r4 | % 16
+  bd2. | % 15
+  bd2. | % 16
   
-  \time 4/4 bd4 r4 bd4 r4 | % 17
-  bd4 r8 bd8 bd4 r4 | % 18
+  \time 4/4 bd2 bd2 | % 17
+  bd4 r8 bd8 bd2 | % 18
   bd8 bd8 r4 bd4 bd4 | % 19
-  bd4 r4 bd8 bd8 r4 | % 20
-  bd4 r4 bd4 r4 | % 21
-  bd4 r8 bd8 bd4 r4 | % 22
+  bd2 bd8 bd8 r4 | % 20
+  bd2 bd2 | % 21
+  bd4 r8 bd8 bd2 | % 22
   bd8 bd8 r4 bd4 bd4 | % 23
-  bd4 r4 bd8 bd8 r4 | % 24
+  bd2 bd8 bd8 r4 | % 24
   
-  bd4 r4 bd4 r4 | % 25
-  bd4 r8 bd8 bd4 r4 | % 26
+  bd2 bd2 | % 25
+  bd4 r8 bd8 bd2 | % 26
   bd8 bd8 r4 bd4 bd4 | % 27
-  bd4 r4 bd8 bd8 r4 | % 28
-  bd4 r4 bd4 r4 | % 29
-  bd4 r8 bd8 bd4 r4 | % 30
+  bd2 bd8 bd8 r4 | % 28
+  bd2 bd2 | % 29
+  bd4 r8 bd8 bd2 | % 30
   bd8 bd8 r4 bd4 bd4 | % 31
-  bd4 r4 r2 | % 32
+  bd1 | % 32
  \bar "|." } } >>
  } }
 
@@ -5328,32 +5328,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 r4 bd4 bd4 | % 9
-  bd4 r4 bd4 r4 | % 10
-  bd4 r4 bd4 bd4 | % 11
-  bd4 r4 r2 | % 12
-  bd4 r4 bd4 r4 | % 13
-  bd4 r4 r2 | % 14
-  bd4 r4 bd4 r4 | % 15
-  bd4 r4 bd4 bd4 | % 16
+  bd2 bd4 bd4 | % 9
+  bd2 bd2 | % 10
+  bd2 bd4 bd4 | % 11
+  bd1 | % 12
+  bd2 bd2 | % 13
+  bd1 | % 14
+  bd2 bd2 | % 15
+  bd2 bd4 bd4 | % 16
   
   s1*4/4 | % 17
-  bd4 r4 bd4 r4 | % 18
-  bd4 r4 r2 | % 19
-  bd4 bd4 bd4 r4 | % 20
-  bd4 r4 bd4 r4 | % 21
-  bd4 r4 bd4 r4 | % 22
-  bd4 r4 bd4 r4 | % 23
-  bd4 r4 bd4 bd4 | % 24
+  bd2 bd2 | % 18
+  bd1 | % 19
+  bd4 bd4 bd2 | % 20
+  bd2 bd2 | % 21
+  bd2 bd2 | % 22
+  bd2 bd2 | % 23
+  bd2 bd4 bd4 | % 24
   
-  bd4 r4 r2 | % 25
-  bd4 r4 bd4 r4 | % 26
-  bd4 r4 r2 | % 27
-  bd4 r4 bd4 r4 | % 28
-  bd4 bd4 bd4 r4 | % 29
-  bd4 r4 bd4 bd4 | % 30
-  bd4 bd4 bd4 r4 | % 31
-  bd4 r4 r2 | % 32
+  bd1 | % 25
+  bd2 bd2 | % 26
+  bd1 | % 27
+  bd2 bd2 | % 28
+  bd4 bd4 bd2 | % 29
+  bd2 bd4 bd4 | % 30
+  bd4 bd4 bd2 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 74" opus = "Snare: a steady two-step pulse. Focus: a paradiddle (R L R R, L R L L): the accent falls on the first note of each group, and the hands alternate through it. Also in this example: a flam. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Tempo di marcia" 4 = 112 \mark \default sn4->\mf r8 sn8 sn4-> sn4 | % 1
@@ -5391,41 +5391,41 @@
   sn8 sn8 sn4-> sn8 sn8 sn4-> | % 30
   sn8->^\markup { \italic "rit." } sn8 sn8 sn8 sn8-> sn8 sn8 sn8 | % 31
   sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd4 r4 bd4 r4 | % 1
-  bd4 r4 bd4 bd4 | % 2
-  bd4 r4 bd4 r4 | % 3
-  bd4 r4 r2 | % 4
-  bd4 r4 bd4 r4 | % 5
-  bd4 bd4 bd4 r4 | % 6
-  bd4 r4 bd4 r4 | % 7
-  bd4 r4 bd4 r4 | % 8
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd2 bd2 | % 1
+  bd2 bd4 bd4 | % 2
+  bd2 bd2 | % 3
+  bd1 | % 4
+  bd2 bd2 | % 5
+  bd4 bd4 bd2 | % 6
+  bd2 bd2 | % 7
+  bd2 bd2 | % 8
   
-  bd4 r4 bd4 r4 | % 9
-  bd4 r4 r4 bd4 | % 10
-  bd4 r4 bd4 r4 | % 11
-  bd4 r4 r2 | % 12
-  bd4 r4 bd4 bd4 | % 13
-  bd4 r4 r2 | % 14
-  bd4 r4 bd4 bd4 | % 15
-  bd4 r4 bd4 r4 | % 16
+  bd2 bd2 | % 9
+  bd2. bd4 | % 10
+  bd2 bd2 | % 11
+  bd1 | % 12
+  bd2 bd4 bd4 | % 13
+  bd1 | % 14
+  bd2 bd4 bd4 | % 15
+  bd2 bd2 | % 16
   
-  bd4 r4 bd4 r4 | % 17
-  bd4 r4 bd4 bd4 | % 18
-  bd4 r4 r4 bd4 | % 19
-  bd4 r4 bd4 r4 | % 20
-  bd4 bd4 bd4 r4 | % 21
-  bd4 r4 bd4 r4 | % 22
-  bd4 bd4 bd4 r4 | % 23
-  bd4 r4 r4 bd4 | % 24
+  bd2 bd2 | % 17
+  bd2 bd4 bd4 | % 18
+  bd2. bd4 | % 19
+  bd2 bd2 | % 20
+  bd4 bd4 bd2 | % 21
+  bd2 bd2 | % 22
+  bd4 bd4 bd2 | % 23
+  bd2. bd4 | % 24
   
-  bd4 r4 bd4 r4 | % 25
-  bd4 bd4 bd4 r4 | % 26
-  bd4 r4 r2 | % 27
-  bd4 r4 r4 bd4 | % 28
-  bd4 r4 bd4 r4 | % 29
-  bd4 bd4 bd4 r4 | % 30
-  bd4 r4 bd4 r4 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd2 | % 25
+  bd4 bd4 bd2 | % 26
+  bd1 | % 27
+  bd2. bd4 | % 28
+  bd2 bd2 | % 29
+  bd4 bd4 bd2 | % 30
+  bd2 bd2 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  } }
 
@@ -5474,32 +5474,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 r4 bd4 bd4 | % 9
-  bd4 r4 bd4 r4 | % 10
-  bd4 r4 bd4 bd4 | % 11
-  bd4 r4 r2 | % 12
-  bd4 r4 bd4 r4 | % 13
-  bd4 bd4 bd4 r4 | % 14
-  bd4 r4 bd4 r4 | % 15
-  bd4 r4 bd4 bd4 | % 16
+  bd2 bd4 bd4 | % 9
+  bd2 bd2 | % 10
+  bd2 bd4 bd4 | % 11
+  bd1 | % 12
+  bd2 bd2 | % 13
+  bd4 bd4 bd2 | % 14
+  bd2 bd2 | % 15
+  bd2 bd4 bd4 | % 16
   
   s1*4/4 | % 17
-  bd4 r4 bd4 r4 | % 18
-  bd4 r4 bd4 bd4 | % 19
-  bd4 bd4 bd4 r4 | % 20
-  bd4 r4 bd4 r4 | % 21
-  bd4 r4 bd4 bd4 | % 22
-  bd4 r4 bd4 r4 | % 23
-  bd4 r4 bd4 r4 | % 24
+  bd2 bd2 | % 18
+  bd2 bd4 bd4 | % 19
+  bd4 bd4 bd2 | % 20
+  bd2 bd2 | % 21
+  bd2 bd4 bd4 | % 22
+  bd2 bd2 | % 23
+  bd2 bd2 | % 24
   
-  bd4 r4 bd4 r4 | % 25
-  bd4 r4 r2 | % 26
-  bd4 r4 bd4 r4 | % 27
-  bd4 r4 bd4 r4 | % 28
-  bd4 r4 bd4 r4 | % 29
-  bd4 r4 bd4 r4 | % 30
-  bd4 r4 bd4 r4 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd2 | % 25
+  bd1 | % 26
+  bd2 bd2 | % 27
+  bd2 bd2 | % 28
+  bd2 bd2 | % 29
+  bd2 bd2 | % 30
+  bd2 bd2 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 76" opus = "Snare: a gentle lilt on beats 2 and 3. Focus: a paradiddle (R L R R, L R L L): the accent falls on the first note of each group, and the hands alternate through it. Also in this example: flam taps, a flam. Bass drum: soft and round on beat 1 of every bar." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 3/4 \tempo "Moderato waltz" 4 = 116 \mark \default sn4->\mp r4 sn8 sn8 | % 1
@@ -5537,41 +5537,41 @@
   sn4 r4 sn8 sn8 | % 30
   r4 sn8^\markup { \italic "rit." } sn8 sn4 | % 31
   \slashedGrace sn8 sn4->\!\mp r4 r4 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 bd4 r4 r4 | % 1
-  bd4 r4 bd4 | % 2
-  bd4 r4 r4 | % 3
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 3/4 bd2. | % 1
+  bd2 bd4 | % 2
+  bd2. | % 3
   bd4 r8 bd8 r4 | % 4
-  bd4 r4 bd4 | % 5
-  bd4 r4 r4 | % 6
-  bd4 r4 bd4 | % 7
+  bd2 bd4 | % 5
+  bd2. | % 6
+  bd2 bd4 | % 7
   bd4 r8 bd8 r4 | % 8
   
-  bd4 r4 r4 | % 9
-  bd4 r4 bd4 | % 10
+  bd2. | % 9
+  bd2 bd4 | % 10
   bd4 r8 bd8 r4 | % 11
-  bd4 r4 r4 | % 12
-  bd4 r4 r4 | % 13
-  bd4 r4 r4 | % 14
-  bd4 r4 r4 | % 15
-  bd4 r4 r4 | % 16
+  bd2. | % 12
+  bd2. | % 13
+  bd2. | % 14
+  bd2. | % 15
+  bd2. | % 16
   
-  bd4 r4 r4 | % 17
-  bd4 r4 r4 | % 18
-  bd4 r4 r4 | % 19
-  bd4 r4 r4 | % 20
+  bd2. | % 17
+  bd2. | % 18
+  bd2. | % 19
+  bd2. | % 20
   bd4 bd4 r4 | % 21
-  bd4 r4 r4 | % 22
+  bd2. | % 22
   bd4 bd4 r4 | % 23
-  bd4 r4 r4 | % 24
+  bd2. | % 24
   
-  bd4 r4 r4 | % 25
+  bd2. | % 25
   bd4 bd4 r4 | % 26
-  bd4 r4 r4 | % 27
-  bd4 r4 r4 | % 28
-  bd4 r4 r4 | % 29
-  bd4 r4 r4 | % 30
-  bd4 r4 r4 | % 31
-  bd4 r4 r4 | % 32
+  bd2. | % 27
+  bd2. | % 28
+  bd2. | % 29
+  bd2. | % 30
+  bd2. | % 31
+  bd2. | % 32
  \bar "|." } } >>
  } }
 
@@ -5620,32 +5620,32 @@
   s1*2/2 | % 7
   s1*2/2 | % 8
   
-  bd4 r4 r4 bd4 | % 9
-  bd4 r4 bd4 r4 | % 10
-  bd4 r4 r4 bd4 | % 11
-  bd4 r4 r2 | % 12
-  bd4 r4 bd4 bd4 | % 13
-  bd4 r4 r4 bd4 | % 14
-  bd4 r4 bd4 bd4 | % 15
-  bd4 bd4 bd4 r4 | % 16
+  bd2. bd4 | % 9
+  bd2 bd2 | % 10
+  bd2. bd4 | % 11
+  bd1 | % 12
+  bd2 bd4 bd4 | % 13
+  bd2. bd4 | % 14
+  bd2 bd4 bd4 | % 15
+  bd4 bd4 bd2 | % 16
   
   s1*2/2 | % 17
-  bd4 r4 r2 | % 18
-  bd4 r4 bd4 r4 | % 19
-  bd4 bd4 bd4 r4 | % 20
-  bd4 r4 r2 | % 21
-  bd4 r4 bd4 bd4 | % 22
-  bd4 r4 r2 | % 23
-  bd4 bd4 bd4 r4 | % 24
+  bd1 | % 18
+  bd2 bd2 | % 19
+  bd4 bd4 bd2 | % 20
+  bd1 | % 21
+  bd2 bd4 bd4 | % 22
+  bd1 | % 23
+  bd4 bd4 bd2 | % 24
   
-  bd4 r4 bd4 r4 | % 25
-  bd4 r4 bd4 r4 | % 26
-  bd4 r4 r2 | % 27
-  bd4 r4 bd4 r4 | % 28
-  bd4 r4 bd4 bd4 | % 29
-  bd4 r4 bd4 r4 | % 30
-  bd4 r4 bd4 bd4 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd2 | % 25
+  bd2 bd2 | % 26
+  bd1 | % 27
+  bd2 bd2 | % 28
+  bd2 bd4 bd4 | % 29
+  bd2 bd2 | % 30
+  bd2 bd4 bd4 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 78" opus = "Snare: quiet, long strokes under the melody. Focus: flam taps: a flam, then a single tap, with hands alternating; keep the taps lighter than the flams. Also in this example: a paradiddle (R L R R, L R L L), a smooth, closed (buzz) roll. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 3/4 \tempo "Adagio" 4 = 58 \mark \default R1*3/4 | % 1
@@ -5692,32 +5692,32 @@
   s1*3/4 | % 7
   s1*3/4 | % 8
   
-  bd4 r4 r4 | % 9
+  bd2. | % 9
   bd4 bd4 r4 | % 10
-  bd4 r4 r4 | % 11
-  bd4 r4 bd4 | % 12
+  bd2. | % 11
+  bd2 bd4 | % 12
   bd4 r8 bd8 r4 | % 13
-  bd4 r4 r4 | % 14
+  bd2. | % 14
   bd4 r8 bd8 r4 | % 15
-  bd4 r4 r4 | % 16
+  bd2. | % 16
   
   s1*3/4 | % 17
-  bd4 r4 r4 | % 18
+  bd2. | % 18
   bd4 r8 bd8 r4 | % 19
-  bd4 r4 bd4 | % 20
-  bd4 r4 r4 | % 21
-  bd4 r4 r4 | % 22
-  bd4 r4 r4 | % 23
-  bd4 r4 bd4 | % 24
+  bd2 bd4 | % 20
+  bd2. | % 21
+  bd2. | % 22
+  bd2. | % 23
+  bd2 bd4 | % 24
   
-  bd4 r4 r4 | % 25
+  bd2. | % 25
   bd4 bd4 r4 | % 26
-  bd4 r4 r4 | % 27
-  bd4 r4 bd4 | % 28
+  bd2. | % 27
+  bd2 bd4 | % 28
   bd4 bd4 r4 | % 29
   bd4 r8 bd8 r4 | % 30
   bd4 bd4 r4 | % 31
-  bd4 r4 r4 | % 32
+  bd2. | % 32
  \bar "|." } } >>
  } }
 
@@ -5766,32 +5766,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 r4 bd4 bd4 | % 9
-  bd4 r4 r2 | % 10
-  bd4 r4 bd4 bd4 | % 11
-  bd4 r4 r4 bd4 | % 12
-  bd4 r4 r4 bd4 | % 13
-  bd4 bd4 bd4 r4 | % 14
-  bd4 r4 r4 bd4 | % 15
-  bd4 r4 bd4 bd4 | % 16
+  bd2 bd4 bd4 | % 9
+  bd1 | % 10
+  bd2 bd4 bd4 | % 11
+  bd2. bd4 | % 12
+  bd2. bd4 | % 13
+  bd4 bd4 bd2 | % 14
+  bd2. bd4 | % 15
+  bd2 bd4 bd4 | % 16
   
   s1*4/4 | % 17
-  bd4 r4 r4 bd4 | % 18
-  bd4 r4 bd4 r4 | % 19
-  bd4 r4 r2 | % 20
-  bd4 r4 bd4 r4 | % 21
-  bd4 bd4 bd4 r4 | % 22
-  bd4 r4 bd4 r4 | % 23
-  bd4 r4 bd4 r4 | % 24
+  bd2. bd4 | % 18
+  bd2 bd2 | % 19
+  bd1 | % 20
+  bd2 bd2 | % 21
+  bd4 bd4 bd2 | % 22
+  bd2 bd2 | % 23
+  bd2 bd2 | % 24
   
-  bd4 r4 bd4 r4 | % 25
-  bd4 r4 r2 | % 26
-  bd4 r4 bd4 r4 | % 27
-  bd4 r4 bd4 bd4 | % 28
-  bd4 r4 r2 | % 29
-  bd4 r4 bd4 r4 | % 30
-  bd4 r4 r2 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd2 | % 25
+  bd1 | % 26
+  bd2 bd2 | % 27
+  bd2 bd4 bd4 | % 28
+  bd1 | % 29
+  bd2 bd2 | % 30
+  bd1 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 80" opus = "Snare: a steady backbeat. Focus: a 7-stroke roll: three double strokes and an accented final note. Also in this example: a paradiddle (R L R R, L R L L), a 5-stroke roll. Bass drum: lock with the bass line." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Straight eighths" 4 = 126 \mark \default r4 sn4->\mf r4 sn4-> | % 1
@@ -5829,41 +5829,41 @@
   r4 sn4-> r8 sn8 sn4-> | % 30
   r8 sn8^\markup { \italic "rit." } sn4-> sn4 sn4-> | % 31
   sn4->\!\mp r4 r2 | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd4 r4 bd4 r4 | % 1
-  bd4 r8 bd8 bd4 r4 | % 2
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd2 bd2 | % 1
+  bd4 r8 bd8 bd2 | % 2
   bd8 bd8 r4 bd4 bd4 | % 3
-  bd4 r4 bd8 bd8 r4 | % 4
-  bd4 r4 bd4 r4 | % 5
-  bd4 r8 bd8 bd4 r4 | % 6
+  bd2 bd8 bd8 r4 | % 4
+  bd2 bd2 | % 5
+  bd4 r8 bd8 bd2 | % 6
   bd8 bd8 r4 bd4 bd4 | % 7
-  bd4 r4 bd8 bd8 r4 | % 8
+  bd2 bd8 bd8 r4 | % 8
   
-  bd4 r4 bd4 r4 | % 9
-  bd4 r8 bd8 bd4 r4 | % 10
+  bd2 bd2 | % 9
+  bd4 r8 bd8 bd2 | % 10
   bd8 bd8 r4 bd4 bd4 | % 11
-  bd4 r4 bd8 bd8 r4 | % 12
-  bd4 r4 bd4 r4 | % 13
-  bd4 r8 bd8 bd4 r4 | % 14
+  bd2 bd8 bd8 r4 | % 12
+  bd2 bd2 | % 13
+  bd4 r8 bd8 bd2 | % 14
   bd8 bd8 r4 bd4 bd4 | % 15
-  bd4 r4 bd8 bd8 r4 | % 16
+  bd2 bd8 bd8 r4 | % 16
   
-  bd4 r4 bd4 r4 | % 17
-  bd4 r8 bd8 bd4 r4 | % 18
+  bd2 bd2 | % 17
+  bd4 r8 bd8 bd2 | % 18
   bd8 bd8 r4 bd4 bd4 | % 19
-  bd4 r4 bd8 bd8 r4 | % 20
-  bd4 r4 bd4 r4 | % 21
-  bd4 r8 bd8 bd4 r4 | % 22
+  bd2 bd8 bd8 r4 | % 20
+  bd2 bd2 | % 21
+  bd4 r8 bd8 bd2 | % 22
   bd8 bd8 r4 bd4 bd4 | % 23
-  bd4 r4 bd8 bd8 r4 | % 24
+  bd2 bd8 bd8 r4 | % 24
   
-  bd4 r4 bd4 r4 | % 25
-  bd4 r8 bd8 bd4 r4 | % 26
+  bd2 bd2 | % 25
+  bd4 r8 bd8 bd2 | % 26
   bd8 bd8 r4 bd4 bd4 | % 27
-  bd4 r4 bd8 bd8 r4 | % 28
-  bd4 r4 bd4 r4 | % 29
-  bd4 r8 bd8 bd4 r4 | % 30
+  bd2 bd8 bd8 r4 | % 28
+  bd2 bd2 | % 29
+  bd4 r8 bd8 bd2 | % 30
   bd8 bd8 r4 bd4 bd4 | % 31
-  bd4 r4 r2 | % 32
+  bd1 | % 32
  \bar "|." } } >>
  } }
 
@@ -5903,41 +5903,41 @@
   sn4-> r4 sn8 sn8 sn4-> | % 30
   sn4->^\markup { \italic "rit." } r4 sn4 sn4 | % 31
   sn1:32->\!\mp | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 bd4 r4 bd4 r4 | % 1
-  bd4 r4 bd4 r4 | % 2
-  bd4 r4 bd4 r4 | % 3
-  bd4 r4 r4 bd4 | % 4
-  bd4 r4 r4 bd4 | % 5
-  bd4 r4 bd4 bd4 | % 6
-  bd4 r4 r4 bd4 | % 7
-  bd4 r4 bd4 r4 | % 8
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/2 bd2 bd2 | % 1
+  bd2 bd2 | % 2
+  bd2 bd2 | % 3
+  bd2. bd4 | % 4
+  bd2. bd4 | % 5
+  bd2 bd4 bd4 | % 6
+  bd2. bd4 | % 7
+  bd2 bd2 | % 8
   
-  bd4 r4 bd4 r4 | % 9
-  bd4 bd4 bd4 r4 | % 10
-  bd4 r4 r2 | % 11
-  bd4 r4 bd4 bd4 | % 12
-  bd4 r4 bd4 bd4 | % 13
-  bd4 r4 r4 bd4 | % 14
-  bd4 r4 bd4 bd4 | % 15
-  bd4 bd4 bd4 r4 | % 16
+  bd2 bd2 | % 9
+  bd4 bd4 bd2 | % 10
+  bd1 | % 11
+  bd2 bd4 bd4 | % 12
+  bd2 bd4 bd4 | % 13
+  bd2. bd4 | % 14
+  bd2 bd4 bd4 | % 15
+  bd4 bd4 bd2 | % 16
   
-  bd4 r4 bd4 r4 | % 17
-  bd4 r4 bd4 r4 | % 18
-  bd4 r4 r2 | % 19
-  bd4 r4 bd4 r4 | % 20
-  bd4 r4 bd4 r4 | % 21
-  bd4 r4 bd4 r4 | % 22
-  bd4 r4 bd4 r4 | % 23
-  bd4 r4 r4 bd4 | % 24
+  bd2 bd2 | % 17
+  bd2 bd2 | % 18
+  bd1 | % 19
+  bd2 bd2 | % 20
+  bd2 bd2 | % 21
+  bd2 bd2 | % 22
+  bd2 bd2 | % 23
+  bd2. bd4 | % 24
   
-  bd4 r4 bd4 r4 | % 25
-  bd4 r4 r4 bd4 | % 26
-  bd4 r4 bd4 r4 | % 27
-  bd4 r4 r2 | % 28
-  bd4 r4 bd4 r4 | % 29
-  bd4 r4 bd4 r4 | % 30
-  bd4 r4 bd4 r4 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd2 | % 25
+  bd2. bd4 | % 26
+  bd2 bd2 | % 27
+  bd1 | % 28
+  bd2 bd2 | % 29
+  bd2 bd2 | % 30
+  bd2 bd2 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 82" opus = "Snare: a gentle lilt on beats 2 and 3. Focus: a 5-stroke roll: two double strokes and an accented final note, written as four sixteenths and an accent. Also in this example: a smooth, closed (buzz) roll, a 7-stroke roll. Bass drum: soft and round on beat 1 of every bar." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Allegro moderato" 4 = 100 \mark \default R1*4/4 | % 1
@@ -5984,32 +5984,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  \time 3/4 bd4 r4 r4 | % 9
+  \time 3/4 bd2. | % 9
   bd4 r8 bd8 r4 | % 10
-  bd4 r4 r4 | % 11
-  bd4 r4 r4 | % 12
+  bd2. | % 11
+  bd2. | % 12
   bd4 r8 bd8 r4 | % 13
-  bd4 r4 r4 | % 14
+  bd2. | % 14
   bd4 r8 bd8 r4 | % 15
-  bd4 r4 bd4 | % 16
+  bd2 bd4 | % 16
   
   \time 4/4 s1*4/4 | % 17
-  bd4 r4 r4 bd4 | % 18
-  bd4 bd4 bd4 r4 | % 19
-  bd4 r4 bd4 bd4 | % 20
-  bd4 bd4 bd4 r4 | % 21
-  bd4 r4 bd4 r4 | % 22
-  bd4 bd4 bd4 r4 | % 23
-  bd4 r4 bd4 bd4 | % 24
+  bd2. bd4 | % 18
+  bd4 bd4 bd2 | % 19
+  bd2 bd4 bd4 | % 20
+  bd4 bd4 bd2 | % 21
+  bd2 bd2 | % 22
+  bd4 bd4 bd2 | % 23
+  bd2 bd4 bd4 | % 24
   
-  bd4 r4 bd4 r4 | % 25
-  bd4 r4 r2 | % 26
-  bd4 r4 bd4 r4 | % 27
-  bd4 r4 bd4 r4 | % 28
-  bd4 bd4 bd4 r4 | % 29
-  bd4 r4 bd4 r4 | % 30
-  bd4 bd4 bd4 r4 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd2 | % 25
+  bd1 | % 26
+  bd2 bd2 | % 27
+  bd2 bd2 | % 28
+  bd4 bd4 bd2 | % 29
+  bd2 bd2 | % 30
+  bd4 bd4 bd2 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  } }
 
@@ -6058,32 +6058,32 @@
   s1*3/4 | % 7
   s1*3/4 | % 8
   
-  bd4 r4 r4 | % 9
+  bd2. | % 9
   bd4 r8 bd8 r4 | % 10
-  bd4 r4 r4 | % 11
-  bd4 r4 bd4 | % 12
-  bd4 r4 r4 | % 13
-  bd4 r4 r4 | % 14
-  bd4 r4 r4 | % 15
+  bd2. | % 11
+  bd2 bd4 | % 12
+  bd2. | % 13
+  bd2. | % 14
+  bd2. | % 15
   bd4 r8 bd8 r4 | % 16
   
   s1*3/4 | % 17
   bd4 bd4 r4 | % 18
-  bd4 r4 r4 | % 19
-  bd4 r4 r4 | % 20
+  bd2. | % 19
+  bd2. | % 20
   bd4 bd4 r4 | % 21
-  bd4 r4 r4 | % 22
+  bd2. | % 22
   bd4 bd4 r4 | % 23
-  bd4 r4 r4 | % 24
+  bd2. | % 24
   
-  bd4 r4 r4 | % 25
-  bd4 r4 bd4 | % 26
-  bd4 r4 r4 | % 27
+  bd2. | % 25
+  bd2 bd4 | % 26
+  bd2. | % 27
   bd4 r8 bd8 r4 | % 28
-  bd4 r4 r4 | % 29
+  bd2. | % 29
   bd4 bd4 r4 | % 30
-  bd4 r4 r4 | % 31
-  bd4 r4 r4 | % 32
+  bd2. | % 31
+  bd2. | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 84" opus = "Snare: a steady two-step pulse. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Also in this example: flam taps, a 7-stroke roll. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "Maestoso" 2 = 52 \mark \default R1*2/2 | % 1
@@ -6130,32 +6130,32 @@
   s1*2/2 | % 7
   s1*2/2 | % 8
   
-  bd4 r4 bd4 r4 | % 9
-  bd4 bd4 bd4 r4 | % 10
-  bd4 r4 bd4 r4 | % 11
-  bd4 r4 bd4 bd4 | % 12
-  bd4 r4 bd4 r4 | % 13
-  bd4 r4 bd4 r4 | % 14
-  bd4 r4 bd4 r4 | % 15
-  bd4 bd4 bd4 r4 | % 16
+  bd2 bd2 | % 9
+  bd4 bd4 bd2 | % 10
+  bd2 bd2 | % 11
+  bd2 bd4 bd4 | % 12
+  bd2 bd2 | % 13
+  bd2 bd2 | % 14
+  bd2 bd2 | % 15
+  bd4 bd4 bd2 | % 16
   
   s1*2/2 | % 17
-  bd4 r4 r2 | % 18
-  bd4 r4 bd4 bd4 | % 19
-  bd4 r4 r4 bd4 | % 20
-  bd4 r4 r4 bd4 | % 21
-  bd4 r4 bd4 bd4 | % 22
-  bd4 r4 r4 bd4 | % 23
-  bd4 r4 bd4 r4 | % 24
+  bd1 | % 18
+  bd2 bd4 bd4 | % 19
+  bd2. bd4 | % 20
+  bd2. bd4 | % 21
+  bd2 bd4 bd4 | % 22
+  bd2. bd4 | % 23
+  bd2 bd2 | % 24
   
-  bd4 r4 bd4 r4 | % 25
-  bd4 r4 bd4 r4 | % 26
-  bd4 r4 r4 bd4 | % 27
-  bd4 bd4 bd4 r4 | % 28
-  bd4 r4 bd4 bd4 | % 29
-  bd4 r4 r4 bd4 | % 30
-  bd4 r4 bd4 bd4 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd2 | % 25
+  bd2 bd2 | % 26
+  bd2. bd4 | % 27
+  bd4 bd4 bd2 | % 28
+  bd2 bd4 bd4 | % 29
+  bd2. bd4 | % 30
+  bd2 bd4 bd4 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  } }
 
@@ -6204,32 +6204,32 @@
   s1*2/2 | % 7
   s1*2/2 | % 8
   
-  bd4 r4 bd4 bd4 | % 9
-  bd4 r4 r2 | % 10
-  bd4 r4 bd4 bd4 | % 11
-  bd4 r4 bd4 r4 | % 12
-  bd4 r4 bd4 bd4 | % 13
-  bd4 r4 bd4 r4 | % 14
-  bd4 r4 bd4 bd4 | % 15
-  bd4 r4 r4 bd4 | % 16
+  bd2 bd4 bd4 | % 9
+  bd1 | % 10
+  bd2 bd4 bd4 | % 11
+  bd2 bd2 | % 12
+  bd2 bd4 bd4 | % 13
+  bd2 bd2 | % 14
+  bd2 bd4 bd4 | % 15
+  bd2. bd4 | % 16
   
   s1*2/2 | % 17
-  bd4 bd4 bd4 r4 | % 18
-  bd4 r4 r4 bd4 | % 19
-  bd4 r4 bd4 bd4 | % 20
-  bd4 r4 bd4 r4 | % 21
-  bd4 r4 r4 bd4 | % 22
-  bd4 r4 bd4 r4 | % 23
-  bd4 r4 bd4 r4 | % 24
+  bd4 bd4 bd2 | % 18
+  bd2. bd4 | % 19
+  bd2 bd4 bd4 | % 20
+  bd2 bd2 | % 21
+  bd2. bd4 | % 22
+  bd2 bd2 | % 23
+  bd2 bd2 | % 24
   
-  bd4 r4 bd4 r4 | % 25
-  bd4 r4 bd4 bd4 | % 26
-  bd4 r4 bd4 r4 | % 27
-  bd4 r4 r2 | % 28
-  bd4 r4 bd4 r4 | % 29
-  bd4 bd4 bd4 r4 | % 30
-  bd4 r4 bd4 r4 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd2 | % 25
+  bd2 bd4 bd4 | % 26
+  bd2 bd2 | % 27
+  bd1 | % 28
+  bd2 bd2 | % 29
+  bd4 bd4 bd2 | % 30
+  bd2 bd2 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 86" opus = "Snare: a light, even, off-beat dance. Focus: a 7-stroke roll: three double strokes and an accented final note. Also in this example: a drag, a paradiddle (R L R R, L R L L). Bass drum: lock with the bass line, soft and short." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Rhumba" 4 = 114 \mark \default ss4\mf r8 ss8 r4 ss4 | % 1
@@ -6301,7 +6301,7 @@
   bd4 r8 bd8 bd4 r8 bd8 | % 29
   bd4 r8 bd8 bd4 bd4 | % 30
   bd4 r8 bd8 bd4 r8 bd8 | % 31
-  bd4 r4 r2 | % 32
+  bd1 | % 32
  \bar "|." } } >>
  } }
 
@@ -6341,41 +6341,41 @@
   r4 sn4-> r8 sn8 sn4-> | % 30
   r8 sn8^\markup { \italic "rit." } sn4-> sn4 sn4-> | % 31
   sn1:32->\!\mp | % 32
- \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd4 r4 bd4 r4 | % 1
-  bd4 r8 bd8 bd4 r4 | % 2
+ \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 4/4 bd2 bd2 | % 1
+  bd4 r8 bd8 bd2 | % 2
   bd8 bd8 r4 bd4 bd4 | % 3
-  bd4 r4 bd8 bd8 r4 | % 4
-  bd4 r4 bd4 r4 | % 5
-  bd4 r8 bd8 bd4 r4 | % 6
+  bd2 bd8 bd8 r4 | % 4
+  bd2 bd2 | % 5
+  bd4 r8 bd8 bd2 | % 6
   bd8 bd8 r4 bd4 bd4 | % 7
-  bd4 r4 bd8 bd8 r4 | % 8
+  bd2 bd8 bd8 r4 | % 8
   
-  bd4 r4 bd4 r4 | % 9
-  bd4 r8 bd8 bd4 r4 | % 10
+  bd2 bd2 | % 9
+  bd4 r8 bd8 bd2 | % 10
   bd8 bd8 r4 bd4 bd4 | % 11
-  bd4 r4 bd8 bd8 r4 | % 12
-  bd4 r4 bd4 r4 | % 13
-  bd4 r8 bd8 bd4 r4 | % 14
+  bd2 bd8 bd8 r4 | % 12
+  bd2 bd2 | % 13
+  bd4 r8 bd8 bd2 | % 14
   bd8 bd8 r4 bd4 bd4 | % 15
-  bd4 r4 bd8 bd8 r4 | % 16
+  bd2 bd8 bd8 r4 | % 16
   
-  bd4 r4 bd4 r4 | % 17
-  bd4 r8 bd8 bd4 r4 | % 18
+  bd2 bd2 | % 17
+  bd4 r8 bd8 bd2 | % 18
   bd8 bd8 r4 bd4 bd4 | % 19
-  bd4 r4 bd8 bd8 r4 | % 20
-  bd4 r4 bd4 r4 | % 21
-  bd4 r8 bd8 bd4 r4 | % 22
+  bd2 bd8 bd8 r4 | % 20
+  bd2 bd2 | % 21
+  bd4 r8 bd8 bd2 | % 22
   bd8 bd8 r4 bd4 bd4 | % 23
-  bd4 r4 bd8 bd8 r4 | % 24
+  bd2 bd8 bd8 r4 | % 24
   
-  bd4 r4 bd4 r4 | % 25
-  bd4 r8 bd8 bd4 r4 | % 26
+  bd2 bd2 | % 25
+  bd4 r8 bd8 bd2 | % 26
   bd8 bd8 r4 bd4 bd4 | % 27
-  bd4 r4 bd8 bd8 r4 | % 28
-  bd4 r4 bd4 r4 | % 29
-  bd4 r8 bd8 bd4 r4 | % 30
+  bd2 bd8 bd8 r4 | % 28
+  bd2 bd2 | % 29
+  bd4 r8 bd8 bd2 | % 30
   bd8 bd8 r4 bd4 bd4 | % 31
-  bd4 r4 r2 | % 32
+  bd1 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 88" opus = "Snare: quiet, long strokes under the melody. Focus: flam taps: a flam, then a single tap, with hands alternating; keep the taps lighter than the flams. Also in this example: a drag, a smooth, closed (buzz) roll. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Andante" 4 = 66 \mark \default R1*4/4 | % 1
@@ -6422,32 +6422,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 bd4 bd4 r4 | % 9
-  bd4 r4 bd4 bd4 | % 10
-  bd4 bd4 bd4 r4 | % 11
-  bd4 r4 r2 | % 12
-  bd4 bd4 bd4 r4 | % 13
-  bd4 r4 r4 bd4 | % 14
-  bd4 bd4 bd4 r4 | % 15
-  bd4 r4 bd4 bd4 | % 16
+  bd4 bd4 bd2 | % 9
+  bd2 bd4 bd4 | % 10
+  bd4 bd4 bd2 | % 11
+  bd1 | % 12
+  bd4 bd4 bd2 | % 13
+  bd2. bd4 | % 14
+  bd4 bd4 bd2 | % 15
+  bd2 bd4 bd4 | % 16
   
   s1*4/4 | % 17
-  bd4 r4 r4 bd4 | % 18
-  bd4 r4 bd4 bd4 | % 19
-  bd4 r4 r2 | % 20
-  bd4 r4 r4 bd4 | % 21
-  bd4 r4 bd4 r4 | % 22
-  bd4 r4 r4 bd4 | % 23
-  bd4 r4 r2 | % 24
+  bd2. bd4 | % 18
+  bd2 bd4 bd4 | % 19
+  bd1 | % 20
+  bd2. bd4 | % 21
+  bd2 bd2 | % 22
+  bd2. bd4 | % 23
+  bd1 | % 24
   
-  bd4 bd4 bd4 r4 | % 25
-  bd4 r4 bd4 r4 | % 26
-  bd4 bd4 bd4 r4 | % 27
-  bd4 r4 r4 bd4 | % 28
-  bd4 r4 bd4 bd4 | % 29
-  bd4 r4 bd4 r4 | % 30
-  bd4 r4 bd4 bd4 | % 31
-  bd4 r4 r2 | % 32
+  bd4 bd4 bd2 | % 25
+  bd2 bd2 | % 26
+  bd4 bd4 bd2 | % 27
+  bd2. bd4 | % 28
+  bd2 bd4 bd4 | % 29
+  bd2 bd2 | % 30
+  bd2 bd4 bd4 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  } }
 
@@ -6496,32 +6496,32 @@
   s1*2/2 | % 7
   s1*2/2 | % 8
   
-  bd4 r4 r2 | % 9
-  bd4 r4 r4 bd4 | % 10
-  bd4 r4 r2 | % 11
-  bd4 r4 bd4 r4 | % 12
-  bd4 r4 bd4 r4 | % 13
-  bd4 r4 bd4 r4 | % 14
-  bd4 r4 bd4 r4 | % 15
-  bd4 r4 r2 | % 16
+  bd1 | % 9
+  bd2. bd4 | % 10
+  bd1 | % 11
+  bd2 bd2 | % 12
+  bd2 bd2 | % 13
+  bd2 bd2 | % 14
+  bd2 bd2 | % 15
+  bd1 | % 16
   
   s1*2/2 | % 17
-  bd4 r4 r4 bd4 | % 18
-  bd4 r4 bd4 bd4 | % 19
-  bd4 r4 bd4 r4 | % 20
-  bd4 r4 bd4 r4 | % 21
-  bd4 r4 r2 | % 22
-  bd4 r4 bd4 r4 | % 23
-  bd4 r4 bd4 r4 | % 24
+  bd2. bd4 | % 18
+  bd2 bd4 bd4 | % 19
+  bd2 bd2 | % 20
+  bd2 bd2 | % 21
+  bd1 | % 22
+  bd2 bd2 | % 23
+  bd2 bd2 | % 24
   
-  bd4 r4 bd4 bd4 | % 25
-  bd4 bd4 bd4 r4 | % 26
-  bd4 r4 bd4 bd4 | % 27
-  bd4 r4 bd4 r4 | % 28
-  bd4 r4 r2 | % 29
-  bd4 bd4 bd4 r4 | % 30
-  bd4 r4 r2 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd4 bd4 | % 25
+  bd4 bd4 bd2 | % 26
+  bd2 bd4 bd4 | % 27
+  bd2 bd2 | % 28
+  bd1 | % 29
+  bd4 bd4 bd2 | % 30
+  bd1 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 90" opus = "Snare: a syncopated, offbeat pulse. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Also in this example: a smooth, closed (buzz) roll, a 7-stroke roll. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Allegretto" 4 = 106 \mark \default R1*4/4 | % 1
@@ -6568,32 +6568,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 bd4 bd4 r4 | % 9
-  bd4 r4 bd4 r4 | % 10
-  bd4 bd4 bd4 r4 | % 11
-  bd4 r4 bd4 bd4 | % 12
-  bd4 bd4 bd4 r4 | % 13
-  bd4 r4 bd4 r4 | % 14
-  bd4 bd4 bd4 r4 | % 15
-  bd4 r4 bd4 bd4 | % 16
+  bd4 bd4 bd2 | % 9
+  bd2 bd2 | % 10
+  bd4 bd4 bd2 | % 11
+  bd2 bd4 bd4 | % 12
+  bd4 bd4 bd2 | % 13
+  bd2 bd2 | % 14
+  bd4 bd4 bd2 | % 15
+  bd2 bd4 bd4 | % 16
   
   s1*4/4 | % 17
-  bd4 bd4 bd4 r4 | % 18
-  bd4 r4 bd4 r4 | % 19
-  bd4 r4 bd4 r4 | % 20
-  bd4 r4 r2 | % 21
-  bd4 r4 bd4 bd4 | % 22
-  bd4 r4 r2 | % 23
-  bd4 r4 bd4 r4 | % 24
+  bd4 bd4 bd2 | % 18
+  bd2 bd2 | % 19
+  bd2 bd2 | % 20
+  bd1 | % 21
+  bd2 bd4 bd4 | % 22
+  bd1 | % 23
+  bd2 bd2 | % 24
   
-  bd4 r4 bd4 r4 | % 25
-  bd4 r4 bd4 r4 | % 26
-  bd4 r4 bd4 r4 | % 27
-  bd4 r4 r2 | % 28
-  bd4 r4 r2 | % 29
-  bd4 r4 r4 bd4 | % 30
-  bd4 r4 r2 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd2 | % 25
+  bd2 bd2 | % 26
+  bd2 bd2 | % 27
+  bd1 | % 28
+  bd1 | % 29
+  bd2. bd4 | % 30
+  bd1 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  } }
 
@@ -6634,11 +6634,11 @@
   r4 sn4^\markup { \italic "rit." } | % 31
   \slashedGrace sn8 sn4->\!\mp r4 | % 32
  \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/4 r4 bd4 | % 1
-  bd4 r4 | % 2
+  bd2 | % 2
   r4 bd4 | % 3
-  bd4 r4 | % 4
+  bd2 | % 4
   r4 bd4 | % 5
-  bd4 r4 | % 6
+  bd2 | % 6
   r4 bd4 | % 7
   bd4 r8 bd8 | % 8
   
@@ -6646,9 +6646,9 @@
   bd8 bd8 bd4 | % 10
   bd4 bd4 | % 11
   bd4 r8 bd8 | % 12
-  bd4 r4 | % 13
+  bd2 | % 13
   bd4 bd4 | % 14
-  bd4 r4 | % 15
+  bd2 | % 15
   r4 bd4 | % 16
   
   bd4 bd4 | % 17
@@ -6658,16 +6658,16 @@
   bd8 bd8 bd4 | % 21
   bd4 bd4 | % 22
   bd8 bd8 bd4 | % 23
-  bd4 r4 | % 24
+  bd2 | % 24
   
   bd4 bd4 | % 25
   bd4 bd4 | % 26
   bd4 r8 bd8 | % 27
   r4 bd4 | % 28
   bd8 bd8 bd4 | % 29
-  bd4 r4 | % 30
+  bd2 | % 30
   bd8 bd8 bd4 | % 31
-  bd4 r4 | % 32
+  bd2 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 92" opus = "Snare: a gentle lilt on beats 2 and 3. Focus: a drag: two quick grace notes before the main note; keep the two small notes soft and close, then play the main note strongly. Also in this example: a 5-stroke roll, a smooth, closed (buzz) roll. Bass drum: soft and round on beat 1 of every bar." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Vivace" 4 = 110 \mark \default R1*4/4 | % 1
@@ -6714,32 +6714,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  \time 3/4 bd4 r4 r4 | % 9
-  bd4 r4 r4 | % 10
+  \time 3/4 bd2. | % 9
+  bd2. | % 10
   bd4 bd4 r4 | % 11
-  bd4 r4 r4 | % 12
-  bd4 r4 r4 | % 13
+  bd2. | % 12
+  bd2. | % 13
   bd4 r8 bd8 r4 | % 14
-  bd4 r4 r4 | % 15
+  bd2. | % 15
   bd4 bd4 r4 | % 16
   
   \time 4/4 s1*4/4 | % 17
-  bd4 r4 r2 | % 18
-  bd4 r4 bd4 bd4 | % 19
-  bd4 r4 r4 bd4 | % 20
-  bd4 r4 bd4 r4 | % 21
-  bd4 r4 bd4 bd4 | % 22
-  bd4 r4 bd4 r4 | % 23
-  bd4 bd4 bd4 r4 | % 24
+  bd1 | % 18
+  bd2 bd4 bd4 | % 19
+  bd2. bd4 | % 20
+  bd2 bd2 | % 21
+  bd2 bd4 bd4 | % 22
+  bd2 bd2 | % 23
+  bd4 bd4 bd2 | % 24
   
-  bd4 r4 bd4 r4 | % 25
-  bd4 bd4 bd4 r4 | % 26
-  bd4 r4 bd4 r4 | % 27
-  bd4 r4 r2 | % 28
-  bd4 r4 r4 bd4 | % 29
-  bd4 r4 bd4 r4 | % 30
-  bd4 r4 r4 bd4 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd2 | % 25
+  bd4 bd4 bd2 | % 26
+  bd2 bd2 | % 27
+  bd1 | % 28
+  bd2. bd4 | % 29
+  bd2 bd2 | % 30
+  bd2. bd4 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  } }
 
@@ -6788,32 +6788,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 r4 bd4 r4 | % 9
-  bd4 r4 r4 bd4 | % 10
-  bd4 r4 bd4 r4 | % 11
-  bd4 r4 bd4 bd4 | % 12
-  bd4 r4 bd4 r4 | % 13
-  bd4 r4 bd4 bd4 | % 14
-  bd4 r4 bd4 r4 | % 15
-  bd4 r4 bd4 r4 | % 16
+  bd2 bd2 | % 9
+  bd2. bd4 | % 10
+  bd2 bd2 | % 11
+  bd2 bd4 bd4 | % 12
+  bd2 bd2 | % 13
+  bd2 bd4 bd4 | % 14
+  bd2 bd2 | % 15
+  bd2 bd2 | % 16
   
   s1*4/4 | % 17
-  bd4 r4 r4 bd4 | % 18
-  bd4 r4 bd4 r4 | % 19
-  bd4 bd4 bd4 r4 | % 20
-  bd4 r4 bd4 r4 | % 21
-  bd4 r4 bd4 r4 | % 22
-  bd4 r4 bd4 r4 | % 23
-  bd4 r4 r2 | % 24
+  bd2. bd4 | % 18
+  bd2 bd2 | % 19
+  bd4 bd4 bd2 | % 20
+  bd2 bd2 | % 21
+  bd2 bd2 | % 22
+  bd2 bd2 | % 23
+  bd1 | % 24
   
-  bd4 r4 bd4 bd4 | % 25
-  bd4 r4 bd4 r4 | % 26
-  bd4 r4 bd4 bd4 | % 27
-  bd4 r4 r4 bd4 | % 28
-  bd4 r4 bd4 r4 | % 29
-  bd4 r4 bd4 bd4 | % 30
-  bd4 r4 bd4 r4 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd4 bd4 | % 25
+  bd2 bd2 | % 26
+  bd2 bd4 bd4 | % 27
+  bd2. bd4 | % 28
+  bd2 bd2 | % 29
+  bd2 bd4 bd4 | % 30
+  bd2 bd2 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 94" opus = "Snare: a steady two-step pulse. Focus: a 7-stroke roll: three double strokes and an accented final note. Also in this example: a 5-stroke roll, a smooth, closed (buzz) roll. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 4/4 \tempo "Allegro maestoso" 2 = 50 \mark \default R1*4/4 | % 1
@@ -6860,32 +6860,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 r4 bd4 r4 | % 9
-  bd4 bd4 bd4 r4 | % 10
-  bd4 r4 bd4 r4 | % 11
-  bd4 r4 r2 | % 12
-  bd4 r4 r4 bd4 | % 13
-  bd4 r4 bd4 bd4 | % 14
-  bd4 r4 r4 bd4 | % 15
-  bd4 r4 r2 | % 16
+  bd2 bd2 | % 9
+  bd4 bd4 bd2 | % 10
+  bd2 bd2 | % 11
+  bd1 | % 12
+  bd2. bd4 | % 13
+  bd2 bd4 bd4 | % 14
+  bd2. bd4 | % 15
+  bd1 | % 16
   
   s1*4/4 | % 17
-  bd4 bd4 bd4 r4 | % 18
-  bd4 r4 bd4 r4 | % 19
-  bd4 r4 bd4 r4 | % 20
-  bd4 bd4 bd4 r4 | % 21
-  bd4 r4 bd4 r4 | % 22
-  bd4 bd4 bd4 r4 | % 23
-  bd4 r4 bd4 r4 | % 24
+  bd4 bd4 bd2 | % 18
+  bd2 bd2 | % 19
+  bd2 bd2 | % 20
+  bd4 bd4 bd2 | % 21
+  bd2 bd2 | % 22
+  bd4 bd4 bd2 | % 23
+  bd2 bd2 | % 24
   
-  bd4 r4 bd4 r4 | % 25
-  bd4 r4 r2 | % 26
-  bd4 bd4 bd4 r4 | % 27
-  bd4 r4 r4 bd4 | % 28
-  bd4 r4 r4 bd4 | % 29
-  bd4 r4 bd4 bd4 | % 30
-  bd4 r4 r4 bd4 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd2 | % 25
+  bd1 | % 26
+  bd4 bd4 bd2 | % 27
+  bd2. bd4 | % 28
+  bd2. bd4 | % 29
+  bd2 bd4 bd4 | % 30
+  bd2. bd4 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  } }
 
@@ -6934,32 +6934,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 r4 r2 | % 9
-  bd4 r4 bd4 bd4 | % 10
-  bd4 r4 r2 | % 11
-  bd4 r4 r4 bd4 | % 12
-  bd4 r4 bd4 bd4 | % 13
-  bd4 r4 r4 bd4 | % 14
-  bd4 r4 bd4 bd4 | % 15
-  bd4 bd4 bd4 r4 | % 16
+  bd1 | % 9
+  bd2 bd4 bd4 | % 10
+  bd1 | % 11
+  bd2. bd4 | % 12
+  bd2 bd4 bd4 | % 13
+  bd2. bd4 | % 14
+  bd2 bd4 bd4 | % 15
+  bd4 bd4 bd2 | % 16
   
   s1*4/4 | % 17
-  bd4 r4 bd4 bd4 | % 18
-  bd4 r4 bd4 r4 | % 19
-  bd4 r4 r4 bd4 | % 20
-  bd4 r4 bd4 r4 | % 21
-  bd4 r4 r2 | % 22
-  bd4 r4 bd4 r4 | % 23
-  bd4 r4 bd4 r4 | % 24
+  bd2 bd4 bd4 | % 18
+  bd2 bd2 | % 19
+  bd2. bd4 | % 20
+  bd2 bd2 | % 21
+  bd1 | % 22
+  bd2 bd2 | % 23
+  bd2 bd2 | % 24
   
-  bd4 r4 bd4 r4 | % 25
-  bd4 r4 r4 bd4 | % 26
-  bd4 r4 bd4 r4 | % 27
-  bd4 r4 r2 | % 28
-  bd4 bd4 bd4 r4 | % 29
-  bd4 r4 r2 | % 30
-  bd4 bd4 bd4 r4 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd2 | % 25
+  bd2. bd4 | % 26
+  bd2 bd2 | % 27
+  bd1 | % 28
+  bd4 bd4 bd2 | % 29
+  bd1 | % 30
+  bd4 bd4 bd2 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 96" opus = "Snare: quiet, long strokes under the melody. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Also in this example: flam taps, a 9-stroke roll. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/2 \tempo "Andante" 4 = 70 \mark \default R1*2/2 | % 1
@@ -7006,32 +7006,32 @@
   s1*2/2 | % 7
   s1*2/2 | % 8
   
-  bd4 bd4 bd4 r4 | % 9
-  bd4 r4 bd4 bd4 | % 10
-  bd4 bd4 bd4 r4 | % 11
-  bd4 r4 r2 | % 12
-  bd4 r4 r4 bd4 | % 13
-  bd4 r4 bd4 r4 | % 14
-  bd4 r4 r4 bd4 | % 15
-  bd4 r4 bd4 bd4 | % 16
+  bd4 bd4 bd2 | % 9
+  bd2 bd4 bd4 | % 10
+  bd4 bd4 bd2 | % 11
+  bd1 | % 12
+  bd2. bd4 | % 13
+  bd2 bd2 | % 14
+  bd2. bd4 | % 15
+  bd2 bd4 bd4 | % 16
   
   s1*2/2 | % 17
-  bd4 r4 r4 bd4 | % 18
-  bd4 r4 bd4 r4 | % 19
-  bd4 bd4 bd4 r4 | % 20
-  bd4 bd4 bd4 r4 | % 21
-  bd4 r4 r4 bd4 | % 22
-  bd4 bd4 bd4 r4 | % 23
-  bd4 r4 bd4 r4 | % 24
+  bd2. bd4 | % 18
+  bd2 bd2 | % 19
+  bd4 bd4 bd2 | % 20
+  bd4 bd4 bd2 | % 21
+  bd2. bd4 | % 22
+  bd4 bd4 bd2 | % 23
+  bd2 bd2 | % 24
   
-  bd4 r4 bd4 bd4 | % 25
-  bd4 bd4 bd4 r4 | % 26
-  bd4 r4 bd4 bd4 | % 27
-  bd4 r4 r2 | % 28
-  bd4 r4 r4 bd4 | % 29
-  bd4 r4 bd4 r4 | % 30
-  bd4 r4 r4 bd4 | % 31
-  bd4 r4 r2 | % 32
+  bd2 bd4 bd4 | % 25
+  bd4 bd4 bd2 | % 26
+  bd2 bd4 bd4 | % 27
+  bd1 | % 28
+  bd2. bd4 | % 29
+  bd2 bd2 | % 30
+  bd2. bd4 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  } }
 
@@ -7105,7 +7105,7 @@
   bd4 r8 bd8 bd4 r8 bd8 | % 29
   bd4 r8 bd8 bd4 bd4 | % 30
   bd4 r8 bd8 bd4 r8 bd8 | % 31
-  bd4 r4 r2 | % 32
+  bd1 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 98" opus = "Snare: quiet, long strokes under the melody. Focus: a paradiddle (R L R R, L R L L): the accent falls on the first note of each group, and the hands alternate through it. Also in this example: a 7-stroke roll, a flam. Bass drum: support the bass line and match its note lengths." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 3/4 \tempo "Moderato" 4 = 60 \mark \default R1*3/4 | % 1
@@ -7153,31 +7153,31 @@
   s1*3/4 | % 8
   
   bd4 bd4 r4 | % 9
-  bd4 r4 r4 | % 10
+  bd2. | % 10
   bd4 bd4 r4 | % 11
-  bd4 r4 bd4 | % 12
+  bd2 bd4 | % 12
   bd4 r8 bd8 r4 | % 13
-  bd4 r4 r4 | % 14
+  bd2. | % 14
   bd4 r8 bd8 r4 | % 15
   bd4 bd4 r4 | % 16
   
   s1*3/4 | % 17
-  bd4 r4 r4 | % 18
-  bd4 r4 r4 | % 19
+  bd2. | % 18
+  bd2. | % 19
   bd4 r8 bd8 r4 | % 20
-  bd4 r4 r4 | % 21
+  bd2. | % 21
   bd4 r8 bd8 r4 | % 22
-  bd4 r4 r4 | % 23
-  bd4 r4 r4 | % 24
+  bd2. | % 23
+  bd2. | % 24
   
-  bd4 r4 bd4 | % 25
-  bd4 r4 r4 | % 26
-  bd4 r4 bd4 | % 27
-  bd4 r4 r4 | % 28
-  bd4 r4 r4 | % 29
-  bd4 r4 r4 | % 30
-  bd4 r4 r4 | % 31
-  bd4 r4 r4 | % 32
+  bd2 bd4 | % 25
+  bd2. | % 26
+  bd2 bd4 | % 27
+  bd2. | % 28
+  bd2. | % 29
+  bd2. | % 30
+  bd2. | % 31
+  bd2. | % 32
  \bar "|." } } >>
  } }
 
@@ -7226,32 +7226,32 @@
   s1*4/4 | % 7
   s1*4/4 | % 8
   
-  bd4 r4 r4 bd4 | % 9
-  bd4 r4 bd4 bd4 | % 10
-  bd4 r4 r4 bd4 | % 11
-  bd4 r4 bd4 r4 | % 12
-  bd4 r4 bd4 r4 | % 13
-  bd4 r4 r4 bd4 | % 14
-  bd4 r4 bd4 r4 | % 15
-  bd4 r4 r2 | % 16
+  bd2. bd4 | % 9
+  bd2 bd4 bd4 | % 10
+  bd2. bd4 | % 11
+  bd2 bd2 | % 12
+  bd2 bd2 | % 13
+  bd2. bd4 | % 14
+  bd2 bd2 | % 15
+  bd1 | % 16
   
   s1*4/4 | % 17
-  bd4 r4 bd4 bd4 | % 18
-  bd4 r4 r2 | % 19
-  bd4 r4 bd4 r4 | % 20
-  bd4 r4 bd4 r4 | % 21
-  bd4 r4 bd4 r4 | % 22
-  bd4 r4 bd4 r4 | % 23
-  bd4 r4 r4 bd4 | % 24
+  bd2 bd4 bd4 | % 18
+  bd1 | % 19
+  bd2 bd2 | % 20
+  bd2 bd2 | % 21
+  bd2 bd2 | % 22
+  bd2 bd2 | % 23
+  bd2. bd4 | % 24
   
-  bd4 bd4 bd4 r4 | % 25
-  bd4 r4 r4 bd4 | % 26
-  bd4 bd4 bd4 r4 | % 27
-  bd4 r4 bd4 r4 | % 28
-  bd4 r4 r2 | % 29
-  bd4 r4 bd4 bd4 | % 30
-  bd4 r4 r2 | % 31
-  bd4 r4 r2 | % 32
+  bd4 bd4 bd2 | % 25
+  bd2. bd4 | % 26
+  bd4 bd4 bd2 | % 27
+  bd2 bd2 | % 28
+  bd1 | % 29
+  bd2 bd4 bd4 | % 30
+  bd1 | % 31
+  bd1 | % 32
  \bar "|." } } >>
  }
 \score { \header { piece = "No. 100" opus = "Snare: a steady two-step pulse. Focus: a flam: a quiet grace note played from a low stick just before the main note, which comes from a high stick; the two sounds are almost together. Also in this example: a 5-stroke roll, flam taps. Bass drum: two short, firm steps per bar with the tuba." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-4 -2 0 2 4) drumStyleTable = #(alist->hash-table '((snare default #f 1) (sidestick cross #f 1) (bassdrum default #f -3) (crashcymbal cross #f 5) (ridecymbal cross #f 5))) instrumentName = \markup \center-column { "S.D." "B.D." } } << \new DrumVoice { \voiceOne \override Rest.staff-position = #3 \override MultiMeasureRest.staff-position = #2 \override DynamicLineSpanner.direction = #DOWN \drummode { \compressMMRests { \time 2/4 \tempo "Alla marcia" 4 = 116 \mark \default r4 sn8\mf sn8 | % 1
@@ -7290,20 +7290,20 @@
   r4 sn8^\markup { \italic "rit." } sn8 | % 31
   \slashedGrace sn8 sn4->\!\mp r4 | % 32
  \bar "|." } } } \new DrumVoice { \voiceTwo \override Rest.staff-position = #-4.5 \override MultiMeasureRest.staff-position = #-3 \drummode { \time 2/4 r4 bd4 | % 1
-  bd4 r4 | % 2
+  bd2 | % 2
   r4 bd4 | % 3
   bd4 bd4 | % 4
   bd4 bd4 | % 5
-  bd4 r4 | % 6
+  bd2 | % 6
   bd4 bd4 | % 7
   bd8 bd8 bd4 | % 8
   
   bd4 bd4 | % 9
   bd4 bd4 | % 10
-  bd4 r4 | % 11
+  bd2 | % 11
   r4 bd4 | % 12
   bd8 bd8 bd4 | % 13
-  bd4 r4 | % 14
+  bd2 | % 14
   bd8 bd8 bd4 | % 15
   bd4 bd4 | % 16
   
@@ -7312,7 +7312,7 @@
   r4 bd4 | % 19
   bd4 bd4 | % 20
   bd4 r8 bd8 | % 21
-  bd4 r4 | % 22
+  bd2 | % 22
   bd4 r8 bd8 | % 23
   r4 bd4 | % 24
   
@@ -7320,9 +7320,9 @@
   bd8 bd8 bd4 | % 26
   r4 bd4 | % 27
   bd4 r8 bd8 | % 28
-  bd4 r4 | % 29
-  bd4 r4 | % 30
-  bd4 r4 | % 31
-  bd4 r4 | % 32
+  bd2 | % 29
+  bd2 | % 30
+  bd2 | % 31
+  bd2 | % 32
  \bar "|." } } >>
  } }

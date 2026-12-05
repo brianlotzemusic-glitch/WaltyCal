@@ -42,3 +42,5 @@ Title "The Daily Read" (subtitle "Band Sight-Reading"); cover page is page 1 of 
 `_sightread/check_rest_collisions.py` engraves every example and asks LilyPond for the exact outline of every rest, note head and stem, then reports any rest that touches or comes within 0.15 staff-spaces of one (0.4 also passes). Bass-drum-voice rests now sit below the staff, so they can no longer touch the snare hits above them. Result for all 100 examples: 0 collisions.
 
 When one voice (snare or bass drum) is silent for a whole bar, its rest is omitted; only a bar where both are silent shows a bar rest.
+
+Bass drum hits on beat 1 (or 3) followed by silent beats are written as half, dotted-half or whole notes instead of a quarter plus quarter rests (snare hits keep quarter notes and rests, because a long snare note would read as a roll).
