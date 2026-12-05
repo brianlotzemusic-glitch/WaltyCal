@@ -28,7 +28,7 @@
 \header { tagline = ##f }
 
 \bookpart {  \header { title = "No. 1" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 1" opus = "Sing every long note with a warm, connected sound, and let the tune pass from the woodwinds to the brass like a conversation." } \new Staff { \clef bass \compressMMRests \time 4/4 \key bes \major \tempo "Andante" 4 = 66 \mark \default bes1--\p | % 1
+\score { \header { piece = "No. 1" opus = "Sing every long note with a warm, connected sound, and let the tune pass from the woodwinds to the brass like a conversation." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key bes \major \tempo "Andante" 4 = 66 \mark \default bes1--\p | % 1
   ees1-- \breathe | % 2
   ees1-- | % 3
   bes1-- \breathe | % 4
@@ -63,9 +63,9 @@
   ees4 ees4 ees2 \breathe | % 30
   a2^\markup { \italic "rit." } a2 | % 31
   bes1\!\mp | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 2" opus = "A short bass theme repeats four times and every time another layer joins. Keep your own line steady and in balance, and hear the bass underneath everything." } \new Staff { \clef bass \compressMMRests \time 4/4 \key ees \major \tempo "Adagio" 4 = 58 \mark \default ees1--\p | % 1
+\score { \header { piece = "No. 2" opus = "A short bass theme repeats four times and every time another layer joins. Keep your own line steady and in balance, and hear the bass underneath everything." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key ees \major \tempo "Adagio" 4 = 58 \mark \default ees1--\p | % 1
   bes1-- \breathe | % 2
   ees1-- | % 3
   g1-- \breathe | % 4
@@ -100,11 +100,11 @@
   ees2-- bes2-- \breathe | % 30
   d2--^\markup { \italic "rit." } f2-- | % 31
   ees2--\!\mp \breathe bes2-- | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 3" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 3" opus = "The same tune enters again four bars later, so you are always playing a different bar from your neighbours. Count your entrance and listen across the band." } \new Staff { \clef bass \compressMMRests \time 4/4 \key f \major \tempo "Moderato" 4 = 84 \mark \default f1--\mp | % 1
+\score { \header { piece = "No. 3" opus = "The same tune enters again four bars later, so you are always playing a different bar from your neighbours. Count your entrance and listen across the band." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key f \major \tempo "Moderato" 4 = 84 \mark \default f1--\mp | % 1
   d1-- | % 2
   bes1-- \breathe | % 3
   e1-- | % 4
@@ -139,9 +139,9 @@
   bes2-- \breathe f2-- | % 30
   e2--^\markup { \italic "rit." } g2-- | % 31
   f2--\!\mp a2-- | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 4" opus = "Play the quarter notes short and crisp, with a strong beat 1 in every bar, and keep the tempo steady: the drums set the pace." } \new Staff { \clef bass \compressMMRests \time 2/2 \key bes \major \tempo "March" 2 = 54 \mark \default bes4-.\mf r4 f4-. r4 | % 1
+\score { \header { piece = "No. 4" opus = "Play the quarter notes short and crisp, with a strong beat 1 in every bar, and keep the tempo steady: the drums set the pace." } \new Staff { \clef bass \compressMMRests { \time 2/2 \key bes \major \tempo "March" 2 = 54 \mark \default bes4-.\mf r4 f4-. r4 | % 1
   bes4-. r4 f4-. r4 | % 2
   f4-. r4 a4-. r4 | % 3
   f4-. r4 a4-. r4 | % 4
@@ -176,11 +176,11 @@
   ees4-. r4 g4-. r4 | % 30
   a4-.^\markup { \italic "rit." } r4 a4-. r4 | % 31
   bes4-.\!\mp r4 f4-. r4 | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 5" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 5" opus = "Listen for the bass theme coming round again under a different tune each time, and match the length of your notes to the players around you." } \new Staff { \clef bass \compressMMRests \time 4/4 \key f \major \tempo "Andante" 4 = 76 \mark \default f1--\p | % 1
+\score { \header { piece = "No. 5" opus = "Listen for the bass theme coming round again under a different tune each time, and match the length of your notes to the players around you." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key f \major \tempo "Andante" 4 = 76 \mark \default f1--\p | % 1
   e1-- \breathe | % 2
   d1-- | % 3
   a1-- \breathe | % 4
@@ -215,9 +215,9 @@
   a2-- a2-- \breathe | % 30
   e2--^\markup { \italic "rit." } g2-- | % 31
   a2--\!\mp a2-- | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 6" opus = "Keep it light and bouncy: short notes, a steady pulse, and the off-beat notes in the accompaniment placed exactly between the beats." } \new Staff { \clef bass \compressMMRests \time 4/4 \key ees \major \tempo "Allegretto" 4 = 104 \mark \default ees2--\mf bes2-- | % 1
+\score { \header { piece = "No. 6" opus = "Keep it light and bouncy: short notes, a steady pulse, and the off-beat notes in the accompaniment placed exactly between the beats." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key ees \major \tempo "Allegretto" 4 = 104 \mark \default ees2--\mf bes2-- | % 1
   ees2-- g2-- | % 2
   aes2-- aes2-- \breathe | % 3
   bes2-- f2-- | % 4
@@ -252,11 +252,11 @@
   f4-- aes4-- aes4-- g4-- | % 30
   d4--^\markup { \italic "rit." } d4-- f4-- ees4-- \breathe | % 31
   ees4--\!\mp bes4-- bes4-- f4-- | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 7" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 7" opus = "Play very softly and smoothly, as if rocking a baby: no accents, just long, even, gentle sounds that blend into one." } \new Staff { \clef bass \compressMMRests \time 4/4 \key f \major \tempo "Lento" 4 = 54 \mark \default f1--\pp | % 1
+\score { \header { piece = "No. 7" opus = "Play very softly and smoothly, as if rocking a baby: no accents, just long, even, gentle sounds that blend into one." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key f \major \tempo "Lento" 4 = 54 \mark \default f1--\pp | % 1
   f1-- \breathe | % 2
   f1-- | % 3
   e1-- \breathe | % 4
@@ -291,9 +291,9 @@
   g1-- \breathe | % 30
   e1--^\markup { \italic "rit." } | % 31
   f1--\!\mp | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 8" opus = "Open with a big, proud brass sound, answer softly in the woodwinds, and bring everyone together for the grand finish: accent the first note of each bar." } \new Staff { \clef bass \compressMMRests \time 2/2 \key ees \major \tempo "Maestoso" 2 = 50 \mark \default ees4\f ees4 ees2 | % 1
+\score { \header { piece = "No. 8" opus = "Open with a big, proud brass sound, answer softly in the woodwinds, and bring everyone together for the grand finish: accent the first note of each bar." } \new Staff { \clef bass \compressMMRests { \time 2/2 \key ees \major \tempo "Maestoso" 2 = 50 \mark \default ees4\f ees4 ees2 | % 1
   ees1 | % 2
   f4 f4 f2 \breathe | % 3
   bes1 | % 4
@@ -328,11 +328,11 @@
   f4-. r4 aes4-. r4 | % 30
   d4-.^\markup { \italic "rit." } r4 f4-. r4 | % 31
   ees4-.\!\mp r4 bes4-. r4 | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 9" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 9" opus = "This round moves fast, so keep your notes short and your count exact. Know which bar of the tune you are on, and do not rush your entrance." } \new Staff { \clef bass \compressMMRests \time 2/2 \key bes \major \tempo "Allegro" 2 = 58 \mark \default bes1--\mf | % 1
+\score { \header { piece = "No. 9" opus = "This round moves fast, so keep your notes short and your count exact. Know which bar of the tune you are on, and do not rush your entrance." } \new Staff { \clef bass \compressMMRests { \time 2/2 \key bes \major \tempo "Allegro" 2 = 58 \mark \default bes1--\mf | % 1
   f1-- | % 2
   g1-- \breathe | % 3
   f1-- | % 4
@@ -367,9 +367,9 @@
   ees2-- bes2-- | % 30
   f2--^\markup { \italic "rit." } a2-- \breathe | % 31
   bes2--\!\mp f2-- | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 10" opus = "Build from a steady walking bass to the big ending: watch how the tune keeps coming back in a new setting and save your loudest playing for the last phrase." } \new Staff { \clef bass \compressMMRests \time 4/4 \key f \major \tempo "Moderato" 4 = 92 \mark \default f4--\mf a4-- a4-- g4-- | % 1
+\score { \header { piece = "No. 10" opus = "Build from a steady walking bass to the big ending: watch how the tune keeps coming back in a new setting and save your loudest playing for the last phrase." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key f \major \tempo "Moderato" 4 = 92 \mark \default f4--\mf a4-- a4-- g4-- | % 1
   d4-- a4-- a4-- e4-- | % 2
   a4-- e4-- e4-- bes4-- \breathe | % 3
   e4-- g4-- g4-- f4-- | % 4
@@ -404,11 +404,11 @@
   g4 g4 g2 | % 30
   e2^\markup { \italic "rit." } e2 | % 31
   f1\!\mp | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 11" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 11" opus = "Sing every long note with a warm, connected sound, and let the tune pass between sections like a conversation.  This piece uses dotted half notes: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 4/4 \key c \minor \tempo "Moderato" 4 = 64 \mark \default ees1--\p | % 1
+\score { \header { piece = "No. 11" opus = "Sing every long note with a warm, connected sound, and let the tune pass between sections like a conversation.  This piece uses dotted half notes: count them carefully before you play." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key c \minor \tempo "Moderato" 4 = 64 \mark \default ees1--\p | % 1
   g1-- \breathe | % 2
   aes1-- | % 3
   aes1-- \breathe | % 4
@@ -443,9 +443,9 @@
   aes2 aes4 aes4 \breathe | % 30
   g2.^\markup { \italic "rit." } g4 | % 31
   ees1\!\mp | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 12" opus = "Feel one big beat to the bar: a light first beat, then two soft ones." } \new Staff { \clef bass \compressMMRests \time 3/4 \key ees \major \tempo "Waltz" 4 = 116 \mark \default ees4--\mp r2 | % 1
+\score { \header { piece = "No. 12" opus = "Feel one big beat to the bar: a light first beat, then two soft ones." } \new Staff { \clef bass \compressMMRests { \time 3/4 \key ees \major \tempo "Waltz" 4 = 116 \mark \default ees4--\mp r2 | % 1
   aes4-- r2 | % 2
   aes4-- r2 | % 3
   bes4-- r2 | % 4
@@ -480,11 +480,11 @@
   f4 f2 | % 30
   bes2^\markup { \italic "rit." } bes4 | % 31
   g2.\!\mp | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 13" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 13" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  This piece uses dotted half notes: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 4/4 \key c \minor \tempo "Andante" 4 = 74 \mark \default ees1--\p | % 1
+\score { \header { piece = "No. 13" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  This piece uses dotted half notes: count them carefully before you play." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key c \minor \tempo "Andante" 4 = 74 \mark \default ees1--\p | % 1
   aes1-- \breathe | % 2
   aes1-- | % 3
   g1-- \breathe | % 4
@@ -519,9 +519,9 @@
   aes2-- ees2-- \breathe | % 30
   g2--^\markup { \italic "rit." } d2-- | % 31
   ees2--\!\mp g2-- | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 14" opus = "Keep it light and bouncy, with a steady pulse and the off-beats placed exactly between the beats." } \new Staff { \clef bass \compressMMRests \time 4/4 \key ees \major \tempo "Vivace" 4 = 108 \mark \default ees2--\mf bes2-- | % 1
+\score { \header { piece = "No. 14" opus = "Keep it light and bouncy, with a steady pulse and the off-beats placed exactly between the beats." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key ees \major \tempo "Vivace" 4 = 108 \mark \default ees2--\mf bes2-- | % 1
   bes2-- f2-- | % 2
   ees2-- bes2-- \breathe | % 3
   bes2-- f2-- | % 4
@@ -556,11 +556,11 @@
   f4-- aes4-- aes4-- g4-- | % 30
   d4--^\markup { \italic "rit." } d4-- f4-- ees4-- \breathe | % 31
   ees4--\!\mp bes4-- bes4-- f4-- | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 15" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 15" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses dotted half notes: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 4/4 \key c \minor \tempo "Moderato" 4 = 82 \mark \default ees1--\mp | % 1
+\score { \header { piece = "No. 15" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses dotted half notes: count them carefully before you play." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key c \minor \tempo "Moderato" 4 = 82 \mark \default ees1--\mp | % 1
   aes1-- | % 2
   f1-- \breathe | % 3
   g1-- | % 4
@@ -595,9 +595,9 @@
   aes2-- \breathe aes2-- | % 30
   g2--^\markup { \italic "rit." } d2-- | % 31
   ees2--\!\mp g2-- | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 16" opus = "Sing this like a folk song: relaxed, with the tune clear and the accompaniment never louder than the tune." } \new Staff { \clef bass \compressMMRests \time 4/4 \key ees \major \tempo "Andante" 4 = 92 \mark \default ees4-.\mf r4 bes4-. r4 | % 1
+\score { \header { piece = "No. 16" opus = "Sing this like a folk song: relaxed, with the tune clear and the accompaniment never louder than the tune." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key ees \major \tempo "Andante" 4 = 92 \mark \default ees4-.\mf r4 bes4-. r4 | % 1
   aes4-. r4 ees4-. r4 | % 2
   f4-. r4 aes4-. r4 | % 3
   bes4-. r4 f4-. r4 | % 4
@@ -632,11 +632,11 @@
   f1-- \breathe | % 30
   bes1--^\markup { \italic "rit." } | % 31
   g1--\!\mp | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 17" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 17" opus = "Shape each phrase: grow toward the middle and settle at the end, and keep your tone even.  This piece uses dotted half notes: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 4/4 \key c \minor \tempo "Moderato" 4 = 66 \mark \default ees1--\p | % 1
+\score { \header { piece = "No. 17" opus = "Shape each phrase: grow toward the middle and settle at the end, and keep your tone even.  This piece uses dotted half notes: count them carefully before you play." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key c \minor \tempo "Moderato" 4 = 66 \mark \default ees1--\p | % 1
   ees1-- \breathe | % 2
   f1-- | % 3
   f1-- \breathe | % 4
@@ -671,9 +671,9 @@
   bes2 bes2 \breathe | % 30
   g2.^\markup { \italic "rit." } g4 | % 31
   ees1\!\mp | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 18" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance." } \new Staff { \clef bass \compressMMRests \time 3/4 \key ees \major \tempo "Adagio" 4 = 64 \mark \default ees2.--\p | % 1
+\score { \header { piece = "No. 18" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance." } \new Staff { \clef bass \compressMMRests { \time 3/4 \key ees \major \tempo "Adagio" 4 = 64 \mark \default ees2.--\p | % 1
   ees2.-- | % 2
   aes2.-- \breathe | % 3
   bes2.-- | % 4
@@ -708,11 +708,11 @@
   ees4-- g4-- g4-- \breathe | % 30
   bes4--^\markup { \italic "rit." } d4-- f4-- | % 31
   ees4--\!\mp bes4-- bes4-- | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 19" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 19" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses dotted half notes: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 4/4 \key c \minor \tempo "Allegro" 4 = 80 \mark \default ees1--\mp | % 1
+\score { \header { piece = "No. 19" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses dotted half notes: count them carefully before you play." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key c \minor \tempo "Allegro" 4 = 80 \mark \default ees1--\mp | % 1
   f1-- \breathe | % 2
   bes1-- | % 3
   g1-- \breathe | % 4
@@ -747,9 +747,9 @@
   f2-- aes2-- \breathe | % 30
   g2--^\markup { \italic "rit." } d2-- | % 31
   ees2--\!\mp g2-- | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 20" opus = "Short notes, bright sound: do not let the tempo drag." } \new Staff { \clef bass \compressMMRests \time 4/4 \key ees \major \tempo "Vivace" 4 = 98 \mark \default ees2--\mf bes2-- | % 1
+\score { \header { piece = "No. 20" opus = "Short notes, bright sound: do not let the tempo drag." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key ees \major \tempo "Vivace" 4 = 98 \mark \default ees2--\mf bes2-- | % 1
   aes2-- aes2-- | % 2
   aes2-- \breathe ees2-- | % 3
   ees2-- bes2-- | % 4
@@ -784,11 +784,11 @@
   f4-- aes4-- aes4-- g4-- | % 30
   d4--^\markup { \italic "rit." } d4-- f4-- ees4-- | % 31
   ees4--\!\mp bes4-- bes4-- f4-- | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 21" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 21" opus = "Keep it light and bouncy, with a steady pulse and the off-beats placed exactly between the beats.  This piece uses eighth notes: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 4/4 \key c \minor \tempo "Allegretto" 4 = 108 \mark \default ees2--\mf g2-- | % 1
+\score { \header { piece = "No. 21" opus = "Keep it light and bouncy, with a steady pulse and the off-beats placed exactly between the beats.  This piece uses eighth notes: count them carefully before you play." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key c \minor \tempo "Allegretto" 4 = 108 \mark \default ees2--\mf g2-- | % 1
   ees2-- bes2-- | % 2
   f2-- aes2-- \breathe | % 3
   f2-- aes2-- | % 4
@@ -823,9 +823,9 @@
   aes4-- aes4-- aes4-- bes4-- | % 30
   g4--^\markup { \italic "rit." } d4-- d4-- aes4-- \breathe | % 31
   ees4--\!\mp g4-- g4-- f4-- | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 22" opus = "Listen so no one sticks out: the tune should float and everyone else should support.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests \time 4/4 \key f \minor \tempo "Adagio" 4 = 50 \mark \default f1--\pp | % 1
+\score { \header { piece = "No. 22" opus = "Listen so no one sticks out: the tune should float and everyone else should support.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key f \minor \tempo "Adagio" 4 = 50 \mark \default f1--\pp | % 1
   e1-- \breathe | % 2
   f1-- | % 3
   ees1-- \breathe | % 4
@@ -860,11 +860,11 @@
   bes1-- \breathe | % 30
   e1--^\markup { \italic "rit." } | % 31
   f1--\!\mp | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 23" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 23" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  This piece uses eighth notes: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 3/4 \key f \major \tempo "Moderato" 4 = 66 \mark \default f2.--\p | % 1
+\score { \header { piece = "No. 23" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  This piece uses eighth notes: count them carefully before you play." } \new Staff { \clef bass \compressMMRests { \time 3/4 \key f \major \tempo "Moderato" 4 = 66 \mark \default f2.--\p | % 1
   d2.-- | % 2
   bes2.-- \breathe | % 3
   e2.-- | % 4
@@ -899,9 +899,9 @@
   f4-- a4-- a4-- \breathe | % 30
   e4--^\markup { \italic "rit." } e4-- g4-- | % 31
   a4--\!\mp a4-- a4-- | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 24" opus = "Shape each phrase: grow toward the middle and settle at the end, and keep your tone even.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests \time 4/4 \key g \minor \tempo "Andante" 4 = 72 \mark \default g1--\p | % 1
+\score { \header { piece = "No. 24" opus = "Shape each phrase: grow toward the middle and settle at the end, and keep your tone even.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key g \minor \tempo "Andante" 4 = 72 \mark \default g1--\p | % 1
   bes1-- \breathe | % 2
   bes1-- | % 3
   ees1-- \breathe | % 4
@@ -936,11 +936,11 @@
   f2 f2 \breathe | % 30
   fis2.^\markup { \italic "rit." } fis4 | % 31
   g1\!\mp | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 25" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 25" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses eighth notes: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 2/2 \key a \minor \tempo "Allegro" 4 = 84 \mark \default a1--\mp | % 1
+\score { \header { piece = "No. 25" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses eighth notes: count them carefully before you play." } \new Staff { \clef bass \compressMMRests { \time 2/2 \key a \minor \tempo "Allegro" 4 = 84 \mark \default a1--\mp | % 1
   a1-- | % 2
   f1-- \breathe | % 3
   e1-- | % 4
@@ -975,9 +975,9 @@
   f2-- \breathe a2-- | % 30
   e2--^\markup { \italic "rit." } gis2-- | % 31
   a2--\!\mp e2-- | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 26" opus = "Every beat 1 is the strongest: lean into it, and match your note lengths exactly." } \new Staff { \clef bass \compressMMRests \time 4/4 \key ees \major \tempo "Tempo di marcia" 4 = 100 \mark \default ees4-.\mf r4 bes4-. r4 | % 1
+\score { \header { piece = "No. 26" opus = "Every beat 1 is the strongest: lean into it, and match your note lengths exactly." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key ees \major \tempo "Tempo di marcia" 4 = 100 \mark \default ees4-.\mf r4 bes4-. r4 | % 1
   f4-. r4 aes4-. r4 | % 2
   bes4-. r4 f4-. r4 | % 3
   ees4-. r4 bes4-. r4 | % 4
@@ -1012,11 +1012,11 @@
   f4-. r4 aes4-. r4 | % 30
   d4-.^\markup { \italic "rit." } r4 f4-. r4 | % 31
   ees4-.\!\mp r4 bes4-. r4 | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 27" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 27" opus = "Keep it light and bouncy, with a steady pulse and the off-beats placed exactly between the beats.  This piece uses eighth notes: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 4/4 \key aes \major \tempo "Allegretto" 4 = 96 \mark \default aes2--\mf ees2-- | % 1
+\score { \header { piece = "No. 27" opus = "Keep it light and bouncy, with a steady pulse and the off-beats placed exactly between the beats.  This piece uses eighth notes: count them carefully before you play." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key aes \major \tempo "Allegretto" 4 = 96 \mark \default aes2--\mf ees2-- | % 1
   bes2-- f2-- | % 2
   ees2-- \breathe bes2-- | % 3
   aes2-- ees2-- | % 4
@@ -1051,9 +1051,9 @@
   bes4-- f4-- f4-- bes4-- | % 30
   g4--^\markup { \italic "rit." } g4-- bes4-- aes4-- | % 31
   aes4--\!\mp ees4-- ees4-- bes4-- | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 28" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests \time 4/4 \key d \minor \tempo "Andante" 4 = 66 \mark \default d1--\p | % 1
+\score { \header { piece = "No. 28" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key d \minor \tempo "Andante" 4 = 66 \mark \default d1--\p | % 1
   e1-- \breathe | % 2
   bes1-- | % 3
   a1-- \breathe | % 4
@@ -1088,11 +1088,11 @@
   g2-- d2-- \breathe | % 30
   a2--^\markup { \italic "rit." } e2-- | % 31
   d2--\!\mp a2-- | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 29" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 29" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses eighth notes: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 2/2 \key bes \major \tempo "Allegretto" 4 = 92 \mark \default bes1--\mp | % 1
+\score { \header { piece = "No. 29" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses eighth notes: count them carefully before you play." } \new Staff { \clef bass \compressMMRests { \time 2/2 \key bes \major \tempo "Allegretto" 4 = 92 \mark \default bes1--\mp | % 1
   f1-- | % 2
   g1-- \breathe | % 3
   g1-- | % 4
@@ -1127,9 +1127,9 @@
   ees2-- \breathe bes2-- | % 30
   f2--^\markup { \italic "rit." } a2-- | % 31
   bes2--\!\mp f2-- | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 30" opus = "Shape each phrase: grow toward the middle and settle at the end, and keep your tone even." } \new Staff { \clef bass \compressMMRests \time 4/4 \key c \major \tempo "Andante" 4 = 76 \mark \default e1--\p | % 1
+\score { \header { piece = "No. 30" opus = "Shape each phrase: grow toward the middle and settle at the end, and keep your tone even." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key c \major \tempo "Andante" 4 = 76 \mark \default e1--\p | % 1
   g1-- \breathe | % 2
   g1-- | % 3
   g1-- \breathe | % 4
@@ -1164,11 +1164,11 @@
   d2 d4 d4 \breathe | % 30
   g2.^\markup { \italic "rit." } g4 | % 31
   e1\!\mp | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 31" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 31" opus = "Sing this like a folk song: relaxed, with the tune clear and the accompaniment never louder than the tune.  This piece uses dotted quarters: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 4/4 \key a \minor \tempo "Andante" 4 = 98 \mark \default a4-.\mf r4 e4-. r4 | % 1
+\score { \header { piece = "No. 31" opus = "Sing this like a folk song: relaxed, with the tune clear and the accompaniment never louder than the tune.  This piece uses dotted quarters: count them carefully before you play." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key a \minor \tempo "Andante" 4 = 98 \mark \default a4-.\mf r4 e4-. r4 | % 1
   a4-. r4 e4-. r4 | % 2
   d4-. r4 a4-. r4 | % 3
   d4-. r4 a4-. r4 | % 4
@@ -1203,9 +1203,9 @@
   g1-- \breathe | % 30
   gis1--^\markup { \italic "rit." } | % 31
   a1--\!\mp | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 32" opus = "Open with a big, proud brass sound, answer softly, and bring everyone together for the grand finish: accent the first note of each bar." } \new Staff { \clef bass \compressMMRests \time 4/4 \key ees \major \tempo "Moderato" 2 = 50 \mark \default ees4\f ees4 ees2 | % 1
+\score { \header { piece = "No. 32" opus = "Open with a big, proud brass sound, answer softly, and bring everyone together for the grand finish: accent the first note of each bar." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key ees \major \tempo "Moderato" 2 = 50 \mark \default ees4\f ees4 ees2 | % 1
   d2 d2 | % 2
   aes4 aes4 aes2 \breathe | % 3
   ees2 ees2 | % 4
@@ -1240,11 +1240,11 @@
   f4-. r4 aes4-. r4 | % 30
   d4-.^\markup { \italic "rit." } r4 f4-. r4 | % 31
   ees4-.\!\mp r4 bes4-. r4 | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 33" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 33" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  This piece uses dotted quarters: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 4/4 \key aes \major \tempo "Adagio" 4 = 76 \mark \default aes1--\p | % 1
+\score { \header { piece = "No. 33" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  This piece uses dotted quarters: count them carefully before you play." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key aes \major \tempo "Adagio" 4 = 76 \mark \default aes1--\p | % 1
   ees1-- \breathe | % 2
   f1-- | % 3
   ees1-- \breathe | % 4
@@ -1279,9 +1279,9 @@
   aes2-- ees2-- \breathe | % 30
   ees2--^\markup { \italic "rit." } bes2-- | % 31
   aes2--\!\mp ees2-- | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 34" opus = "Feel one big beat to the bar: a light first beat, then two soft ones.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests \time 3/4 \key d \minor \tempo "Moderato waltz" 4 = 132 \mark \default d4--\mp r2 | % 1
+\score { \header { piece = "No. 34" opus = "Feel one big beat to the bar: a light first beat, then two soft ones.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests { \time 3/4 \key d \minor \tempo "Moderato waltz" 4 = 132 \mark \default d4--\mp r2 | % 1
   e4-- r2 | % 2
   f4-- r2 | % 3
   d4-- r2 | % 4
@@ -1316,11 +1316,11 @@
   g2. | % 30
   cis2^\markup { \italic "rit." } cis4 | % 31
   d2.\!\mp | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 35" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 35" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses dotted quarters: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 4/4 \key bes \major \tempo "Allegretto" 4 = 96 \mark \default bes1--\mp | % 1
+\score { \header { piece = "No. 35" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses dotted quarters: count them carefully before you play." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key bes \major \tempo "Allegretto" 4 = 96 \mark \default bes1--\mp | % 1
   f1-- | % 2
   bes1-- \breathe | % 3
   ees1-- | % 4
@@ -1355,9 +1355,9 @@
   g2-- \breathe bes2-- | % 30
   f2--^\markup { \italic "rit." } a2-- | % 31
   bes2--\!\mp f2-- | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 36" opus = "Keep it light and bouncy, with a steady pulse and the off-beats placed exactly between the beats." } \new Staff { \clef bass \compressMMRests \time 4/4 \key c \major \tempo "Allegretto" 4 = 106 \mark \default e2--\mf g2-- | % 1
+\score { \header { piece = "No. 36" opus = "Keep it light and bouncy, with a steady pulse and the off-beats placed exactly between the beats." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key c \major \tempo "Allegretto" 4 = 106 \mark \default e2--\mf g2-- | % 1
   f2-- a2-- | % 2
   d2-- a2-- \breathe | % 3
   g2-- d2-- | % 4
@@ -1392,11 +1392,11 @@
   d4-- a4-- a4-- e4-- | % 30
   g4--^\markup { \italic "rit." } d4-- d4-- a4-- \breathe | % 31
   e4--\!\mp g4-- g4-- f4-- | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 37" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 37" opus = "Listen so no one sticks out: the tune should float and everyone else should support.  This piece uses dotted quarters: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 4/4 \key c \minor \tempo "Adagio" 4 = 50 \mark \default ees1--\pp | % 1
+\score { \header { piece = "No. 37" opus = "Listen so no one sticks out: the tune should float and everyone else should support.  This piece uses dotted quarters: count them carefully before you play." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key c \minor \tempo "Adagio" 4 = 50 \mark \default ees1--\pp | % 1
   aes1-- \breathe | % 2
   d1-- | % 3
   g1-- \breathe | % 4
@@ -1431,9 +1431,9 @@
   bes1-- \breathe | % 30
   g1--^\markup { \italic "rit." } | % 31
   ees1--\!\mp | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 38" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests \time 3/4 \key f \minor \tempo "Moderato" 4 = 58 \mark \default f2.--\p | % 1
+\score { \header { piece = "No. 38" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests { \time 3/4 \key f \minor \tempo "Moderato" 4 = 58 \mark \default f2.--\p | % 1
   bes2.-- \breathe | % 2
   ees2.-- | % 3
   aes2.-- \breathe | % 4
@@ -1468,11 +1468,11 @@
   bes4-- f4-- f4-- \breathe | % 30
   e4--^\markup { \italic "rit." } e4-- g4-- | % 31
   aes4--\!\mp aes4-- aes4-- | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 39" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 39" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses dotted quarters: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 4/4 \key f \major \tempo "Moderato" 4 = 94 \mark \default f1--\mp | % 1
+\score { \header { piece = "No. 39" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses dotted quarters: count them carefully before you play." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key f \major \tempo "Moderato" 4 = 94 \mark \default f1--\mp | % 1
   e1-- | % 2
   bes1-- \breathe | % 3
   e1-- | % 4
@@ -1507,9 +1507,9 @@
   bes2-- \breathe f2-- | % 30
   e2--^\markup { \italic "rit." } g2-- | % 31
   a2--\!\mp a2-- | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 40" opus = "Sing every long note with a warm, connected sound, and let the tune pass between sections like a conversation.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests \time 2/2 \key g \minor \tempo "Adagio" 4 = 64 \mark \default g1--\p | % 1
+\score { \header { piece = "No. 40" opus = "Sing every long note with a warm, connected sound, and let the tune pass between sections like a conversation.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests { \time 2/2 \key g \minor \tempo "Adagio" 4 = 64 \mark \default g1--\p | % 1
   fis1-- \breathe | % 2
   g1-- | % 3
   ees1-- \breathe | % 4
@@ -1544,11 +1544,11 @@
   ees4 ees4 ees4 ees4 \breathe | % 30
   d2.^\markup { \italic "rit." } d4 | % 31
   g1\!\mp | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 41" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 41" opus = "Open with a big, proud brass sound, answer softly, and bring everyone together for the grand finish: accent the first note of each bar.  This piece uses syncopation: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 4/4 \key bes \major \tempo "Moderato" 2 = 50 \mark \default bes2\f bes4 bes4 | % 1
+\score { \header { piece = "No. 41" opus = "Open with a big, proud brass sound, answer softly, and bring everyone together for the grand finish: accent the first note of each bar.  This piece uses syncopation: count them carefully before you play." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key bes \major \tempo "Moderato" 2 = 50 \mark \default bes2\f bes4 bes4 | % 1
   bes2 bes2 | % 2
   f2 \breathe f4 f4 | % 3
   f2 f2 | % 4
@@ -1583,9 +1583,9 @@
   ees4-. r4 g4-. r4 | % 30
   a4-.^\markup { \italic "rit." } r4 a4-. r4 | % 31
   bes4-.\!\mp r4 f4-. r4 | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 42" opus = "Shape each phrase: grow toward the middle and settle at the end, and keep your tone even." } \new Staff { \clef bass \compressMMRests \time 4/4 \key c \major \tempo "Andante" 4 = 62 \mark \default e1--\p | % 1
+\score { \header { piece = "No. 42" opus = "Shape each phrase: grow toward the middle and settle at the end, and keep your tone even." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key c \major \tempo "Andante" 4 = 62 \mark \default e1--\p | % 1
   d1-- \breathe | % 2
   g1-- | % 3
   e1-- \breathe | % 4
@@ -1620,11 +1620,11 @@
   d2 d4 d4 \breathe | % 30
   g2.^\markup { \italic "rit." } g4 | % 31
   e1\!\mp | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 43" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 43" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  This piece uses syncopation: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 3/4 \key c \minor \tempo "Andante" 4 = 76 \mark \default ees2.--\p | % 1
+\score { \header { piece = "No. 43" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  This piece uses syncopation: count them carefully before you play." } \new Staff { \clef bass \compressMMRests { \time 3/4 \key c \minor \tempo "Andante" 4 = 76 \mark \default ees2.--\p | % 1
   bes2.-- | % 2
   aes2.-- \breathe | % 3
   g2.-- | % 4
@@ -1659,9 +1659,9 @@
   f4-- aes4-- aes4-- \breathe | % 30
   g4--^\markup { \italic "rit." } d4-- d4-- | % 31
   ees4--\!\mp g4-- g4-- | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 44" opus = "Every beat 1 is the strongest: lean into it, and match your note lengths exactly.  It is in a minor key, so listen for the darker colour and watch for accidentals. Watch for the key change in the second phrase." } \new Staff { \clef bass \compressMMRests \time 4/4 \key f \minor \tempo "Tempo di marcia" 4 = 112 \mark \default f4-.\mf r4 aes4-. r4 | % 1
+\score { \header { piece = "No. 44" opus = "Every beat 1 is the strongest: lean into it, and match your note lengths exactly.  It is in a minor key, so listen for the darker colour and watch for accidentals. Watch for the key change in the second phrase." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key f \minor \tempo "Tempo di marcia" 4 = 112 \mark \default f4-.\mf r4 aes4-. r4 | % 1
   ees4-. r4 bes4-. r4 | % 2
   e4-. r4 g4-. r4 | % 3
   f4-. r4 aes4-. r4 | % 4
@@ -1696,11 +1696,11 @@
   bes4-. r4 f4-. r4 | % 30
   e4-.^\markup { \italic "rit." } r4 g4-. r4 | % 31
   f4-.\!\mp r4 aes4-. r4 | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 45" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 45" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses syncopation: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 2/2 \key f \major \tempo "Moderato" 4 = 98 \mark \default f1--\mp | % 1
+\score { \header { piece = "No. 45" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses syncopation: count them carefully before you play." } \new Staff { \clef bass \compressMMRests { \time 2/2 \key f \major \tempo "Moderato" 4 = 98 \mark \default f1--\mp | % 1
   e1-- | % 2
   d1-- \breathe | % 3
   bes1-- | % 4
@@ -1735,9 +1735,9 @@
   bes2-- \breathe f2-- | % 30
   e2--^\markup { \italic "rit." } g2-- | % 31
   a2--\!\mp a2-- | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 46" opus = "The dotted rhythms bounce: play the short note short and light.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests \time 6/8 \key g \minor \tempo "Allegro" 4. = 68 \mark \default g4.--\mf d4.-- | % 1
+\score { \header { piece = "No. 46" opus = "The dotted rhythms bounce: play the short note short and light.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests { \time 6/8 \key g \minor \tempo "Allegro" 4. = 68 \mark \default g4.--\mf d4.-- | % 1
   f4.-- a4.-- | % 2
   bes4.-- f4.-- | % 3
   ees4.-- g4.-- \breathe | % 4
@@ -1772,11 +1772,11 @@
   f4.-- a4.-- | % 30
   d4.--^\markup { \italic "rit." } a4.-- | % 31
   g4.--\!\mp d4.-- | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 47" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 47" opus = "Play the off-beats lightly so the groove bounces.  This piece uses syncopation: count them carefully before you play. It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests \time 4/4 \key a \minor \tempo "Swing" 4 = 102 \mark \default a4--\mf e4-- e4-- a4-- | % 1
+\score { \header { piece = "No. 47" opus = "Play the off-beats lightly so the groove bounces.  This piece uses syncopation: count them carefully before you play. It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key a \minor \tempo "Swing" 4 = 102 \mark \default a4--\mf e4-- e4-- a4-- | % 1
   g4-- d4-- g4-- a4-- | % 2
   e4-- e4-- g4-- f4-- \breathe | % 3
   g4-- d4-- g4-- a4-- | % 4
@@ -1811,9 +1811,9 @@
   d4-- a4-- d4-- e4-- \breathe | % 30
   gis4--^\markup { \italic "rit." } gis4-- gis4-- a4-- | % 31
   a4--\!\mp e4-- a4-- e4-- | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 48" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance." } \new Staff { \clef bass \compressMMRests \time 4/4 \key ees \major \tempo "Adagio" 4 = 62 \mark \default ees1--\p | % 1
+\score { \header { piece = "No. 48" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key ees \major \tempo "Adagio" 4 = 62 \mark \default ees1--\p | % 1
   ees1-- \breathe | % 2
   aes1-- | % 3
   bes1-- \breathe | % 4
@@ -1848,11 +1848,11 @@
   ees2-- g2-- \breathe | % 30
   bes2--^\markup { \italic "rit." } f2-- | % 31
   ees2--\!\mp bes2-- | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 49" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 49" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses syncopation: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 2/2 \key aes \major \tempo "Allegro" 4 = 100 \mark \default aes1--\mp | % 1
+\score { \header { piece = "No. 49" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses syncopation: count them carefully before you play." } \new Staff { \clef bass \compressMMRests { \time 2/2 \key aes \major \tempo "Allegro" 4 = 100 \mark \default aes1--\mp | % 1
   ees1-- | % 2
   des1-- \breathe | % 3
   ees1-- | % 4
@@ -1887,9 +1887,9 @@
   f2-- \breathe aes2-- | % 30
   ees2--^\markup { \italic "rit." } bes2-- | % 31
   aes2--\!\mp ees2-- | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 50" opus = "Shape each phrase: grow toward the middle and settle at the end, and keep your tone even.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests \time 4/4 \key d \minor \tempo "Moderato" 4 = 64 \mark \default d1--\p | % 1
+\score { \header { piece = "No. 50" opus = "Shape each phrase: grow toward the middle and settle at the end, and keep your tone even.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key d \minor \tempo "Moderato" 4 = 64 \mark \default d1--\p | % 1
   e1-- \breathe | % 2
   a1-- | % 3
   d1-- \breathe | % 4
@@ -1924,11 +1924,11 @@
   g2. \breathe g4 | % 30
   cis2.^\markup { \italic "rit." } cis4 | % 31
   d1\!\mp | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 51" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 51" opus = "Feel two big beats to the bar, each in three: lilting and light, never heavy.  This piece uses sixteenth notes: count them carefully before you play. Watch for the key change in the second phrase." } \new Staff { \clef bass \compressMMRests \time 6/8 \key f \major \tempo "Jig tempo" 4. = 60 \mark \default f4.--\mf c'4.-- | % 1
+\score { \header { piece = "No. 51" opus = "Feel two big beats to the bar, each in three: lilting and light, never heavy.  This piece uses sixteenth notes: count them carefully before you play. Watch for the key change in the second phrase." } \new Staff { \clef bass \compressMMRests { \time 6/8 \key f \major \tempo "Jig tempo" 4. = 60 \mark \default f4.--\mf c'4.-- | % 1
   f4.-- c'4.-- | % 2
   bes4.-- f4.-- | % 3
   g4.-- d4.-- \breathe | % 4
@@ -1963,9 +1963,9 @@
   g4.-- d4.-- | % 30
   e4.--^\markup { \italic "rit." } g4.-- | % 31
   f4.--\!\mp c'4.-- | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 52" opus = "Swing the eighth notes: long, then short, over a relaxed, steady quarter-note pulse.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests \time 4/4 \key g \minor \tempo "Easy swing" 4 = 124 \mark \default g4--\mf bes4-- d4-- a4-- | % 1
+\score { \header { piece = "No. 52" opus = "Swing the eighth notes: long, then short, over a relaxed, steady quarter-note pulse.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key g \minor \tempo "Easy swing" 4 = 124 \mark \default g4--\mf bes4-- d4-- a4-- | % 1
   bes4-- f4-- bes4-- c'4-- | % 2
   f4-- a4-- c'4-- g4-- | % 3
   c'4-- g4-- c'4-- c'4-- \breathe | % 4
@@ -2000,11 +2000,11 @@
   f4-- c'4-- f4-- g4-- | % 30
   d4--^\markup { \italic "rit." } fis4-- a4-- ees4-- \breathe | % 31
   g4--\!\mp d4-- g4-- d4-- | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 53" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 53" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  This piece uses sixteenth notes: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 4/4 \key a \minor \tempo "Moderato" 4 = 72 \mark \default a1--\p | % 1
+\score { \header { piece = "No. 53" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  This piece uses sixteenth notes: count them carefully before you play." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key a \minor \tempo "Moderato" 4 = 72 \mark \default a1--\p | % 1
   d1-- | % 2
   g1-- \breathe | % 3
   c'1-- | % 4
@@ -2039,9 +2039,9 @@
   f2-- \breathe a2-- | % 30
   e2--^\markup { \italic "rit." } b2-- | % 31
   a2--\!\mp e2-- | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 54" opus = "Sing this like a folk song: relaxed, with the tune clear and the accompaniment never louder than the tune.  Watch for the key change in the second phrase." } \new Staff { \clef bass \compressMMRests \time 2/4 \key ees \major \tempo "Allegretto" 4 = 86 \mark \default ees4-.\mf r4 | % 1
+\score { \header { piece = "No. 54" opus = "Sing this like a folk song: relaxed, with the tune clear and the accompaniment never louder than the tune.  Watch for the key change in the second phrase." } \new Staff { \clef bass \compressMMRests { \time 2/4 \key ees \major \tempo "Allegretto" 4 = 86 \mark \default ees4-.\mf r4 | % 1
   c'4-. r4 | % 2
   aes4-. r4 | % 3
   f4-. r4 | % 4
@@ -2076,11 +2076,11 @@
   f2-- | % 30
   bes2--^\markup { \italic "rit." } | % 31
   ees2--\!\mp | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 55" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 55" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses sixteenth notes: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 4/4 \key aes \major \tempo "Allegro" 4 = 82 \mark \default aes1--\mp | % 1
+\score { \header { piece = "No. 55" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses sixteenth notes: count them carefully before you play." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key aes \major \tempo "Allegro" 4 = 82 \mark \default aes1--\mp | % 1
   f1-- | % 2
   ees1-- \breathe | % 3
   des'1-- | % 4
@@ -2115,9 +2115,9 @@
   des'2-- aes2-- | % 30
   ees2--^\markup { \italic "rit." } bes2-- \breathe | % 31
   aes2--\!\mp ees2-- | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 56" opus = "Shape each phrase: grow toward the middle and settle at the end, and keep your tone even.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests \time 2/2 \key d \minor \tempo "Moderato" 4 = 60 \mark \default d1--\p | % 1
+\score { \header { piece = "No. 56" opus = "Shape each phrase: grow toward the middle and settle at the end, and keep your tone even.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests { \time 2/2 \key d \minor \tempo "Moderato" 4 = 60 \mark \default d1--\p | % 1
   g1-- \breathe | % 2
   g1-- | % 3
   d1-- \breathe | % 4
@@ -2152,11 +2152,11 @@
   bes4 bes2. \breathe | % 30
   a2.^\markup { \italic "rit." } a4 | % 31
   d1\!\mp | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 57" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 57" opus = "Play the short notes short and the accented notes strong, and keep the tempo steady: the drums set the pace.  This piece uses sixteenth notes: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 2/2 \key bes \major \tempo "March" 4 = 114 \mark \default bes4-.\mf r4 f4-. r4 | % 1
+\score { \header { piece = "No. 57" opus = "Play the short notes short and the accented notes strong, and keep the tempo steady: the drums set the pace.  This piece uses sixteenth notes: count them carefully before you play." } \new Staff { \clef bass \compressMMRests { \time 2/2 \key bes \major \tempo "March" 4 = 114 \mark \default bes4-.\mf r4 f4-. r4 | % 1
   f4-. r4 c'4-. r4 | % 2
   f4-. r4 c'4-. r4 | % 3
   ees4-. r4 bes4-. r4 | % 4
@@ -2191,9 +2191,9 @@
   c'4-. r4 g4-. r4 | % 30
   a4-.^\markup { \italic "rit." } r4 c'4-. r4 | % 31
   bes4-.\!\mp r4 f4-. r4 | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 58" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance." } \new Staff { \clef bass \compressMMRests \time 3/4 \key c \major \tempo "Andante" 4 = 62 \mark \default c'2.--\p | % 1
+\score { \header { piece = "No. 58" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance." } \new Staff { \clef bass \compressMMRests { \time 3/4 \key c \major \tempo "Andante" 4 = 62 \mark \default c'2.--\p | % 1
   g2.-- | % 2
   a2.-- \breathe | % 3
   e2.-- | % 4
@@ -2228,11 +2228,11 @@
   c'4-- g4-- g4-- \breathe | % 30
   g4--^\markup { \italic "rit." } b4-- d4-- | % 31
   c'4--\!\mp g4-- g4-- | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 59" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 59" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses sixteenth notes: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 4/4 \key c \minor \tempo "Allegretto" 4 = 80 \mark \default c'1--\mp | % 1
+\score { \header { piece = "No. 59" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses sixteenth notes: count them carefully before you play." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key c \minor \tempo "Allegretto" 4 = 80 \mark \default c'1--\mp | % 1
   f1-- | % 2
   bes1-- \breathe | % 3
   g1-- | % 4
@@ -2267,9 +2267,9 @@
   f2-- \breathe c'2-- | % 30
   b2--^\markup { \italic "rit." } d2-- | % 31
   c'2--\!\mp g2-- | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 60" opus = "Swing the eighth notes: long, then short, over a relaxed, steady quarter-note pulse.  It is in a minor key, so listen for the darker colour and watch for accidentals. Watch for the key change in the second phrase." } \new Staff { \clef bass \compressMMRests \time 4/4 \key f \minor \tempo "Medium swing" 4 = 106 \mark \default f4--\mf aes4-- c'4-- g4-- | % 1
+\score { \header { piece = "No. 60" opus = "Swing the eighth notes: long, then short, over a relaxed, steady quarter-note pulse.  It is in a minor key, so listen for the darker colour and watch for accidentals. Watch for the key change in the second phrase." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key f \minor \tempo "Medium swing" 4 = 106 \mark \default f4--\mf aes4-- c'4-- g4-- | % 1
   c'4-- g4-- c'4-- des'4-- | % 2
   c'4-- e4-- g4-- des'4-- | % 3
   des'4-- aes4-- des'4-- des'4-- \breathe | % 4
@@ -2304,11 +2304,11 @@
   ees4-- bes4-- ees4-- f4-- | % 30
   e4--^\markup { \italic "rit." } e4-- g4-- f4-- | % 31
   f4--\!\mp c'4-- f4-- c'4-- | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 61" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 61" opus = "The dotted rhythms bounce: play the short note short and light.  This piece uses dotted-eighth and sixteenth rhythms: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 6/8 \key aes \major \tempo "Allegro" 4. = 70 \mark \default aes4.--\mf ees4.-- | % 1
+\score { \header { piece = "No. 61" opus = "The dotted rhythms bounce: play the short note short and light.  This piece uses dotted-eighth and sixteenth rhythms: count them carefully before you play." } \new Staff { \clef bass \compressMMRests { \time 6/8 \key aes \major \tempo "Allegro" 4. = 70 \mark \default aes4.--\mf ees4.-- | % 1
   ees4.-- bes4.-- | % 2
   aes4.-- ees4.-- | % 3
   bes4.-- f4.-- | % 4
@@ -2343,9 +2343,9 @@
   bes4.-- f4.-- \breathe | % 30
   g4.--^\markup { \italic "rit." } bes4.-- | % 31
   aes4.--\!\mp ees4.-- | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 62" opus = "Keep the accompaniment short and soft so the tune floats on top.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests \time 3/4 \key c \minor \tempo "Tempo di valse" 4 = 108 \mark \default c'4--\mp r2 | % 1
+\score { \header { piece = "No. 62" opus = "Keep the accompaniment short and soft so the tune floats on top.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests { \time 3/4 \key c \minor \tempo "Tempo di valse" 4 = 108 \mark \default c'4--\mp r2 | % 1
   ees4-- r2 | % 2
   bes4-- r2 | % 3
   d4-- r2 | % 4
@@ -2380,11 +2380,11 @@
   f2. | % 30
   b2^\markup { \italic "rit." } b4 | % 31
   c'2.\!\mp | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 63" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 63" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  This piece uses dotted-eighth and sixteenth rhythms: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 3/4 \key bes \major \tempo "Adagio" 4 = 60 \mark \default bes2.--\p | % 1
+\score { \header { piece = "No. 63" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  This piece uses dotted-eighth and sixteenth rhythms: count them carefully before you play." } \new Staff { \clef bass \compressMMRests { \time 3/4 \key bes \major \tempo "Adagio" 4 = 60 \mark \default bes2.--\p | % 1
   g2.-- | % 2
   ees2.-- \breathe | % 3
   f2.-- | % 4
@@ -2419,9 +2419,9 @@
   g4-- d4-- d4-- \breathe | % 30
   f4--^\markup { \italic "rit." } a4-- c'4-- | % 31
   bes4--\!\mp f4-- f4-- | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 64" opus = "Lock your notes to the rhythm section and keep the anticipations on the 'and' of 2 and 4 light and short.  Watch for the key change in the second phrase." } \new Staff { \clef bass \compressMMRests \time 4/4 \key c \major \tempo "Bossa nova" 4 = 104 \mark \default c'4.--\mf g8-. c'4.-- c'8-. | % 1
+\score { \header { piece = "No. 64" opus = "Lock your notes to the rhythm section and keep the anticipations on the 'and' of 2 and 4 light and short.  Watch for the key change in the second phrase." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key c \major \tempo "Bossa nova" 4 = 104 \mark \default c'4.--\mf g8-. c'4.-- c'8-. | % 1
   c'4.-- g8-. c'4-- c'4-- | % 2
   g4.-- d8-. g4.-- a8-. | % 3
   c'4.-- g8-. c'4-- c'4-- \breathe | % 4
@@ -2456,11 +2456,11 @@
   d4.-- a8-. d4-- e4-- | % 30
   b4.--^\markup { \italic "rit." } d8-. b4.-- c'8-. | % 31
   c'4.--\!\mp g8-. c'4-- c'4-- | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 65" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 65" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses dotted-eighth and sixteenth rhythms: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 2/2 \key g \minor \tempo "Allegretto" 4 = 98 \mark \default g1--\mp | % 1
+\score { \header { piece = "No. 65" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses dotted-eighth and sixteenth rhythms: count them carefully before you play." } \new Staff { \clef bass \compressMMRests { \time 2/2 \key g \minor \tempo "Allegretto" 4 = 98 \mark \default g1--\mp | % 1
   a1-- | % 2
   g1-- | % 3
   d1-- \breathe | % 4
@@ -2495,9 +2495,9 @@
   c'2-- g2-- | % 30
   fis2--^\markup { \italic "rit." } a2-- \breathe | % 31
   g2--\!\mp d2-- | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 66" opus = "Play the off-beats lightly so the groove bounces.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests \time 4/4 \key a \minor \tempo "Medium swing" 4 = 124 \mark \default a4--\mf c'4-- e4-- b4-- | % 1
+\score { \header { piece = "No. 66" opus = "Play the off-beats lightly so the groove bounces.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key a \minor \tempo "Medium swing" 4 = 124 \mark \default a4--\mf c'4-- e4-- b4-- | % 1
   e4-- b4-- e4-- f4-- | % 2
   a4-- c'4-- e4-- b4-- | % 3
   d4-- a4-- d4-- e4-- \breathe | % 4
@@ -2532,11 +2532,11 @@
   g4-- d4-- g4-- a4-- | % 30
   gis4--^\markup { \italic "rit." } gis4-- b4-- a4-- \breathe | % 31
   a4--\!\mp e4-- a4-- e4-- | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 67" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 67" opus = "Every beat 1 is the strongest: lean into it, and match your note lengths exactly.  This piece uses dotted-eighth and sixteenth rhythms: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 2/4 \key f \major \tempo "Alla marcia" 4 = 100 \mark \default f8-.\mf r8 c'8-. r8 | % 1
+\score { \header { piece = "No. 67" opus = "Every beat 1 is the strongest: lean into it, and match your note lengths exactly.  This piece uses dotted-eighth and sixteenth rhythms: count them carefully before you play." } \new Staff { \clef bass \compressMMRests { \time 2/4 \key f \major \tempo "Alla marcia" 4 = 100 \mark \default f8-.\mf r8 c'8-. r8 | % 1
   f8-. r8 c'8-. r8 | % 2
   e8-. r8 g8-. r8 | % 3
   f8-. r8 c'8-. r8 | % 4
@@ -2571,9 +2571,9 @@
   g8-. r8 d8-. r8 | % 30
   c'8-.^\markup { \italic "rit." } r8 g8-. r8 | % 31
   f8-.\!\mp r8 c'8-. r8 | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 68" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance." } \new Staff { \clef bass \compressMMRests \time 4/4 \key g \major \tempo "Moderato" 4 = 64 \mark \default g1--\p | % 1
+\score { \header { piece = "No. 68" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key g \major \tempo "Moderato" 4 = 64 \mark \default g1--\p | % 1
   c'1-- \breathe | % 2
   e1-- | % 3
   d1-- \breathe | % 4
@@ -2608,11 +2608,11 @@
   e2-- \breathe g2-- | % 30
   d2--^\markup { \italic "rit." } a2-- | % 31
   g2--\!\mp d2-- | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 69" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 69" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses dotted-eighth and sixteenth rhythms: count them carefully before you play." } \new Staff { \clef bass \compressMMRests \time 2/2 \key e \minor \tempo "Moderato" 4 = 100 \mark \default g1--\mp | % 1
+\score { \header { piece = "No. 69" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  This piece uses dotted-eighth and sixteenth rhythms: count them carefully before you play." } \new Staff { \clef bass \compressMMRests { \time 2/2 \key e \minor \tempo "Moderato" 4 = 100 \mark \default g1--\mp | % 1
   a1-- | % 2
   d1-- | % 3
   b1-- \breathe | % 4
@@ -2647,9 +2647,9 @@
   a2-- e2-- | % 30
   b2--^\markup { \italic "rit." } fis2-- \breathe | % 31
   e2--\!\mp b2-- | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 70" opus = "Feel one big beat to the bar: a light first beat, then two soft ones.  Watch for the key change in the second phrase." } \new Staff { \clef bass \compressMMRests \time 3/4 \key ees \major \tempo "Moderato waltz" 4 = 116 \mark \default ees4--\mp r2 | % 1
+\score { \header { piece = "No. 70" opus = "Feel one big beat to the bar: a light first beat, then two soft ones.  Watch for the key change in the second phrase." } \new Staff { \clef bass \compressMMRests { \time 3/4 \key ees \major \tempo "Moderato waltz" 4 = 116 \mark \default ees4--\mp r2 | % 1
   bes4-- r2 | % 2
   f4-- r2 | % 3
   c'4-- r2 | % 4
@@ -2684,11 +2684,11 @@
   f2 \breathe f4 | % 30
   d2^\markup { \italic "rit." } d4 | % 31
   ees2.\!\mp | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 71" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 71" opus = "Lock your notes to the rhythm section and keep the anticipations on the 'and' of 2 and 4 light and short.  Watch for the key change in the second phrase." } \new Staff { \clef bass \compressMMRests \time 4/4 \key g \major \tempo "Rhumba" 4 = 102 \mark \default g4.--\mf d8-. g4.-- a8-. | % 1
+\score { \header { piece = "No. 71" opus = "Lock your notes to the rhythm section and keep the anticipations on the 'and' of 2 and 4 light and short.  Watch for the key change in the second phrase." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key g \major \tempo "Rhumba" 4 = 102 \mark \default g4.--\mf d8-. g4.-- a8-. | % 1
   c'4.-- g8-. c'4-- c'4-- | % 2
   c'4.-- e8-. c'4.-- c'8-. | % 3
   e4.-- b8-. e4-- fis4-- \breathe | % 4
@@ -2723,9 +2723,9 @@
   a4.-- e8-. a4-- b4-- | % 30
   d4.--^\markup { \italic "rit." } a8-. d4.-- e8-. | % 31
   g4.--\!\mp d8-. g4-- a4-- | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 72" opus = "Keep the eighth notes straight and drive with the drums' backbeat on 2 and 4; make the loud sections bigger than the soft ones.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests \time 4/4 \key e \minor \tempo "Driving rock" 4 = 126 \mark \default e8->\mf e8-. e8-. e8-. e8-> e8-. b8-. fis8-. | % 1
+\score { \header { piece = "No. 72" opus = "Keep the eighth notes straight and drive with the drums' backbeat on 2 and 4; make the loud sections bigger than the soft ones.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key e \minor \tempo "Driving rock" 4 = 126 \mark \default e8->\mf e8-. e8-. e8-. e8-> e8-. b8-. fis8-. | % 1
   c'8-> c'8-. c'8-. c'8-. c'8-> g8-. c'8-. c'8-. | % 2
   d8-> d8-. d8-. d8-. d8-> d8-. a8-. e8-. | % 3
   b8-> b8-. b8-. b8-. b8-> fis8-. b8-. c'8-. \breathe | % 4
@@ -2760,11 +2760,11 @@
   d8-> d8-. d8-. d8-. d8-> a8-. d8-. e8-. | % 30
   dis8->^\markup { \italic "rit." } dis8-. dis8-. dis8-. dis8-> dis8-. fis8-. e8-. \breathe | % 31
   e8->\!\mp e8-. e8-. e8-. e8-> b8-. e8-. fis8-. | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 73" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 73" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance." } \new Staff { \clef bass \compressMMRests \time 4/4 \key bes \major \tempo "Andante" 4 = 62 \mark \default bes1--\p | % 1
+\score { \header { piece = "No. 73" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key bes \major \tempo "Andante" 4 = 62 \mark \default bes1--\p | % 1
   f1-- \breathe | % 2
   g1-- | % 3
   d1-- \breathe | % 4
@@ -2799,9 +2799,9 @@
   bes2-- f2-- \breathe | % 30
   f2--^\markup { \italic "rit." } c'2-- | % 31
   bes2--\!\mp f2-- | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 74" opus = "Every beat 1 is the strongest: lean into it, and match your note lengths exactly.  Watch for the key change in the second phrase." } \new Staff { \clef bass \compressMMRests \time 4/4 \key c \major \tempo "Tempo di marcia" 4 = 112 \mark \default c'4-.\mf r4 g4-. r4 | % 1
+\score { \header { piece = "No. 74" opus = "Every beat 1 is the strongest: lean into it, and match your note lengths exactly.  Watch for the key change in the second phrase." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key c \major \tempo "Tempo di marcia" 4 = 112 \mark \default c'4-.\mf r4 g4-. r4 | % 1
   c'4-. r4 g4-. r4 | % 2
   f4-. r4 c'4-. r4 | % 3
   f4-. r4 a4-. r4 | % 4
@@ -2836,11 +2836,11 @@
   d4-. r4 a4-. r4 | % 30
   b4-.^\markup { \italic "rit." } r4 d4-. r4 | % 31
   c'4-.\!\mp r4 g4-. r4 | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 75" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 75" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests \time 4/4 \key g \minor \tempo "Moderato" 4 = 88 \mark \default g1--\mp | % 1
+\score { \header { piece = "No. 75" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key g \minor \tempo "Moderato" 4 = 88 \mark \default g1--\mp | % 1
   c'1-- | % 2
   f1-- \breathe | % 3
   fis1-- | % 4
@@ -2875,9 +2875,9 @@
   c'2-- g2-- | % 30
   d2--^\markup { \italic "rit." } a2-- \breathe | % 31
   g2--\!\mp d2-- | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 76" opus = "Feel one big beat to the bar: a light first beat, then two soft ones.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests \time 3/4 \key a \minor \tempo "Moderato waltz" 4 = 116 \mark \default a4--\mp r2 | % 1
+\score { \header { piece = "No. 76" opus = "Feel one big beat to the bar: a light first beat, then two soft ones.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests { \time 3/4 \key a \minor \tempo "Moderato waltz" 4 = 116 \mark \default a4--\mp r2 | % 1
   b4-- r2 | % 2
   f4-- r2 | % 3
   e4-- r2 | % 4
@@ -2912,11 +2912,11 @@
   d4 d2 \breathe | % 30
   gis2^\markup { \italic "rit." } gis4 | % 31
   a2.\!\mp | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 77" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 77" opus = "Open with a big, proud brass sound, answer softly, and bring everyone together for the grand finish: accent the first note of each bar.  Watch for the key change in the second phrase." } \new Staff { \clef bass \compressMMRests \time 2/2 \key ees \major \tempo "Moderato" 2 = 52 \mark \default ees8\f ees4. ees2 | % 1
+\score { \header { piece = "No. 77" opus = "Open with a big, proud brass sound, answer softly, and bring everyone together for the grand finish: accent the first note of each bar.  Watch for the key change in the second phrase." } \new Staff { \clef bass \compressMMRests { \time 2/2 \key ees \major \tempo "Moderato" 2 = 52 \mark \default ees8\f ees4. ees2 | % 1
   g2 g2 | % 2
   aes8 aes4. aes2 | % 3
   aes2 \breathe aes2 | % 4
@@ -2951,9 +2951,9 @@
   f4-. r4 c'4-. r4 | % 30
   d4-.^\markup { \italic "rit." } r4 f4-. r4 | % 31
   ees4-.\!\mp r4 bes4-. r4 | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 78" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance." } \new Staff { \clef bass \compressMMRests \time 3/4 \key aes \major \tempo "Adagio" 4 = 58 \mark \default aes2.--\p | % 1
+\score { \header { piece = "No. 78" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance." } \new Staff { \clef bass \compressMMRests { \time 3/4 \key aes \major \tempo "Adagio" 4 = 58 \mark \default aes2.--\p | % 1
   des'2.-- | % 2
   f2.-- \breathe | % 3
   ees2.-- | % 4
@@ -2988,11 +2988,11 @@
   f4-- aes4-- aes4-- \breathe | % 30
   ees4--^\markup { \italic "rit." } g4-- bes4-- | % 31
   aes4--\!\mp ees4-- ees4-- | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 79" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 79" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests \time 4/4 \key c \minor \tempo "Allegro" 4 = 90 \mark \default c'1--\mp | % 1
+\score { \header { piece = "No. 79" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key c \minor \tempo "Allegro" 4 = 90 \mark \default c'1--\mp | % 1
   aes1-- | % 2
   aes1-- \breathe | % 3
   g1-- | % 4
@@ -3027,9 +3027,9 @@
   f2-- c'2-- | % 30
   g2--^\markup { \italic "rit." } d2-- \breathe | % 31
   c'2--\!\mp g2-- | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 80" opus = "Keep the eighth notes straight and drive with the drums' backbeat on 2 and 4; make the loud sections bigger than the soft ones.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests \time 4/4 \key d \minor \tempo "Straight eighths" 4 = 126 \mark \default d8->\mf d8-. d8-. d8-. d8-> d8-. a8-. e8-. | % 1
+\score { \header { piece = "No. 80" opus = "Keep the eighth notes straight and drive with the drums' backbeat on 2 and 4; make the loud sections bigger than the soft ones.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key d \minor \tempo "Straight eighths" 4 = 126 \mark \default d8->\mf d8-. d8-. d8-. d8-> d8-. a8-. e8-. | % 1
   a8-> a8-. a8-. a8-. a8-> c'8-. a8-. bes8-. | % 2
   g8-> g8-. g8-. g8-. g8-> g8-. d8-. a8-. | % 3
   g8-> g8-. g8-. g8-. g8-> d8-. g8-. a8-. \breathe | % 4
@@ -3064,11 +3064,11 @@
   bes8-> bes8-. bes8-. bes8-. bes8-> d8-. bes8-. c'8-. | % 30
   a8->^\markup { \italic "rit." } a8-. a8-. a8-. a8-> a8-. e8-. bes8-. \breathe | % 31
   d8->\!\mp d8-. d8-. d8-. d8-> a8-. d8-. e8-. | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 81" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 81" opus = "Every beat 1 is the strongest: lean into it, and match your note lengths exactly.  It is in a minor key, so listen for the darker colour and watch for accidentals. Watch for the key change in the second phrase." } \new Staff { \clef bass \compressMMRests \time 2/2 \key c \minor \tempo "March" 4 = 108 \mark \default c'4-.\mf r4 g4-. r4 | % 1
+\score { \header { piece = "No. 81" opus = "Every beat 1 is the strongest: lean into it, and match your note lengths exactly.  It is in a minor key, so listen for the darker colour and watch for accidentals. Watch for the key change in the second phrase." } \new Staff { \clef bass \compressMMRests { \time 2/2 \key c \minor \tempo "March" 4 = 108 \mark \default c'4-.\mf r4 g4-. r4 | % 1
   c'4-. r4 g4-. r4 | % 2
   aes4-. r4 c'4-. r4 | % 3
   bes4-. r4 f4-. r4 | % 4
@@ -3103,9 +3103,9 @@
   bes4-. r4 f4-. r4 | % 30
   b4-.^\markup { \italic "rit." } r4 d4-. r4 | % 31
   c'4-.\!\mp r4 g4-. r4 | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 82" opus = "Keep it light and bouncy, with a steady pulse and the off-beats placed exactly between the beats.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests \time 4/4 \key d \minor \tempo "Allegro moderato" 4 = 100 \mark \default d2--\mf a2-- | % 1
+\score { \header { piece = "No. 82" opus = "Keep it light and bouncy, with a steady pulse and the off-beats placed exactly between the beats.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key d \minor \tempo "Allegro moderato" 4 = 100 \mark \default d2--\mf a2-- | % 1
   a2-- e2-- | % 2
   bes2-- f2-- | % 3
   g2-- \breathe d2-- | % 4
@@ -3140,11 +3140,11 @@
   bes4-- d4-- d4-- c'4-- | % 30
   a4--^\markup { \italic "rit." } cis'4-- e4-- bes4-- \breathe | % 31
   d4--\!\mp a4-- a4-- e4-- | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 83" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 83" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance." } \new Staff { \clef bass \compressMMRests \time 3/4 \key f \major \tempo "Moderato" 4 = 60 \mark \default f2.--\p | % 1
+\score { \header { piece = "No. 83" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance." } \new Staff { \clef bass \compressMMRests { \time 3/4 \key f \major \tempo "Moderato" 4 = 60 \mark \default f2.--\p | % 1
   bes2.-- | % 2
   d2.-- \breathe | % 3
   c'2.-- | % 4
@@ -3179,9 +3179,9 @@
   bes4-- f4-- f4-- \breathe | % 30
   e4--^\markup { \italic "rit." } e4-- g4-- | % 31
   f4--\!\mp c'4-- c'4-- | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 84" opus = "Open with a big, proud brass sound, answer softly, and bring everyone together for the grand finish: accent the first note of each bar.  Watch for the key change in the second phrase." } \new Staff { \clef bass \compressMMRests \time 2/2 \key d \major \tempo "Maestoso" 2 = 52 \mark \default d2.\f d4 | % 1
+\score { \header { piece = "No. 84" opus = "Open with a big, proud brass sound, answer softly, and bring everyone together for the grand finish: accent the first note of each bar.  Watch for the key change in the second phrase." } \new Staff { \clef bass \compressMMRests { \time 2/2 \key d \major \tempo "Maestoso" 2 = 52 \mark \default d2.\f d4 | % 1
   d4 d4 d2 | % 2
   d2. d4 | % 3
   a4 a4 a2 \breathe | % 4
@@ -3216,11 +3216,11 @@
   e4-. r4 b4-. r4 | % 30
   a4-.^\markup { \italic "rit." } r4 e4-. r4 | % 31
   d4-.\!\mp r4 a4-. r4 | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 85" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 85" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests \time 2/2 \key e \minor \tempo "Allegro" 4 = 92 \mark \default e1--\mp | % 1
+\score { \header { piece = "No. 85" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests { \time 2/2 \key e \minor \tempo "Allegro" 4 = 92 \mark \default e1--\mp | % 1
   d1-- | % 2
   c'1-- \breathe | % 3
   b1-- | % 4
@@ -3255,9 +3255,9 @@
   a2-- e2-- | % 30
   b2--^\markup { \italic "rit." } fis2-- \breathe | % 31
   e2--\!\mp b2-- | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 86" opus = "Lock your notes to the rhythm section and keep the anticipations on the 'and' of 2 and 4 light and short." } \new Staff { \clef bass \compressMMRests \time 4/4 \key bes \major \tempo "Rhumba" 4 = 114 \mark \default bes4.--\mf f8-. bes4.-- c'8-. | % 1
+\score { \header { piece = "No. 86" opus = "Lock your notes to the rhythm section and keep the anticipations on the 'and' of 2 and 4 light and short." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key bes \major \tempo "Rhumba" 4 = 114 \mark \default bes4.--\mf f8-. bes4.-- c'8-. | % 1
   bes4.-- f8-. bes4-- c'4-- | % 2
   f4.-- c'8-. f4.-- g8-. | % 3
   f4.-- c'8-. f4-- g4-- \breathe | % 4
@@ -3292,11 +3292,11 @@
   c'4.-- g8-. c'4-- c'4-- | % 30
   a4.--^\markup { \italic "rit." } c'8-. a4.-- bes8-. | % 31
   bes4.--\!\mp f8-. bes4-- c'4-- | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 87" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 87" opus = "Keep the eighth notes straight and drive with the drums' backbeat on 2 and 4; make the loud sections bigger than the soft ones.  Watch for the key change in the second phrase." } \new Staff { \clef bass \compressMMRests \time 4/4 \key c \major \tempo "Driving rock" 4 = 112 \mark \default c'8->\mf c'8-. c'8-. c'8-. c'8-> c'8-. g8-. c'8-. | % 1
+\score { \header { piece = "No. 87" opus = "Keep the eighth notes straight and drive with the drums' backbeat on 2 and 4; make the loud sections bigger than the soft ones.  Watch for the key change in the second phrase." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key c \major \tempo "Driving rock" 4 = 112 \mark \default c'8->\mf c'8-. c'8-. c'8-. c'8-> c'8-. g8-. c'8-. | % 1
   f8-> f8-. f8-. f8-. f8-> c'8-. f8-. g8-. | % 2
   d8-> d8-. d8-. d8-. d8-> d8-. a8-. e8-. | % 3
   g8-> g8-. g8-. g8-. g8-> d8-. g8-. a8-. \breathe | % 4
@@ -3331,9 +3331,9 @@
   d8-> d8-. d8-. d8-. d8-> a8-. d8-. e8-. | % 30
   b8->^\markup { \italic "rit." } b8-. b8-. b8-. b8-> b8-. d8-. c'8-. | % 31
   c'8->\!\mp c'8-. c'8-. c'8-. c'8-> g8-. c'8-. c'8-. | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 88" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests \time 4/4 \key g \minor \tempo "Andante" 4 = 66 \mark \default g1--\p | % 1
+\score { \header { piece = "No. 88" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key g \minor \tempo "Andante" 4 = 66 \mark \default g1--\p | % 1
   c'1-- | % 2
   a1-- \breathe | % 3
   bes1-- | % 4
@@ -3368,11 +3368,11 @@
   c'2-- \breathe g2-- | % 30
   d2--^\markup { \italic "rit." } a2-- | % 31
   g2--\!\mp d2-- | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 89" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 89" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests \time 2/2 \key b \minor \tempo "Allegretto" 4 = 86 \mark \default b1--\mp | % 1
+\score { \header { piece = "No. 89" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests { \time 2/2 \key b \minor \tempo "Allegretto" 4 = 86 \mark \default b1--\mp | % 1
   g1-- | % 2
   g1-- \breathe | % 3
   fis1-- | % 4
@@ -3407,9 +3407,9 @@
   g2-- b2-- | % 30
   fis2--^\markup { \italic "rit." } cis'2-- \breathe | % 31
   b2--\!\mp fis2-- | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 90" opus = "Short notes, bright sound: do not let the tempo drag.  Watch for the key change in the second phrase." } \new Staff { \clef bass \compressMMRests \time 4/4 \key ees \major \tempo "Allegretto" 4 = 106 \mark \default ees2--\mf bes2-- | % 1
+\score { \header { piece = "No. 90" opus = "Short notes, bright sound: do not let the tempo drag.  Watch for the key change in the second phrase." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key ees \major \tempo "Allegretto" 4 = 106 \mark \default ees2--\mf bes2-- | % 1
   aes2-- ees2-- | % 2
   f2-- c'2-- | % 3
   bes2-- \breathe f2-- | % 4
@@ -3444,11 +3444,11 @@
   f4-- c'4-- c'4-- g4-- | % 30
   bes4--^\markup { \italic "rit." } d4-- f4-- c'4-- | % 31
   ees4--\!\mp bes4-- bes4-- f4-- | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 91" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 91" opus = "Play the short notes short and the accented notes strong, and keep the tempo steady: the drums set the pace.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests \time 2/4 \key e \minor \tempo "Alla marcia" 4 = 106 \mark \default e8-.\mf r8 b8-. r8 | % 1
+\score { \header { piece = "No. 91" opus = "Play the short notes short and the accented notes strong, and keep the tempo steady: the drums set the pace.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests { \time 2/4 \key e \minor \tempo "Alla marcia" 4 = 106 \mark \default e8-.\mf r8 b8-. r8 | % 1
   e8-. r8 b8-. r8 | % 2
   c'8-. r8 g8-. r8 | % 3
   a8-. r8 e8-. r8 | % 4
@@ -3483,9 +3483,9 @@
   c'8-. r8 e8-. r8 | % 30
   b8-.^\markup { \italic "rit." } r8 fis8-. r8 | % 31
   e8-.\!\mp r8 b8-. r8 | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 92" opus = "Short notes, bright sound: do not let the tempo drag.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests \time 4/4 \key a \minor \tempo "Vivace" 4 = 110 \mark \default a2--\mf e2-- | % 1
+\score { \header { piece = "No. 92" opus = "Short notes, bright sound: do not let the tempo drag.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key a \minor \tempo "Vivace" 4 = 110 \mark \default a2--\mf e2-- | % 1
   e2-- b2-- | % 2
   f2-- c'2-- | % 3
   d2-- \breathe a2-- | % 4
@@ -3520,11 +3520,11 @@
   d4-- a4-- a4-- e4-- | % 30
   e4--^\markup { \italic "rit." } gis4-- b4-- f4-- | % 31
   c'4--\!\mp e4-- e4-- c'4-- | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 93" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 93" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance." } \new Staff { \clef bass \compressMMRests \time 4/4 \key f \major \tempo "Adagio" 4 = 62 \mark \default f1--\p | % 1
+\score { \header { piece = "No. 93" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key f \major \tempo "Adagio" 4 = 62 \mark \default f1--\p | % 1
   bes1-- \breathe | % 2
   d1-- | % 3
   c'1-- \breathe | % 4
@@ -3559,9 +3559,9 @@
   d2-- f2-- \breathe | % 30
   c'2--^\markup { \italic "rit." } g2-- | % 31
   f2--\!\mp c'2-- | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 94" opus = "Open with a big, proud brass sound, answer softly, and bring everyone together for the grand finish: accent the first note of each bar.  Watch for the key change in the second phrase." } \new Staff { \clef bass \compressMMRests \time 4/4 \key d \major \tempo "Allegro maestoso" 2 = 50 \mark \default d2.\f d4 | % 1
+\score { \header { piece = "No. 94" opus = "Open with a big, proud brass sound, answer softly, and bring everyone together for the grand finish: accent the first note of each bar.  Watch for the key change in the second phrase." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key d \major \tempo "Allegro maestoso" 2 = 50 \mark \default d2.\f d4 | % 1
   a2 a2 | % 2
   b2. b4 | % 3
   b2 \breathe b2 | % 4
@@ -3596,11 +3596,11 @@
   e4-. r4 b4-. r4 | % 30
   a4-.^\markup { \italic "rit." } r4 e4-. r4 | % 31
   d4-.\!\mp r4 a4-. r4 | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 95" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 95" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests \time 4/4 \key e \minor \tempo "Allegretto" 4 = 84 \mark \default e1--\mp | % 1
+\score { \header { piece = "No. 95" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key e \minor \tempo "Allegretto" 4 = 84 \mark \default e1--\mp | % 1
   c'1-- | % 2
   c'1-- \breathe | % 3
   b1-- | % 4
@@ -3635,9 +3635,9 @@
   a2-- e2-- | % 30
   dis2--^\markup { \italic "rit." } fis2-- \breathe | % 31
   e2--\!\mp b2-- | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 96" opus = "Sing every long note with a warm, connected sound, and let the tune pass between sections like a conversation.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests \time 2/2 \key a \minor \tempo "Andante" 4 = 70 \mark \default a1--\p | % 1
+\score { \header { piece = "No. 96" opus = "Sing every long note with a warm, connected sound, and let the tune pass between sections like a conversation.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests { \time 2/2 \key a \minor \tempo "Andante" 4 = 70 \mark \default a1--\p | % 1
   f1-- | % 2
   a1-- \breathe | % 3
   a1-- | % 4
@@ -3672,11 +3672,11 @@
   d2. d4 | % 30
   e2.^\markup { \italic "rit." } \breathe e4 | % 31
   c'1\!\mp | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 97" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 97" opus = "Lock your notes to the rhythm section and keep the anticipations on the 'and' of 2 and 4 light and short.  Watch for the key change in the second phrase." } \new Staff { \clef bass \compressMMRests \time 4/4 \key f \major \tempo "Bossa nova" 4 = 108 \mark \default f4.--\mf c'8-. f4.-- g8-. | % 1
+\score { \header { piece = "No. 97" opus = "Lock your notes to the rhythm section and keep the anticipations on the 'and' of 2 and 4 light and short.  Watch for the key change in the second phrase." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key f \major \tempo "Bossa nova" 4 = 108 \mark \default f4.--\mf c'8-. f4.-- g8-. | % 1
   f4.-- c'8-. f4-- g4-- | % 2
   f4.-- c'8-. f4.-- g8-. | % 3
   c'4.-- g8-. c'4-- c'4-- \breathe | % 4
@@ -3711,9 +3711,9 @@
   g4.-- d8-. g4-- a4-- | % 30
   e4.--^\markup { \italic "rit." } g8-. e4.-- f8-. | % 31
   f4.--\!\mp c'8-. f4-- g4-- | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 98" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance." } \new Staff { \clef bass \compressMMRests \time 3/4 \key d \major \tempo "Moderato" 4 = 60 \mark \default d2.--\p | % 1
+\score { \header { piece = "No. 98" opus = "A short bass theme repeats four times and every time another layer joins; keep your own line steady and in balance." } \new Staff { \clef bass \compressMMRests { \time 3/4 \key d \major \tempo "Moderato" 4 = 60 \mark \default d2.--\p | % 1
   a2.-- | % 2
   b2.-- \breathe | % 3
   fis2.-- | % 4
@@ -3748,11 +3748,11 @@
   d4-- a4-- a4-- \breathe | % 30
   a4--^\markup { \italic "rit." } cis'4-- e4-- | % 31
   d4--\!\mp a4-- a4-- | % 32
- \bar "|." }
+ \bar "|." } }
  } }
 
 \bookpart {  \header { title = "No. 99" instrument = \markup { String Bass — The Daily Read: Foundation } footer = "Hudson Beat · The Daily Read · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 99" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests \time 4/4 \key e \minor \tempo "Moderato" 4 = 88 \mark \default e1--\mp | % 1
+\score { \header { piece = "No. 99" opus = "The same tune enters again four bars later, so you are always on a different bar from your neighbours: count your entrance.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests { \time 4/4 \key e \minor \tempo "Moderato" 4 = 88 \mark \default e1--\mp | % 1
   c'1-- | % 2
   a1-- \breathe | % 3
   b1-- | % 4
@@ -3787,9 +3787,9 @@
   a2-- e2-- | % 30
   b2--^\markup { \italic "rit." } fis2-- \breathe | % 31
   e2--\!\mp b2-- | % 32
- \bar "|." }
+ \bar "|." } }
  }
-\score { \header { piece = "No. 100" opus = "Play the short notes short and the accented notes strong, and keep the tempo steady: the drums set the pace.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests \time 2/4 \key a \minor \tempo "Alla marcia" 4 = 116 \mark \default a8-.\mf r8 e8-. r8 | % 1
+\score { \header { piece = "No. 100" opus = "Play the short notes short and the accented notes strong, and keep the tempo steady: the drums set the pace.  It is in a minor key, so listen for the darker colour and watch for accidentals." } \new Staff { \clef bass \compressMMRests { \time 2/4 \key a \minor \tempo "Alla marcia" 4 = 116 \mark \default a8-.\mf r8 e8-. r8 | % 1
   a8-. r8 e8-. r8 | % 2
   d8-. r8 a8-. r8 | % 3
   d8-. r8 a8-. r8 | % 4
@@ -3824,5 +3824,5 @@
   b8-. r8 d8-. r8 | % 30
   e8-.^\markup { \italic "rit." } r8 b8-. r8 | % 31
   a8-.\!\mp r8 e8-. r8 | % 32
- \bar "|." }
+ \bar "|." } }
  } }

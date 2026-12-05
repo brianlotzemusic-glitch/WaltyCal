@@ -93,7 +93,7 @@ BD = {48: [[(0, 24), (24, 24)], [(0, 12), (24, 12)], [(0, 24), (24, 12), (36, 12
       36: [[(0, 12)], [(0, 24)], [(0, 12), (24, 12)], [(0, 36)], [(0, 12), (12, 12)], [(0, 18), (18, 18)]],
       24: [[(0, 12)], [(0, 24)], [(0, 12), (12, 12)], [(12, 12)], [(0, 18), (18, 6)], [(0, 6), (6, 6), (12, 12)]]}
 VARY_SN = {"march", "waltz", "drive", "pulse", "walk", "sync", "homo", "half"}
-VARY_BD = {"march", "waltz", "drive", "pulse", "walk", "sync", "homo", "half"}
+VARY_BD = {"march", "waltz", "drive", "pulse", "walk", "sync", "homo", "half", "swing"}
 
 # ------------------------------------------------------------------ rudiment fills: (start tick, [(t, dur, accent, grace, sticking)], roll)
 # stickings follow the standard rudiment charts (starting on the left so that the accent lands on the right hand where possible)

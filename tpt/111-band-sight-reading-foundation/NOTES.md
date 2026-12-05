@@ -24,3 +24,11 @@ Title "The Daily Read" (subtitle "Band Sight-Reading"); cover page is page 1 of 
 - Auxiliary Percussion plays crash cymbals, suspended cymbal, triangle, tambourine, shaker or wood block (the instrument is named above the first note and wherever it changes).
 - Wind, timpani and mallet parts are note-for-note unchanged from the version you approved.
 - Still to listen to: nobody has heard the drum or aux parts; the MIDI renders them with General MIDI drum sounds only.
+
+## Snare drum & bass drum notation (reviewed against published band percussion)
+- Snare on the third space with stems up, bass drum on the bottom space with stems down, both on one five-line staff, as in published band method books; "S.D." and "B.D." are named at the start.
+- Rests are written in both voices and sit inside the staff (snare rests high, bass drum rests low); a rest never straddles the middle of a bar and half rests sit only on beats 1 and 3 (beat 1 in 3/4).
+- Rudiments carry stickings (R/L; small letters for grace notes) instead of printed names; flams and drags are slashed grace notes without slurs; rolls are three-slash stem tremolos.
+- Drums carry no staccato or tenuto marks, the bass drum no accents; only the snare and aux accents remain.
+- Dynamics sit below the staff, clear of the bass drum stems.
+- Not done: multi-bar rests ("8") are not used. LilyPond 2.24 stretched whole systems whenever a rehearsal mark sat on or beside a skipped run of bars, so empty bars are written as single whole rests with their bar numbers.
