@@ -10,7 +10,7 @@
   scoreTitleMarkup = \markup { \column { \vspace #1.5
        \fill-line { \fontsize #6 \fromproperty #'header:piece }
        \vspace #0.2
-       \override #'(line-width . 112) \fontsize #0 \italic \wordwrap-field #'header:opus \vspace #0.6 } }
+       \override #'(line-width . 118) \fontsize #-1 \italic \wordwrap-field #'header:opus \vspace #0.6 } }
   bookTitleMarkup = ##f
   oddHeaderMarkup = \markup { \fill-line { \bold \fromproperty #'header:instrument \fromproperty #'page:page-number-string } }
   evenHeaderMarkup = \markup { \fill-line { \bold \fromproperty #'header:instrument \fromproperty #'page:page-number-string } }

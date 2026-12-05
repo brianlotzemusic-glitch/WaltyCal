@@ -10,7 +10,7 @@
   scoreTitleMarkup = \markup { \column { \vspace #1.5
        \fill-line { \fontsize #6 \fromproperty #'header:piece }
        \vspace #0.2
-       \override #'(line-width . 112) \fontsize #0 \italic \wordwrap-field #'header:opus \vspace #0.6 } }
+       \override #'(line-width . 118) \fontsize #-1 \italic \wordwrap-field #'header:opus \vspace #0.6 } }
   bookTitleMarkup = ##f
   oddHeaderMarkup = \markup { \fill-line { \bold \fromproperty #'header:instrument \fromproperty #'page:page-number-string } }
   evenHeaderMarkup = \markup { \fill-line { \bold \fromproperty #'header:instrument \fromproperty #'page:page-number-string } }
@@ -25,7 +25,7 @@
 \header { tagline = ##f }
 
 \bookpart { \header { title = "No. 1" instrument = \markup { Mallets (bells / xylophone) — Year 1 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 1" opus = "Breathe together and keep every long note full and connected, with a steady half-note pulse. Listen across the band so the chords balance." } \new Staff { \clef treble \compressMMRests \time 4/4 \key bes \major \tempo "Andante" 4 = 72 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 1" opus = "You play the tune with the winds. The bars ring on, so use a clear, even stroke, lift slightly before rests, and shape the phrases with the winds' breathing." } \new Staff { \clef treble \compressMMRests \time 4/4 \key bes \major \tempo "Andante" 4 = 72 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -62,7 +62,7 @@
   bes'1\mf | % 32
  \bar "|." }
  }
-\score { \header { piece = "No. 25" opus = "Feel one beat to the bar: a gentle 'one', then two light pulses. Sing the slower middle section softly, then return to the first tempo." } \new Staff { \clef treble \compressMMRests \time 3/4 \key f \major \tempo "Moderato waltz" 4 = 120 \mark \default a'4\mf c''4 a'4 | % 1
+\score { \header { piece = "No. 25" opus = "Play the tune lightly with one big beat to the bar: a gentle lift on 1, softer notes on 2 and 3. In the slower middle section make each note as smooth as the winds' sound." } \new Staff { \clef treble \compressMMRests \time 3/4 \key f \major \tempo "Moderato waltz" 4 = 120 \mark \default a'4\mf c''4 a'4 | % 1
   c''2 a'4 | % 2
   g'4 bes'4 g'4 | % 3
   a'2. | % 4
@@ -101,7 +101,7 @@
  } }
 
 \bookpart { \header { title = "No. 50" instrument = \markup { Mallets (bells / xylophone) — Year 1 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 50" opus = "Play the eighths short and the accents strong, and keep the march tempo steady. Make the trio smooth and legato, then drive into the finish." } \new Staff { \clef treble \compressMMRests \time 2/4 \key ees \major \tempo "March" 4 = 116 \mark \default ees'8-.\f ees'8-. g'8-. bes'8-. | % 1
+\score { \header { piece = "No. 50" opus = "Play the tune with the flutes: short, bright strokes, with the accents where marked. In the trio use a softer stroke and a smooth, even touch." } \new Staff { \clef treble \compressMMRests \time 2/4 \key ees \major \tempo "March" 4 = 116 \mark \default ees'8-.\f ees'8-. g'8-. bes'8-. | % 1
   ees''4-> bes'4-> | % 2
   bes'8-. bes'8-. d''8-. bes'8-. | % 3
   bes'2-> | % 4
@@ -138,7 +138,7 @@
   ees''2-> | % 32
  \bar "|." }
  }
-\score { \header { piece = "No. 75" opus = "Swing the eighth notes, long then short, over a relaxed, steady quarter-note pulse. Phrase the bridge softly and build into the last section." } \new Staff { \clef treble \compressMMRests \time 4/4 \key c \minor \tempo "Medium swing" 4 = 108 \mark \default c'4\mf^\markup { \italic "swing eighths" } ees'8 f'8 g'2 | % 1
+\score { \header { piece = "No. 75" opus = "Swing your eighth notes exactly with the winds. Use a light stroke and lift the notes on beats 2 and 4 slightly so the groove bounces." } \new Staff { \clef treble \compressMMRests \time 4/4 \key c \minor \tempo "Medium swing" 4 = 108 \mark \default c'4\mf^\markup { \italic "swing eighths" } ees'8 f'8 g'2 | % 1
   g'4 aes'8 g'8 ees'2 | % 2
   f'4 aes'8 c''8 aes'4 f'4 | % 3
   ees'2 g'4 r4 | % 4
@@ -177,7 +177,7 @@
  } }
 
 \bookpart { \header { title = "No. 100" instrument = \markup { Mallets (bells / xylophone) — Year 1 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 100" opus = "The tempo and key change at nearly every rehearsal letter, so read each key signature and tempo mark before you play and keep the beat steady through every change." } \new Staff { \clef treble \compressMMRests \time 6/8 \key f \minor \tempo "Jig tempo" 4. = 84 \mark \default c''4.\mf^\markup { \italic "dancing" } aes'8 f'8 aes'8 | % 1
+\score { \header { piece = "No. 100" opus = "You play the tune in all four sections. Change your stroke with the style: bouncy in the jigs, smooth and ringing in the hymn, bold and accented in the maestoso." } \new Staff { \clef treble \compressMMRests \time 6/8 \key f \minor \tempo "Jig tempo" 4. = 84 \mark \default c''4.\mf^\markup { \italic "dancing" } aes'8 f'8 aes'8 | % 1
   c''8 des''8 c''8 aes'4. | % 2
   bes'4. des''8 bes'8 f'8 | % 3
   aes'4. f'4. | % 4
@@ -216,7 +216,7 @@
  } }
 
 \bookpart { \header { title = "No. 60" instrument = \markup { Mallets (bells / xylophone) — Year 2 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 60" opus = "Lock your eighth notes to the rhythm section and keep the anticipations (the 'and' of 2 and 4) light and short. The last section turns to major, so let it shine." } \new Staff { \clef treble \compressMMRests \time 4/4 \key d \minor \tempo "Latin groove" 4 = 112 \mark \default d'4.\mf^\markup { \italic "light and bouncy" } f'8 a'4 f'4 | % 1
+\score { \header { piece = "No. 60" opus = "Play the tune with a Latin lilt: detach the notes slightly before the syncopations and keep the 'and' of 2 and 4 short and crisp so the rhythm dances." } \new Staff { \clef treble \compressMMRests \time 4/4 \key d \minor \tempo "Latin groove" 4 = 112 \mark \default d'4.\mf^\markup { \italic "light and bouncy" } f'8 a'4 f'4 | % 1
   a'4. bes'8 a'4 f'4 | % 2
   g'4. bes'8 d''4 bes'4 | % 3
   a'4. cis''8 a'2 | % 4
@@ -255,7 +255,7 @@
  } }
 
 \bookpart { \header { title = "No. 80" instrument = \markup { Mallets (bells / xylophone) — Year 3 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 80" opus = "Keep the eighth notes straight and drive with the drums' backbeat on 2 and 4. Play the accents sharply, make the chorus bigger than the verse, and let the key change lift the whole band." } \new Staff { \clef treble \compressMMRests \time 4/4 \key e \minor \tempo "Driving rock" 4 = 126 \mark \default b'4.\mf^\markup { \italic "straight eighths" } g'8 e'4 g'4 | % 1
+\score { \header { piece = "No. 80" opus = "Use a firm stroke on the accents and keep the eighth notes dead straight. Your bright sound cuts through the band, so balance it with the winds." } \new Staff { \clef treble \compressMMRests \time 4/4 \key e \minor \tempo "Driving rock" 4 = 126 \mark \default b'4.\mf^\markup { \italic "straight eighths" } g'8 e'4 g'4 | % 1
   c''4. b'8 g'4 e'4 | % 2
   g'4. b'8 d''4 b'4 | % 3
   d''4. b'8 fis'4 a'4 | % 4
@@ -294,7 +294,7 @@
  } }
 
 \bookpart { \header { title = "No. 100" instrument = \markup { Mallets (bells / xylophone) — Year 4 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 100" opus = "Count 7/8 as 2+2+3 and 5/4 as 3+2, keeping the eighth note constant. Read the new key signature at the finale before you play it." } \new Staff { \clef treble \compressMMRests \time 2,2,3 7/8 \key c \minor \tempo "Driving" 4 = 96 \mark \default c'4\mf^\markup { \italic "2 + 2 + 3" } ees'4 g'4. | % 1
+\score { \header { piece = "No. 100" opus = "In the 7/8 and 5/4 sections you double the melody and feel the group accents. In the finale you play the upper harmony with the band, so listen for the chord rather than the tune." } \new Staff { \clef treble \compressMMRests \time 2,2,3 7/8 \key c \minor \tempo "Driving" 4 = 96 \mark \default c'4\mf^\markup { \italic "2 + 2 + 3" } ees'4 g'4. | % 1
   g'4 f'4 ees'4. | % 2
   f'4 aes'4 c''4. | % 3
   g'4 ees'4 c'4. | % 4

@@ -199,7 +199,7 @@ PARTS_PAPER = r"""
   scoreTitleMarkup = \markup { \column { \vspace #1.5
        \fill-line { \fontsize #6 \fromproperty #'header:piece }
        \vspace #0.2
-       \override #'(line-width . 112) \fontsize #0 \italic \wordwrap-field #'header:opus \vspace #0.6 } }
+       \override #'(line-width . 118) \fontsize #-1 \italic \wordwrap-field #'header:opus \vspace #0.6 } }
   bookTitleMarkup = ##f
   oddHeaderMarkup = \markup { \fill-line { \bold \fromproperty #'header:instrument \fromproperty #'page:page-number-string } }
   evenHeaderMarkup = \markup { \fill-line { \bold \fromproperty #'header:instrument \fromproperty #'page:page-number-string } }
@@ -220,8 +220,10 @@ def _bookpart_header(built, part_title, footer, year=None):
     p = built.piece
     return (f'\\header {{ title = "No. {p.num}" instrument = \\markup {{ {part_title} }} footer = "{esc(footer)}" }}')
 
-def _score_header(built):
-    return f'\\header {{ piece = "No. {built.piece.num}" opus = "{esc(built.piece.blurb)}" }}'
+def _score_header(built, part=None):
+    from perc_notes import note_for
+    txt = note_for(built.piece.year, built.piece.num, part.name, built.piece.blurb) if part else built.piece.blurb
+    return f'\\header {{ piece = "No. {built.piece.num}" opus = "{esc(txt)}" }}'
 
 FOOTER = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music"
 
@@ -250,7 +252,7 @@ def part_ly(builts, assigns, part, year_staff=16, per_page=2):
                 staff = f"\\new DrumStaff \\with {{ \\override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table {BDSTYLE}) \\override Clef.stencil = ##f }} \\drummode {{ \\compressMMRests {music}\n \\bar \"|.\" }}"
             else:
                 staff = f"\\new Staff {{ {clef} \\compressMMRests {music}\n \\bar \"|.\" }}"
-            scores.append(f"\\score {{ {_score_header(pg[0][0]) if False else _score_header(built)} {staff}\n }}")
+            scores.append(f"\\score {{ {_score_header(built, part)} {staff}\n }}")
         y = pg[0][0].piece.year
         s.append(f"\\bookpart {{ {_bookpart_header(pg[0][0], instrument_markup(part.name) + ' — Year ' + str(y), FOOTER)}\n" + "\n".join(scores) + " }\n")
     return "\n".join(s)

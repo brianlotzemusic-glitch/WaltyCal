@@ -49,3 +49,5 @@ runs from the same data, so they cannot disagree.
 - The spec says 21 parts but lists 19 (14 winds/brass, string bass, 4 percussion). I built the 19 listed; the part table is data-driven, so adding two more is a table edit.
 
 - **Styles after famous band repertoire**: the tunes are original and written in the manner of the genres (Sousa-style march, folk-song suite, big-band swing, Latin dance, pop-rock anthem, odd-meter contemporary band music). No melody is quoted from any existing piece, so nothing needs a licence.
+
+- **Percussion focus notes**: the snare, bass drum/cymbals, timpani and mallets books print their own focus note for each example (what that player is for, not how to phrase half notes). The texts are in `tpt/_sightread/perc_notes.py`.

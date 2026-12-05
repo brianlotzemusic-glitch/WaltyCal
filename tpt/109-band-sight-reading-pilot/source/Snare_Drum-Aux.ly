@@ -10,7 +10,7 @@
   scoreTitleMarkup = \markup { \column { \vspace #1.5
        \fill-line { \fontsize #6 \fromproperty #'header:piece }
        \vspace #0.2
-       \override #'(line-width . 112) \fontsize #0 \italic \wordwrap-field #'header:opus \vspace #0.6 } }
+       \override #'(line-width . 118) \fontsize #-1 \italic \wordwrap-field #'header:opus \vspace #0.6 } }
   bookTitleMarkup = ##f
   oddHeaderMarkup = \markup { \fill-line { \bold \fromproperty #'header:instrument \fromproperty #'page:page-number-string } }
   evenHeaderMarkup = \markup { \fill-line { \bold \fromproperty #'header:instrument \fromproperty #'page:page-number-string } }
@@ -25,7 +25,7 @@
 \header { tagline = ##f }
 
 \bookpart { \header { title = "No. 1" instrument = \markup { Snare Drum / Aux — Year 1 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 1" opus = "Breathe together and keep every long note full and connected, with a steady half-note pulse. Listen across the band so the chords balance." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table #'((snare default #f 0) (sidestick cross #f 0))) \override Clef.stencil = ##f } \drummode { \compressMMRests \time 4/4 \tempo "Andante" 4 = 72 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 1" opus = "This is a chorale: you are part of the harmony, not the beat. Keep the sticks close to the head and the sound soft, shape each phrase with the written crescendo, and finish with a full, even roll into the last chord." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table #'((snare default #f 0) (sidestick cross #f 0))) \override Clef.stencil = ##f } \drummode { \compressMMRests \time 4/4 \tempo "Andante" 4 = 72 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -62,7 +62,7 @@
   sn1:32\mf | % 32
  \bar "|." }
  }
-\score { \header { piece = "No. 25" opus = "Feel one beat to the bar: a gentle 'one', then two light pulses. Sing the slower middle section softly, then return to the first tempo." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table #'((snare default #f 0) (sidestick cross #f 0))) \override Clef.stencil = ##f } \drummode { \compressMMRests \time 3/4 \tempo "Moderato waltz" 4 = 120 \mark \default r4 sn4-.\mf sn4-. | % 1
+\score { \header { piece = "No. 25" opus = "Think 'oom-pah-pah': the bass drum has beat 1, so your two soft hits on 2 and 3 must be even, light and exactly on the beat. Add the small pickup at the end of a phrase without hurrying, and in the slow middle section play only the written roll." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table #'((snare default #f 0) (sidestick cross #f 0))) \override Clef.stencil = ##f } \drummode { \compressMMRests \time 3/4 \tempo "Moderato waltz" 4 = 120 \mark \default r4 sn4-.\mf sn4-. | % 1
   r4 sn8-. sn8 sn4-. | % 2
   r4 sn4-. sn4-> | % 3
   r4 sn4-. sn8-> sn8-> | % 4
@@ -101,7 +101,7 @@
  } }
 
 \bookpart { \header { title = "No. 50" instrument = \markup { Snare Drum / Aux — Year 1 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 50" opus = "Play the eighths short and the accents strong, and keep the march tempo steady. Make the trio smooth and legato, then drive into the finish." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table #'((snare default #f 0) (sidestick cross #f 0))) \override Clef.stencil = ##f } \drummode { \compressMMRests \time 2/4 \tempo "March" 4 = 116 \mark \default sn8->\f sn8 sn8-> sn8 | % 1
+\score { \header { piece = "No. 50" opus = "You set the pace for the march. Play crisp, even eighth notes with the accents clearly louder than the rest, and use the fill at the end of each strain to lead into the next. Drop to a light, quiet stroke for the trio, then return to full strength for the last strain." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table #'((snare default #f 0) (sidestick cross #f 0))) \override Clef.stencil = ##f } \drummode { \compressMMRests \time 2/4 \tempo "March" 4 = 116 \mark \default sn8->\f sn8 sn8-> sn8 | % 1
   sn8 sn8 sn4-> | % 2
   sn8-> sn8 sn8 sn8-> | % 3
   sn16 sn16 sn16 sn16 sn16 sn16 sn16 sn16 | % 4
@@ -138,7 +138,7 @@
   sn8 sn8 sn8-> sn8-> | % 32
  \bar "|." }
  }
-\score { \header { piece = "No. 75" opus = "Swing the eighth notes, long then short, over a relaxed, steady quarter-note pulse. Phrase the bridge softly and build into the last section." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table #'((snare default #f 0) (sidestick cross #f 0))) \override Clef.stencil = ##f } \drummode { \compressMMRests \time 4/4 \tempo "Medium swing" 4 = 108 \mark \default r4. sn8-.\mf^\markup { \italic "swing eighths" } r4. sn8-. | % 1
+\score { \header { piece = "No. 75" opus = "Swing your eighth notes (long, short) and play the light comping on the 'and' of 2 and 4 so it floats above the pulse. Keep every hit quiet under the winds. Make the triplet fill at the end of each phrase lead the band into the next one, not interrupt it." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table #'((snare default #f 0) (sidestick cross #f 0))) \override Clef.stencil = ##f } \drummode { \compressMMRests \time 4/4 \tempo "Medium swing" 4 = 108 \mark \default r4. sn8-.\mf^\markup { \italic "swing eighths" } r4. sn8-. | % 1
   r4. sn8-. r8 sn8-. r8 sn8-. | % 2
   r8 sn8-. r8 sn8-. r4 sn8-> r8 | % 3
   r2 \tuplet 3/2 { sn4 sn4 sn4-> } | % 4
@@ -177,7 +177,7 @@
  } }
 
 \bookpart { \header { title = "No. 100" instrument = \markup { Snare Drum / Aux — Year 1 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 100" opus = "The tempo and key change at nearly every rehearsal letter, so read each key signature and tempo mark before you play and keep the beat steady through every change." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table #'((snare default #f 0) (sidestick cross #f 0))) \override Clef.stencil = ##f } \drummode { \compressMMRests \time 6/8 \tempo "Jig tempo" 4. = 84 \mark \default sn8->\mf^\markup { \italic "dancing" } sn8 sn8 sn8-> sn8 sn8 | % 1
+\score { \header { piece = "No. 100" opus = "Four styles in one piece: a bouncy jig (two big beats of three), a quiet hymn, a broad maestoso and a faster jig. Change your touch and tempo feel at each rehearsal letter, and use the fills at the ends of sections to pull the band into the next tempo." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table #'((snare default #f 0) (sidestick cross #f 0))) \override Clef.stencil = ##f } \drummode { \compressMMRests \time 6/8 \tempo "Jig tempo" 4. = 84 \mark \default sn8->\mf^\markup { \italic "dancing" } sn8 sn8 sn8-> sn8 sn8 | % 1
   sn4.-> sn8 sn8 sn8 | % 2
   sn8-> sn8 sn8 sn4.-> | % 3
   sn4.-> sn8 sn8 sn8-> | % 4
@@ -216,7 +216,7 @@
  } }
 
 \bookpart { \header { title = "No. 60" instrument = \markup { Snare Drum / Aux — Year 2 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 60" opus = "Lock your eighth notes to the rhythm section and keep the anticipations (the 'and' of 2 and 4) light and short. The last section turns to major, so let it shine." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table #'((snare default #f 0) (sidestick cross #f 0))) \override Clef.stencil = ##f } \drummode { \compressMMRests \time 4/4 \tempo "Latin groove" 4 = 112 \mark \default ss8\mf^\markup { \italic "light and bouncy" } r4 ss8 r4 ss8 r8 | % 1
+\score { \header { piece = "No. 60" opus = "The cross-stick pattern is the engine of the groove (a 3-2 clave over two bars). Play it quietly, evenly and dead steady, exactly where written. Keep the fills for the ends of phrases and do not let them rush." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table #'((snare default #f 0) (sidestick cross #f 0))) \override Clef.stencil = ##f } \drummode { \compressMMRests \time 4/4 \tempo "Latin groove" 4 = 112 \mark \default ss8\mf^\markup { \italic "light and bouncy" } r4 ss8 r4 ss8 r8 | % 1
   r4 ss8 r8 ss8 r4. | % 2
   ss8 r4 ss8 r4 ss8 r8 | % 3
   r4 ss8 r8 ss8 r4 sn16 sn16-> | % 4
@@ -255,7 +255,7 @@
  } }
 
 \bookpart { \header { title = "No. 80" instrument = \markup { Snare Drum / Aux — Year 3 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 80" opus = "Keep the eighth notes straight and drive with the drums' backbeat on 2 and 4. Play the accents sharply, make the chorus bigger than the verse, and let the key change lift the whole band." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table #'((snare default #f 0) (sidestick cross #f 0))) \override Clef.stencil = ##f } \drummode { \compressMMRests \time 4/4 \tempo "Driving rock" 4 = 126 \mark \default r4 sn4->\mf^\markup { \italic "straight eighths" } r4 sn4-> | % 1
+\score { \header { piece = "No. 80" opus = "This is a backbeat part: the accents on 2 and 4 are the loudest and steadiest thing in the band. Keep the softer notes between them barely audible. Fills must land exactly on the next downbeat, and the chorus should feel bigger than the verse." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table #'((snare default #f 0) (sidestick cross #f 0))) \override Clef.stencil = ##f } \drummode { \compressMMRests \time 4/4 \tempo "Driving rock" 4 = 126 \mark \default r4 sn4->\mf^\markup { \italic "straight eighths" } r4 sn4-> | % 1
   r4 sn4-> r8 sn8-. sn4-> | % 2
   r8 sn8-. sn4-> sn8-. r8 sn4-> | % 3
   r4 sn4-> r4 sn16 sn16 sn16 sn16-> | % 4
@@ -294,7 +294,7 @@
  } }
 
 \bookpart { \header { title = "No. 100" instrument = \markup { Snare Drum / Aux — Year 4 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 100" opus = "Count 7/8 as 2+2+3 and 5/4 as 3+2, keeping the eighth note constant. Read the new key signature at the finale before you play it." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table #'((snare default #f 0) (sidestick cross #f 0))) \override Clef.stencil = ##f } \drummode { \compressMMRests \time 2,2,3 7/8 \tempo "Driving" 4 = 96 \mark \default r4 sn8->\mf^\markup { \italic "2 + 2 + 3" } r2 | % 1
+\score { \header { piece = "No. 100" opus = "The meter changes the feel, not the speed. In 7/8 mark the groups 2+2+3, in 5/4 play almost nothing but the written roll under the lyrical tune, and in the finale play a full march. Keep the eighth note steady through every change, and make the fill before the key change lead the band in." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table #'((snare default #f 0) (sidestick cross #f 0))) \override Clef.stencil = ##f } \drummode { \compressMMRests \time 2,2,3 7/8 \tempo "Driving" 4 = 96 \mark \default r4 sn8->\mf^\markup { \italic "2 + 2 + 3" } r2 | % 1
   r4 sn8-> r8 sn8-> sn8 r8 | % 2
   r4 sn8-> r2 | % 3
   sn8-> r4. sn16 sn16 sn16 sn16 sn16 sn16-> | % 4

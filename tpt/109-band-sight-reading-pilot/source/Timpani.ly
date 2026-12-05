@@ -10,7 +10,7 @@
   scoreTitleMarkup = \markup { \column { \vspace #1.5
        \fill-line { \fontsize #6 \fromproperty #'header:piece }
        \vspace #0.2
-       \override #'(line-width . 112) \fontsize #0 \italic \wordwrap-field #'header:opus \vspace #0.6 } }
+       \override #'(line-width . 118) \fontsize #-1 \italic \wordwrap-field #'header:opus \vspace #0.6 } }
   bookTitleMarkup = ##f
   oddHeaderMarkup = \markup { \fill-line { \bold \fromproperty #'header:instrument \fromproperty #'page:page-number-string } }
   evenHeaderMarkup = \markup { \fill-line { \bold \fromproperty #'header:instrument \fromproperty #'page:page-number-string } }
@@ -25,7 +25,7 @@
 \header { tagline = ##f }
 
 \bookpart { \header { title = "No. 1" instrument = \markup { Timpani — Year 1 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 1" opus = "Breathe together and keep every long note full and connected, with a steady half-note pulse. Listen across the band so the chords balance." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Andante" 4 = 72 \mark \default bes,1--\mp | % 1
+\score { \header { piece = "No. 1" opus = "Tune to the tonic and the dominant of each key. Play long, warm notes on the first beat of a phrase and let them ring: you are the root of the chord, so match the low brass in pitch and length." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Andante" 4 = 72 \mark \default bes,1--\mp | % 1
   R1*4/4 | % 2
   bes,2-- r2 | % 3
   R1*4/4 | % 4
@@ -62,7 +62,7 @@
   bes,1--\mf | % 32
  \bar "|." }
  }
-\score { \header { piece = "No. 25" opus = "Feel one beat to the bar: a gentle 'one', then two light pulses. Sing the slower middle section softly, then return to the first tempo." } \new Staff { \clef bass \compressMMRests \time 3/4 \tempo "Moderato waltz" 4 = 120 \mark \default f,4-.\mf r2 | % 1
+\score { \header { piece = "No. 25" opus = "Support the bass drum on beat 1 with short, tuned strokes (tonic or dominant, whichever fits the chord). In the slow middle section play only the long notes written and let them ring. Check your tuning at each key change." } \new Staff { \clef bass \compressMMRests \time 3/4 \tempo "Moderato waltz" 4 = 120 \mark \default f,4-.\mf r2 | % 1
   f,4-. r2 | % 2
   c4-. r4 c4-. | % 3
   f,4-. r2 | % 4
@@ -101,7 +101,7 @@
  } }
 
 \bookpart { \header { title = "No. 50" instrument = \markup { Timpani — Year 1 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 50" opus = "Play the eighths short and the accents strong, and keep the march tempo steady. Make the trio smooth and legato, then drive into the finish." } \new Staff { \clef bass \compressMMRests \time 2/4 \tempo "March" 4 = 116 \mark \default ees4-.\f ees4-. | % 1
+\score { \header { piece = "No. 50" opus = "Double the bass line with short, dry strokes on 1 and 2, on the tonic or dominant. Damp each note so it does not blur, and re-tune for the trio's new key." } \new Staff { \clef bass \compressMMRests \time 2/4 \tempo "March" 4 = 116 \mark \default ees4-.\f ees4-. | % 1
   ees4.-. ees8-. | % 2
   bes,4-. bes,4-. | % 3
   bes,4-. bes,4-. | % 4
@@ -138,7 +138,7 @@
   ees4-. ees4-. | % 32
  \bar "|." }
  }
-\score { \header { piece = "No. 75" opus = "Swing the eighth notes, long then short, over a relaxed, steady quarter-note pulse. Phrase the bridge softly and build into the last section." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Medium swing" 4 = 108 \mark \default c4-.\mf^\markup { \italic "swing eighths" } r4 c4-. r4 | % 1
+\score { \header { piece = "No. 75" opus = "Keep the timpani soft and short, like a walking bass: tonic or dominant on 1 and 3. Listen to the bass line and match its note length." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Medium swing" 4 = 108 \mark \default c4-.\mf^\markup { \italic "swing eighths" } r4 c4-. r4 | % 1
   c4-. r8 c4-. r4. | % 2
   c4-. r4 c4-. r4 | % 3
   c4-. r4 c4-. r4 | % 4
@@ -177,7 +177,7 @@
  } }
 
 \bookpart { \header { title = "No. 100" instrument = \markup { Timpani — Year 1 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 100" opus = "The tempo and key change at nearly every rehearsal letter, so read each key signature and tempo mark before you play and keep the beat steady through every change." } \new Staff { \clef bass \compressMMRests \time 6/8 \tempo "Jig tempo" 4. = 84 \mark \default f,4.--\mf^\markup { \italic "dancing" } r4. | % 1
+\score { \header { piece = "No. 100" opus = "Retune with the key: the jig, hymn and maestoso are all in different keys, so mark your tuning at each section. Play the jig strokes short, the hymn notes long and warm, and the maestoso strokes broad and firm." } \new Staff { \clef bass \compressMMRests \time 6/8 \tempo "Jig tempo" 4. = 84 \mark \default f,4.--\mf^\markup { \italic "dancing" } r4. | % 1
   f,4.-- r4. | % 2
   f,4.-- f,4.-- | % 3
   f,4.-- r4. | % 4
@@ -216,7 +216,7 @@
  } }
 
 \bookpart { \header { title = "No. 60" instrument = \markup { Timpani — Year 2 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 60" opus = "Lock your eighth notes to the rhythm section and keep the anticipations (the 'and' of 2 and 4) light and short. The last section turns to major, so let it shine." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Latin groove" 4 = 112 \mark \default d,4.--\mf^\markup { \italic "light and bouncy" } d,8-. r2 | % 1
+\score { \header { piece = "No. 60" opus = "Match the bass line's long-short rhythm: a long note on 1 and a short push on the 'and' of 2, tonic or dominant. Keep the strokes dry and warm, never loud." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Latin groove" 4 = 112 \mark \default d,4.--\mf^\markup { \italic "light and bouncy" } d,8-. r2 | % 1
   d,4.-- d,8-. d,4.-- r8 | % 2
   d,4.-- d,8-. r2 | % 3
   a,4.-- a,8-. a,4.-- r8 | % 4
@@ -255,7 +255,7 @@
  } }
 
 \bookpart { \header { title = "No. 80" instrument = \markup { Timpani — Year 3 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 80" opus = "Keep the eighth notes straight and drive with the drums' backbeat on 2 and 4. Play the accents sharply, make the chorus bigger than the verse, and let the key change lift the whole band." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Driving rock" 4 = 126 \mark \default e,4-.\mf^\markup { \italic "straight eighths" } r4 e,4-. r4 | % 1
+\score { \header { piece = "No. 80" opus = "Double the bass line on 1 and 3 with short, tight strokes on the tonic or dominant, like a heavy low drum rather than a classical timpani part. Retune for the key change." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Driving rock" 4 = 126 \mark \default e,4-.\mf^\markup { \italic "straight eighths" } r4 e,4-. r4 | % 1
   e,4-. r4 e,4-. r4 | % 2
   b,4-. r4 b,4-. r4 | % 3
   e,4-. r4 e,4-. r4 | % 4
@@ -294,7 +294,7 @@
  } }
 
 \bookpart { \header { title = "No. 100" instrument = \markup { Timpani — Year 4 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 100" opus = "Count 7/8 as 2+2+3 and 5/4 as 3+2, keeping the eighth note constant. Read the new key signature at the finale before you play it." } \new Staff { \clef bass \compressMMRests \time 2,2,3 7/8 \tempo "Driving" 4 = 96 \mark \default c4->\mf^\markup { \italic "2 + 2 + 3" } c4-> c4-> r8 | % 1
+\score { \header { piece = "No. 100" opus = "Strike the first note of each group in the 7/8 (2+2+3), tuned to the tonic or dominant, and retune for the finale's key before you reach it. Keep the strokes tight in the 7/8 and long and warm in the 5/4." } \new Staff { \clef bass \compressMMRests \time 2,2,3 7/8 \tempo "Driving" 4 = 96 \mark \default c4->\mf^\markup { \italic "2 + 2 + 3" } c4-> c4-> r8 | % 1
   c4-> c4-> c4-> r8 | % 2
   c4-> c4-> c4-> r8 | % 3
   c4-> c4-> c4-> r8 | % 4

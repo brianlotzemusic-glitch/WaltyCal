@@ -10,7 +10,7 @@
   scoreTitleMarkup = \markup { \column { \vspace #1.5
        \fill-line { \fontsize #6 \fromproperty #'header:piece }
        \vspace #0.2
-       \override #'(line-width . 112) \fontsize #0 \italic \wordwrap-field #'header:opus \vspace #0.6 } }
+       \override #'(line-width . 118) \fontsize #-1 \italic \wordwrap-field #'header:opus \vspace #0.6 } }
   bookTitleMarkup = ##f
   oddHeaderMarkup = \markup { \fill-line { \bold \fromproperty #'header:instrument \fromproperty #'page:page-number-string } }
   evenHeaderMarkup = \markup { \fill-line { \bold \fromproperty #'header:instrument \fromproperty #'page:page-number-string } }
@@ -25,7 +25,7 @@
 \header { tagline = ##f }
 
 \bookpart { \header { title = "No. 1" instrument = \markup { Bass Drum / Cymbals — Year 1 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 1" opus = "Breathe together and keep every long note full and connected, with a steady half-note pulse. Listen across the band so the chords balance." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \compressMMRests \time 4/4 \tempo "Andante" 4 = 72 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 1" opus = "You add weight, not rhythm. Play full, round strokes that sound like a low note in the chord, never pushed or short. Count the rests: the crashes come only in the final section, so prepare them and let them ring." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \compressMMRests \time 4/4 \tempo "Andante" 4 = 72 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -62,7 +62,7 @@
   cymc2->\mf r2 | % 32
  \bar "|." }
  }
-\score { \header { piece = "No. 25" opus = "Feel one beat to the bar: a gentle 'one', then two light pulses. Sing the slower middle section softly, then return to the first tempo." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \compressMMRests \time 3/4 \tempo "Moderato waltz" 4 = 120 \mark \default bd4\mf r2 | % 1
+\score { \header { piece = "No. 25" opus = "One round, confident stroke on beat 1 of every bar, then stay out of the way. You rest during the slow middle section: count it, and come back with the crash when the waltz returns." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \compressMMRests \time 3/4 \tempo "Moderato waltz" 4 = 120 \mark \default bd4\mf r2 | % 1
   bd4 r4 bd4-- | % 2
   bd4 r2 | % 3
   bd4 r4 bd4-- | % 4
@@ -101,7 +101,7 @@
  } }
 
 \bookpart { \header { title = "No. 50" instrument = \markup { Bass Drum / Cymbals — Year 1 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 50" opus = "Play the eighths short and the accents strong, and keep the march tempo steady. Make the trio smooth and legato, then drive into the finish." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \compressMMRests \time 2/4 \tempo "March" 4 = 116 \mark \default bd4\f bd4 | % 1
+\score { \header { piece = "No. 50" opus = "Play the two steps of the march, 1 and 2, like footsteps: short, full, exactly together with the tuba. Stay soft in the trio. At each crash, hit the bass drum and cymbals together and let the cymbals ring only as long as the band does." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \compressMMRests \time 2/4 \tempo "March" 4 = 116 \mark \default bd4\f bd4 | % 1
   bd2 | % 2
   bd4 bd4 | % 3
   bd4 bd8 bd8 | % 4
@@ -138,7 +138,7 @@
   <bd cymc>4-> bd8 bd8 | % 32
  \bar "|." }
  }
-\score { \header { piece = "No. 75" opus = "Swing the eighth notes, long then short, over a relaxed, steady quarter-note pulse. Phrase the bridge softly and build into the last section." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \compressMMRests \time 4/4 \tempo "Medium swing" 4 = 108 \mark \default <bd cymr>4\mf^\markup { \italic "swing eighths" } cymr8 cymr8 <bd cymr>4 cymr8 cymr8 | % 1
+\score { \header { piece = "No. 75" opus = "You are the drummer's ride cymbal and bass drum. Play the ride pattern (beats 1, 2, the 'and' of 2, 3, 4, the 'and' of 4) lightly and relaxed, with a soft bass drum underneath. The feel matters far more than the volume." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \compressMMRests \time 4/4 \tempo "Medium swing" 4 = 108 \mark \default <bd cymr>4\mf^\markup { \italic "swing eighths" } cymr8 cymr8 <bd cymr>4 cymr8 cymr8 | % 1
   <bd cymr>4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 2
   <bd cymr>4 cymr8 cymr8 <bd cymr>4 <bd cymr>4 | % 3
   <bd cymr>4 cymr8 cymr8 <bd cymr>4 r4 | % 4
@@ -177,7 +177,7 @@
  } }
 
 \bookpart { \header { title = "No. 100" instrument = \markup { Bass Drum / Cymbals — Year 1 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 100" opus = "The tempo and key change at nearly every rehearsal letter, so read each key signature and tempo mark before you play and keep the beat steady through every change." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \compressMMRests \time 6/8 \tempo "Jig tempo" 4. = 84 \mark \default bd4.\mf^\markup { \italic "dancing" } bd4. | % 1
+\score { \header { piece = "No. 100" opus = "Bass drum plays the two big beats of each jig bar, rests through the hymn except for the written swell, and supplies the weight of the maestoso. Practise the entrances after the long rests so each one lands exactly with the band, and save your biggest crash for the final bars." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \compressMMRests \time 6/8 \tempo "Jig tempo" 4. = 84 \mark \default bd4.\mf^\markup { \italic "dancing" } bd4. | % 1
   bd4. bd8 r8 bd8 | % 2
   bd4. bd4. | % 3
   bd4. bd8 bd8 r8 | % 4
@@ -216,7 +216,7 @@
  } }
 
 \bookpart { \header { title = "No. 60" instrument = \markup { Bass Drum / Cymbals — Year 2 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 60" opus = "Lock your eighth notes to the rhythm section and keep the anticipations (the 'and' of 2 and 4) light and short. The last section turns to major, so let it shine." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \compressMMRests \time 4/4 \tempo "Latin groove" 4 = 112 \mark \default bd4\mf^\markup { \italic "light and bouncy" } r8 <bd cymr>8-- bd4 r8 <bd cymr>8-- | % 1
+\score { \header { piece = "No. 60" opus = "Lock with the bass line: a long stroke on 1, a light push on the 'and' of 2, and the small cymbal touches on the off-beats. Keep it relaxed and let the accents speak softly. Save the crash for the start of the last section." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \compressMMRests \time 4/4 \tempo "Latin groove" 4 = 112 \mark \default bd4\mf^\markup { \italic "light and bouncy" } r8 <bd cymr>8-- bd4 r8 <bd cymr>8-- | % 1
   bd4 r8 <bd cymr>8-- bd4 bd8 cymr8-- | % 2
   bd4 r8 <bd cymr>8-- bd4 r8 <bd cymr>8-- | % 3
   bd4 r8 <bd cymr>8-- bd4 bd8 cymr8-- | % 4
@@ -255,7 +255,7 @@
  } }
 
 \bookpart { \header { title = "No. 80" instrument = \markup { Bass Drum / Cymbals — Year 3 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 80" opus = "Keep the eighth notes straight and drive with the drums' backbeat on 2 and 4. Play the accents sharply, make the chorus bigger than the verse, and let the key change lift the whole band." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \compressMMRests \time 4/4 \tempo "Driving rock" 4 = 126 \mark \default <bd cymr>4\mf^\markup { \italic "straight eighths" } cymr4 <bd cymr>4 cymr4 | % 1
+\score { \header { piece = "No. 80" opus = "Lock the bass drum to the bass line: beats 1 and 3 with the written pushes, and keep the cymbal pulse (quarter notes) steady and even. A crash with the bass drum marks each chorus and the key change." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \compressMMRests \time 4/4 \tempo "Driving rock" 4 = 126 \mark \default <bd cymr>4\mf^\markup { \italic "straight eighths" } cymr4 <bd cymr>4 cymr4 | % 1
   <bd cymr>4 cymr8 bd8 <bd cymr>4 cymr4 | % 2
   <bd cymr>8 bd8 cymr4 <bd cymr>4 <bd cymr>4 | % 3
   <bd cymr>4 cymr4 <bd cymr>8 bd8 cymr4 | % 4
@@ -294,7 +294,7 @@
  } }
 
 \bookpart { \header { title = "No. 100" instrument = \markup { Bass Drum / Cymbals — Year 4 } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 100" opus = "Count 7/8 as 2+2+3 and 5/4 as 3+2, keeping the eighth note constant. Read the new key signature at the finale before you play it." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \compressMMRests \time 2,2,3 7/8 \tempo "Driving" 4 = 96 \mark \default bd4->\mf^\markup { \italic "2 + 2 + 3" } bd4-> bd4-> r8 | % 1
+\score { \header { piece = "No. 100" opus = "In 7/8 the bass drum falls on the first beat of each group (2+2+3); in 5/4 you rest and count 3+2; in the finale you play full marching strokes with the crash on each marked downbeat. Write the groupings above your part before you play." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(-1 1) drumStyleTable = #(alist->hash-table #'((bassdrum default #f -1) (crashcymbal cross #f 1) (ridecymbal cross #f 1))) \override Clef.stencil = ##f } \drummode { \compressMMRests \time 2,2,3 7/8 \tempo "Driving" 4 = 96 \mark \default bd4->\mf^\markup { \italic "2 + 2 + 3" } bd4-> bd4-> r8 | % 1
   bd4-> bd4-> bd4-> r8 | % 2
   bd4-> <bd cymr>8-> r8 bd4-> r8 | % 3
   bd4-> bd4-> bd4-> r8 | % 4
