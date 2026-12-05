@@ -62,34 +62,34 @@
   bes,1--\!\mp | % 32
  \bar "|." }
  }
-\score { \header { piece = "No. 2" opus = "Tune to the tonic and the dominant of each key. Play long, warm notes on the first beat of a phrase and let them ring: you are the root of the chord, so match the low brass in pitch and length." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Moderato" 4 = 88 \mark \default ees1--\mp | % 1
+\score { \header { piece = "No. 2" opus = "Tune to the tonic and the dominant of each key. Play long, warm notes on the first beat of a phrase and let them ring: you are the root of the chord, so match the low brass in pitch and length." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Moderato" 4 = 88 \mark \default ees1--\p | % 1
   R1*4/4 | % 2
   ees1-- | % 3
   R1*4/4 | % 4
   ees1-- | % 5
   R1*4/4 | % 6
-  bes,1-- | % 7
-  ees1-- | % 8
+  ees1-- | % 7
+  bes,1-- | % 8
   \break
-  \mark \default ees1-- | % 9
+  \mark \default ees1--\mp | % 9
   R1*4/4 | % 10
-  bes,1-- | % 11
+  ees1-- | % 11
   R1*4/4 | % 12
   ees1--\< | % 13
   R1*4/4 | % 14
   ees1-- | % 15
   bes,1--\! | % 16
   \break
-  \mark \default ees1--\f | % 17
+  \mark \default ees1--\mf | % 17
   R1*4/4 | % 18
-  bes,1-- | % 19
+  ees1-- | % 19
   R1*4/4 | % 20
-  ees1-- | % 21
+  ees1--\< | % 21
   R1*4/4 | % 22
   ees1-- | % 23
-  bes,1-- | % 24
+  bes,1--\! | % 24
   \break
-  \mark \default ees1-- | % 25
+  \mark \default ees1--\f | % 25
   R1*4/4 | % 26
   ees1-- | % 27
   R1*4/4 | % 28
@@ -101,36 +101,36 @@
  } }
 
 \bookpart { \header { title = "No. 3" instrument = \markup { Timpani — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 3" opus = "Tune to the tonic and the dominant of each key. Play long, warm notes on the first beat of a phrase and let them ring: you are the root of the chord, so match the low brass in pitch and length." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Adagio" 4 = 60 \mark \default f,1--\mp | % 1
+\score { \header { piece = "No. 3" opus = "Tune to the tonic and the dominant of each key. Play long, warm notes on the first beat of a phrase and let them ring: you are the root of the chord, so match the low brass in pitch and length." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Adagio" 4 = 60 \mark \default f,1--\p | % 1
   R1*4/4 | % 2
-  c1-- | % 3
+  f,1-- | % 3
   R1*4/4 | % 4
   f,1-- | % 5
   R1*4/4 | % 6
-  c1-- | % 7
-  f,1-- | % 8
+  f,1-- | % 7
+  c1-- | % 8
   \break
-  \mark \default f,1-- | % 9
+  \mark \default f,1--\mp | % 9
   R1*4/4 | % 10
-  c1-- | % 11
+  f,1-- | % 11
   R1*4/4 | % 12
   f,1--\< | % 13
   R1*4/4 | % 14
   f,1-- | % 15
   c1--\! | % 16
   \break
-  \mark \default f,1--\f | % 17
+  \mark \default f,1--\mf | % 17
   R1*4/4 | % 18
   f,1-- | % 19
   R1*4/4 | % 20
-  f,1-- | % 21
+  f,1--\< | % 21
   R1*4/4 | % 22
   f,1-- | % 23
-  c1-- | % 24
+  c1--\! | % 24
   \break
-  \mark \default f,1-- | % 25
+  \mark \default f,1--\f | % 25
   R1*4/4 | % 26
-  c1-- | % 27
+  f,1-- | % 27
   R1*4/4 | % 28
   f,1--\> | % 29
   R1*4/4 | % 30
@@ -177,16 +177,16 @@
  } }
 
 \bookpart { \header { title = "No. 5" instrument = \markup { Timpani — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 5" opus = "Tune to the tonic and the dominant of each key. Play long, warm notes on the first beat of a phrase and let them ring: you are the root of the chord, so match the low brass in pitch and length." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Moderato" 4 = 92 \mark \default ees1--\mp | % 1
+\score { \header { piece = "No. 5" opus = "Tune to the tonic and the dominant of each key. Play long, warm notes on the first beat of a phrase and let them ring: you are the root of the chord, so match the low brass in pitch and length." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Moderato" 4 = 92 \mark \default ees1--\p | % 1
   R1*4/4 | % 2
-  bes,1-- | % 3
+  ees1-- | % 3
   R1*4/4 | % 4
   ees1-- | % 5
   R1*4/4 | % 6
-  bes,1-- | % 7
-  ees1-- | % 8
+  ees1-- | % 7
+  bes,1-- | % 8
   \break
-  \mark \default ees1-- | % 9
+  \mark \default ees1--\mp | % 9
   R1*4/4 | % 10
   ees1-- | % 11
   R1*4/4 | % 12
@@ -195,16 +195,16 @@
   ees1-- | % 15
   bes,1--\! | % 16
   \break
-  \mark \default ees1--\f | % 17
+  \mark \default ees1--\mf | % 17
   R1*4/4 | % 18
-  bes,1-- | % 19
+  ees1-- | % 19
   R1*4/4 | % 20
-  ees1-- | % 21
+  ees1--\< | % 21
   R1*4/4 | % 22
   ees1-- | % 23
-  bes,1-- | % 24
+  bes,1--\! | % 24
   \break
-  \mark \default ees1-- | % 25
+  \mark \default ees1--\f | % 25
   R1*4/4 | % 26
   ees1-- | % 27
   R1*4/4 | % 28
@@ -214,34 +214,34 @@
   ees1--\!\mp | % 32
  \bar "|." }
  }
-\score { \header { piece = "No. 6" opus = "Tune to the tonic and the dominant of each key. Play long, warm notes on the first beat of a phrase and let them ring: you are the root of the chord, so match the low brass in pitch and length." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Andante" 4 = 76 \mark \default f,1--\mp | % 1
+\score { \header { piece = "No. 6" opus = "Tune to the tonic and the dominant of each key. Play long, warm notes on the first beat of a phrase and let them ring: you are the root of the chord, so match the low brass in pitch and length." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Andante" 4 = 76 \mark \default f,1--\p | % 1
   R1*4/4 | % 2
   f,1-- | % 3
   R1*4/4 | % 4
   f,1-- | % 5
   R1*4/4 | % 6
-  c1-- | % 7
+  f,1-- | % 7
   f,1-- | % 8
   \break
-  \mark \default f,1-- | % 9
+  \mark \default f,1--\mp | % 9
   R1*4/4 | % 10
   f,1-- | % 11
   R1*4/4 | % 12
   f,1--\< | % 13
   R1*4/4 | % 14
   f,1-- | % 15
-  c1--\! | % 16
+  f,1--\! | % 16
   \break
-  \mark \default f,1--\f | % 17
+  \mark \default f,1--\mf | % 17
   R1*4/4 | % 18
   f,1-- | % 19
   R1*4/4 | % 20
-  f,1-- | % 21
+  f,1--\< | % 21
   R1*4/4 | % 22
   f,1-- | % 23
-  c1-- | % 24
+  f,1--\! | % 24
   \break
-  \mark \default f,1-- | % 25
+  \mark \default f,1--\f | % 25
   R1*4/4 | % 26
   f,1-- | % 27
   R1*4/4 | % 28
@@ -290,16 +290,16 @@
   bes,1--\!\mp | % 32
  \bar "|." }
  }
-\score { \header { piece = "No. 8" opus = "Tune to the tonic and the dominant of each key. Play long, warm notes on the first beat of a phrase and let them ring: you are the root of the chord, so match the low brass in pitch and length." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Moderato" 4 = 84 \mark \default f,1--\mp | % 1
+\score { \header { piece = "No. 8" opus = "Tune to the tonic and the dominant of each key. Play long, warm notes on the first beat of a phrase and let them ring: you are the root of the chord, so match the low brass in pitch and length." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Moderato" 4 = 84 \mark \default f,1--\p | % 1
   R1*4/4 | % 2
-  c1-- | % 3
+  f,1-- | % 3
   R1*4/4 | % 4
   f,1-- | % 5
   R1*4/4 | % 6
-  c1-- | % 7
-  f,1-- | % 8
+  f,1-- | % 7
+  c1-- | % 8
   \break
-  \mark \default f,1-- | % 9
+  \mark \default f,1--\mp | % 9
   R1*4/4 | % 10
   f,1-- | % 11
   R1*4/4 | % 12
@@ -308,16 +308,16 @@
   f,1-- | % 15
   c1--\! | % 16
   \break
-  \mark \default f,1--\f | % 17
+  \mark \default f,1--\mf | % 17
   R1*4/4 | % 18
   f,1-- | % 19
   R1*4/4 | % 20
-  f,1-- | % 21
+  f,1--\< | % 21
   R1*4/4 | % 22
   f,1-- | % 23
-  c1-- | % 24
+  c1--\! | % 24
   \break
-  \mark \default f,1-- | % 25
+  \mark \default f,1--\f | % 25
   R1*4/4 | % 26
   f,1-- | % 27
   R1*4/4 | % 28
@@ -329,34 +329,34 @@
  } }
 
 \bookpart { \header { title = "No. 9" instrument = \markup { Timpani — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 9" opus = "Tune to the tonic and the dominant of each key. Play long, warm notes on the first beat of a phrase and let them ring: you are the root of the chord, so match the low brass in pitch and length." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Andante" 4 = 84 \mark \default ees1--\mp | % 1
+\score { \header { piece = "No. 9" opus = "Tune to the tonic and the dominant of each key. Play long, warm notes on the first beat of a phrase and let them ring: you are the root of the chord, so match the low brass in pitch and length." } \new Staff { \clef bass \compressMMRests \time 4/4 \tempo "Andante" 4 = 84 \mark \default ees1--\p | % 1
   R1*4/4 | % 2
   ees1-- | % 3
   R1*4/4 | % 4
   ees1-- | % 5
   R1*4/4 | % 6
-  bes,1-- | % 7
-  ees1-- | % 8
+  ees1-- | % 7
+  bes,1-- | % 8
   \break
-  \mark \default ees1-- | % 9
+  \mark \default ees1--\mp | % 9
   R1*4/4 | % 10
-  bes,1-- | % 11
+  ees1-- | % 11
   R1*4/4 | % 12
   ees1--\< | % 13
   R1*4/4 | % 14
   ees1-- | % 15
   bes,1--\! | % 16
   \break
-  \mark \default ees1--\f | % 17
+  \mark \default ees1--\mf | % 17
   R1*4/4 | % 18
-  bes,1-- | % 19
+  ees1-- | % 19
   R1*4/4 | % 20
-  ees1-- | % 21
+  ees1--\< | % 21
   R1*4/4 | % 22
   ees1-- | % 23
-  bes,1-- | % 24
+  bes,1--\! | % 24
   \break
-  \mark \default ees1-- | % 25
+  \mark \default ees1--\f | % 25
   R1*4/4 | % 26
   ees1-- | % 27
   R1*4/4 | % 28

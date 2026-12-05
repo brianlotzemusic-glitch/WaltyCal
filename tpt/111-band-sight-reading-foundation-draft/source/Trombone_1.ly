@@ -62,46 +62,7 @@
   d1\!\mp | % 32
  \bar "|." }
  }
-\score { \header { piece = "No. 2" opus = "Aim each short note at the long note it leads to, and let the long note sing. The music grows to its loudest point in the third phrase and then settles into the ending: pace your volume." } \new Staff { \clef bass \compressMMRests \time 4/4 \key ees \major \tempo "Moderato" 4 = 88 \mark \default ees2--\mp ees2-- | % 1
-  c2-- c2-- | % 2
-  c2-- \breathe c2-- | % 3
-  d2-- d2-- | % 4
-  ees2-- ees2-- \breathe | % 5
-  ees2-- ees2-- | % 6
-  f2-- f2-- | % 7
-  g2-- \breathe g2-- | % 8
-  \break
-  \mark \default R1*4/4 | % 9
-  R1*4/4 | % 10
-  R1*4/4 | % 11
-  R1*4/4 | % 12
-  R1*4/4 | % 13
-  R1*4/4 | % 14
-  R1*4/4 | % 15
-  R1*4/4 | % 16
-  \break
-  \mark \default ees2--\f g2-- | % 17
-  bes4 bes4 bes2-- | % 18
-  f2-- \breathe f4 f4 | % 19
-  g4 g4 g4 g4 | % 20
-  g1-- \breathe | % 21
-  aes4 aes4 aes4 aes4 | % 22
-  aes4 aes4 f2-- | % 23
-  f2-- \breathe f4 f4 | % 24
-  \break
-  \mark \default ees4 ees4 ees4 ees4 | % 25
-  g4 g4 g2-- \breathe | % 26
-  aes2-- aes4 aes4 | % 27
-  ees4 ees4 ees4 ees4 | % 28
-  ees1--\> \breathe | % 29
-  f2-- aes4 aes4 | % 30
-  f4^\markup { \italic "rit." } f4 f2-- | % 31
-  g2--\!\mp \breathe g4 g4 | % 32
- \bar "|." }
- } }
-
-\bookpart { \header { title = "No. 3" instrument = \markup { Trombone 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 3" opus = "Aim each short note at the long note it leads to, and let the long note sing. Notice how the tune turns upside down in the second phrase, then returns; keep your tone even through the change." } \new Staff { \clef bass \compressMMRests \time 4/4 \key f \major \tempo "Adagio" 4 = 60 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 2" opus = "A short ground bass repeats four times and each time another layer joins in. Listen for it under everything and keep your own line steady and in balance." } \new Staff { \clef bass \compressMMRests \time 4/4 \key ees \major \tempo "Moderato" 4 = 88 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -110,32 +71,71 @@
   R1*4/4 | % 7
   R1*4/4 | % 8
   \break
-  \mark \default d4\mp d4 d2 | % 9
-  c2 \breathe c4 c4 | % 10
-  c4 c4 c2 \breathe | % 11
-  d2 d4 d4 | % 12
-  d4\< d4 d2 \breathe | % 13
-  c4 c4 c2 | % 14
-  c4 c4 c2 \breathe | % 15
-  c1\! | % 16
+  \mark \default r4 ees4-.\mp r4 ees4-. | % 9
+  r4 d4-. r4 d4-. | % 10
+  r4 g4-. r4 g4-. | % 11
+  r4 g4-. r4 g4-. | % 12
+  r4 ees4-.\< r4 ees4-. | % 13
+  r4 ees4-. r4 ees4-. | % 14
+  r4 c4-. r4 c4-. | % 15
+  r4 f4-.\! r4 f4-. | % 16
   \break
-  \mark \default a2--\f \breathe a2-- | % 17
-  g1-- \breathe | % 18
-  f2-- f4 f4 | % 19
-  bes4 bes4 g2-- \breathe | % 20
-  f1-- | % 21
-  f2-- \breathe a4 a4 | % 22
-  bes4 bes4 g2-- \breathe | % 23
-  e2-- e4 e4 | % 24
+  \mark \default ees2\mf d2 | % 17
+  d4 c4 c2 \breathe | % 18
+  c4 c4 d2 | % 19
+  d4 ees4 c2 | % 20
+  c4\< ees4 f2 \breathe | % 21
+  g4 f4 d2 | % 22
+  ees2 g2 | % 23
+  f2\! \breathe ees2 | % 24
   \break
-  \mark \default a4 a4 f4 f4 \breathe | % 25
-  a4 a4 a2-- | % 26
-  a2-- \breathe a4 a4 | % 27
-  a4 a4 a4 a4 \breathe | % 28
-  bes1--\> | % 29
-  g2-- \breathe bes4 bes4 | % 30
-  e4^\markup { \italic "rit." } e4 e2-- \breathe | % 31
-  a2--\!\mp a4 a4 | % 32
+  \mark \default ees1\f | % 25
+  d1 \breathe | % 26
+  ees1 | % 27
+  d1 | % 28
+  c2\> \breathe c2 | % 29
+  ees2 c2 | % 30
+  d2^\markup { \italic "rit." } f4 ees4 \breathe | % 31
+  ees1\!\mp | % 32
+ \bar "|." }
+ } }
+
+\bookpart { \header { title = "No. 3" instrument = \markup { Trombone 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\score { \header { piece = "No. 3" opus = "The same tune enters again four bars later, so you are always playing a different bar from your neighbours. Count your entrance and listen across the band to stay together." } \new Staff { \clef bass \compressMMRests \time 4/4 \key f \major \tempo "Adagio" 4 = 60 \mark \default R1*4/4 | % 1
+  R1*4/4 | % 2
+  R1*4/4 | % 3
+  R1*4/4 | % 4
+  R1*4/4 | % 5
+  R1*4/4 | % 6
+  R1*4/4 | % 7
+  R1*4/4 | % 8
+  \break
+  \mark \default c4\mp c4 e2 | % 9
+  d2 \breathe e4 d4 | % 10
+  d4 f4 e2 \breathe | % 11
+  e1 | % 12
+  c4\< c4 c2 \breathe | % 13
+  d1 | % 14
+  d4 e4 f4 e4 \breathe | % 15
+  e4\! f4 e4 c4 | % 16
+  \break
+  \mark \default c4\mf c4 e2 \breathe | % 17
+  d2 e4 d4 | % 18
+  d4 f4 e2 \breathe | % 19
+  e1 | % 20
+  c4\< c4 c2 \breathe | % 21
+  d1 | % 22
+  d4 e4 f4 e4 \breathe | % 23
+  e4\! f4 e4 c4 | % 24
+  \break
+  \mark \default c4\f c4 e2 \breathe | % 25
+  d2 e4 d4 | % 26
+  d4 f4 e2 \breathe | % 27
+  e1 | % 28
+  c2\> \breathe d2 | % 29
+  d2 c2 \breathe | % 30
+  c2^\markup { \italic "rit." } d4 f4 | % 31
+  f1\!\mp | % 32
  \bar "|." }
  }
 \score { \header { piece = "No. 4" opus = "Play the long notes full and connected and keep the half-note pulse steady. The opening idea comes back in every phrase, so listen for it in the other parts and match its shape." } \new Staff { \clef bass \compressMMRests \time 4/4 \key bes \major \tempo "Andante" 4 = 80 \mark \default f1--\mp | % 1
@@ -177,44 +177,7 @@
  } }
 
 \bookpart { \header { title = "No. 5" instrument = \markup { Trombone 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 5" opus = "Aim each short note at the long note it leads to, and let the long note sing. Hear the same little tune travel through the band, and shape each four-bar phrase with the dynamics." } \new Staff { \clef bass \compressMMRests \time 4/4 \key ees \major \tempo "Moderato" 4 = 92 \mark \default r4 g4-.\mp r4 g4-. | % 1
-  r4 g4-. r4 g4-. | % 2
-  r4 f4-. r4 f4-. | % 3
-  r4 g4-. r4 g4-. | % 4
-  r4 g4-. r4 g4-. | % 5
-  r4 g4-. r4 g4-. | % 6
-  r4 f4-. r4 f4-. | % 7
-  r4 g4-. r4 g4-. | % 8
-  \break
-  \mark \default R1*4/4 | % 9
-  R1*4/4 | % 10
-  R1*4/4 | % 11
-  R1*4/4 | % 12
-  R1*4/4 | % 13
-  R1*4/4 | % 14
-  R1*4/4 | % 15
-  R1*4/4 | % 16
-  \break
-  \mark \default ees2--\f ees2-- | % 17
-  g4 g4 bes2-- | % 18
-  f2-- \breathe f4 f4 | % 19
-  ees4 ees4 g4 g4 | % 20
-  g1-- \breathe | % 21
-  ees4 ees4 ees4 ees4 | % 22
-  aes4 aes4 aes2-- | % 23
-  f2-- \breathe f4 f4 | % 24
-  \break
-  \mark \default ees2-- ees2-- | % 25
-  c2-- c2-- \breathe | % 26
-  c2-- c2-- | % 27
-  d2-- d2-- | % 28
-  g2--\> \breathe g2-- | % 29
-  f2-- f2-- | % 30
-  f2--^\markup { \italic "rit." } f2-- \breathe | % 31
-  g2--\!\mp g2-- | % 32
- \bar "|." }
- }
-\score { \header { piece = "No. 6" opus = "Aim each short note at the long note it leads to, and let the long note sing. The music grows to its loudest point in the third phrase and then settles into the ending: pace your volume." } \new Staff { \clef bass \compressMMRests \time 4/4 \key f \major \tempo "Andante" 4 = 76 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 5" opus = "A short ground bass repeats four times and each time another layer joins in. Listen for it under everything and keep your own line steady and in balance." } \new Staff { \clef bass \compressMMRests \time 4/4 \key ees \major \tempo "Moderato" 4 = 92 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -223,32 +186,69 @@
   R1*4/4 | % 7
   R1*4/4 | % 8
   \break
-  \mark \default f2--\mp a2-- | % 9
-  f4 f4 f2-- \breathe | % 10
-  bes2-- g4 g4 | % 11
-  e4 e4 e4 e4 \breathe | % 12
-  f1--\< | % 13
-  g2-- bes4 bes4 \breathe | % 14
-  bes4 g4 bes2-- | % 15
-  e2--\! e4 e4 \breathe | % 16
+  \mark \default r4 ees4-.\mp r4 ees4-. | % 9
+  r4 ees4-. r4 ees4-. | % 10
+  r4 ees4-. r4 ees4-. | % 11
+  r4 f4-. r4 f4-. | % 12
+  r4 ees4-.\< r4 ees4-. | % 13
+  r4 c4-. r4 c4-. | % 14
+  r4 c4-. r4 c4-. | % 15
+  r4 d4-.\! r4 d4-. | % 16
   \break
-  \mark \default f2--\f a2-- | % 17
-  f4 f4 f2-- \breathe | % 18
-  a2-- f4 f4 | % 19
-  a4 a4 a4 a4 \breathe | % 20
-  bes1-- | % 21
-  bes4 bes4 bes4 bes4 \breathe | % 22
-  bes4 g4 bes2-- | % 23
-  e2-- e4 e4 | % 24
+  \mark \default ees4\mf c4 c2 | % 17
+  c4 c4 d4 ees4 | % 18
+  ees4 g4 f2 \breathe | % 19
+  f4 g4 aes4 bes4 | % 20
+  bes2\< g4 aes4 | % 21
+  aes4 bes4 bes2 \breathe | % 22
+  aes2 g2 | % 23
+  f2\! ees2 | % 24
   \break
-  \mark \default r4 c4-. r4 c4-. | % 25
-  r4 d4-. r4 d4-. | % 26
-  r4 d4-. r4 d4-. | % 27
-  r4 c4-. r4 c4-. | % 28
-  r4 d4-.\> r4 d4-. | % 29
-  r4 d4-. r4 d4-. | % 30
-  r4 c4-.^\markup { \italic "rit." } r4 c4-. | % 31
-  r4 c4-.\!\mp r4 c4-. | % 32
+  \mark \default ees2\f \breathe d2 | % 25
+  c1 | % 26
+  c2 d2 \breathe | % 27
+  d2 ees2 | % 28
+  ees2\> ees2 | % 29
+  ees2 \breathe f2 | % 30
+  f2^\markup { \italic "rit." } ees2 | % 31
+  ees1\!\mp | % 32
+ \bar "|." }
+ }
+\score { \header { piece = "No. 6" opus = "The same tune enters again four bars later, so you are always playing a different bar from your neighbours. Count your entrance and listen across the band to stay together." } \new Staff { \clef bass \compressMMRests \time 4/4 \key f \major \tempo "Andante" 4 = 76 \mark \default R1*4/4 | % 1
+  R1*4/4 | % 2
+  R1*4/4 | % 3
+  R1*4/4 | % 4
+  R1*4/4 | % 5
+  R1*4/4 | % 6
+  R1*4/4 | % 7
+  R1*4/4 | % 8
+  \break
+  \mark \default f4\mp d4 c2 | % 9
+  c4 d4 e4 f4 \breathe | % 10
+  f4 g4 f4 d4 | % 11
+  d1 \breathe | % 12
+  c2\< e2 | % 13
+  e2 d4 e4 \breathe | % 14
+  f1 | % 15
+  f4\! e4 f2 \breathe | % 16
+  \break
+  \mark \default f4\mf d4 c2 | % 17
+  c4 d4 e4 f4 \breathe | % 18
+  f4 g4 f4 d4 | % 19
+  d1 \breathe | % 20
+  c2\< e2 | % 21
+  e2 d4 e4 \breathe | % 22
+  f1 | % 23
+  f4\! e4 f2 \breathe | % 24
+  \break
+  \mark \default f4\f d4 c2 | % 25
+  c4 d4 e4 f4 \breathe | % 26
+  f4 g4 f4 d4 | % 27
+  d1 \breathe | % 28
+  c4\> d4 d4 c4 | % 29
+  d2 e2 \breathe | % 30
+  e2^\markup { \italic "rit." } f2 | % 31
+  f1\!\mp | % 32
  \bar "|." }
  } }
 
@@ -290,46 +290,7 @@
   d1\!\mp | % 32
  \bar "|." }
  }
-\score { \header { piece = "No. 8" opus = "Aim each short note at the long note it leads to, and let the long note sing. The opening idea comes back in every phrase, so listen for it in the other parts and match its shape." } \new Staff { \clef bass \compressMMRests \time 4/4 \key f \major \tempo "Moderato" 4 = 84 \mark \default f2--\mp f2-- | % 1
-  d2-- d2-- | % 2
-  c2-- \breathe c2-- | % 3
-  f2-- f2-- | % 4
-  f2-- f2-- \breathe | % 5
-  g2-- g2-- | % 6
-  g2-- g2-- | % 7
-  f2-- \breathe f2-- | % 8
-  \break
-  \mark \default R1*4/4 | % 9
-  R1*4/4 | % 10
-  R1*4/4 | % 11
-  R1*4/4 | % 12
-  R1*4/4 | % 13
-  R1*4/4 | % 14
-  R1*4/4 | % 15
-  R1*4/4 | % 16
-  \break
-  \mark \default f2--\f a2-- | % 17
-  e4 e4 e2-- | % 18
-  a2-- \breathe f4 f4 | % 19
-  f4 f4 f4 f4 | % 20
-  f1-- \breathe | % 21
-  a4 a4 a4 a4 | % 22
-  bes4 g4 bes2-- | % 23
-  e2-- \breathe e4 e4 | % 24
-  \break
-  \mark \default f4 f4 f4 f4 | % 25
-  f4 f4 f2-- \breathe | % 26
-  bes2-- g4 g4 | % 27
-  g4 g4 e4 e4 | % 28
-  f1--\> \breathe | % 29
-  g2-- g4 bes4 | % 30
-  e4^\markup { \italic "rit." } e4 e2-- | % 31
-  a2--\!\mp \breathe a4 a4 | % 32
- \bar "|." }
- } }
-
-\bookpart { \header { title = "No. 9" instrument = \markup { Trombone 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
-\score { \header { piece = "No. 9" opus = "Aim each short note at the long note it leads to, and let the long note sing. Hear the same little tune travel through the band, and shape each four-bar phrase with the dynamics." } \new Staff { \clef bass \compressMMRests \time 4/4 \key ees \major \tempo "Andante" 4 = 84 \mark \default R1*4/4 | % 1
+\score { \header { piece = "No. 8" opus = "A short ground bass repeats four times and each time another layer joins in. Listen for it under everything and keep your own line steady and in balance." } \new Staff { \clef bass \compressMMRests \time 4/4 \key f \major \tempo "Moderato" 4 = 84 \mark \default R1*4/4 | % 1
   R1*4/4 | % 2
   R1*4/4 | % 3
   R1*4/4 | % 4
@@ -338,32 +299,71 @@
   R1*4/4 | % 7
   R1*4/4 | % 8
   \break
-  \mark \default c4\mp c4 c2 | % 9
-  c1 | % 10
-  f4 f4 f2 \breathe | % 11
-  f1 | % 12
-  ees4\< ees4 ees2 | % 13
-  c4 c4 c2 \breathe | % 14
-  c4 c4 c2 | % 15
-  d1\! | % 16
+  \mark \default r4 f4-.\mp r4 f4-. | % 9
+  r4 f4-. r4 f4-. | % 10
+  r4 f4-. r4 f4-. | % 11
+  r4 c4-. r4 c4-. | % 12
+  r4 c4-.\< r4 c4-. | % 13
+  r4 d4-. r4 d4-. | % 14
+  r4 d4-. r4 d4-. | % 15
+  r4 c4-.\! r4 c4-. | % 16
   \break
-  \mark \default ees2--\f \breathe g2-- | % 17
-  g4 g4 g2-- | % 18
-  g2-- bes4 bes4 \breathe | % 19
-  bes4 bes4 bes4 bes4 | % 20
-  g1-- | % 21
-  aes4 aes4 aes4 aes4 \breathe | % 22
-  aes4 aes4 f2-- | % 23
-  f2-- f4 f4 | % 24
+  \mark \default f2\mf g4 f4 | % 17
+  f2 e2 \breathe | % 18
+  d2 c2 | % 19
+  c2 c4 c4 | % 20
+  c2\< \breathe d2 | % 21
+  d4 c4 c4 d4 | % 22
+  d4 f4 d2 \breathe | % 23
+  e4\! f4 g4 bes4 | % 24
   \break
-  \mark \default ees4 ees4 ees4 ees4 \breathe | % 25
-  g4 g4 g2-- | % 26
-  aes2-- aes4 aes4 | % 27
-  ees4 ees4 ees4 ees4 \breathe | % 28
-  ees1--\> | % 29
-  f2-- aes4 aes4 | % 30
-  f4^\markup { \italic "rit." } f4 f2-- \breathe | % 31
-  g2--\!\mp g4 g4 | % 32
+  \mark \default c1\f | % 25
+  d2 \breathe c2 | % 26
+  d2 e4 c4 | % 27
+  c1 \breathe | % 28
+  c2\> c4 d4 | % 29
+  d2 f2 | % 30
+  e2^\markup { \italic "rit." } \breathe f2 | % 31
+  f1\!\mp | % 32
+ \bar "|." }
+ } }
+
+\bookpart { \header { title = "No. 9" instrument = \markup { Trombone 1 — Band Sight-Reading: Foundation } footer = "Hudson Beat · Band Sight-Reading · licensed for one director's own ensembles · original music" }
+\score { \header { piece = "No. 9" opus = "The same tune enters again four bars later, so you are always playing a different bar from your neighbours. Count your entrance and listen across the band to stay together." } \new Staff { \clef bass \compressMMRests \time 4/4 \key ees \major \tempo "Andante" 4 = 84 \mark \default R1*4/4 | % 1
+  R1*4/4 | % 2
+  R1*4/4 | % 3
+  R1*4/4 | % 4
+  R1*4/4 | % 5
+  R1*4/4 | % 6
+  R1*4/4 | % 7
+  R1*4/4 | % 8
+  \break
+  \mark \default ees2\mp d4 f4 | % 9
+  f4 ees4 c4 c4 | % 10
+  c4 d4 ees2 \breathe | % 11
+  f2 g2 | % 12
+  ees4\< c4 c4 c4 | % 13
+  d2 \breathe ees4 ees4 | % 14
+  ees2 f2 | % 15
+  f1\! \breathe | % 16
+  \break
+  \mark \default ees2\mf d4 f4 | % 17
+  f4 ees4 c4 c4 | % 18
+  c4 d4 ees2 \breathe | % 19
+  f2 g2 | % 20
+  ees4\< c4 c4 c4 | % 21
+  d2 \breathe ees4 ees4 | % 22
+  ees2 f2 | % 23
+  f1\! \breathe | % 24
+  \break
+  \mark \default ees2\f d4 f4 | % 25
+  f4 ees4 c4 c4 | % 26
+  c4 d4 ees2 \breathe | % 27
+  f2 g2 | % 28
+  g2\> aes2 | % 29
+  aes1 \breathe | % 30
+  bes2^\markup { \italic "rit." } g4 f4 | % 31
+  ees1\!\mp | % 32
  \bar "|." }
  }
 \score { \header { piece = "No. 10" opus = "Aim each short note at the long note it leads to, and let the long note sing. The music grows to its loudest point in the third phrase and then settles into the ending: pace your volume." } \new Staff { \clef bass \compressMMRests \time 4/4 \key bes \major \tempo "Moderato" 4 = 96 \mark \default d1--\mp | % 1

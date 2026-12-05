@@ -12,5 +12,8 @@ Textures: oom-pah pulse (bass on 1 and 3, inner voices on 2 and 4), walking quar
 A generated counter-melody moves where the tune holds still (quarters under long notes, longer notes under moving ones, mostly a third or sixth below the tune, never in parallel fifths or octaves with it). The mallets and percussion follow each texture.
 Six orchestration templates are cycled across the ten examples.
 
+**Version 3 (ideas from the scores in the owner's Drive; see IDEAS.md).** Three forms across the ten examples: the motive form (examples 1, 4, 7, 10), a CHACONNE (2, 5, 8: an 8-bar ground bass played by the low instruments alone, then repeated three more times
+with more layers and two tunes that swap roles) and a ROUND (3, 6, 9: an 8-bar tune over a four-chord loop whose second entry starts four bars later).
+
 **Honest limits.** All ten are chorale and folk-song style in 4/4 because that is what Level 1.5 to 1.65 allows (whole, half and quarter notes). Their architecture is the same, so they will feel related; variety grows in later steps (dotted rhythms, 3/4 and 2/4, minor keys, other styles).
 Still not done: imitation and canon (the tune answered by another section a bar or two later), call-and-response inside a phrase, ostinato figures, non-chord (passing) tones in the counter-melody, and rhythmic variety beyond whole, half and quarter notes (Level 1.5 does not allow them yet). Nobody has listened to them yet: please listen to `audio/` and tell me which sound like music and which do not.

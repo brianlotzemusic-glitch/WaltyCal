@@ -65,10 +65,53 @@ def make_piece(n, key, tempo, seed0, level_book="Foundation", why=None, want=14)
         found.sort(key=lambda x: x[0]); return found[0][2], found[0][1]
     raise RuntimeError(f"no passing seed for example {n}: {dict(why.most_common(8))}")
 
+NARROW = {"Bb": (2, 8), "Eb": (-1, 5), "F": (-2, 4)}       # a tune the trombones and euphoniums can also play (about a 9th, from C4 up to Bb4 concert)
+
+def _txt(bars): return " | ".join("r:w" if b is None else bar_text(b) for b in bars)
+
+def make_form_piece(n, key, tempo, kind, seed0, level_book="Foundation", why=None):
+    from collections import Counter
+    from forms import chaconne, roundform
+    why = Counter() if why is None else why
+    reg, lo, hi = KEYS[key]; nlo, nhi = NARROW[key]
+    for seed in range(seed0, seed0 + 300):
+        try:
+            if kind == "chaconne":
+                d = chaconne(seed, lo, hi); d2 = chaconne(seed, nlo, nhi)          # slow tune over the full range, counter-tune in the narrow range
+                mels = [None, d["mel"][1], d["mel"][1], d2["mel"][3]]; ctrs = [None, None, d2["ctr"][2], d2["ctr"][3]]; chs = d["chords"]
+                mels = [[None] * 8 if m is None else m for m in mels]; ctrs = [[None] * 8 if c is None else c for c in ctrs]
+                styles = [("half", "bassonly", False), ("pulse", "tutti_n", False), ("walk", "tutti", True), ("sync", "tutti_r", True)]
+            else:
+                d = roundform(seed, nlo, nhi); chs = [d["chords"][i * 8:(i + 1) * 8] for i in range(4)]
+                mels = [d["mel"][i * 8:(i + 1) * 8] for i in range(4)]; ctrs = [[None if b is None else b for b in d["ctr"][i * 8:(i + 1) * 8]] for i in range(4)]
+                styles = [("half", "woods", True), ("pulse", "tutti", True), ("walk", "brass_r", True), ("sync", "tutti_r", True)]
+        except Exception as e: why["compose:" + str(e)[:40]] += 1; continue
+        secs = []
+        for p in range(4):
+            style, plan, _ = styles[p]
+            perc = [dict(tp=True), dict(tp=True, sdp=True, bdp=True), dict(tp=True, sdp=True, bdp=True, crash=[1]), dict(tp=True, sdp=True, bdp=True, crash=[8])][p]
+            dyn = [{1: "p"}, {1: "mp"}, {1: "mf"}, {1: "f", 8: "mp"}][p]; hp = [[], [(5, 8, "cresc")], [(5, 8, "cresc")], [(5, 8, "dim")]][p]
+            secs.append(Section("ABCD"[p], key, "4/4", 8, reg, _txt(mels[p]), " | ".join(chs[p]), style=style, plan=plan, ctr=_txt(ctrs[p]) if any(c is not None for c in ctrs[p]) else None,
+                                tempo=(tempo[0], tempo[1], "q") if p == 0 else None, dyn=dyn, hairpins=hp, perc=perc, text={7: "rit."} if p == 3 else {}))
+        blurb = ("A short ground bass repeats four times and each time another layer joins in. Listen for it under everything and keep your own line steady and in balance."
+                 if kind == "chaconne" else "The same tune enters again four bars later, so you are always playing a different bar from your neighbours. Count your entrance and listen across the band to stay together.")
+        piece = Piece(n, 1, f"Foundation {n}", kind, secs, PLANS, blurb=blurb, level=level_of(level_book, n), book=level_book)
+        try:
+            b = build(piece); asg, errs = assign_all(b)
+            if errs: why["assign:" + errs[0][:80]] += 1; continue
+            bads = [(nm, x[:1]) for nm, x in run_all(b, asg) if x]
+            if bads: why["check:" + bads[0][0] + " " + str(bads[0][1])[:80]] += 1; continue
+        except Exception as e: why["build:" + str(e)[:60]] += 1; continue
+        return piece, seed
+    raise RuntimeError(f"no passing seed for {kind} {n}: {dict(why.most_common(6))}")
+
+FORMS = ["motif", "chaconne", "round", "motif", "chaconne", "round", "motif", "chaconne", "round", "motif"]
+
 def step1():
     order = ["Bb", "Eb", "F", "Bb", "Eb", "F", "Bb", "F", "Eb", "Bb"]; out = []; used = set(); seed0 = 0
     for n in range(1, 11):
-        piece, seed = make_piece(n, order[n - 1], TEMPI[n - 1], seed0)
+        kind = FORMS[n - 1]
+        piece, seed = make_piece(n, order[n - 1], TEMPI[n - 1], seed0) if kind == 'motif' else make_form_piece(n, order[n - 1], TEMPI[n - 1], kind, 7 * n)
         out.append(piece); seed0 = seed0 + 120
     return out
 

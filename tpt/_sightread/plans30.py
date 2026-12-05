@@ -67,3 +67,5 @@ def _noctr(plan):
     return d
 for _k, _base in (("tutti", TUTTI_C), ("woods", WOODS_C), ("brass", BRASS_C)):
     FOUNDATION_PLANS[_k + "_n"] = _noctr(_base); FOUNDATION_PLANS[_k + "_r_n"] = rotated(_noctr(_base), 1)
+
+FOUNDATION_PLANS["bassonly"] = build({"Bassoon": [None, "bass"], "Trombone": [None, None, "bass"]}, dict(Bari="bass", Tuba="bass", Bass="bass", Mallets="mal"))
