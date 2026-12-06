@@ -1,19 +1,12 @@
 {
-  "ran_at": "2026-12-06T20:17:02.928Z",
-  "published": [
-    {
-      "item": "119-music-theory-practice-set",
-      "url": "https://www.teacherspayteachers.com/Product/Music-Theory-Worksheets-Intervals-Scales-Key-And-Time-Signatures-Gr-5-8-18657025"
-    }
-  ],
+  "ran_at": "2026-12-06T22:59:50.490Z",
+  "published": [],
   "failed": [],
   "needs_login": false,
   "paused": false,
-  "pending_before": [
-    "119-music-theory-practice-set"
-  ],
+  "pending_before": [],
   "reupload": {
-    "ran_at": "2026-12-06T20:37:58.226Z",
+    "ran_at": "2026-12-06T22:59:50.640Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -29,6 +22,5 @@
     ],
     "unverified": []
   },
-  "duplicate_check": "200 product links read, 0 duplicate title(s)",
   "ok": true
 }
