@@ -1,2 +1,0 @@
-Concept (Logic kit): one vinyl record with a plain icy-blue label and one pair of headphones (no instrument drawn on purpose: the 1 Dec rule). Made with gpt_image_2_5 (first run on 2.5, new simpler-prompt brief).
-Credits: 3 images at 0.75 (2.25). Picked variant 1 (clean headphones, no fused shapes). Rejected: variant 2 (fine, kept as backup), variant 3 (black blob inside the right ear cup). The subject came out smaller than the 15% margin rule needed, so it was trimmed and enlarged to fill about 80% of the canvas (no redraw). Crowding: none of the 3 were crowded.

@@ -126,7 +126,7 @@ Format: `- [ ] title (grades; what's in it; price; season)`. Tick when released.
 - [x] Kwanzaa Celebration Groove: layered hand-drum polyrhythms in Step Sequencer; cultural notes sourced in QA.md ($8; late December)
 - [x] New Year, New Sound: design 3 synth patches from an initialised preset ($8; January)
 - [x] Voices of Change: spoken word over a music bed, using the student's own words or a public-domain text (not Dr. King's speeches, which are copyrighted) ($8; MLK Day, list early January)
-- [ ] 12-Bar Blues in Logic Pro: a Black History Month genre study; form, shuffle feel, call and response ($9; February, list in January)
+- [!] HELD 118-12-bar-blues-logic (QA rejected twice, 6 Dec 2026; built and inspected content is otherwise APPROVED; ONLY remaining required fix: on page 10 the fact rows are still not in date order, Handy's 1873 birth row follows the '1890s-1900s' row; move it first in gen.py, rebuild, gen.py --check, validate, refresh PREVIEW and ZIP, then Visual inspector on page 10 and the touched images; the Visual inspector has not yet run on this build) 12-Bar Blues in Logic Pro: a Black History Month genre study; form, shuffle feel, call and response ($9; February, list in January)
 - [ ] Valentine's Lo-Fi Love Song: seventh chords and a ii–V–I, with a short written dedication ($8; February, list in January)
 - [ ] Heartbeat: a Valentine's piece built on a heartbeat kick with tempo and automation changes ($8; February)
 - [ ] Lunar New Year Pentatonic Beat: pentatonic melody writing over a modern beat ($8; late January)

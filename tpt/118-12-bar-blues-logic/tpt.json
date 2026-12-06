@@ -1,0 +1,41 @@
+{
+  "price": "9.00",
+  "license_price": "9.00",
+  "tax_code": "Other Digital Goods - No Physical Media",
+  "grades": [
+    "9th-grade",
+    "10th-grade",
+    "11th-grade",
+    "12th-grade"
+  ],
+  "subjects": [
+    "Music",
+    "Music Composition",
+    "Computer Science - Technology"
+  ],
+  "tags": [
+    "Black History Month",
+    "Winter",
+    "Project-based Learning",
+    "Projects",
+    "Career and Technical Education",
+    "Activities"
+  ],
+  "formats": [
+    "PDF"
+  ],
+  "pages": 45,
+  "zip_contents": [
+    "12-bar-blues-logic-project.pdf",
+    "12-bar-blues-logic-project-intro-deck.pptx",
+    "12-bar-blues-logic-project-intro-deck.pdf"
+  ],
+  "files": {
+    "product": "12-bar-blues-logic-project.zip",
+    "preview": "12-bar-blues-logic-project-PREVIEW.pdf",
+    "thumb1": "cover.png",
+    "thumb2": "preview-1.png",
+    "thumb3": "preview-2.png",
+    "thumb4": "preview-3.png"
+  }
+}
