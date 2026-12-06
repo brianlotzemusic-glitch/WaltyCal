@@ -89,7 +89,7 @@ Format: `- [ ] title (grades; what's in it; price; season)`. Tick when released.
 - [x] Treble Clef Note Reading Worksheets: lines and spaces, write the note names, mnemonics, 25 pages, keys (grades 2–5; $4.50; evergreen)
 - [x] Bass Clef Note Reading Worksheets: lines and spaces, write the note names, mnemonics, 25 pages, keys (grades 3–8; $4.50; evergreen)
 - [x] Missing Beats Worksheets: fill in the missing note or rest to complete each measure, 2/4, 3/4 and 4/4, keys (grades 3–6; $4; evergreen)
-- [ ] Music Theory Practice Set: intervals, scales, key signatures and time signatures, 30 pages with keys (grades 5–8; $5.50; evergreen)
+- [x] Music Theory Practice Set: intervals, scales, key signatures and time signatures, 30 pages with keys (grades 5–8; $5.50; evergreen)
 - [ ] Composer Posters: 12 classroom posters on public-domain composers, dates, facts sourced in QA.md, typographic layouts, no portraits (grades 3–8; $5; evergreen)
 - [ ] Instrument Posters: 20 orchestra and band instrument posters in original line art, range and family labels, student reference sheet (grades 2–8; $5.50; evergreen)
 - [ ] Elements of Music Posters and Anchor Charts: beat, rhythm, melody, harmony, form, timbre, dynamics, tempo, with quiz and key (grades 2–6; $4.50; evergreen)
