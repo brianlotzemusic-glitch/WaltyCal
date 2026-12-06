@@ -1,24 +1,12 @@
 {
-  "ran_at": "2026-12-05T20:15:45.156Z",
-  "published": [
-    {
-      "item": "114-voices-of-change-logic",
-      "url": "https://www.teacherspayteachers.com/Product/Logic-Pro-Spoken-Word-Project-Voice-Eq-Compressor-Ducking-Gr-9-12-18644494"
-    },
-    {
-      "item": "115-bass-clef-note-reading-worksheets",
-      "url": "https://www.teacherspayteachers.com/Product/Bass-Clef-Note-Reading-Worksheets-Lines-And-Spaces-Ledger-Lines-Gr-3-8-18644514"
-    }
-  ],
+  "ran_at": "2026-12-06T06:19:00.044Z",
+  "published": [],
   "failed": [],
   "needs_login": false,
   "paused": false,
-  "pending_before": [
-    "114-voices-of-change-logic",
-    "115-bass-clef-note-reading-worksheets"
-  ],
+  "pending_before": [],
   "reupload": {
-    "ran_at": "2026-12-05T20:20:18.286Z",
+    "ran_at": "2026-12-06T06:19:00.376Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -34,6 +22,5 @@
     ],
     "unverified": []
   },
-  "duplicate_check": "200 product links read, 0 duplicate title(s)",
   "ok": true
 }
