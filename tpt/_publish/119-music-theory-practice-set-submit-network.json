@@ -1,0 +1,43 @@
+{
+  "at": "2026-12-06T20:37:42.220Z",
+  "outcome": "created",
+  "id": "18657025",
+  "ids": [
+    "18657025"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Music-Theory-Worksheets-Intervals-Scales-Key-And-Time-Signatures-Gr-5-8-18657025",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+29.9s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next",
+    "+43.0s POST https://www.teacherspayteachers.com/cdn-cgi/challenge-platform/h/g/jsd/oneshot/8eb8d769d22a/0.62843648267675:1796585717:xvQWlL9b21FnOCGsRvgYwfxbDe2CPVBJS5e6xAVp3bU/a65e170339f0138b",
+    "+43.0s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+43.0s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+43.0s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+43.0s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+43.0s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+43.0s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+43.0s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+43.0s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+43.0s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+43.1s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+43.1s POST https://www.teacherspayteachers.com/graph/graphql"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.4s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+28.9s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+29.9s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+41.9s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Music-Theory-Worksheets-Intervals-Scales-Key-and-Time-Signatures-Gr-5-8-18657025",
+    "+42.8s <- GET 302 https://www.teacherspayteachers.com/cdn-cgi/challenge-platform/scripts/jsd/main.js -> /cdn-cgi/challenge-platform/h/g/scripts/jsd/8eb8d769d22a/main.js?ray=a65e170339f0138b",
+    "+43.1s <- POST 200 https://www.teacherspayteachers.com/cdn-cgi/challenge-platform/h/g/jsd/oneshot/8eb8d769d22a/0.62843648267675:1796585717:",
+    "+43.1s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+43.1s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+43.1s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+43.1s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+43.2s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+43.2s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+43.2s <- POST 200 https://www.teacherspayteachers.com/graph/graphql"
+  ]
+}
