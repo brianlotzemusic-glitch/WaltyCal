@@ -85,7 +85,7 @@ Format: `- [ ] title (grades; what's in it; price; season)`. Tick when released.
 - [x] Rhythm Bingo, Quarter, Eighth and Half Notes: 30 boards, calling cards, clap-and-say key (grades K–3; $4.50; evergreen)
 - [x] Music Jeopardy-Style Review Game: printable game board, 5 categories, 25 question cards, score sheets (grades 3–6; $5; evergreen)
 - [x] Rhythm Reading Worksheets, Level 1: quarter, eighth and half notes, clap, tap and write the counts, 20 pages, keys (grades 1–3; $4.50; evergreen)
-- [ ] Rhythm Reading Worksheets, Level 2: sixteenths, dotted notes and syncopation, count-and-write pages, 20 pages, keys (grades 3–6; $4.50; evergreen)
+- [x] Rhythm Reading Worksheets, Level 2: sixteenths, dotted notes and syncopation, count-and-write pages, 20 pages, keys (grades 3–6; $4.50; evergreen)
 - [x] Treble Clef Note Reading Worksheets: lines and spaces, write the note names, mnemonics, 25 pages, keys (grades 2–5; $4.50; evergreen)
 - [x] Bass Clef Note Reading Worksheets: lines and spaces, write the note names, mnemonics, 25 pages, keys (grades 3–8; $4.50; evergreen)
 - [ ] Missing Beats Worksheets: fill in the missing note or rest to complete each measure, 2/4, 3/4 and 4/4, keys (grades 3–6; $4; evergreen)
