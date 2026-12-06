@@ -1,0 +1,33 @@
+{
+  "price": "5.50",
+  "license_price": "5.50",
+  "tax_code": "Other Digital Goods - No Physical Media",
+  "grades": [
+    "5th-grade",
+    "6th-grade",
+    "7th-grade",
+    "8th-grade"
+  ],
+  "subjects": [
+    "Music"
+  ],
+  "tags": [
+    "Worksheets",
+    "Printables",
+    "Activities",
+    "Assessment",
+    "Homework"
+  ],
+  "formats": [
+    "PDF"
+  ],
+  "pages": 30,
+  "files": {
+    "product": "music-theory-practice-set.pdf",
+    "preview": "music-theory-practice-set-PREVIEW.pdf",
+    "thumb1": "cover.png",
+    "thumb2": "preview-1.png",
+    "thumb3": "preview-2.png",
+    "thumb4": "preview-3.png"
+  }
+}
