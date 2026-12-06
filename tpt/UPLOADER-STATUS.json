@@ -1,12 +1,24 @@
 {
-  "ran_at": "2026-12-06T06:19:00.044Z",
-  "published": [],
+  "ran_at": "2026-12-06T12:15:20.152Z",
+  "published": [
+    {
+      "item": "116-rhythm-reading-worksheets-level-2",
+      "url": "https://www.teacherspayteachers.com/Product/Rhythm-Reading-Worksheets-Level-2-Sixteenth-Dotted-Syncopation-Gr-3-6-18651542"
+    },
+    {
+      "item": "117-missing-beats-worksheets",
+      "url": "https://www.teacherspayteachers.com/Product/Missing-Beats-Worksheets-Complete-The-Measure-With-Notes-And-Rests-Gr-3-6-18651559"
+    }
+  ],
   "failed": [],
   "needs_login": false,
   "paused": false,
-  "pending_before": [],
+  "pending_before": [
+    "116-rhythm-reading-worksheets-level-2",
+    "117-missing-beats-worksheets"
+  ],
   "reupload": {
-    "ran_at": "2026-12-06T06:19:00.376Z",
+    "ran_at": "2026-12-06T12:20:01.214Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -22,5 +34,6 @@
     ],
     "unverified": []
   },
+  "duplicate_check": "200 product links read, 0 duplicate title(s)",
   "ok": true
 }

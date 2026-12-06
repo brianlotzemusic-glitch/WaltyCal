@@ -1,0 +1,28 @@
+{
+  "at": "2026-12-06T12:19:45.096Z",
+  "outcome": "created",
+  "id": "18651559",
+  "ids": [
+    "18651559"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Missing-Beats-Worksheets-Complete-The-Measure-With-Notes-And-Rests-Gr-3-6-18651559",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+8.4s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.5s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+7.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+8.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+12.9s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Missing-Beats-Worksheets-Complete-the-Measure-with-Notes-and-Rests-Gr-3-6-18651559"
+  ]
+}

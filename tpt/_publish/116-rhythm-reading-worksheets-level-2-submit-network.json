@@ -1,0 +1,27 @@
+{
+  "at": "2026-12-06T12:17:27.349Z",
+  "outcome": "created",
+  "id": "18651542",
+  "ids": [
+    "18651542"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Rhythm-Reading-Worksheets-Level-2-Sixteenth-Dotted-Syncopation-Gr-3-6-18651542",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+7.0s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.2s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+7.0s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+11.3s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Rhythm-Reading-Worksheets-Level-2-Sixteenth-Dotted-Syncopation-Gr-3-6-18651542"
+  ]
+}
