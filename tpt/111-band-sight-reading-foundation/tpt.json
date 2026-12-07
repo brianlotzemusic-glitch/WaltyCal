@@ -1,0 +1,39 @@
+{
+  "price": "24.99",
+  "license_price": "24.99",
+  "tax_code": "Other Digital Goods - No Physical Media",
+  "grades": [
+    "6th-grade",
+    "7th-grade",
+    "8th-grade",
+    "9th-grade"
+  ],
+  "subjects": [
+    "Music",
+    "Instrumental Music"
+  ],
+  "tags": [
+    "Workbooks",
+    "Printables",
+    "Activities",
+    "Assessment",
+    "Lessons"
+  ],
+  "formats": [
+    "PDF"
+  ],
+  "pages": 1936,
+  "zip_contents": [
+    "READ-ME-FIRST.pdf",
+    "Full-Score/ (1 PDF)",
+    "Part-Books/ (30 PDFs)"
+  ],
+  "files": {
+    "product": "the-daily-read-band-sight-reading-foundation.zip",
+    "preview": "the-daily-read-band-sight-reading-foundation-PREVIEW.pdf",
+    "thumb1": "cover.png",
+    "thumb2": "preview-1.png",
+    "thumb3": "preview-2.png",
+    "thumb4": "preview-3.png"
+  }
+}

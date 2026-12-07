@@ -30,7 +30,7 @@ def get_set(name):
 
 SETS["foundation100"] = (None, "111-band-sight-reading-foundation")     # all 100 Foundation examples: 1-10 from foundation.py, 11-100 from gen2.py (cached in /tmp/found_*.pkl)
 _get = get_set
-SETS["book1"] = (None, "114-band-sight-reading-book-1")          # all 100 Upper Book 1 examples from gen_up.py (cached in cache/book1.pkl)
+SETS["book1"] = (None, "122-band-sight-reading-book-1")          # all 100 Upper Book 1 examples from gen_up.py (cached in cache/book1.pkl)
 def get_set(name):
     if name == "book1":
         import pickle, os
