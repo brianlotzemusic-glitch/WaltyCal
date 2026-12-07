@@ -1,0 +1,6 @@
+{
+  "at": "2026-12-07T13:11:34.855Z",
+  "release_sha256": "db07d28c80e4b24ffd8ad15105c58e807d17757a42dbaaf843ea7bda4466b2f2",
+  "count": 1,
+  "error": "publish stopped at step \"upload product (composer-posters.pdf)\" (nothing was submitted): not submitted: upload of composer-posters.pdf (product) shown by TpT but its key never filled within 30 min (screenshot tpt/_publish/120-composer-posters-product-timeout.png) Screenshot: tpt/_publish/120-composer-posters-failed.png File inputs on the page: #ItemDigitalProduct name=- (hidden), #ItemDigitalPrevi"
+}

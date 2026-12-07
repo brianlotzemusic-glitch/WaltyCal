@@ -1,12 +1,19 @@
 {
-  "ran_at": "2026-12-06T22:59:50.490Z",
+  "ran_at": "2026-12-07T12:28:51.030Z",
   "published": [],
-  "failed": [],
+  "failed": [
+    {
+      "item": "120-composer-posters",
+      "error": "publish stopped at step \"upload product (composer-posters.pdf)\" (nothing was submitted): not submitted: upload of composer-posters.pdf (product) shown by TpT but its key never filled within 30 min (screenshot tpt/_publish/120-composer-posters-product-timeout.png) Screenshot: tpt/_publish/120-composer-posters-failed.png File inputs on the page: #ItemDigitalProduct name=- (hidden), #ItemDigitalPrevi"
+    }
+  ],
   "needs_login": false,
   "paused": false,
-  "pending_before": [],
+  "pending_before": [
+    "120-composer-posters"
+  ],
   "reupload": {
-    "ran_at": "2026-12-06T22:59:50.640Z",
+    "ran_at": "2026-12-07T13:11:47.978Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -22,5 +29,6 @@
     ],
     "unverified": []
   },
-  "ok": true
+  "warning": "released items NOT published: 118-12-bar-blues-logic: QA.md last verdict is not APPROVE",
+  "ok": false
 }
