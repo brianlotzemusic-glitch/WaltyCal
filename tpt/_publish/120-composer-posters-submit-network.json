@@ -1,0 +1,48 @@
+{
+  "at": "2026-12-07T14:54:23.719Z",
+  "outcome": "created",
+  "id": "18669173",
+  "ids": [
+    "18669173"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Composer-Posters-12-Printable-Music-Classroom-Posters-Timeline-Quiz-Gr-3-8-18669173",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+6.1s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next",
+    "+27.8s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+27.8s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+27.8s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+27.8s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+27.8s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+27.8s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+27.8s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+27.8s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+27.8s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+27.9s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+27.9s POST https://www.teacherspayteachers.com/graph/graphql"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.2s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+27.1s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Composer-Posters-12-Printable-Music-Classroom-Posters-Timeline-Quiz-Gr-3-8-18669173",
+    "+27.9s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+27.9s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+27.9s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+27.9s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+27.9s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+27.9s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+27.9s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+28.0s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+28.0s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+28.0s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+28.1s <- POST 200 https://www.teacherspayteachers.com/graph/graphql"
+  ]
+}
