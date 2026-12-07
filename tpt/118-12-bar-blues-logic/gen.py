@@ -219,12 +219,12 @@ def bar_range_s(a, b, bpm=BPM):
 
 # ================================================================ the genre study: facts and their sources (QA.md lists the same rows and the links)
 FACTS = [
-    ("1890s–1900s", "The blues took shape in African American communities in the Deep South around the turn of the 20th century. The Mississippi Delta, the farm region between the Mississippi and Yazoo rivers, is often named as its birthplace.",
-     "PBS, The Blues (Delta history); Britannica, “blues”"),
     ("Influences", "Blues drew on earlier African American music such as work songs and church music. Its best-known form has 12 bars, but 8-bar and 16-bar blues exist too.",
      "Britannica, “blues”"),
     ("1873", "W. C. Handy was born in Florence, Alabama. He became a cornet player and bandleader who heard and wrote down blues in the Mississippi Delta and Memphis.",
      "National Park Service; Encyclopedia of Alabama"),
+    ("1890s–1900s", "The blues took shape in African American communities in the Deep South around the turn of the 20th century. The Mississippi Delta, the farm region between the Mississippi and Yazoo rivers, is often named as its birthplace.",
+     "PBS, The Blues (Delta history); Britannica, “blues”"),
     ("1912", "Handy wrote “The Memphis Blues” in 1909 as a campaign tune for a Memphis election; it was published in 1912.",
      "National Park Service; Mississippi Today"),
     ("1914", "Handy published “St. Louis Blues”. First published in 1914, it is in the public domain in the U.S.; this kit does not reproduce it.",
