@@ -1,0 +1,27 @@
+{
+  "at": "2026-12-07T20:06:28.546Z",
+  "outcome": "created",
+  "id": "18674326",
+  "ids": [
+    "18674326"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/The-Daily-Read-Band-Sight-Reading-Foundation-100-Examples-Full-Band-18674326",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+7.1s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.1s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.0s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.0s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.0s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+7.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+23.9s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/The-Daily-Read-Band-Sight-Reading-Foundation-100-Examples-Full-Band-18674326"
+  ]
+}
