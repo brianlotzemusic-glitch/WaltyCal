@@ -526,7 +526,7 @@ def draw_rhythm():
                 for hx in (x, x2):
                     out.append(txt(hx + HEAD_W["e"] * S / 2, ly + 58, "ti", 18, 700, "middle", "#000", "lab syl"))
                 t += 1.0
-                off += 2 * EP
+                off += 2 * EP - 6  # tighten so the closing rest keeps a clear gap to the barline
                 i += 2
                 continue
             if k == "r":
@@ -543,7 +543,7 @@ def draw_rhythm():
                 cxl = x + HEAD_W[k] * S / 2
             out.append(txt(cxl, ly + 58, SYLL[k], 18, 700, "middle", "#000", "lab syl"))
             t += NOTE_BEATS[k]
-            off += unit
+            off += unit - (6 if (i + 1 < len(bar) and bar[i + 1] == "r") else 0)
             i += 1
         for b in range(4):
             out.append(txt(bx + pad + (beat_off[b] if b < len(beat_off) else off0 + b * unit) + 10, ly + 90, str(b + 1), 17, 600, "middle", "#666", "lab bn"))
