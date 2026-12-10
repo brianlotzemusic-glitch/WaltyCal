@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-10T13:22:59.345Z",
+  "outcome": "created",
+  "id": "18712990",
+  "ids": [
+    "18712990"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Elements-Of-Music-Posters-Anchor-Charts-Beat-Rhythm-Melody-Quiz-Gr-2-6-18712990",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+7.0s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next",
+    "+11.7s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+11.7s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+11.7s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+11.7s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+11.7s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+11.7s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+11.7s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+11.8s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+11.8s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+11.8s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+11.8s POST https://www.teacherspayteachers.com/graph/graphql"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.3s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.7s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.7s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.8s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.0s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.9s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+7.0s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+11.2s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Elements-of-Music-Posters-Anchor-Charts-Beat-Rhythm-Melody-Quiz-Gr-2-6-18712990",
+    "+11.8s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+11.8s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+11.8s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+11.8s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+11.8s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+11.9s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+11.9s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+11.9s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+11.9s <- POST 200 https://www.teacherspayteachers.com/graph/graphql"
+  ]
+}
