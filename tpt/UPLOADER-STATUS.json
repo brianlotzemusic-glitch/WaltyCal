@@ -1,19 +1,24 @@
 {
-  "ran_at": "2026-12-10T17:15:05.210Z",
+  "ran_at": "2026-12-10T20:15:09.620Z",
   "published": [
     {
-      "item": "125-band-sight-reading-book-3",
-      "url": "https://www.teacherspayteachers.com/Product/The-Daily-Read-Band-Sight-Reading-Book-3-100-Examples-Full-Concert-Band-18716332"
+      "item": "126-valentines-lofi-love-song-logic",
+      "url": "https://www.teacherspayteachers.com/Product/Logic-Pro-Lo-Fi-Beat-Project-7th-Chords-Ii-V-I-Swing-Dedication-Gr-9-12-18719639"
+    },
+    {
+      "item": "127-music-task-cards-rhythm-reading",
+      "url": "https://www.teacherspayteachers.com/Product/Music-Task-Cards-Rhythm-Reading-Count-And-Clap-Centers-Scoot-Gr-2-5-18719680"
     }
   ],
   "failed": [],
   "needs_login": false,
   "paused": false,
   "pending_before": [
-    "125-band-sight-reading-book-3"
+    "126-valentines-lofi-love-song-logic",
+    "127-music-task-cards-rhythm-reading"
   ],
   "reupload": {
-    "ran_at": "2026-12-10T17:17:27.233Z",
+    "ran_at": "2026-12-10T20:19:39.819Z",
     "replaced": [],
     "failed": [],
     "waiting": [],

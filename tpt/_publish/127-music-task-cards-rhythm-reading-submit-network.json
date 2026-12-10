@@ -1,0 +1,49 @@
+{
+  "at": "2026-12-10T20:19:24.960Z",
+  "outcome": "created",
+  "id": "18719680",
+  "ids": [
+    "18719680"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Music-Task-Cards-Rhythm-Reading-Count-And-Clap-Centers-Scoot-Gr-2-5-18719680",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+6.8s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next",
+    "+15.7s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+15.7s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+15.7s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+15.7s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+15.7s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+15.7s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+15.7s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+15.7s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+15.7s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+15.8s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+15.8s POST https://www.teacherspayteachers.com/graph/graphql"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.2s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.0s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.9s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.8s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.8s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+15.2s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Music-Task-Cards-Rhythm-Reading-Count-and-Clap-Centers-Scoot-Gr-2-5-18719680",
+    "+15.8s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+15.8s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+15.9s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+15.9s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+15.9s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+15.9s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+15.9s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+15.9s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+15.9s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+16.0s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+16.0s <- POST 200 https://www.teacherspayteachers.com/graph/graphql"
+  ]
+}
