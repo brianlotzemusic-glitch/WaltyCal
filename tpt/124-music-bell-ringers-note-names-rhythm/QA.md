@@ -56,3 +56,12 @@ Facts note written by `gen.py` on every build: what the product contains and whe
 - Rhythm re-read from the drawn glyphs: note and rest glyphs, dots, beams, time signature digits, barlines; every bar adds up and every count is recomputed.
 - Part C: every option set has 4 different texts and the key letter points at the dictionary answer for the drawn symbol or word.
 - Layout: no overlaps between heads, rests, dots and barlines; images 2000x2000 with clear edges; cover ribbons clear of the title; fonts embedded.
+
+## Independent QA review
+- `gen.py --check`: CHECK OK. `tools/tpt-validate.py`: OK.
+- Decoded every day (1-30, not only the sample) straight from the PDF glyphs and line positions, not from gen.py: all 210 note letters match the key; every stem is on the correct side and in the correct direction; clef glyph and ledger-line notes as listed. Every rhythm line (60) re-read: every bar adds up to its time signature (4/4 two bars, 3/4 and 2/4 three bars, 6/8 two bars); every written count (1 & 2 &, dotted quarter plus eighth, 6/8 counted 1 to 6, rests counted) matches the key.
+- All 39 pages viewed at 75 dpi, cover and preview-1..3 at full size: no clipping or overlaps; beams per beat (per dotted quarter in 6/8), whole rest hanging and half rest sitting, dots, flags, repeat/double/final barlines, accidentals, staccato, accent, tie, fermata all drawn correctly. Cover and preview staves have correct stems. Score 7 + 2 + 1 = 10 on every page; tracker and teacher page correct; difficulty rises week by week.
+- Part C: every key letter points at the correct meaning for the drawn symbol or word, and no distractor is also correct. Definitions used (allegro fast and lively, adagio slow, andante walking pace, presto very fast, moderato medium speed, ritardando and accelerando, crescendo and diminuendo, mezzo forte, pp, ff, fermata, tie, accent, staccato, natural, whole rest, double barline end of a section, final barline end of the piece, repeat sign) are correct from general music knowledge. The cited references were not opened by the builder, but nothing cited is wrong.
+- Listing: title 70 characters; description matches the product (39 pages, 30 days, 4 key pages); no AI line; no bundle claim; grades 3rd, 5th, 6th, 8th valid; subject and all 5 tags exactly in the options files; price 5.00 inside the band.
+
+**Verdict: APPROVED**
