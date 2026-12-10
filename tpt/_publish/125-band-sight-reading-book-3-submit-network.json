@@ -1,0 +1,27 @@
+{
+  "at": "2026-12-10T17:17:12.374Z",
+  "outcome": "created",
+  "id": "18716332",
+  "ids": [
+    "18716332"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/The-Daily-Read-Band-Sight-Reading-Book-3-100-Examples-Full-Concert-Band-18716332",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+7.1s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.1s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.0s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+7.0s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+11.5s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/The-Daily-Read-Band-Sight-Reading-Book-3-100-Examples-Full-Concert-Band-18716332"
+  ]
+}
