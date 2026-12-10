@@ -13,15 +13,19 @@ SHARPS = [3, 0, 4, 1, 5, 2, 6]             # F C G D A E B
 FLATS = [6, 2, 5, 1, 4, 0, 3]              # B E A D G C F
 _F5 = [0, 2, 4, -1, 1, 3, 5]               # fifths of C D E F G A B major
 
+MODES = {"major": (MAJ, 0, ""), "minor": (MIN, -3, "m"), "dorian": ([0, 2, 3, 5, 7, 9, 10], -2, "dor"), "phrygian": ([0, 1, 3, 5, 7, 8, 10], -4, "phr"),
+         "lydian": ([0, 2, 4, 6, 7, 9, 11], 1, "lyd"), "mixolydian": ([0, 2, 4, 5, 7, 9, 10], -1, "mix")}
+MODE_OF_SUFFIX = {v[2]: k for k, v in MODES.items()}
+
 @dataclass(frozen=True)
 class Key:
     letter: int; alter: int; mode: str     # mode 'major' | 'minor'
     @property
-    def fifths(self): return _F5[self.letter] + 7 * self.alter - (3 if self.mode == "minor" else 0)
+    def fifths(self): return _F5[self.letter] + 7 * self.alter + MODES[self.mode][1]
     @property
     def tonic_pc(self): return (BASE_PC[self.letter] + self.alter) % 12
     @property
-    def scale(self): return MIN if self.mode == "minor" else MAJ
+    def scale(self): return MODES[self.mode][0]
     @property
     def sig(self):
         f, d = self.fifths, {}
@@ -36,13 +40,16 @@ class Key:
         return f"\\key {n} \\{self.mode}"
     @property
     def name(self):
-        return "CDEFGAB"[self.letter] + ("#" * self.alter if self.alter > 0 else "b" * -self.alter) + ("m" if self.mode == "minor" else "")
+        return "CDEFGAB"[self.letter] + ("#" * self.alter if self.alter > 0 else "b" * -self.alter) + MODES[self.mode][2]
+    @property
+    def title(self):
+        return "CDEFGAB"[self.letter] + ("#" * self.alter if self.alter > 0 else "b" * -self.alter) + " " + {"major": "major", "minor": "minor"}.get(self.mode, self.mode.capitalize())
 
 def key_of(name):
     """'Bb' -> B-flat major; 'Gm' -> G minor; 'F#m'."""
-    m = re.fullmatch(r"([A-G])(#|b)?(m?)", name)
+    m = re.fullmatch(r"([A-G])(#|b)?(m|dor|phr|lyd|mix)?", name)
     if not m: raise ValueError(f"bad key {name!r}")
-    return Key("CDEFGAB".index(m[1]), {"#": 1, "b": -1, None: 0}[m[2]], "minor" if m[3] else "major")
+    return Key("CDEFGAB".index(m[1]), {"#": 1, "b": -1, None: 0}[m[2]], MODE_OF_SUFFIX[m[3] or ""])
 
 def transpose_key(key, steps, semis):
     """Key of a transposed part: tonic moved by (diatonic steps, semitones); respelled enharmonically if it would need > 7 accidentals."""

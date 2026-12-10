@@ -346,7 +346,10 @@ STYLES = {"pulse": st_pulse, "walk": st_walk, "sync": st_sync, "half": st_half, 
 def _timp_pitch(sl, win):
     """timpani are tuned to tonic or dominant of the key: play whichever is a chord tone (root preferred)"""
     k = sl.key; cand = [((k.tonic_pc, 0, 0)), (((k.tonic_pc + 7) % 12), 4, 0)]
-    pick = next((x for x in cand if x[0] in sl.chord.pcs), cand[0])
+    pick = next((x for x in cand if x[0] in sl.chord.pcs), None)
+    if pick is None:
+        pick = sl.chord.tones[0] if k.mode not in ("major", "minor") else cand[0]        # modal keys: the timpani follow the chord root when neither tonic nor dominant fits
+        pick = (pick[0], pick[1], 0)
     base = pick[0]; opts = [m for m in range(win[0], win[1] + 1) if m % 12 == base]
     m = opts[0] if opts else None
     if m is None: return None
