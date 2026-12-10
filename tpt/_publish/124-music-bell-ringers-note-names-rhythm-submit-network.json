@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-10T13:01:51.805Z",
+  "outcome": "created",
+  "id": "18712819",
+  "ids": [
+    "18712819"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Music-Bell-Ringers-Note-Names-And-Rhythm-Warm-Ups-No-Prep-Gr-3-8-18712819",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+12.0s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.2s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+7.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+8.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+9.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+10.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+11.0s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+11.9s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+17.5s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Music-Bell-Ringers-Note-Names-and-Rhythm-Warm-Ups-No-Prep-Gr-3-8-18712819"
+  ]
+}
