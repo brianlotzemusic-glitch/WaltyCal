@@ -1097,7 +1097,7 @@ def cover_inner(h):
 
 
 def cover_page():
-    return f'<section class="page" style="padding:0"><div style="zoom:.612;width:1000px">{cover_inner(1294)}</div></section>'
+    return f'<section class="page" style="padding:0"><div style="zoom:.816;width:1000px">{cover_inner(1294)}</div></section>'
 
 
 # ------------------------------------------------------------------ square images
