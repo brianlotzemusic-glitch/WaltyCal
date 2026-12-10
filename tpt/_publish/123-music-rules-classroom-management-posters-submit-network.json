@@ -1,0 +1,45 @@
+{
+  "at": "2026-12-10T12:59:36.736Z",
+  "outcome": "created",
+  "id": "18712807",
+  "ids": [
+    "18712807"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Music-Rules-Classroom-Management-Posters-Behavior-Procedures-Signals-K-6-18712807",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+294.8s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next",
+    "+300.2s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+300.2s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+300.2s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+300.2s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+300.2s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+300.2s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+300.2s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+300.2s POST https://www.teacherspayteachers.com/cdn-cgi/challenge-platform/h/b/jsd/oneshot/9bc446e81c12/0.16735734565600968:1796901319:Eqr9W3ItiDQPEi6hKGVjlFPmrSz7Cjz1fauET1NaLV8/a67c6d7bfab79dde",
+    "+300.3s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+300.3s POST https://www.teacherspayteachers.com/graph/graphql"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.3s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+287.0s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+287.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+288.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+289.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+290.0s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+291.0s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+292.0s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+292.9s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+293.8s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+294.8s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+299.2s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Music-Rules-Classroom-Management-Posters-Behavior-Procedures-Signals-K-6-18712807",
+    "+300.1s <- GET 302 https://www.teacherspayteachers.com/cdn-cgi/challenge-platform/scripts/jsd/main.js -> /cdn-cgi/challenge-platform/h/b/scripts/jsd/9bc446e81c12/main.js?ray=a67c6d7bfab79dde",
+    "+300.3s <- POST 200 https://www.teacherspayteachers.com/cdn-cgi/challenge-platform/h/b/jsd/oneshot/9bc446e81c12/0.16735734565600968:17969013"
+  ]
+}
