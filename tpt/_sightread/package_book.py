@@ -1,5 +1,5 @@
 """Package one sight-reading book as a TpT item (everything except `release`, which is written by hand after the visual check).
-   python3 package_book.py foundation|book1
+   python3 package_book.py foundation|book1|book3
 Writes into the book's item folder: <slug>.zip, READ-ME-FIRST.pdf (also inside the zip), <slug>-PREVIEW.pdf, cover.png, preview-1..3.png, tpt.json, UPLOAD.md.
 Nothing here touches TpT."""
 import os, sys, re, json, glob, shutil, subprocess, zipfile, tempfile, io
@@ -18,6 +18,11 @@ BOOKS = {
                title="The Daily Read: Band Sight-Reading Book 1 | 100 Examples | Full Concert Band",
                who="upper concert bands (high school), Level 3 to 5, with the flat-side keys in the lead",
                hook="Your good band still stumbles on the first read of anything with five flats, triplets or 5/4? These 100 original full-band sight-reading examples build from Level 3 to Level 5: flat-side keys (Eb, Ab, Db, Gb and their minors) in the lead, then every key, triplets, sixteenth runs, 12/8, 5/4, seventh chords and key changes."),
+ "book3": dict(set="book3", name="Book 3", short="Book 3", accent="#7B3FA0", level="Level 3 to 5", lv_lo="3.0", lv_hi="5.0", grades=["9th-grade", "10th-grade", "11th-grade", "12th-grade"],
+               slug="the-daily-read-band-sight-reading-book-3", price="24.99",
+               title="The Daily Read: Band Sight-Reading Book 3 | 100 Examples | Full Concert Band",
+               who="upper concert bands (high school), Level 3 to 5, with minor keys and the modes in the lead",
+               hook="Does your good band read confidently in major but fall apart in minor, or in anything modal? These 100 original full-band sight-reading examples build from Level 3 to Level 5 with minor keys and the modes in the lead: all twelve minor keys, plus Dorian, Mixolydian, Phrygian and Lydian, then triplets, sixteenth runs, 12/8, 5/4, seventh chords and key changes."),
 }
 NICE = {"Flute_1": "Flute 1", "Flute_2": "Flute 2", "Oboe_1": "Oboe 1", "Oboe_2": "Oboe 2", "Bassoon_1": "Bassoon 1", "Bassoon_2": "Bassoon 2", "Clarinet_in_Bb_1": "Clarinet in Bb 1", "Clarinet_in_Bb_2": "Clarinet in Bb 2",
         "Clarinet_in_Bb_3": "Clarinet in Bb 3", "Bass_Clarinet": "Bass Clarinet", "Alto_Saxophone_1": "Alto Saxophone 1", "Alto_Saxophone_2": "Alto Saxophone 2", "Tenor_Saxophone": "Tenor Saxophone",
@@ -48,6 +53,12 @@ CSS = f"""@font-face{{font-family:Oswald;font-weight:700;src:url(file://{FONTS}/
 @font-face{{font-family:Src;font-weight:600;src:url(file://{FONTS}/source-sans-3-latin-600-normal.woff2)}}
 @font-face{{font-family:Src;font-weight:700;src:url(file://{FONTS}/source-sans-3-latin-700-normal.woff2)}}
 *{{box-sizing:border-box;margin:0}}"""
+
+MODE_NAME = {"dor": "dorian", "mix": "mixolydian", "phr": "phrygian", "lyd": "lydian"}
+def kd(k):
+    """key name for the listing: Ddor -> D dorian, Bbmix -> Bb mixolydian"""
+    m = re.fullmatch(r"([A-G][#b]?)(dor|mix|phr|lyd)", k)
+    return f"{m[1]} {MODE_NAME[m[2]]}" if m else k
 
 def stats(pieces):
     keys = [];
@@ -148,7 +159,7 @@ body{{width:2000px;height:2000px;position:relative;overflow:hidden;background:#f
     open(os.path.join(work, "p3.html"), "w").write(mock(f"{work}/pg_perc.png", "<i>Percussion</i> done right", "Snare and bass drum share a staff; aux percussion has its own book"))
     chromium([{"html": os.path.join(work, "cover.html"), "png": os.path.join(item, "cover.png")}] + [{"html": os.path.join(work, f"p{i}.html"), "png": os.path.join(item, f"preview-{i}.png")} for i in (1, 2, 3)])
     # --- read-me PDF
-    rows = "".join(f"<tr><td>{p.num}</td><td>{p.level:.2f}</td><td>{p.style}</td><td>{' &rarr; '.join(dict.fromkeys(x.key for x in p.sections))}</td><td>{' &rarr; '.join(dict.fromkeys(x.meter.split(':')[0] for x in p.sections))}</td><td>{p.sections[0].tempo[0]} {p.sections[0].tempo[1]}</td></tr>" for p in pieces)
+    rows = "".join(f"<tr><td>{p.num}</td><td>{p.level:.2f}</td><td>{p.style}</td><td>{' &rarr; '.join(dict.fromkeys(kd(x.key) for x in p.sections))}</td><td>{' &rarr; '.join(dict.fromkeys(x.meter.split(':')[0] for x in p.sections))}</td><td>{p.sections[0].tempo[0]} {p.sections[0].tempo[1]}</td></tr>" for p in pieces)
     half = len(pieces) // 2
     def tbl(rs): return "<table><tr><th>No.</th><th>Level</th><th>Style</th><th>Key</th><th>Meter</th><th>Tempo</th></tr>" + "".join(rs) + "</table>"
     rs = re.findall(r"<tr>.*?</tr>", rows)
@@ -168,7 +179,7 @@ table{{width:100%;border-collapse:collapse;font-size:8.6pt;break-inside:avoid}}t
 <h2>What you have</h2><p>100 original full-band sight-reading examples, {cfg['level']}. A 400-page conductor score and 30 student part books (50 pages each, two examples per page), one PDF per part. Every example is about 32 bars in four sections (A to D), with rehearsal letters, bar numbers, tempo, dynamics and a short Focus note.</p>
 <h2>How to use it</h2><ul><li>Hand each player their own part book. Players who sit together read different lines: numbered parts (Flute 1, 2; Clarinet 1, 2, 3; and so on) are separate lines, and the tune moves around the band.</li><li>Read one example a day. Give the band a minute to look it over (key, meter, tempo, Focus note), then read it down without stopping. Talk about it, and read it again.</li><li>The books run in order: No. 1 is the easiest, No. 100 the hardest. Start at No. 1 and go on, or jump to the level your band is at.</li><li>Percussion players have their own Focus notes. Snare and bass drum share one book (two voices on one staff); auxiliary percussion has its own book with the instrument named above the staff.</li></ul>
 <h2>The {cfg['name']} plan</h2><div class=tw><div><table><tr><th>Step</th><th>Examples</th><th>Level</th></tr>{''.join(f'<tr><td>{i + 1}</td><td>{a}</td><td>{lo:.2f} to {hi:.2f}</td></tr>' for i, (a, lo, hi) in enumerate(steps))}</table></div>
-<div><p style="font-size:9.5pt"><b>Keys in this book:</b> {', '.join(keys)}.</p><p style="font-size:9.5pt;margin-top:6pt"><b>Meters:</b> {', '.join(meters)}.</p></div></div>
+<div><p style="font-size:9.5pt"><b>Keys in this book:</b> {', '.join(kd(k) for k in keys)}.</p><p style="font-size:9.5pt;margin-top:6pt"><b>Meters:</b> {', '.join(meters)}.</p></div></div>
 <div class=foot><span>&copy; 2026 Brian Lotze &middot; Hudson Beat</span><span>Read-me, page 1</span></div></div>
 <div class=pg><div class=bar>Hudson Beat</div><h2 style="margin-top:.3in">Contents: Nos. 1-34</h2>{tbl(rs[:34])}<div class=foot><span>The Daily Read &middot; {cfg['name']}</span><span>Read-me, page 2</span></div></div>
 <div class=pg><div class=bar>Hudson Beat</div><h2 style="margin-top:.3in">Contents: Nos. 35-68</h2>{tbl(rs[34:68])}<div class=foot><span>The Daily Read &middot; {cfg['name']}</span><span>Read-me, page 3</span></div></div>
