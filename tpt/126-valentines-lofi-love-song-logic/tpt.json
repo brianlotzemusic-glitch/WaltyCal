@@ -1,0 +1,41 @@
+{
+  "price": "8.00",
+  "license_price": "8.00",
+  "tax_code": "Other Digital Goods - No Physical Media",
+  "grades": [
+    "9th-grade",
+    "10th-grade",
+    "11th-grade",
+    "12th-grade"
+  ],
+  "subjects": [
+    "Music",
+    "Music Composition",
+    "Computer Science - Technology"
+  ],
+  "tags": [
+    "Valentine's Day",
+    "Winter",
+    "Project-based Learning",
+    "Projects",
+    "Career and Technical Education",
+    "Activities"
+  ],
+  "formats": [
+    "PDF"
+  ],
+  "pages": 43,
+  "zip_contents": [
+    "lofi-love-song-logic-project.pdf",
+    "lofi-love-song-logic-project-intro-deck.pptx",
+    "lofi-love-song-logic-project-intro-deck.pdf"
+  ],
+  "files": {
+    "product": "lofi-love-song-logic-project.zip",
+    "preview": "lofi-love-song-logic-project-PREVIEW.pdf",
+    "thumb1": "cover.png",
+    "thumb2": "preview-1.png",
+    "thumb3": "preview-2.png",
+    "thumb4": "preview-3.png"
+  }
+}
