@@ -1,0 +1,143 @@
+<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:'Oswald';font-weight:300;font-style:normal;src:url('../../fonts/oswald-latin-300-normal.woff2') format('woff2');}@font-face{font-family:'Oswald';font-weight:500;font-style:normal;src:url('../../fonts/oswald-latin-500-normal.woff2') format('woff2');}@font-face{font-family:'Oswald';font-weight:700;font-style:normal;src:url('../../fonts/oswald-latin-700-normal.woff2') format('woff2');}@font-face{font-family:'Source Sans 3';font-weight:400;font-style:normal;src:url('../../fonts/source-sans-3-latin-400-normal.woff2') format('woff2');}@font-face{font-family:'Source Sans 3';font-weight:400;font-style:italic;src:url('../../fonts/source-sans-3-latin-400-italic.woff2') format('woff2');}@font-face{font-family:'Source Sans 3';font-weight:600;font-style:normal;src:url('../../fonts/source-sans-3-latin-600-normal.woff2') format('woff2');}@font-face{font-family:'Source Sans 3';font-weight:700;font-style:normal;src:url('../../fonts/source-sans-3-latin-700-normal.woff2') format('woff2');}@font-face{font-family:'Bravura';font-weight:400;font-style:normal;src:url('../../fonts/bravura.woff2') format('woff2');}
+@page { size: 8.5in 11in; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #fff; color: #000; }
+body { font-family: 'Source Sans 3', sans-serif; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.page { width: 8.5in; height: 11in; position: relative; overflow: hidden; page-break-after: always; break-after: page;
+        padding: 0.42in 0.5in 0.38in; display: flex; flex-direction: column; }
+.page:last-child { page-break-after: auto; break-after: auto; }
+.h { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; letter-spacing: .01em; line-height: 1; }
+.l { font-family: 'Oswald'; font-weight: 300; }
+.top { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2.2pt solid #000; padding-bottom: 6pt; }
+.top .t { font-size: 25pt; }
+.top .t small { display: block; font-family: 'Oswald'; font-weight: 300; text-transform: none; font-size: 12pt; letter-spacing: 0; margin-top: 4pt; }
+.top.sl .t { font-size: 19pt; }
+.top.sl .t small { font-size: 10.5pt; margin-top: 3pt; }
+.tag { text-align: right; }
+.tag .lv { display: inline-block; background: #000; color: #fff; font-family: 'Oswald'; font-weight: 700; font-size: 15pt; padding: 3pt 9pt 4pt; border-radius: 4pt; letter-spacing: .04em; }
+.top.sl .tag .lv { font-size: 13pt; }
+.tag .lv.ak { background: #C73DA5; }
+.tag .ln { font-family: 'Oswald'; font-weight: 300; font-size: 11pt; margin-top: 3pt; }
+.name { display: flex; gap: 18pt; font-size: 12pt; margin: 9pt 0 5pt; }
+.name span { flex: 1; border-bottom: 1pt solid #000; height: 15pt; }
+.name span.d { flex: 0 0 1.6in; }
+.foot { display: flex; justify-content: space-between; font-size: 8.5pt; color: #333; border-top: 1pt solid #000; padding-top: 3pt; margin-top: 8pt; }
+.wm { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%) rotate(-38deg); font-family: 'Oswald'; font-weight: 700;
+      font-size: 150pt; color: rgba(0,0,0,.13); letter-spacing: .06em; white-space: nowrap; pointer-events: none; z-index: 9; }
+/* task cards */
+.cgrid { flex: 1; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(4, 1fr); margin-top: 8pt; border: 1pt dashed #000; min-height: 0; }
+.tc { position: relative; display: flex; flex-direction: column; padding: 8pt 10pt 6pt; min-height: 0; border-right: 1pt dashed #000; border-bottom: 1pt dashed #000; }
+.tc:nth-child(2n) { border-right: 0; }
+.tc:nth-last-child(-n+2) { border-bottom: 0; }
+.th { display: flex; gap: 8pt; align-items: flex-start; }
+.cn { flex: none; width: 23pt; height: 23pt; border-radius: 50%; background: #C73DA5; color: #fff; font-family: 'Oswald'; font-weight: 700; font-size: 13pt; text-align: center; line-height: 24pt; }
+.tt b { display: block; font-size: 11pt; line-height: 1.12; font-weight: 700; }
+.tt span { display: block; font-size: 8.6pt; line-height: 1.18; margin-top: 1.5pt; color: #222; }
+.tm { flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; min-height: 0; }
+.tf { display: flex; justify-content: space-between; font-family: 'Oswald'; font-weight: 500; text-transform: uppercase; letter-spacing: .08em; font-size: 7.4pt; color: #333; }
+.words { display: flex; gap: 11pt; font-family: 'Oswald'; font-weight: 700; font-size: 15pt; line-height: 1; margin: 2pt 0 5pt; white-space: nowrap; }
+.words i { font-style: normal; }
+.words i.r { font-weight: 300; font-size: 12.5pt; letter-spacing: .02em; padding-top: 1.6pt; }
+.opts { display: flex; flex-direction: column; gap: 3pt; width: 100%; align-items: center; }
+.op { display: flex; align-items: center; gap: 5pt; }
+.op b { flex: none; width: 16pt; height: 16pt; background: #000; color: #fff; border-radius: 3pt; font-family: 'Oswald'; font-weight: 700; font-size: 11pt; text-align: center; line-height: 17pt; }
+.tc.tb .tm { justify-content: space-around; }
+.lines { width: 100%; }
+.lines i { display: block; border-bottom: 1pt solid #000; height: 14pt; margin-top: 1pt; }
+/* record sheet */
+.rgrid { flex: 1; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(12, 1fr); gap: 5pt 10pt; margin-top: 4pt; min-height: 0; }
+.rb { border: 1.3pt solid #000; border-radius: 5pt; position: relative; padding: 3pt 6pt; }
+.rb .rn { position: absolute; left: 5pt; top: 4pt; width: 22pt; height: 22pt; border-radius: 50%; background: #C73DA5; color: #fff; font-family: 'Oswald'; font-weight: 700; font-size: 12.5pt; text-align: center; line-height: 23pt; }
+.rb .rl { position: absolute; right: 7pt; top: 4pt; font-family: 'Oswald'; font-weight: 300; font-size: 8.5pt; color: #333; text-transform: uppercase; letter-spacing: .06em; }
+.score { display: flex; align-items: center; justify-content: space-between; border: 1.3pt dashed #000; border-radius: 6pt; padding: 6pt 10pt; font-family: 'Oswald'; font-weight: 500; text-transform: uppercase; font-size: 11pt; letter-spacing: .03em; margin-top: 7pt; }
+.score .sb { display: inline-block; width: 32pt; height: 17pt; border: 1pt solid #000; border-radius: 3pt; vertical-align: middle; margin: 0 3pt 0 5pt; background: #fff; }
+/* key */
+.kgrid { flex: 1; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(8, 1fr); gap: 4pt 16pt; margin-top: 6pt; min-height: 0; }
+.ke { border-bottom: .6pt solid #aaa; padding-bottom: 2pt; min-height: 0; display: flex; flex-direction: column; justify-content: space-between; }
+.ke .kt { font-family: 'Oswald'; font-weight: 500; text-transform: uppercase; font-size: 8.5pt; letter-spacing: .07em; color: #333; display: flex; justify-content: space-between; }
+.ke .ka { font-size: 9.8pt; line-height: 1.15; }
+.ke .ka b { font-weight: 700; color: #000; }
+.ke .ka .kl { font-family: 'Oswald'; font-weight: 700; background: #C73DA5; color: #fff; border-radius: 3pt; padding: 0 5pt 1pt; margin-right: 3pt; }
+.ke svg { display: block; }
+/* doc pages */
+.doc h1 { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 30pt; margin: 0 0 4pt; line-height: 1; }
+.doc h2 { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 13.5pt; margin: 11pt 0 4pt; letter-spacing: .02em; }
+.doc p, .doc li { font-size: 10.5pt; line-height: 1.36; margin: 0 0 4.5pt; }
+.doc ul { margin: 0 0 4pt; padding-left: 16pt; }
+.doc .rule { border-bottom: 2.2pt solid #000; margin-bottom: 8pt; padding-bottom: 6pt; }
+.doc table { border-collapse: collapse; width: 100%; font-size: 10pt; margin: 2pt 0 4pt; }
+.doc td, .doc th { border: 1pt solid #000; padding: 3pt 6pt; text-align: left; vertical-align: middle; }
+.doc th { font-family: 'Oswald'; font-weight: 500; text-transform: uppercase; font-size: 9.5pt; background: #000; color: #fff; }
+.doc td.sy { text-align: center; padding: 2pt 4pt; width: 86pt; }
+.cols { display: flex; gap: 22pt; }
+.cols > div { flex: 1; min-width: 0; }
+.steps { counter-reset: st; margin: 0 0 4pt; padding: 0; list-style: none; }
+.steps li { counter-increment: st; position: relative; padding-left: 28pt; margin-bottom: 6pt; }
+.steps li::before { content: counter(st); position: absolute; left: 0; top: 0; width: 20pt; height: 20pt; background: #000; color: #fff; border-radius: 50%;
+                    font-family: 'Oswald'; font-weight: 700; text-align: center; line-height: 21pt; font-size: 11pt; }
+.ways { display: grid; grid-template-columns: 1fr 1fr; gap: 7pt 14pt; }
+.way { border: 1.2pt solid #000; border-radius: 6pt; padding: 6pt 9pt 5pt; }
+.way h3 { margin: 0 0 2pt; font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 12pt; letter-spacing: .03em; }
+.way h3 i { font-style: normal; display: inline-block; background: #C73DA5; color: #fff; border-radius: 50%; width: 17pt; height: 17pt; line-height: 18pt; text-align: center; font-size: 10.5pt; margin-right: 6pt; }
+.way p { margin: 0; font-size: 9.8pt; line-height: 1.3; }
+.lvrow { display: flex; gap: 10pt; margin: 3pt 0 6pt; }
+.lvbox { flex: 1; border: 1.2pt solid #000; border-radius: 6pt; padding: 5pt 8pt 5pt; }
+.lvbox b { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 11.5pt; letter-spacing: .03em; display: block; }
+.lvbox b i { font-style: normal; color: #C73DA5; }
+.lvbox span { display: block; font-size: 9.6pt; line-height: 1.25; margin-top: 2pt; }
+
+.cvr { width: 1000px; position: relative; display: flex; flex-direction: column; align-items: center; background: #fff; overflow: hidden; }
+.cvr .store { font-family: 'Oswald'; font-weight: 500; letter-spacing: .32em; text-transform: uppercase; font-size: 22px; margin-top: 32px; }
+.cvr .panel { width: 100%; background: #C73DA5; border-top: 3px solid #000; border-bottom: 3px solid #000; position: relative; display: flex; align-items: center; justify-content: center; margin-top: 22px; }
+.cvr .inner { width: 928px; display: flex; gap: 26px; align-items: center; }
+.cvr .cgr { width: 666px; padding-bottom: 6px; display: grid; grid-template-columns: 306px 306px; gap: 16px; justify-content: space-between; align-content: center; }
+.cvr .col { display: flex; flex-direction: column; gap: 20px; width: 236px; }
+.cvr .pill { background: #000; color: #fff; border-radius: 14px; text-align: center; padding: 14px 10px 16px; }
+.cvr .pill .p1 { font-family: 'Oswald'; font-weight: 700; font-size: 52px; line-height: 1; letter-spacing: .03em; }
+.cvr .pill .p2 { font-family: 'Oswald'; font-weight: 500; font-size: 20px; letter-spacing: .1em; text-transform: uppercase; margin-top: 6px; line-height: 1.15; }
+.cvr .rib { position: absolute; bottom: -26px; background: #000; color: #fff; font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 34px; letter-spacing: .03em; padding: 7px 18px 9px; z-index: 3; white-space: nowrap; }
+.cvr .ttl { text-align: center; width: 100%; }
+.cvr .hd { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; text-align: center; line-height: .95; white-space: nowrap; }
+.cvr .sub { font-family: 'Oswald'; font-weight: 300; text-align: center; }
+.cvr .band { width: 100%; background: #000; color: #fff; text-align: center; font-family: 'Oswald'; font-weight: 500; text-transform: uppercase; letter-spacing: .1em; font-size: 26px; padding: 16px 0 18px; position: absolute; left: 0; bottom: 0; }
+.cvr .band em { font-style: normal; color: #C73DA5; }
+.tcw { width: 364px; height: 224px; background: #fff; border: 3px solid #000; border-radius: 12px; overflow: hidden; box-shadow: 0 3px 0 rgba(0,0,0,.35); zoom: .84; }
+.tcw .tc { height: 100%; border: 0; }
+html,body{margin:0;background:#fff}
+.sq { width: 1000px; height: 1000px; position: relative; overflow: hidden; background: #fff; display: flex; flex-direction: column; align-items: center; }
+.sq .store { font-family: 'Oswald'; font-weight: 500; letter-spacing: .32em; text-transform: uppercase; font-size: 22px; margin-top: 32px; }
+.sq .hd { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; text-align: center; line-height: .95; white-space: nowrap; }
+.sq .sub { font-family: 'Oswald'; font-weight: 300; text-align: center; }
+.sq .band { position: absolute; left: 0; right: 0; bottom: 0; background: #000; color: #fff; text-align: center; font-family: 'Oswald';
+            font-weight: 500; text-transform: uppercase; letter-spacing: .1em; font-size: 26px; padding: 16px 0 18px; }
+.sq .band em { font-style: normal; color: #C73DA5; }
+.shot { background: #fff; border: 2px solid #000; box-shadow: 8px 8px 0 #000; position: relative; overflow: hidden; }
+.shot img { display: block; width: 100%; }
+.swm { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%) rotate(-38deg); font-family: 'Oswald'; font-weight: 700; color: rgba(0,0,0,.13); letter-spacing: .06em; white-space: nowrap; pointer-events: none; z-index: 5; }
+.lbl { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 22px; text-align: center; margin-top: 18px; line-height: 1.1; }
+.lbl span { font-weight: 300; text-transform: none; display: block; font-size: 18px; margin-top: 3px; }
+.rib2 { background: #C73DA5; color: #fff; font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; letter-spacing: .03em; padding: 7px 18px 9px; white-space: nowrap; }
+.callout { border: 3px solid #000; border-radius: 14px; background: #fff; padding: 12px 16px 14px; }
+.callout .ch { display: flex; align-items: center; gap: 10px; font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 26px; line-height: 1.05; }
+.callout .ch i { font-style: normal; background: #C73DA5; color: #fff; border-radius: 50%; min-width: 40px; height: 40px; line-height: 41px; text-align: center; font-size: 21px; flex: none; padding: 0 4px; }
+.callout .cd { font-family: 'Oswald'; font-weight: 300; font-size: 21px; margin-top: 5px; line-height: 1.15; }
+.step { display: flex; align-items: center; gap: 22px; width: 900px; }
+.step .num { flex: none; width: 66px; height: 66px; border-radius: 50%; background: #000; color: #fff; font-family: 'Oswald'; font-weight: 700; font-size: 40px; line-height: 68px; text-align: center; }
+.step .txt { flex: none; width: 240px; }
+.step .txt b { display: block; font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 28px; line-height: 1.05; }
+.step .txt span { display: block; font-family: 'Oswald'; font-weight: 300; font-size: 21px; line-height: 1.15; margin-top: 5px; }
+.step .art { flex: 1; border: 2px solid #000; border-radius: 8px; background: #fff; padding: 14px 16px; box-shadow: 6px 6px 0 #000; display: flex; justify-content: center; align-items: center; gap: 14px; }
+.step .art .tcw { zoom: .92; box-shadow: none; }
+.step .art .ke { width: 250pt; border: 0; }
+.rbx { display: flex; gap: 12px; }
+.rbx .rb { width: 232px; height: 74px; font-size: 14pt; }
+.rbx .rb .ans { position: absolute; left: 44px; top: 30px; font-family: 'Source Sans 3'; font-style: italic; font-weight: 600; font-size: 21px; }
+.rbx .rb .rn { width: 30px; height: 30px; font-size: 18px; line-height: 31px; left: 7px; top: 6px; }
+.rbx .rb .rl { font-size: 12px; right: 8px; top: 8px; }
+.lvh { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 26px; line-height: 1.05; text-align: center; }
+.lvh i { font-style: normal; color: #C73DA5; }
+.lvd { font-family: 'Oswald'; font-weight: 300; font-size: 19px; line-height: 1.15; text-align: center; margin-top: 4px; min-height: 44px; }
+.cgrp { position: relative; display: flex; flex-direction: column; gap: 26px; margin-top: 20px; align-items: center; }
+.cgrp .shot { width: 288px; box-shadow: 6px 6px 0 #000; }
+.cgrp .shot .tcw { zoom: .78; border: 0; border-radius: 0; box-shadow: none; }
+</style></head><body><div class="sq"><div class="store">Hudson Beat</div><div class="hd" style="font-size:66px;margin-top:20px">Clap it. Count it.</div><div class="sub" style="font-size:27px;margin-top:6px">Level 2 card page, as printed</div><div style="display:flex;gap:40px;margin-top:28px;width:920px;align-items:flex-start"><div class="shot" style="width:500px;flex:none"><img src="s_cards.png"><div class="swm" style="font-size:90px">PREVIEW</div></div><div style="flex:1;display:flex;flex-direction:column;gap:16px;padding-top:6px"><div class="rib2" style="font-size:30px;align-self:flex-start;transform:rotate(-1.5deg)">48 cards + answer key</div><div class="callout"><div class="ch"><i>48</i>Task cards</div><div class="cd">3 levels of 16, 8 cards on a page, cut apart</div></div><div class="callout"><div class="ch"><i>5</i>Kinds of task</div><div class="cd">Clap, count, how many beats, match the words, syllables</div></div><div class="callout"><div class="ch"><i>+</i>Scoot and centers</div><div class="cd">Record sheet (48 boxes) and scoot directions</div></div><div class="callout"><div class="ch"><i>✓</i>Answer key</div><div class="cd">3 pages, every card, computed from the drawn rhythm</div></div></div></div><div class="band">48 cards <em>·</em> grades 2–5 <em>·</em> no prep</div></div></body></html>
