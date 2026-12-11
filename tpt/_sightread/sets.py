@@ -31,9 +31,10 @@ def get_set(name):
 SETS["foundation100"] = (None, "111-band-sight-reading-foundation")     # all 100 Foundation examples: 1-10 from foundation.py, 11-100 from gen2.py (cached in /tmp/found_*.pkl)
 _get = get_set
 SETS["book1"] = (None, "122-band-sight-reading-book-1")          # all 100 Upper Book 1 examples from gen_up.py (cached in cache/book1.pkl)
+SETS["book4"] = (None, "130-band-sight-reading-book-4")
 SETS["book3"] = (None, "125-band-sight-reading-book-3")          # Upper Book 3 (minor keys and modes) from gen_up3.py (cached in cache/book3.pkl)
 def get_set(name):
-    if name in ("book1", "book3"):
+    if name in ("book1", "book3", "book4"):
         import pickle, os
         P = pickle.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "cache", name + ".pkl"), "rb"))
         return [P[n] for n in sorted(P)], SETS[name][1]
