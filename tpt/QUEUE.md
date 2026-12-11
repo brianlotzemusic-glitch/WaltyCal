@@ -128,7 +128,7 @@ Format: `- [ ] title (grades; what's in it; price; season)`. Tick when released.
 - [x] Voices of Change: spoken word over a music bed, using the student's own words or a public-domain text (not Dr. King's speeches, which are copyrighted) ($8; MLK Day, list early January)
 - [x] 12-Bar Blues in Logic Pro: a Black History Month genre study; form, shuffle feel, call and response ($9; February, list in January)
 - [x] Valentine's Lo-Fi Love Song: seventh chords and a ii–V–I, with a short written dedication ($8; February, list in January)
-- [ ] Heartbeat: a Valentine's piece built on a heartbeat kick with tempo and automation changes ($8; February)
+- [x] Heartbeat: a Valentine's piece built on a heartbeat kick with tempo and automation changes ($8; February)
 - [ ] Lunar New Year Pentatonic Beat: pentatonic melody writing over a modern beat ($8; late January)
 - [ ] Second Line Groove: Mardi Gras parade rhythms, syncopated snare and bass drum programming ($8; February)
 - [ ] Jig in 6/8: a St. Patrick's Day study in compound metre programming ($8; March, list in February)

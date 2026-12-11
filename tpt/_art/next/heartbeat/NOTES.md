@@ -1,2 +1,0 @@
-Concept (Logic kit): one plain heart with one bass (kick) drum in front (Valentine's piece built on a heartbeat kick). gpt_image_2_5, simple-prompt brief.
-Credits: 3 images (2.25). Picked variant 3 (clean drum, round head, lugs and legs read correctly, nothing fused). Rejected: variant 1 (a mallet beater drawn across the head looks odd), variant 2 (drum head is an off-angle oval, legs cut across the rim). Drum is a real object, correct in shape to me but worth a glance. None crowded. Subject was small, so it was trimmed and enlarged to about 80% (no redraw).
