@@ -1,0 +1,33 @@
+{
+  "price": "4.00",
+  "license_price": "4.00",
+  "tax_code": "Other Digital Goods - No Physical Media",
+  "grades": [
+    "2nd-grade",
+    "4th-grade",
+    "6th-grade",
+    "8th-grade"
+  ],
+  "subjects": [
+    "Music"
+  ],
+  "tags": [
+    "Assessment",
+    "Worksheets",
+    "Printables",
+    "Activities"
+  ],
+  "formats": [
+    "PDF"
+  ],
+  "pages": 17,
+  "answer_key": "Included",
+  "files": {
+    "product": "music-exit-tickets-rhythm-notes-symbols-listening.pdf",
+    "preview": "music-exit-tickets-rhythm-notes-symbols-listening-PREVIEW.pdf",
+    "thumb1": "cover.png",
+    "thumb2": "preview-1.png",
+    "thumb3": "preview-2.png",
+    "thumb4": "preview-3.png"
+  }
+}
