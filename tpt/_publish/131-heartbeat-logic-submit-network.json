@@ -1,0 +1,49 @@
+{
+  "at": "2026-12-11T20:25:11.858Z",
+  "outcome": "created",
+  "id": "18734169",
+  "ids": [
+    "18734169"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Logic-Pro-Tempo-Changes-Automation-Project-Heartbeat-Kick-Beat-Gr-9-12-18734169",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+125.5s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next",
+    "+136.2s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+136.2s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+136.2s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+136.2s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+136.2s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+136.2s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+136.2s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+136.2s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+136.2s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+136.3s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+136.3s POST https://www.teacherspayteachers.com/graph/graphql"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.2s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+125.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+135.7s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Logic-Pro-Tempo-Changes-Automation-Project-Heartbeat-Kick-Beat-Gr-9-12-18734169",
+    "+136.3s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+136.3s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+136.3s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+136.3s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+136.3s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+136.3s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+136.3s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+136.3s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+136.4s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+136.4s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+136.7s <- POST 200 https://www.teacherspayteachers.com/graph/graphql"
+  ]
+}

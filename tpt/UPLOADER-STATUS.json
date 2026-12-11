@@ -1,12 +1,24 @@
 {
-  "ran_at": "2026-12-11T14:45:05.923Z",
-  "published": [],
+  "ran_at": "2026-12-11T20:22:01.750Z",
+  "published": [
+    {
+      "item": "131-heartbeat-logic",
+      "url": "https://www.teacherspayteachers.com/Product/Logic-Pro-Tempo-Changes-Automation-Project-Heartbeat-Kick-Beat-Gr-9-12-18734169"
+    },
+    {
+      "item": "132-listening-journal-instrument-spotting",
+      "url": "https://www.teacherspayteachers.com/Product/Listening-Journal-Instrument-Spotting-12-Response-Pages-Any-Piece-Gr-2-6-18734180"
+    }
+  ],
   "failed": [],
   "needs_login": false,
   "paused": false,
-  "pending_before": [],
+  "pending_before": [
+    "131-heartbeat-logic",
+    "132-listening-journal-instrument-spotting"
+  ],
   "reupload": {
-    "ran_at": "2026-12-11T14:45:06.062Z",
+    "ran_at": "2026-12-11T20:26:43.999Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -22,6 +34,7 @@
     ],
     "unverified": []
   },
-  "warning": "released items NOT published: 118-12-bar-blues-logic: QA.md last verdict is not APPROVE | SANITY: 0 pending but release files without `uploaded` exist (118-12-bar-blues-logic); check the repo is current and tools/tpt.js is up to date on this machine",
+  "warning": "released items NOT published: 118-12-bar-blues-logic: QA.md last verdict is not APPROVE",
+  "duplicate_check": "200 product links read, 0 duplicate title(s)",
   "ok": true
 }

@@ -1,0 +1,51 @@
+{
+  "at": "2026-12-11T20:26:28.542Z",
+  "outcome": "created",
+  "id": "18734180",
+  "ids": [
+    "18734180"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Listening-Journal-Instrument-Spotting-12-Response-Pages-Any-Piece-Gr-2-6-18734180",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+10.0s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next",
+    "+15.5s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+15.5s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+15.5s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+15.5s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+15.5s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+15.5s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+15.5s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+15.5s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+15.5s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+15.6s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+15.6s POST https://www.teacherspayteachers.com/graph/graphql"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.2s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.9s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.9s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.9s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.9s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.8s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.8s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+7.8s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+9.0s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+10.0s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+15.0s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Listening-Journal-Instrument-Spotting-12-Response-Pages-Any-Piece-Gr-2-6-18734180",
+    "+15.6s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+15.6s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+15.6s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+15.6s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+15.6s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+15.7s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+15.7s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+15.7s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+15.7s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+15.7s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+15.8s <- POST 200 https://www.teacherspayteachers.com/graph/graphql"
+  ]
+}
