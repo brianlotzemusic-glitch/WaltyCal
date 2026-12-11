@@ -1,5 +1,5 @@
 """Package one sight-reading book as a TpT item (everything except `release`, which is written by hand after the visual check).
-   python3 package_book.py foundation|book1|book3
+   python3 package_book.py foundation|book1|book3|book4
 Writes into the book's item folder: <slug>.zip, READ-ME-FIRST.pdf (also inside the zip), <slug>-PREVIEW.pdf, cover.png, preview-1..3.png, tpt.json, UPLOAD.md.
 Nothing here touches TpT."""
 import os, sys, re, json, glob, shutil, subprocess, zipfile, tempfile, io
@@ -23,6 +23,11 @@ BOOKS = {
                title="The Daily Read: Band Sight-Reading Book 3 | 100 Examples | Full Concert Band",
                who="upper concert bands (high school), Level 3 to 5, with minor keys and the modes in the lead",
                hook="Does your good band read confidently in major but fall apart in minor, or in anything modal? These 100 original full-band sight-reading examples build from Level 3 to Level 5 with minor keys and the modes in the lead: all twelve minor keys, plus Dorian, Mixolydian, Phrygian and Lydian, then triplets, sixteenth runs, 12/8, 5/4, seventh chords and key changes."),
+ "book4": dict(set="book4", name="Book 4", short="Book 4", accent="#D9731B", level="Level 3 to 5", lv_lo="3.0", lv_hi="5.0", grades=["9th-grade", "10th-grade", "11th-grade", "12th-grade"],
+               slug="the-daily-read-band-sight-reading-book-4", price="24.99",
+               title="The Daily Read: Band Sight-Reading Book 4 | 100 Examples | Full Concert Band",
+               who="upper concert bands (high school), Level 3 to 5, with key changes and enharmonic spellings in the lead",
+               hook="Does your band fall apart when the key changes mid-piece, or when a key signature suddenly switches from sharps to flats? These 100 original full-band sight-reading examples build from Level 3 to Level 5 with modulation in the lead: key changes to near and distant keys, a last section that lifts up a step, and enharmonic key signatures (F# and Gb, C# and Db, B and Cb), plus triplets, sixteenth runs, 12/8, 5/4 and seventh chords."),
 }
 NICE = {"Flute_1": "Flute 1", "Flute_2": "Flute 2", "Oboe_1": "Oboe 1", "Oboe_2": "Oboe 2", "Bassoon_1": "Bassoon 1", "Bassoon_2": "Bassoon 2", "Clarinet_in_Bb_1": "Clarinet in Bb 1", "Clarinet_in_Bb_2": "Clarinet in Bb 2",
         "Clarinet_in_Bb_3": "Clarinet in Bb 3", "Bass_Clarinet": "Bass Clarinet", "Alto_Saxophone_1": "Alto Saxophone 1", "Alto_Saxophone_2": "Alto Saxophone 2", "Tenor_Saxophone": "Tenor Saxophone",
