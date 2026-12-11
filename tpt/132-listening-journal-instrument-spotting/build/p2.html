@@ -1,0 +1,145 @@
+<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:'Oswald';font-weight:300;font-style:normal;src:url('../../fonts/oswald-latin-300-normal.woff2') format('woff2');}@font-face{font-family:'Oswald';font-weight:500;font-style:normal;src:url('../../fonts/oswald-latin-500-normal.woff2') format('woff2');}@font-face{font-family:'Oswald';font-weight:700;font-style:normal;src:url('../../fonts/oswald-latin-700-normal.woff2') format('woff2');}@font-face{font-family:'Source Sans 3';font-weight:400;font-style:normal;src:url('../../fonts/source-sans-3-latin-400-normal.woff2') format('woff2');}@font-face{font-family:'Source Sans 3';font-weight:400;font-style:italic;src:url('../../fonts/source-sans-3-latin-400-italic.woff2') format('woff2');}@font-face{font-family:'Source Sans 3';font-weight:600;font-style:normal;src:url('../../fonts/source-sans-3-latin-600-normal.woff2') format('woff2');}@font-face{font-family:'Source Sans 3';font-weight:700;font-style:normal;src:url('../../fonts/source-sans-3-latin-700-normal.woff2') format('woff2');}
+@page { size: 8.5in 11in; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #fff; color: #000; }
+body { font-family: 'Source Sans 3', sans-serif; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.page { width: 8.5in; height: 11in; position: relative; overflow: hidden; page-break-after: always; break-after: page;
+        padding: 0.42in 0.5in 0.38in; display: flex; flex-direction: column; }
+.page:last-child { page-break-after: auto; break-after: auto; }
+.h { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; letter-spacing: .01em; line-height: 1; }
+.l { font-family: 'Oswald'; font-weight: 300; }
+.top { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2.2pt solid #000; padding-bottom: 6pt; }
+.top .t { font-size: 25pt; }
+.top .t small { display: block; font-family: 'Oswald'; font-weight: 300; text-transform: none; font-size: 12pt; letter-spacing: 0; margin-top: 4pt; }
+.tag { text-align: right; }
+.tag .lv { display: inline-block; background: #000; color: #fff; font-family: 'Oswald'; font-weight: 700; font-size: 15pt; padding: 3pt 9pt 4pt; border-radius: 4pt; letter-spacing: .04em; }
+.tag .ln { font-family: 'Oswald'; font-weight: 300; font-size: 11pt; margin-top: 3pt; }
+.name { display: flex; gap: 14pt; font-size: 11.5pt; margin: 8pt 0 4pt; align-items: flex-end; }
+.name span.f { flex: 1; border-bottom: 1pt solid #000; height: 15pt; }
+.name span.f2 { flex: 2; border-bottom: 1pt solid #000; height: 15pt; }
+.name span.d { flex: 0 0 1.2in; border-bottom: 1pt solid #000; height: 15pt; }
+.foot { display: flex; justify-content: space-between; font-size: 8.5pt; color: #333; border-top: 1pt solid #000; padding-top: 3pt; }
+.wm { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%) rotate(-38deg); font-family: 'Oswald'; font-weight: 700;
+      font-size: 150pt; color: rgba(0,0,0,.13); letter-spacing: .06em; white-space: nowrap; pointer-events: none; z-index: 9; }
+.body { flex: 1; display: flex; flex-direction: column; justify-content: space-between; padding-bottom: 10pt; min-height: 0; gap: 8pt; }
+.ins { font-size: 10.5pt; line-height: 1.25; margin: 2pt 0 7pt; }
+.ins b { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; letter-spacing: .03em; font-size: 10.5pt; }
+.shp { display: inline-block; vertical-align: middle; flex: none; }
+.bx { display: inline-block; flex: none; width: 11pt; height: 11pt; border: 1.2pt solid #000; border-radius: 2pt; background: #fff; }
+.oc { display: inline-block; border: 1.1pt solid #000; border-radius: 10pt; padding: 0 7pt 1pt; font-size: 9.5pt; line-height: 13pt; }
+.ln1 { border-bottom: .9pt solid #000; height: 15pt; }
+.lab { font-size: 10pt; font-weight: 600; }
+.lab small { font-weight: 400; font-style: italic; font-size: 9pt; color: #333; }
+.fgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 9pt 12pt; }
+.fam { border: 1.3pt solid #000; border-radius: 6pt; padding: 5pt 8pt 6pt; display: flex; flex-direction: column; }
+.fam .fh { display: flex; align-items: center; gap: 6pt; border-bottom: 1.2pt solid #000; padding-bottom: 3pt; margin-bottom: 3pt; }
+.fam .fh .h { font-size: 12.5pt; letter-spacing: .04em; }
+.fam .it { display: flex; align-items: center; gap: 6pt; font-size: 10.5pt; line-height: 1.1; padding: 2.6pt 0; border-bottom: .5pt solid #ccc; }
+.fam .it:last-child { border-bottom: 0; }
+.fam .it.wr { color: #555; font-style: italic; }
+.fam .it.wr span.wl { flex: 1; border-bottom: .8pt solid #000; height: 11pt; }
+.big .fam .it { font-size: 12pt; padding: 3.4pt 0; }
+.big .bx { width: 13pt; height: 13pt; }
+.moods { border: 1.1pt solid #000; border-radius: 6pt; padding: 4pt 8pt 5pt; }
+.moods .mh { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 10pt; letter-spacing: .05em; }
+.moods .mh small { font-family: 'Source Sans 3'; font-weight: 400; text-transform: none; letter-spacing: 0; font-size: 9pt; margin-left: 6pt; font-style: italic; }
+.moods .mc { display: flex; flex-wrap: wrap; gap: 3pt 5pt; margin-top: 3pt; }
+.mw { border: .9pt solid #000; border-radius: 9pt; padding: 0 7pt 1pt; font-size: 10pt; line-height: 13.5pt; }
+.pick { display: flex; flex-wrap: wrap; gap: 4pt 8pt; align-items: center; }
+.pick .shp { margin-right: 2pt; }
+.pk { display: inline-flex; align-items: center; gap: 3pt; font-size: 10pt; border: 1.1pt solid #000; border-radius: 10pt; padding: 1pt 7pt 1pt 3pt; }
+.tl { display: grid; grid-template-columns: 1fr 1fr; gap: 8pt 12pt; flex: 1; grid-auto-rows: 1fr; align-content: stretch; }
+.part { border: 1.3pt solid #000; border-radius: 6pt; padding: 4pt 8pt 5pt; display: flex; flex-direction: column; justify-content: space-between; }
+.part .ph { display: flex; align-items: center; justify-content: space-between; border-bottom: 1.2pt solid #000; padding-bottom: 2pt; margin-bottom: 3pt; }
+.part .ph .h { font-size: 12pt; letter-spacing: .05em; }
+.part .ph span.t { font-family: 'Oswald'; font-weight: 300; font-size: 9.5pt; }
+.part .pk { font-size: 9.5pt; padding: 0 5pt 0 2pt; }
+.part .pick { gap: 3pt 5pt; }
+.part .row { display: flex; align-items: center; gap: 6pt; font-size: 10.5pt; margin-top: 6pt; }
+.part .row .rl { font-weight: 600; flex: none; }
+.part .row span.wl { flex: 1; border-bottom: .8pt solid #000; height: 12pt; }
+.cmp { width: 100%; border-collapse: collapse; table-layout: fixed; }
+.cmp th { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 12pt; letter-spacing: .04em; background: #000; color: #fff; padding: 4pt 7pt 5pt; text-align: left; border: 1.2pt solid #000; }
+.cmp th.rw { width: 128pt; }
+.cmp th span { display: block; font-family: 'Source Sans 3'; font-weight: 400; text-transform: none; letter-spacing: 0; font-size: 9pt; margin-top: 2pt; }
+.cmp td { border: 1.2pt solid #000; padding: 7pt 7pt; vertical-align: middle; font-size: 10.5pt; }
+.cmp td.rw { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 11pt; letter-spacing: .03em; background: #f1f1f1; }
+.cmp td.rw .shp { margin-right: 4pt; }
+.cmp td .chk { display: flex; align-items: center; gap: 6pt; }
+.cmp td .chk span.wl { flex: 1; border-bottom: .8pt solid #000; height: 12pt; }
+.cmp td .opts { display: flex; flex-wrap: wrap; gap: 3pt 5pt; }
+.cmp td .opts .oc { padding: 0 6pt 1pt; }
+.cmp tr.tall td { height: 56pt; }
+.sd { display: grid; grid-template-columns: 1fr 1fr; gap: 9pt 12pt; }
+.sd .bo { border: 1.3pt solid #000; border-radius: 6pt; padding: 4pt 8pt 5pt; }
+.sd .bo .bh { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 11.5pt; letter-spacing: .05em; }
+.sd .bo .ln1 { height: 16pt; }
+.wide { grid-column: 1 / 3; }
+.doc h1 { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 30pt; margin: 0 0 4pt; line-height: 1; }
+.doc h2 { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 13.5pt; margin: 11pt 0 4pt; letter-spacing: .02em; }
+.doc p, .doc li { font-size: 10.5pt; line-height: 1.36; margin: 0 0 4.5pt; }
+.doc ul { margin: 0 0 4pt; padding-left: 16pt; }
+.doc .rule { border-bottom: 2.2pt solid #000; margin-bottom: 8pt; padding-bottom: 6pt; }
+.doc table { border-collapse: collapse; width: 100%; font-size: 10pt; margin: 2pt 0 4pt; }
+.doc td, .doc th { border: 1pt solid #000; padding: 3pt 6pt; text-align: left; vertical-align: top; }
+.doc th { font-family: 'Oswald'; font-weight: 500; text-transform: uppercase; font-size: 9.5pt; background: #000; color: #fff; }
+.cols { display: flex; gap: 22pt; }
+.cols > div { flex: 1; min-width: 0; }
+.small { font-size: 9pt !important; color: #333; }
+.steps { counter-reset: st; margin: 0 0 4pt; padding: 0; list-style: none; }
+.steps li { counter-increment: st; position: relative; padding-left: 28pt; margin-bottom: 6pt; }
+.steps li::before { content: counter(st); position: absolute; left: 0; top: 0; width: 20pt; height: 20pt; background: #000; color: #fff; border-radius: 50%;
+                    font-family: 'Oswald'; font-weight: 700; text-align: center; line-height: 21pt; font-size: 11pt; }
+.gtab { width: 100%; border-collapse: collapse; font-size: 9.6pt; margin-top: 3pt; }
+.gtab th { font-family: 'Oswald'; font-weight: 500; text-transform: uppercase; font-size: 9pt; background: #000; color: #fff; padding: 3pt 5pt; text-align: left; border: 1pt solid #000; }
+.gtab td { border: 1pt solid #000; padding: 2pt 5pt; vertical-align: top; line-height: 1.2; }
+.gtab td.s { font-family: 'Oswald'; font-weight: 700; font-size: 11pt; text-align: center; }
+.tips { display: grid; grid-template-columns: 1fr 1fr; gap: 8pt 14pt; margin-top: 2pt; }
+.tips > div { border: 1.2pt solid #000; border-radius: 6pt; padding: 4pt 9pt 3pt; }
+.tips h3 { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 11.5pt; letter-spacing: .04em; margin: 0 0 2pt; }
+.tips p { font-size: 9.6pt; line-height: 1.25; margin: 0 0 2pt; }
+
+.cvr { width: 1000px; position: relative; display: flex; flex-direction: column; align-items: center; background: #fff; overflow: hidden; }
+.cvr .store { font-family: 'Oswald'; font-weight: 500; letter-spacing: .32em; text-transform: uppercase; font-size: 22px; margin-top: 32px; }
+.cvr .panel { width: 100%; background: #4F7A1E; border-top: 3px solid #000; border-bottom: 3px solid #000; position: relative; display: flex; align-items: center; justify-content: center; margin-top: 22px; }
+.cvr .inner { width: 928px; display: flex; justify-content: space-between; align-items: center; }
+.cvr .card { background: #fff; border: 3px solid #000; border-radius: 10px; box-shadow: 0 3px 0 rgba(0,0,0,.35); }
+.cvr .card.pg { padding: 0; overflow: hidden; }
+.cvr .pillcol { display: flex; flex-direction: column; gap: 14px; width: 226px; }
+.cvr .pill { background: #fff; border: 3px solid #000; border-radius: 40px; display: flex; align-items: center; gap: 12px; padding: 10px 16px 11px 12px;
+             font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 25px; letter-spacing: .04em; line-height: 1; box-shadow: 0 3px 0 rgba(0,0,0,.35); }
+.cvr .rib { position: absolute; bottom: -26px; background: #000; color: #fff; font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 34px; letter-spacing: .03em; padding: 7px 18px 9px; z-index: 3; white-space: nowrap; }
+.cvr .ttl { text-align: center; width: 100%; }
+.cvr .hd { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; text-align: center; line-height: .95; white-space: nowrap; }
+.cvr .sub { font-family: 'Oswald'; font-weight: 300; text-align: center; }
+.cvr .band { width: 100%; background: #000; color: #fff; text-align: center; font-family: 'Oswald'; font-weight: 500; text-transform: uppercase; letter-spacing: .1em; font-size: 26px; padding: 16px 0 18px; position: absolute; left: 0; bottom: 0; }
+.cvr .band em { font-style: normal; color: #A8D86B; }
+html,body{margin:0;background:#fff}
+.sq { width: 1000px; height: 1000px; position: relative; overflow: hidden; background: #fff; display: flex; flex-direction: column; align-items: center; }
+.sq .store { font-family: 'Oswald'; font-weight: 500; letter-spacing: .32em; text-transform: uppercase; font-size: 22px; margin-top: 32px; }
+.sq .hd { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; text-align: center; line-height: .95; white-space: nowrap; }
+.sq .sub { font-family: 'Oswald'; font-weight: 300; text-align: center; }
+.sq .band { position: absolute; left: 0; right: 0; bottom: 0; background: #000; color: #fff; text-align: center; font-family: 'Oswald';
+            font-weight: 500; text-transform: uppercase; letter-spacing: .1em; font-size: 26px; padding: 16px 0 18px; }
+.sq .band em { font-style: normal; color: #A8D86B; }
+.shot { background: #fff; border: 2px solid #000; box-shadow: 8px 8px 0 #000; position: relative; overflow: hidden; }
+.shot img { display: block; width: 100%; }
+.swm { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%) rotate(-38deg); font-family: 'Oswald'; font-weight: 700; color: rgba(0,0,0,.13); letter-spacing: .06em; white-space: nowrap; pointer-events: none; }
+.lbl { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 22px; text-align: center; margin-top: 18px; line-height: 1.1; }
+.lbl span { font-weight: 300; text-transform: none; display: block; font-size: 18px; margin-top: 3px; }
+.rib2 { background: #4F7A1E; color: #fff; font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; letter-spacing: .03em; padding: 7px 18px 9px; white-space: nowrap; }
+.callout { border: 3px solid #000; border-radius: 14px; background: #fff; padding: 12px 16px 14px; }
+.callout .ch { display: flex; align-items: center; gap: 10px; font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 26px; line-height: 1.05; }
+.callout .ch i { font-style: normal; background: #4F7A1E; color: #fff; border-radius: 50%; width: 38px; height: 38px; line-height: 39px; text-align: center; font-size: 23px; flex: none; }
+.callout .cd { font-family: 'Oswald'; font-weight: 300; font-size: 21px; margin-top: 5px; line-height: 1.15; }
+.step { display: flex; align-items: center; gap: 14px; }
+.step .num { flex: none; width: 66px; height: 66px; border-radius: 50%; background: #000; color: #fff; font-family: 'Oswald'; font-weight: 700; font-size: 40px; line-height: 68px; text-align: center; }
+.step .txt { flex: none; width: 200px; }
+.step .txt b { display: block; font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 28px; line-height: 1.05; }
+.art { border: 2px solid #000; border-radius: 8px; background: #fff; box-shadow: 6px 6px 0 #000; overflow: hidden; }
+.art img { display: block; width: 100%; }
+.wk { border: 3px solid #000; border-radius: 14px; padding: 12px 14px 14px; background: #fff; }
+.wk .wn { font-family: 'Oswald'; font-weight: 700; font-size: 20px; letter-spacing: .08em; color: #4F7A1E; }
+.wk .wt { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 30px; line-height: 1.05; }
+.wk .wd { font-family: 'Oswald'; font-weight: 300; font-size: 22px; line-height: 1.2; margin-top: 5px; }
+</style></head><body><div class="sq"><div class="store">Hudson Beat</div><div class="hd" style="font-size:66px;margin-top:20px">How it works</div><div style="display:flex;gap:22px;margin-top:100px;justify-content:center;width:940px"><div style="width:290px"><div class="step" style="margin-bottom:12px"><div class="num">1</div><div class="txt"><b>Play any piece</b></div></div><div style="font-family:Oswald;font-weight:300;font-size:21px;line-height:1.15;margin-bottom:12px;height:26px">Pick a recording or play live.</div><div class="art" style="height:384px"><img src="s_a1.png"><div class="swm" style="font-size:60px">PREVIEW</div></div></div><div style="width:290px"><div class="step" style="margin-bottom:12px"><div class="num">2</div><div class="txt"><b>Listen and fill in</b></div></div><div style="font-family:Oswald;font-weight:300;font-size:21px;line-height:1.15;margin-bottom:12px;height:26px">Tick, circle and write.</div><div class="art" style="height:384px"><img src="s_b.png"><div class="swm" style="font-size:60px">PREVIEW</div></div></div><div style="width:290px"><div class="step" style="margin-bottom:12px"><div class="num">3</div><div class="txt"><b>Share what you heard</b></div></div><div style="font-family:Oswald;font-weight:300;font-size:21px;line-height:1.15;margin-bottom:12px;height:26px">Compare with a partner.</div><div class="art" style="height:384px"><img src="s_c.png"><div class="swm" style="font-size:60px">PREVIEW</div></div></div></div><div class="band">No prep <em>·</em> any recording <em>·</em> teacher guide included</div></div></body></html>

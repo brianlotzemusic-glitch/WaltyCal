@@ -1,0 +1,34 @@
+{
+  "price": "4.00",
+  "license_price": "4.00",
+  "tax_code": "Other Digital Goods - No Physical Media",
+  "grades": [
+    "2nd-grade",
+    "4th-grade",
+    "5th-grade",
+    "6th-grade"
+  ],
+  "subjects": [
+    "Music"
+  ],
+  "tags": [
+    "Worksheets",
+    "Printables",
+    "Graphic Organizers",
+    "Activities",
+    "Handouts"
+  ],
+  "formats": [
+    "PDF"
+  ],
+  "pages": 17,
+  "answer_key": "Not Included",
+  "files": {
+    "product": "listening-journal-instrument-spotting.pdf",
+    "preview": "listening-journal-instrument-spotting-PREVIEW.pdf",
+    "thumb1": "cover.png",
+    "thumb2": "preview-1.png",
+    "thumb3": "preview-2.png",
+    "thumb4": "preview-3.png"
+  }
+}

@@ -100,7 +100,7 @@ Format: `- [ ] title (grades; what's in it; price; season)`. Tick when released.
 - [x] Music Task Cards, Rhythm Reading: 48 task cards, count and clap, record sheet, answer key (grades 2–5; $4.50; evergreen)
 - [x] Bass Clef Note Name Task Cards: 48 cards, record sheet, answer key, scoot game directions (grades 4–8; $4.50; evergreen)
 - [x] Music Exit Tickets: 40 quick check pages on rhythm, notes, symbols and listening, keys (grades 2–8; $4; evergreen)
-- [ ] Listening Journal, Instrument Spotting: 12 response pages for any recording, instrument checklist, mood words, compare-and-contrast (grades 2–6; $4; evergreen)
+- [x] Listening Journal, Instrument Spotting: 12 response pages for any recording, instrument checklist, mood words, compare-and-contrast (grades 2–6; $4; evergreen)
 - [ ] Rhythm I Have, Who Has: Animal Edition: two 24-card loop games, quarter, eighth and rest rhythms, animal art (grades K–3; $3.50; evergreen)
 
 ## Holiday Logic kits (1 a day; high school; original Hudson Beat projects; see "Holiday Logic kits" in TPT-FACTORY.md)
