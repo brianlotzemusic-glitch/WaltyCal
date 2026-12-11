@@ -1,0 +1,50 @@
+{
+  "at": "2026-12-11T14:18:47.326Z",
+  "outcome": "created",
+  "id": "18728982",
+  "ids": [
+    "18728982"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/The-Daily-Read-Band-Sight-Reading-Book-4-100-Examples-Full-Concert-Band-18728982",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+7.7s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next",
+    "+12.8s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+12.8s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+12.8s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+12.8s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+12.8s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+12.8s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+12.8s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+12.9s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+12.9s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+12.9s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+12.9s POST https://www.teacherspayteachers.com/graph/graphql"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.2s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.0s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.0s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.9s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.8s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.7s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+7.7s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+12.1s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/The-Daily-Read-Band-Sight-Reading-Book-4-100-Examples-Full-Concert-Band-18728982",
+    "+12.9s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+12.9s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+13.0s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.0s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+13.0s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.0s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.0s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.0s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+13.0s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+13.0s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+13.1s <- POST 200 https://www.teacherspayteachers.com/graph/graphql"
+  ]
+}

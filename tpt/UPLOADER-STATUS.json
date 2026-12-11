@@ -1,12 +1,19 @@
 {
-  "ran_at": "2026-12-11T13:54:04.450Z",
-  "published": [],
+  "ran_at": "2026-12-11T14:16:39.094Z",
+  "published": [
+    {
+      "item": "130-band-sight-reading-book-4",
+      "url": "https://www.teacherspayteachers.com/Product/The-Daily-Read-Band-Sight-Reading-Book-4-100-Examples-Full-Concert-Band-18728982"
+    }
+  ],
   "failed": [],
   "needs_login": false,
   "paused": false,
-  "pending_before": [],
+  "pending_before": [
+    "130-band-sight-reading-book-4"
+  ],
   "reupload": {
-    "ran_at": "2026-12-11T13:54:04.603Z",
+    "ran_at": "2026-12-11T14:18:59.414Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -22,6 +29,7 @@
     ],
     "unverified": []
   },
-  "warning": "released items NOT published: 118-12-bar-blues-logic: QA.md last verdict is not APPROVE | SANITY: 0 pending but release files without `uploaded` exist (118-12-bar-blues-logic); check the repo is current and tools/tpt.js is up to date on this machine",
+  "warning": "released items NOT published: 118-12-bar-blues-logic: QA.md last verdict is not APPROVE",
+  "duplicate_check": "could not read My Products: page.evaluate: Execution context was destroyed, most likely because of a navigation",
   "ok": true
 }
