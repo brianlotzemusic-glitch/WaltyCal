@@ -380,7 +380,7 @@ def valid(key):
     try: return key_of(key).n_acc <= 7
     except Exception: return False
 def character(n):
-    s = (n - 1) // 10 + 1; i = (n - 1) % 10; feats, meters, keys, fams, mod, mchg, tchg = STEPS[s]; rng = random.Random(1000 + n)
+    s = (n - 1) // 10 + 1; i = (n - 1) % 10; feats, meters, keys, fams, mod, mchg, tchg = STEPS[s]; rng = random.Random(41000 + n)
     form = FORM_AT[i]
     if form == "motif": fam = fams[(i + s * 3) % len(fams)]
     else: fam = "Ground" if form == "chaconne" else "Round"
@@ -425,7 +425,7 @@ def make_example(n, why=None, want=10, nomod=False):
     if nomod: ch = dict(ch, modulate=False, mods=[], focus=ch["focus"].replace(ch["modtxt"], ""))
     why = Counter() if why is None else why; lvl = level_of("Book 4", n); EXT = "sevenths" in ch["feats"]; SEC = "secdom" in ch["feats"]; key = ch["key"]; minor = ch["minor"]; meter = ch["meter"]; bpb = BPB[meter]
     reg, lo, hi = win(key, lvl); _, nlo, nhi = win(key, lvl, True); plans = plans_for(lvl); found = []
-    for seed in range(13 * n, 13 * n + int(__import__("os").environ.get("NSEED", 1200))):
+    for seed in range(13 * n + 500000, 13 * n + 500000 + int(__import__("os").environ.get("NSEED", 1200))):
         try:
             if ch["form"] == "motif":
                 bars, M = compose(seed, lo, hi, meter, ch["feats"], ch["kind"], minor, ch["modulate"])
@@ -521,3 +521,5 @@ def sections(ch, keys, regs, meters, mels, ctrs, chs, styles, minor):
                             ctr=txt(ctrs[p]) if ctrs and any(c is not None for c in ctrs[p]) else None, ctr_auto=bool(ctr) and not (ctrs and any(c is not None for c in ctrs[p])),
                             tempo=tm, dyn={1: ch["dyn"][p], **({8: "mp"} if p == 3 else {})}, hairpins=hp, perc=perc, text={7: "rit."} if p == 3 else {}))
     return secs
+
+from compose_v2 import compose      # phrase-grammar composer (varied phrase types) replaces the fixed four-phrase plan

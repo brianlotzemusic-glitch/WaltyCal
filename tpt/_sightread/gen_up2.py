@@ -466,3 +466,5 @@ def sections(ch, keys, regs, meters, mels, ctrs, chs, styles, minor):
                             ctr=txt(ctrs[p]) if ctrs and any(c is not None for c in ctrs[p]) else None, ctr_auto=bool(ctr) and not (ctrs and any(c is not None for c in ctrs[p])),
                             tempo=tm, dyn={1: ch["dyn"][p], **({8: "mp"} if p == 3 else {})}, hairpins=hp, perc=perc, text={7: "rit."} if p == 3 else {}))
     return secs
+
+from compose_v2 import compose      # phrase-grammar composer (varied phrase types) replaces the fixed four-phrase plan

@@ -363,7 +363,7 @@ REL = {"Gm": "Bb", "Cm": "Eb", "Dm": "F", "Am": "C", "Em": "G", "Fm": "Ab", "Bm"
 MODE_TXT = {"dorian": "Dorian is a minor sound with a raised 6th: watch that note.", "mixolydian": "Mixolydian is a major sound with a flat 7th, so there is no leading tone: watch that note.",
             "phrygian": "Phrygian is a dark minor sound with a flat 2nd above the tonic: listen for that half step.", "lydian": "Lydian is a major sound with a raised 4th, so it sounds bright and floating: watch that note."}
 def character(n):
-    s = (n - 1) // 10 + 1; i = (n - 1) % 10; feats, meters, keys, fams, mod, mchg, tchg = STEPS[s]; rng = random.Random(1000 + n)
+    s = (n - 1) // 10 + 1; i = (n - 1) % 10; feats, meters, keys, fams, mod, mchg, tchg = STEPS[s]; rng = random.Random(31000 + n)
     form = FORM_AT[i]
     if form == "motif": fam = fams[(i + s * 3) % len(fams)]
     else: fam = "Ground" if form == "chaconne" else "Round"
@@ -397,7 +397,7 @@ def make_example(n, why=None, want=10, nomod=False):
     if nomod: ch = dict(ch, modulate=False, focus=ch["focus"].replace(" Watch for the key change in the second phrase.", ""))
     why = Counter() if why is None else why; lvl = level_of("Book 3", n); EXT = "sevenths" in ch["feats"]; SEC = "secdom" in ch["feats"]; key = ch["key"]; minor = ch["minor"]; meter = ch["meter"]; bpb = BPB[meter]
     reg, lo, hi = win(key, lvl); _, nlo, nhi = win(key, lvl, True); plans = plans_for(lvl); found = []
-    for seed in range(13 * n, 13 * n + int(__import__("os").environ.get("NSEED", 1200))):
+    for seed in range(13 * n + 300000, 13 * n + 300000 + int(__import__("os").environ.get("NSEED", 1200))):
         try:
             if ch["form"] == "motif":
                 bars, M = compose(seed, lo, hi, meter, ch["feats"], ch["kind"], minor, ch["modulate"])
@@ -493,3 +493,5 @@ def sections(ch, keys, regs, meters, mels, ctrs, chs, styles, minor):
                             ctr=txt(ctrs[p]) if ctrs and any(c is not None for c in ctrs[p]) else None, ctr_auto=bool(ctr) and not (ctrs and any(c is not None for c in ctrs[p])),
                             tempo=tm, dyn={1: ch["dyn"][p], **({8: "mp"} if p == 3 else {})}, hairpins=hp, perc=perc, text={7: "rit."} if p == 3 else {}))
     return secs
+
+from compose_v2 import compose      # phrase-grammar composer (varied phrase types) replaces the fixed four-phrase plan
