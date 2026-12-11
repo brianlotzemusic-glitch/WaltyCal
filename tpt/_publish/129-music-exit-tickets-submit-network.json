@@ -1,0 +1,27 @@
+{
+  "at": "2026-12-11T13:17:46.755Z",
+  "outcome": "created",
+  "id": "18728411",
+  "ids": [
+    "18728411"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Music-Exit-Tickets-40-Quick-Checks-Rhythm-Notes-Symbols-Listening-Gr-2-8-18728411",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+7.2s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.2s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+7.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+17.3s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Music-Exit-Tickets-40-Quick-Checks-Rhythm-Notes-Symbols-Listening-Gr-2-8-18728411"
+  ]
+}

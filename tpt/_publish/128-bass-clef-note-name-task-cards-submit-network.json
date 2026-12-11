@@ -1,0 +1,27 @@
+{
+  "at": "2026-12-11T12:53:22.795Z",
+  "outcome": "created",
+  "id": "18728187",
+  "ids": [
+    "18728187"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Bass-Clef-Note-Name-Task-Cards-Scoot-Game-Record-Sheet-Answer-Key-Gr-4-8-18728187",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+17.3s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next"
+  ],
+  "blocked": [],
+  "network": [
+    "+10.5s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+10.7s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+11.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+12.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+13.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+14.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+15.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+16.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+17.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+27.8s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Bass-Clef-Note-Name-Task-Cards-Scoot-Game-Record-Sheet-Answer-Key-Gr-4-8-18728187"
+  ]
+}
