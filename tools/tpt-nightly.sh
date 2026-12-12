@@ -97,6 +97,16 @@ install_catchup
 [ -f "$HOME/.tpt-env" ] && source "$HOME/.tpt-env"
 # Keep the Mac awake while a publish is running (it may still sleep when the lid is closed on battery).
 AWAKE=""; command -v caffeinate >/dev/null 2>&1 && AWAKE="caffeinate -i"
+# 1b. A product file over GitHub's 100 MB limit (e.g. the five-book bundle 136) is not in git: the item carries a
+# standard-library-only build-product.py that builds it from files in the repo. Run for released, not-yet-uploaded items only.
+for bp in tpt/*/build-product.py; do
+  [ -f "$bp" ] || continue
+  d="$(dirname "$bp")"
+  [ -f "$d/release" ] && [ ! -f "$d/uploaded" ] || continue
+  echo "building the product file for $d"
+  python3 "$bp" || echo "build-product.py FAILED for $d (exit $?); publish-pending will report the missing file"
+done
+
 $AWAKE node tools/tpt.js publish-pending
 rc=$?
 

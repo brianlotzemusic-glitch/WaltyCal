@@ -1,6 +1,6 @@
 """Package the five-book Daily Read bundle (Foundation + Books 1-4) as one TpT item: tpt/136-band-sight-reading-bundle.
    python3 package_bundle.py
-The ZIP holds each member's own files (taken from the member zips, unchanged) in one folder per book, plus a START HERE guide.
+The ZIP (built by 136/build-product.py, not committed: over 100 MB) holds each member's own files (taken from the member zips, unchanged) in one folder per book, plus a START HERE guide.
 Writes everything except `release`. Nothing here touches TpT."""
 import os, sys, json, zipfile, tempfile, io
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
@@ -53,18 +53,9 @@ ul{{margin:4pt 0 0 18pt}}li{{margin:3pt 0}} .foot{{position:absolute;left:.7in;r
     open(os.path.join(work, "guide.html"), "w").write(guide)
     gpdf = os.path.join(item, "00-START-HERE-Bundle-Guide.pdf")
     pb.chromium([{"html": os.path.join(work, "guide.html"), "pdf": gpdf}])
-    # ---- zip: member zips repacked unchanged into one folder per book
-    zp = os.path.join(item, SLUG + ".zip"); top = "The-Daily-Read-Five-Book-Bundle"
-    if os.path.exists(zp): os.remove(zp)
-    with zipfile.ZipFile(zp, "w", zipfile.ZIP_DEFLATED, compresslevel=6) as z:
-        z.write(gpdf, f"{top}/00 START HERE - Bundle Guide.pdf")
-        for i, (k, folder, lab, _, _) in enumerate(MEMBERS):
-            mz = [f for f in os.listdir(os.path.join(TPT, folder)) if f.endswith(".zip")]; assert len(mz) == 1, (folder, mz)
-            with zipfile.ZipFile(os.path.join(TPT, folder, mz[0])) as src:
-                for info in src.infolist():
-                    if info.is_dir(): continue
-                    rel = info.filename.split("/", 1)[1]                # drop the member's own top folder
-                    z.writestr(f"{top}/{i + 1} {lab}/{rel}", src.read(info))
+    # ---- zip: built by the item's own stdlib-only build-product.py (the zip is over GitHub's 100 MB limit, so the Mac builds it before publishing)
+    zp = os.path.join(item, SLUG + ".zip")
+    pb.sh("python3", os.path.join(item, "build-product.py"))
     # ---- images: cover collage and two member pages
     covs = [os.path.join(TPT, m[1], "cover.png") for m in MEMBERS]
     for i, c in enumerate(covs): Image.open(c).convert("RGB").resize((500, 500), Image.LANCZOS).save(os.path.join(work, f"c{i}.png"))

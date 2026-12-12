@@ -46,7 +46,9 @@ def check(folder):
     for k in ("price", "license_price", "tax_code"):
         if not cfg.get(k): out.append(f"{k} missing")
     for slot, f in (cfg.get("files") or {}).items():
-        if not os.path.exists(os.path.join(folder, f)): out.append(f"file missing: {slot} {f}")
+        if not os.path.exists(os.path.join(folder, f)):
+            if slot == "product" and os.path.exists(os.path.join(folder, "build-product.py")): continue   # too big for git: the Mac builds it before publishing
+            out.append(f"file missing: {slot} {f}")
     if "product" not in (cfg.get("files") or {}): out.append("files.product missing")
     return out
 

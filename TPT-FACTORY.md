@@ -242,6 +242,9 @@ so the job is forgiving: it runs at login, at 7:15, 9:45, 12:15, 15:15, 17:45, 2
 that missed one of those times. Each run pulls this branch, publishes every item that has `release` and no `uploaded` (up to
 6 a run), and pushes the `uploaded` markers and `tpt/UPLOADER-STATUS.json`. A run with nothing to publish opens no browser.
 The status file's `ran_at` is pushed at most once in 20 hours when nothing else changed.
+A product file over GitHub's 100 MB limit (136, the five-book bundle) is not committed: its folder has a standard-library-only
+`build-product.py` (and the zip is in that folder's `.gitignore`). Before `publish-pending`, the nightly script runs it for every
+item that has `release`, no `uploaded` and a `build-product.py`; `tools/tpt-validate.py` accepts the missing zip for such items.
 The cloud never runs the uploader. `tpt/PAUSED` stops it; create that file only if the same failure hits 3 items.
 
 Uploads lag whenever the Mac is closed or off. That is expected: don't hold builds back for it and don't tell the owner.
