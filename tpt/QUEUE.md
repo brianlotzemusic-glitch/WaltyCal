@@ -176,10 +176,10 @@ Ports of the core units that sell, for software schools can use for free. Name t
 
 ## Band Sight-Reading Books (owner order, 4 Dec 2026, revised to FIVE books 5 Dec; spec `tpt/SIGHTREADING-BOOKS.md`)
 Not for the shift dispatcher: the engineer session builds the engraving pipeline and the pilots, the owner approves, then the books are generated in batches. Do not start these items from a shift.
-- [ ] REVISED PILOT: Foundation #1 and #100, Upper Book 1 #1 (Level 3) and #100 (Level 5), one Upper example at Level 4 (score + all 30 parts)
-- [ ] Foundation: Band Sight-Reading Foundation, 100 full-band examples (Level 1.5 to 3), for the low freshman group
-- [ ] Book 1: Upper Ensemble (Level 3 to 5), flat-side emphasis
-- [ ] Book 2: Upper Ensemble (Level 3 to 5), sharp-side emphasis
-- [ ] Book 3: Upper Ensemble (Level 3 to 5), minor and modal emphasis
-- [ ] Book 4: Upper Ensemble (Level 3 to 5), modulation and enharmonic emphasis
-- [ ] Five-Book Band Sight-Reading Bundle (after all five are live)
+- [x] REVISED PILOT: Foundation #1 and #100, Upper Book 1 #1 (Level 3) and #100 (Level 5), one Upper example at Level 4 (score + all 30 parts)
+- [x] Foundation: Band Sight-Reading Foundation, 100 full-band examples (Level 1.5 to 3), for the low freshman group
+- [x] Book 1: Upper Ensemble (Level 3 to 5), flat-side emphasis
+- [x] Book 2: Upper Ensemble (Level 3 to 5), sharp-side emphasis
+- [x] Book 3: Upper Ensemble (Level 3 to 5), minor and modal emphasis
+- [x] Book 4: Upper Ensemble (Level 3 to 5), modulation and enharmonic emphasis
+- [ ] Five-Book Band Sight-Reading Bundle (after all five are live). Owner, 12 Dec 2026: "foundation book and 1-4 are already posted", so all five are live; the bundle is unblocked but its price and go-ahead are still the owner's.
