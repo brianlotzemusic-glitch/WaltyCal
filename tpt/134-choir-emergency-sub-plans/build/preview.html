@@ -1,0 +1,214 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Preview</title><style>@font-face{font-family:'Oswald';font-weight:300;font-style:normal;src:url('../../fonts/oswald-latin-300-normal.woff2') format('woff2');}@font-face{font-family:'Oswald';font-weight:500;font-style:normal;src:url('../../fonts/oswald-latin-500-normal.woff2') format('woff2');}@font-face{font-family:'Oswald';font-weight:700;font-style:normal;src:url('../../fonts/oswald-latin-700-normal.woff2') format('woff2');}@font-face{font-family:'Source Sans 3';font-weight:400;font-style:normal;src:url('../../fonts/source-sans-3-latin-400-normal.woff2') format('woff2');}@font-face{font-family:'Source Sans 3';font-weight:400;font-style:italic;src:url('../../fonts/source-sans-3-latin-400-italic.woff2') format('woff2');}@font-face{font-family:'Source Sans 3';font-weight:600;font-style:normal;src:url('../../fonts/source-sans-3-latin-600-normal.woff2') format('woff2');}@font-face{font-family:'Source Sans 3';font-weight:700;font-style:normal;src:url('../../fonts/source-sans-3-latin-700-normal.woff2') format('woff2');}
+@page { size: 8.5in 11in; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #fff; color: #000; }
+body { font-family: 'Source Sans 3', sans-serif; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.page { width: 8.5in; height: 11in; position: relative; overflow: hidden; page-break-after: always; break-after: page;
+        padding: 0.42in 0.5in 0.38in; display: flex; flex-direction: column; }
+.page:last-child { page-break-after: auto; break-after: auto; }
+.h { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; letter-spacing: .01em; line-height: 1; }
+.l { font-family: 'Oswald'; font-weight: 300; }
+.top { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2.2pt solid #000; padding-bottom: 6pt; }
+.top .t { font-size: 25pt; }
+.top .t small { display: block; font-family: 'Oswald'; font-weight: 300; text-transform: none; font-size: 12pt; letter-spacing: 0; margin-top: 4pt; }
+.tag { text-align: right; }
+.tag .lv { display: inline-block; background: #000; color: #fff; font-family: 'Oswald'; font-weight: 700; font-size: 15pt; padding: 3pt 9pt 4pt; border-radius: 4pt; letter-spacing: .04em; }
+.tag .lv.ak { background: #4FB8AC; color: #000; }
+.tag .ln { font-family: 'Oswald'; font-weight: 300; font-size: 11pt; margin-top: 3pt; }
+.name { display: flex; gap: 18pt; font-size: 12pt; margin: 9pt 0 5pt; }
+.name span { flex: 1; border-bottom: 1pt solid #000; height: 15pt; }
+.name span.d { flex: 0 0 1.6in; }
+.how { font-size: 11.5pt; margin: 7pt 0 6pt; }
+.main { flex: 1; display: flex; flex-direction: column; min-height: 0; }
+.foot { display: flex; justify-content: space-between; font-size: 8.5pt; color: #333; border-top: .8pt solid #000; padding-top: 3pt; }
+.wm { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%) rotate(-38deg); font-family: 'Oswald'; font-weight: 700;
+      font-size: 150pt; color: rgba(0,0,0,.13); letter-spacing: .06em; white-space: nowrap; pointer-events: none; z-index: 9; }
+.doc h1 { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 30pt; margin: 0 0 4pt; line-height: 1; }
+.doc h2, .sec { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 13.5pt; margin: 10pt 0 4pt; letter-spacing: .02em; }
+.doc p, .doc li { font-size: 10.6pt; line-height: 1.32; margin: 0 0 4pt; }
+.doc ul, .doc ol { margin: 0 0 4pt; padding-left: 15pt; }
+.big p, .big li { font-size: 12.6pt !important; line-height: 1.42 !important; margin-bottom: 7pt !important; }
+.big h2 { font-size: 15pt !important; margin: 14pt 0 5pt !important; }
+.tn p, .tn li { font-size: 10pt !important; line-height: 1.28 !important; margin-bottom: 3pt !important; }
+.tn h2 { margin: 8pt 0 3pt !important; font-size: 12.5pt !important; }
+.tn table.t { font-size: 9pt; }
+.tn table.t td { padding: 2pt 4pt; }
+.doc .rule { border-bottom: 2.2pt solid #000; margin-bottom: 6pt; padding-bottom: 6pt; }
+table.t { border-collapse: collapse; width: 100%; font-size: 10pt; margin: 2pt 0 4pt; }
+table.t td, table.t th { border: 1pt solid #000; padding: 2.6pt 5pt; text-align: left; vertical-align: middle; }
+table.t th { font-family: 'Oswald'; font-weight: 500; text-transform: uppercase; font-size: 9.5pt; background: #000; color: #fff; letter-spacing: .04em; }
+.cols { display: flex; gap: 22pt; }
+.cols > div { flex: 1; min-width: 0; }
+.small { font-size: 9pt !important; color: #333; }
+.box { border: 1.4pt solid #000; border-radius: 8pt; padding: 7pt 10pt; }
+.part { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 13pt; letter-spacing: .03em; margin: 9pt 0 4pt; }
+.part small { font-family: 'Source Sans 3'; font-weight: 400; text-transform: none; font-size: 11pt; letter-spacing: 0; margin-left: 6pt; }
+.fl { display: flex; align-items: flex-end; gap: 6pt; font-size: 11pt; margin: 0 0 11pt; }
+.fl b { font-weight: 600; white-space: nowrap; }
+.fl span { flex: 1; border-bottom: 1pt solid #000; height: 14pt; }
+.ln2 { border-bottom: 1pt solid #000; height: 25pt; }
+.steps { list-style: none; padding: 0; margin: 4pt 0 0; }
+.steps li { display: flex; gap: 10pt; margin: 0 0 5pt; font-size: 10pt; line-height: 1.26; }
+.steps .tm { flex: 0 0 46pt; text-align: center; }
+.steps .tm b { display: block; background: #000; color: #fff; font-family: 'Oswald'; font-weight: 700; font-size: 11pt; border-radius: 4pt; padding: 2pt 0 3pt; }
+.steps .tm span { display: block; font-family: 'Oswald'; font-weight: 300; font-size: 9.5pt; margin-top: 2pt; }
+.steps .tx b.hd { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 12pt; letter-spacing: .02em; }
+.steps .tx .opt { font-family: 'Oswald'; font-weight: 500; font-size: 9pt; background: #4FB8AC; border-radius: 3pt; padding: 1pt 5pt; margin-left: 4pt; letter-spacing: .05em; }
+.say { font-style: italic; }
+.meta { display: flex; gap: 10pt; margin: 8pt 0 2pt; }
+.meta > div { flex: 1; border: 1.3pt solid #000; border-radius: 7pt; padding: 4pt 8pt; font-size: 9.8pt; line-height: 1.25; }
+.meta b.k { display: block; font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 10pt; letter-spacing: .05em; border-bottom: 2.5pt solid #4FB8AC; margin-bottom: 3pt; }
+.rd { border: 1.4pt solid #000; border-radius: 8pt; padding: 8pt 12pt 4pt; margin: 8pt 0 6pt; }
+.rd p { font-size: 11pt; line-height: 1.38; margin: 0 0 6pt; }
+.rd ol { margin: 0 0 5pt; padding-left: 16pt; }
+.rd li { font-size: 11.2pt; line-height: 1.38; margin: 0 0 3pt; }
+.chips { display: flex; gap: 6pt; margin: 6pt 0 0; align-items: center; font-size: 10pt; }
+.chips b { font-family: 'Oswald'; font-weight: 500; text-transform: uppercase; letter-spacing: .06em; font-size: 9.5pt; }
+.chips i { font-style: normal; font-family: 'Oswald'; font-weight: 500; font-size: 10pt; border: 1.2pt solid #000; border-radius: 10pt; padding: 0 8pt; }
+.q .ln2 { height: 19pt; }
+.q { margin: 0 0 8pt; font-size: 11.6pt; line-height: 1.3; }
+.q .qn { font-family: 'Oswald'; font-weight: 700; background: #000; color: #fff; border-radius: 3pt; padding: 0 5pt; margin-right: 4pt; font-size: 10pt; }
+.opts { display: grid; grid-template-columns: 1fr 1fr; gap: 3pt 14pt; margin: 3pt 0 0 20pt; font-size: 11pt; }
+.opts div { display: flex; gap: 5pt; }
+.opts b { font-family: 'Oswald'; font-weight: 700; }
+.q .ln2 { margin-left: 20pt; }
+.part2 { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 11.5pt; letter-spacing: .04em; margin: 7pt 0 4pt; border-bottom: 2.5pt solid #4FB8AC; display: inline-block; }
+.stg { display: flex; align-items: center; gap: 10pt; border: 1.4pt solid #000; border-radius: 8pt; padding: 17pt 10pt; margin: 0 0 14pt; }
+.stg .no { flex: 0 0 30pt; height: 30pt; border-radius: 50%; background: #4FB8AC; border: 1.6pt solid #000; font-family: 'Oswald'; font-weight: 700; font-size: 16pt; text-align: center; line-height: 27pt; }
+.stg .nm { flex: 0 0 82pt; font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 14pt; letter-spacing: .02em; }
+.stg .ds { flex: 1; font-size: 11pt; line-height: 1.25; }
+.stg .wh { flex: 0 0 120pt; font-size: 9.5pt; line-height: 1.2; border-left: 1.2pt solid #000; padding-left: 8pt; }
+.stg .wh b { display: block; font-family: 'Oswald'; font-weight: 500; text-transform: uppercase; letter-spacing: .06em; font-size: 8.5pt; }
+.clue { display: flex; align-items: center; gap: 9pt; margin: 0 0 13pt; font-size: 11.4pt; line-height: 1.25; }
+.clue .bx { flex: 0 0 26pt; height: 24pt; border: 1.4pt solid #000; border-radius: 5pt; }
+.blank { display: inline-block; min-width: 90pt; border-bottom: 1pt solid #000; }
+.bank { display: flex; flex-wrap: wrap; gap: 6pt; margin: 3pt 0 6pt; }
+.bank span { font-family: 'Oswald'; font-weight: 500; font-size: 11pt; border: 1.3pt solid #000; border-radius: 12pt; padding: 1pt 11pt; text-transform: uppercase; letter-spacing: .04em; }
+.mrow { display: flex; gap: 22pt; }
+.mrow > div { flex: 1; min-width: 0; }
+.mj, .mt { display: flex; gap: 7pt; align-items: flex-start; margin: 0 0 13pt; font-size: 11.4pt; line-height: 1.25; }
+.mj .bx { flex: 0 0 26pt; height: 22pt; border: 1.4pt solid #000; border-radius: 5pt; margin-top: -2pt; }
+.mj b, .mt b { font-family: 'Oswald'; font-weight: 700; }
+.mt .lt { flex: 0 0 20pt; height: 20pt; border-radius: 50%; background: #4FB8AC; border: 1.4pt solid #000; font-family: 'Oswald'; font-weight: 700; font-size: 11pt; text-align: center; line-height: 17pt; margin-top: -1pt; }
+.blk { display: flex; gap: 8pt; border: 1.4pt solid #000; border-radius: 8pt; margin: 0 0 4pt; padding: 4pt 8pt; align-items: stretch; }
+.blk .tm { flex: 0 0 62pt; font-family: 'Oswald'; font-weight: 700; font-size: 11.5pt; background: #000; color: #fff; border-radius: 5pt; text-align: center; padding-top: 7pt; }
+.blk .ft { flex: 1; font-size: 10pt; }
+.blk .ft .fl { margin: 0 0 4pt; font-size: 10pt; }
+.card { border: 2.2pt solid #000; border-radius: 14pt; padding: 12pt 14pt 10pt; margin-top: 8pt; }
+.card .fl { margin-bottom: 13pt; }
+.card .bar { background: #4FB8AC; border-radius: 7pt; padding: 3pt 10pt; font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 12pt; letter-spacing: .05em; margin: 0 0 8pt; }
+.stars { display: flex; gap: 4pt; align-items: center; margin: 4pt 0 0; font-size: 10.5pt; }
+.stars b { font-weight: 600; margin-right: 6pt; }
+.ticket { border: 1.6pt dashed #000; border-radius: 10pt; padding: 10pt 14pt 8pt; margin: 0 0 24pt; }
+.ticket .fl { margin-bottom: 14pt; }
+.ticket .th { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 13pt; letter-spacing: .04em; margin: 0 0 6pt; }
+.ticket .th span { background: #4FB8AC; border-radius: 3pt; padding: 0 6pt; margin-left: 6pt; font-size: 10pt; }
+.sc { display: flex; gap: 8pt; align-items: center; font-size: 10.5pt; margin: 2pt 0 8pt; }
+.sc i { font-style: normal; font-family: 'Oswald'; font-weight: 700; width: 24pt; height: 24pt; border: 1.4pt solid #000; border-radius: 50%; text-align: center; line-height: 21pt; }
+.cover { align-items: center; justify-content: space-between; padding: 0.5in 0.6in 0.5in; }
+.store { font-family: 'Oswald'; font-weight: 500; font-size: 13pt; letter-spacing: .32em; text-transform: uppercase; }
+.ctitle { text-align: center; }
+.ctitle .a { font-family: 'Oswald'; font-weight: 700; font-size: 34pt; line-height: 1; letter-spacing: .02em; }
+.ctitle .b { white-space: nowrap; font-family: 'Oswald'; font-weight: 700; font-size: 60pt; line-height: .95; letter-spacing: .01em; }
+.ctitle .c { font-family: 'Oswald'; font-weight: 300; font-size: 16pt; margin-top: 8pt; }
+.cband { width: 100%; background: #000; color: #fff; text-align: center; font-family: 'Oswald'; font-weight: 500; font-size: 14pt;
+         letter-spacing: .08em; text-transform: uppercase; padding: 8pt 0 9pt; border-radius: 4pt; }
+.cband em { font-style: normal; color: #4FB8AC; }
+table.k { border-collapse: collapse; width: 100%; font-size: 10.2pt; margin: 0 0 4pt; }
+table.k td { border-bottom: .6pt solid #999; padding: 3pt 4pt; vertical-align: top; line-height: 1.2; }
+table.k td.q1 { white-space: nowrap; font-family: 'Oswald'; font-weight: 700; width: 34pt; }
+table.k td.q2 { white-space: nowrap; font-family: 'Oswald'; font-weight: 700; color: #000; width: 22pt; }
+.kh { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 11pt; letter-spacing: .03em; margin: 5pt 0 2pt; border-bottom: 2.5pt solid #4FB8AC; display: inline-block; }
+.wb { display: inline-block; width: 38pt; height: 21pt; border: 1.4pt solid #000; border-radius: 5pt; vertical-align: middle; }
+.wb.s { width: 26pt; height: 20pt; }
+.cw { display: flex; align-items: center; gap: 10pt; margin: 0 0 11pt; font-size: 13pt; }
+.cw b { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; letter-spacing: .03em; flex: 1; }
+.cw .num { font-family: 'Oswald'; font-weight: 700; font-size: 11pt; width: 18pt; flex: 0 0 18pt; }
+.chant { display: flex; align-items: stretch; gap: 7pt; margin: 0 0 9pt; }
+.chant .lb { flex: 0 0 52pt; font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 12pt; align-self: center; letter-spacing: .03em; }
+.chant .bt { flex: 1; border: 1.5pt solid #000; border-radius: 8pt; padding: 3pt 4pt 4pt; text-align: center; min-height: 52pt; }
+.chant .bt i { display: block; font-style: normal; font-family: 'Oswald'; font-weight: 500; font-size: 8.5pt; text-align: left; letter-spacing: .05em; }
+.chant .bt b { display: block; font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 14pt; letter-spacing: .03em; height: 20pt; line-height: 20pt; }
+.chant .bt .wb { width: 30pt; height: 17pt; margin-top: 2pt; }
+.chant .tt { flex: 0 0 62pt; align-self: center; text-align: center; font-family: 'Oswald'; font-weight: 500; font-size: 9pt; text-transform: uppercase; letter-spacing: .05em; }
+.chant .tt .wb { display: block; margin: 2pt auto 0; width: 34pt; height: 21pt; }
+.pillrow { display: flex; flex-wrap: wrap; gap: 6pt; margin: 3pt 0 8pt; }
+.pillrow span { font-family: 'Oswald'; font-weight: 500; font-size: 11pt; border: 1.3pt solid #000; border-radius: 12pt; padding: 1pt 11pt; text-transform: uppercase; letter-spacing: .04em; }
+.oo { display: flex; gap: 8pt; margin: 0 0 4pt; }
+.oo span { flex: 1; text-align: center; border: 1.4pt solid #000; border-radius: 7pt; padding: 5pt 2pt; font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 12pt; letter-spacing: .03em; }
+table.sg { border-collapse: separate; border-spacing: 5pt; width: 100%; margin: 4pt 0 6pt; table-layout: fixed; }
+table.sg th { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 9.5pt; letter-spacing: .03em; padding: 0 0 2pt; line-height: 1.1; }
+table.sg td { border: 1.5pt solid #000; border-radius: 6pt; height: 27pt; }
+table.sg td.rl { border: 0; font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 11pt; width: 58pt; text-align: right; padding-right: 4pt; }
+table.sg td.on { background: #000; }
+table.sg th.rl { width: 58pt; }
+.ctr { font-family: 'Oswald'; font-weight: 700; }
+.sect { margin: 0 0 4pt; font-size: 11pt; line-height: 1.3; }
+.sect b { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; letter-spacing: .03em; }
+.bhv { border: 1.4pt solid #000; border-radius: 8pt; padding: 6pt 10pt 2pt; margin: 6pt 0 4pt; }
+.bhv .fl { margin: 0 0 9pt; }
+.bhv .no { display: inline-block; font-family: 'Oswald'; font-weight: 700; background: #4FB8AC; border: 1.2pt solid #000; border-radius: 50%; width: 17pt; height: 17pt; text-align: center; line-height: 14pt; font-size: 10pt; margin-right: 2pt; }
+.fr table.t { font-size: 11pt; }
+.fr table.t td { padding: 5pt 6pt; }
+
+.pr { display: flex; gap: 7pt; margin: 0 0 5pt; align-items: flex-start; }
+.pr .vt { flex: 0 0 24pt; text-align: center; background: #000; color: #fff; font-family: 'Oswald'; font-weight: 700; font-size: 10pt; border-radius: 3pt; padding: 1pt 0 2pt; margin-top: 1.5pt; letter-spacing: .04em; }
+.pr .vt.all { background: #4FB8AC; color: #000; border: 1pt solid #000; padding: 0 0 1pt; }
+.rd .pr p { margin: 0; flex: 1; }
+.rd .pr p { font-size: var(--fs, 10.5pt); line-height: 1.34; }
+.rla .q, .rlb .q { font-size: calc(var(--fs, 10.5pt) + .5pt); margin-bottom: calc(var(--fs, 10.5pt) * .55); }
+.rla .q .ln2, .rlb .q .ln2 { height: calc(var(--fs, 10.5pt) * 1.7); }
+.rla .opts, .rlb .opts { font-size: calc(var(--fs, 10.5pt) + .2pt); }
+.rd .pr { margin-bottom: calc(var(--fs, 10.5pt) * .5); }
+.main { padding-bottom: 8pt; }
+.chips { flex-wrap: wrap; }
+.chips b, .chips i { white-space: nowrap; }
+.chal { border: 1.5pt dashed #000; border-radius: 8pt; padding: 11pt 10pt 0; margin: 12pt 0 2pt; margin-top: auto; position: relative; }
+.chal .cl { position: absolute; top: -8.5pt; left: 10pt; background: #4FB8AC; border: 1.2pt solid #000; border-radius: 3pt; padding: 0 7pt 1pt; font-family: 'Oswald'; font-weight: 700; font-size: 9.5pt; text-transform: uppercase; letter-spacing: .06em; line-height: 1.25; }
+.chal .fl { margin-bottom: 9pt; flex-wrap: wrap; }
+.chal .fl b, .ws .fl b { white-space: normal; }
+.chal .fl span, .ws .fl span { flex: 1 1 90pt; }
+.chal .fl b b { font-family: 'Source Sans 3'; }
+.map { display: grid; grid-template-columns: 1fr 1fr; gap: 8pt; }
+.seat { border: 1.5pt solid #000; border-radius: 8pt; height: calc(var(--fg, 12pt) * 3.4); padding: 4pt 7pt; }
+.seat i { font-style: normal; font-family: 'Oswald'; font-weight: 500; font-size: 8.8pt; text-transform: uppercase; letter-spacing: .05em; }
+.prog { border: 1.6pt solid #000; border-radius: 8pt; padding: 6pt 10pt 3pt; margin: 4pt 0 4pt; }
+.prog .pt { font-family: 'Oswald'; font-weight: 700; font-size: 14pt; letter-spacing: .04em; }
+.prog .ps { font-size: 9.6pt; margin: 0 0 3pt; color: #333; }
+.hh { display: flex; align-items: center; gap: 8pt; font-size: 11.2pt; margin: 0 0 7pt; }
+.hh span { flex: 1; }
+.hh .ctr { flex: 0 0 16pt; }
+.hh i { font-style: normal; font-family: 'Oswald'; font-weight: 500; font-size: 10pt; border: 1.3pt solid #000; border-radius: 10pt; padding: 0 9pt; text-transform: uppercase; letter-spacing: .04em; }
+.fs { display: flex; gap: 6pt; font-size: 11.2pt; margin: 0 0 9pt; line-height: 1.3; }
+.fs u { text-decoration: none; border-bottom: 1pt solid #000; }
+table.rate td { height: 32pt; }
+table.rate td.rt i { display: inline-block; width: 21pt; height: 21pt; border: 1.4pt solid #000; border-radius: 50%; text-align: center; line-height: 18pt; font-style: normal; font-family: 'Oswald'; font-weight: 700; margin-right: 6pt; }
+.kk table.k { font-size: var(--kf, 9.2pt); margin: 0 0 3pt; }
+.kk table.k td { padding: calc(var(--kf, 9.2pt) * .22) 3pt; }
+.kk table.k td.q1 { white-space: normal; width: 52pt; }
+.kk .box { margin-top: auto !important; }
+.kk table.k td.q2 { white-space: normal; width: auto; min-width: 20pt; }
+.kk .kh { font-size: calc(var(--kf, 9.2pt) + .9pt); margin: 6pt 0 2pt; }
+.kk .small { font-size: calc(var(--kf, 9.2pt) - .6pt) !important; }
+.cw .num .wb { margin-right: 2pt; }
+.ws .cw .num { flex: 0 0 auto; width: auto; }
+.sp .steps li { font-size: var(--fs, 9.5pt); line-height: 1.24; margin-bottom: var(--g, 6pt); }
+.sp .steps .tm { flex: 0 0 46pt; }
+.sp .steps .tm b { font-size: 10.5pt; }
+.sp .steps .tm span { font-size: 9pt; }
+.sp .steps .tx b.hd { font-size: 11.5pt; }
+.sp .meta > div { font-size: 9.6pt; }
+.ws .fl { margin-bottom: var(--fg, 12pt); }
+.ws .part2 { margin-top: calc(var(--fg, 12pt) * .7); }
+.ws .cw, .ws .mj, .ws .mt, .ws .clue, .ws .hh, .ws .fs { margin-bottom: var(--fg, 12pt); }
+.ws .chal .fl { margin-bottom: 9pt; }
+.tn p, .tn li { font-size: 9.2pt !important; line-height: 1.26 !important; }
+.tn h2 { margin: 6pt 0 2pt !important; }
+.fr .fl { margin-bottom: var(--fg, 14pt); font-size: 11.6pt; }
+.fr .how { font-size: 11.6pt; }
+.fr table.t { font-size: 10.8pt; }
+.fr table.t td { padding: 6pt 6pt; }
+.fr .part2 { font-size: 12.5pt; margin-top: 12pt; }
+.ws .how { font-size: 11.4pt; }
+.ws .cw { font-size: 13.5pt; }
+</style></head><body><section class="page fr p-start" data-grow="--fg,12,30,1" style="--fg:20pt"><div class="wm">PREVIEW</div><div class="top"><div class="h t">Choir Emergency Sub Plans<small>Sub · start here</small></div><div class="tag"><div class="lv">START HERE</div><div class="ln">teacher fills in</div></div></div><div class="main"><div class="how">Teacher: fill this in before you leave. The substitute reads this page first, then the overview on page 4.</div><div class="fl"><b>Class / period / room:</b><span></span></div><div class="fl"><b>Where the lesson pages and copies are:</b><span></span></div><div class="fl"><b>Where students turn in work:</b><span></span></div><div class="fl"><b>A teacher or neighbor who can help:</b><span></span></div><div class="fl"><b>Students who need extra help or a quiet spot:</b><span></span></div><div class="fl"><b>What we worked on in our last rehearsal (used in Lesson 5):</b><span></span></div><div class="part2">Our behavior plan</div><div class="bhv"><div class="fl"><b>1. Quiet signal I use</b><span></span></div><div class="fl"><b>2. First reminder (what to say)</b><span></span></div><div class="fl"><b>3. Next step (move a seat, a note on the form)</b><span></span></div><div class="fl"><b>4. If it continues, send for help to</b><span></span></div></div><div class="part2">For the substitute</div><ul class="doc" style="font-size:11.4pt;margin:2pt 0 4pt;padding-left:16pt"><li><b>No singing, no humming, no piano, no devices.</b> You read the Say lines, keep time with your watch and collect paper. Students read aloud, speak, write and breathe quietly.</li><li>Reading aloud by voice part means four groups take turns reading a paragraph. It is speaking, not singing. Use rows if students do not know their voice part.</li><li>Each lesson has two readings of the same topic: A for grades 5–8, B for grades 9–12. The answer key covers both.</li></ul><div class="part2">Please leave for the teacher</div><div style="font-size:11.6pt;margin:0 0 5pt"><svg width="11pt" height="11pt" viewBox="0 0 11 11" style="display:inline-block;vertical-align:-2pt"><rect x=".7" y=".7" width="9.6" height="9.6" rx="2" fill="#fff" stroke="#000" stroke-width="1.2"/></svg> The completed note-back form (page 35) &nbsp; <svg width="11pt" height="11pt" viewBox="0 0 11 11" style="display:inline-block;vertical-align:-2pt"><rect x=".7" y=".7" width="9.6" height="9.6" rx="2" fill="#fff" stroke="#000" stroke-width="1.2"/></svg> All collected work, in class order</div><div style="font-size:11.6pt;margin:0 0 5pt"><svg width="11pt" height="11pt" viewBox="0 0 11 11" style="display:inline-block;vertical-align:-2pt"><rect x=".7" y=".7" width="9.6" height="9.6" rx="2" fill="#fff" stroke="#000" stroke-width="1.2"/></svg> Names of absent students, and students who were especially helpful</div></div><div class="foot"><span>© 2026 Brian Lotze · Hudson Beat · For single-classroom use</span><span>Page 3</span></div></section><section class="page sp p-s1" data-fit="--fs,8.4,11.6,0.1" style="--fs:9.7pt"><div class="wm">PREVIEW</div><div class="top"><div class="h t">Choir Emergency Sub Plans<small>Lesson 1 · Meet the Choir · sub script</small></div><div class="tag"><div class="lv">SUB SCRIPT</div><div class="ln">39–44 min</div></div></div><div class="main"><div class="meta" style="margin-bottom:6pt"><div><b class="k">Time</b>39 to 44 minutes. Skip the optional step for a 39-minute class.</div><div><b class="k">You need</b>One reading (A or B) and 2 worksheets each: pages 6–9. Pencils. No devices, no instruments.</div><div><b class="k">Music skills</b>None. You read, talk and keep time. No singing.</div></div><ol class="steps" style="--g:8pt"><li><div class="tm"><b>4 min</b><span>0–4</span></div><div class="tx"><b class="hd">Welcome and the one rule</b><br>Write on the board: TODAY: READ, WRITE, SPEAK. NO SINGING, NO HUMMING. Tell the class the plan: a reading, two worksheets and a check.<br><span class="say">Say: “Today we are learning about our choir without singing a note. We will read, speak and write. Please keep voices at a speaking level.”</span></div></li><li><div class="tm"><b>3 min</b><span>4–7</span></div><div class="tx"><b class="hd">Find your voice-part group</b><br>Students move into four groups: those who know their voice part sit with it, and everyone else sits in the row you point to. Do not ask anyone to sing to prove a part.<br><span class="say">Say: “If you know your voice part, sit with it. If you are not sure, join the row I point to.”</span></div></li><li><div class="tm"><b>7 min</b><span>7–14</span></div><div class="tx"><b class="hd">Read aloud by voice part</b><br>Hand out Reading 1A (page 6) to grades 5–8 and Reading 1B (page 7) to grades 9–12; if you are unsure, give the A page and let early finishers move on to the B page. Make four groups: students who know their voice part sit with it, and everyone else joins the row you point to. Group 1 reads paragraph 1 aloud together, group 2 paragraph 2, group 3 paragraph 3, group 4 paragraph 4, and everyone reads the last paragraph together. This is speaking: no singing or humming.<br><span class="say">Say: “Sopranos, or Group 1, please read the first paragraph aloud together in your speaking voice. Next, altos, or Group 2.”</span></div></li><li><div class="tm"><b>8 min</b><span>14–22</span></div><div class="tx"><b class="hd">Questions</b><br>Students answer the 5 questions at the bottom of their reading page on their own. Walk around after 4 minutes. Answers are all in the reading, so students may look back.<br><span class="say">Say: “Every answer is in the reading. Find it and underline it.”</span></div></li><li><div class="tm"><b>7 min</b><span>22–29</span></div><div class="tx"><b class="hd">Worksheet 1A: Voice-part order</b><br>Hand out Worksheet 1A (page 8). Everyone does the numbered parts. The box marked Challenge is for grades 9–12 and is optional for others.<br><span class="say">Say: “Do every part except the box marked Challenge, unless you are in grades 9 to 12. Then try the challenge too.”</span></div></li><li><div class="tm"><b>7 min</b><span>29–36</span></div><div class="tx"><b class="hd">Worksheet 1B: Rehearsal map</b><br>Hand out Worksheet 1B (page 9). Everyone does the numbered parts. The box marked Challenge is for grades 9–12 and is optional for others.<br><span class="say">Say: “Do every part except the box marked Challenge, unless you are in grades 9 to 12. Then try the challenge too.”</span></div></li><li><div class="tm"><b>3 min</b><span>36–39</span></div><div class="tx"><b class="hd">Partner check</b><br>Partners swap the sheets and check each other while you read the answers aloud from the key (page 30). Collect all work for the teacher.<br><span class="say">Say: “Swap with a partner. Use a different color pencil to mark. Let’s check the answers together.”</span></div></li><li><div class="tm"><b>5 min</b><span>39–44</span></div><div class="tx"><b class="hd">Seating chart on the board (optional)</b><span class="opt">OPTIONAL</span><br>Draw a box on the board split into four parts, front row and back row, left and right. Ask a volunteer to say, using Worksheet 1B, where the sopranos stand, and write S in that box. Repeat for the other parts. Speaking only.<br><span class="say">Say: “Where do the sopranos stand on our map? Who can tell me where the basses stand?”</span></div></li></ol><div class="box" style="margin-top:2pt;font-size:9.6pt;line-height:1.26;padding:4pt 9pt"><b>If time runs short:</b> skip the optional step and let students finish worksheets at home. Early finishers: write the four voice parts in order from highest to lowest on the back of Worksheet 1B, then add one voice type from the reading.</div><div class="small" style="margin-top:4pt">Answer key: page 30. Leave notes on the note-back form (page 35).</div></div><div class="foot"><span>© 2026 Brian Lotze · Hudson Beat · For single-classroom use</span><span>Page 5</span></div></section><section class="page ws p-w3b" data-grow="--fg,9,30,1" style="--fg:30pt"><div class="wm">PREVIEW</div><div class="top"><div class="h t">Choir Emergency Sub Plans<small>Worksheet 3B · Score map</small></div><div class="tag"><div class="lv">WORKSHEET 3B</div><div class="ln">all levels + challenge</div></div></div><div class="name">Name<span></span>Date<span class="d"></span></div><div class="main"><div class="how">Use Reading 3A or 3B. The notes and clefs are left out of this map so you can study the layout. Everyone does Parts A and B. Grades 9–12 also try the Challenge box.</div><div class="part2" style="margin-top:2pt">Part A. Label the staves</div><div class="how" style="margin:0 0 2pt">Write a voice part on each of the four short lines at the left. Word bank:</div><div class="pillrow"><span>Soprano</span><span>Alto</span><span>Tenor</span><span>Bass</span></div><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 290" width="100%" style="display:block;margin:2pt 0 2pt"><line x1="84" y1="54" x2="532" y2="54" stroke="#000" stroke-width="1"/><line x1="84" y1="60" x2="532" y2="60" stroke="#000" stroke-width="1"/><line x1="84" y1="66" x2="532" y2="66" stroke="#000" stroke-width="1"/><line x1="84" y1="72" x2="532" y2="72" stroke="#000" stroke-width="1"/><line x1="84" y1="78" x2="532" y2="78" stroke="#000" stroke-width="1"/><line x1="84" y1="54" x2="84" y2="78" stroke="#000" stroke-width="1.6"/><line x1="196" y1="54" x2="196" y2="78" stroke="#000" stroke-width="1"/><line x1="308" y1="54" x2="308" y2="78" stroke="#000" stroke-width="1"/><line x1="420" y1="54" x2="420" y2="78" stroke="#000" stroke-width="1"/><line x1="532" y1="54" x2="532" y2="78" stroke="#000" stroke-width="1.6"/><line x1="14" y1="80" x2="74" y2="80" stroke="#000" stroke-width="1"/><line x1="84" y1="90" x2="532" y2="90" stroke="#000" stroke-width="1"/><line x1="84" y1="96" x2="532" y2="96" stroke="#000" stroke-width="1"/><line x1="84" y1="102" x2="532" y2="102" stroke="#000" stroke-width="1"/><line x1="84" y1="108" x2="532" y2="108" stroke="#000" stroke-width="1"/><line x1="84" y1="114" x2="532" y2="114" stroke="#000" stroke-width="1"/><line x1="84" y1="90" x2="84" y2="114" stroke="#000" stroke-width="1.6"/><line x1="196" y1="90" x2="196" y2="114" stroke="#000" stroke-width="1"/><line x1="308" y1="90" x2="308" y2="114" stroke="#000" stroke-width="1"/><line x1="420" y1="90" x2="420" y2="114" stroke="#000" stroke-width="1"/><line x1="532" y1="90" x2="532" y2="114" stroke="#000" stroke-width="1.6"/><line x1="14" y1="116" x2="74" y2="116" stroke="#000" stroke-width="1"/><line x1="84" y1="126" x2="532" y2="126" stroke="#000" stroke-width="1"/><line x1="84" y1="132" x2="532" y2="132" stroke="#000" stroke-width="1"/><line x1="84" y1="138" x2="532" y2="138" stroke="#000" stroke-width="1"/><line x1="84" y1="144" x2="532" y2="144" stroke="#000" stroke-width="1"/><line x1="84" y1="150" x2="532" y2="150" stroke="#000" stroke-width="1"/><line x1="84" y1="126" x2="84" y2="150" stroke="#000" stroke-width="1.6"/><line x1="196" y1="126" x2="196" y2="150" stroke="#000" stroke-width="1"/><line x1="308" y1="126" x2="308" y2="150" stroke="#000" stroke-width="1"/><line x1="420" y1="126" x2="420" y2="150" stroke="#000" stroke-width="1"/><line x1="532" y1="126" x2="532" y2="150" stroke="#000" stroke-width="1.6"/><line x1="14" y1="152" x2="74" y2="152" stroke="#000" stroke-width="1"/><line x1="84" y1="162" x2="532" y2="162" stroke="#000" stroke-width="1"/><line x1="84" y1="168" x2="532" y2="168" stroke="#000" stroke-width="1"/><line x1="84" y1="174" x2="532" y2="174" stroke="#000" stroke-width="1"/><line x1="84" y1="180" x2="532" y2="180" stroke="#000" stroke-width="1"/><line x1="84" y1="186" x2="532" y2="186" stroke="#000" stroke-width="1"/><line x1="84" y1="162" x2="84" y2="186" stroke="#000" stroke-width="1.6"/><line x1="196" y1="162" x2="196" y2="186" stroke="#000" stroke-width="1"/><line x1="308" y1="162" x2="308" y2="186" stroke="#000" stroke-width="1"/><line x1="420" y1="162" x2="420" y2="186" stroke="#000" stroke-width="1"/><line x1="532" y1="162" x2="532" y2="186" stroke="#000" stroke-width="1.6"/><line x1="14" y1="188" x2="74" y2="188" stroke="#000" stroke-width="1"/><line x1="84" y1="220" x2="532" y2="220" stroke="#000" stroke-width="1"/><line x1="84" y1="226" x2="532" y2="226" stroke="#000" stroke-width="1"/><line x1="84" y1="232" x2="532" y2="232" stroke="#000" stroke-width="1"/><line x1="84" y1="238" x2="532" y2="238" stroke="#000" stroke-width="1"/><line x1="84" y1="244" x2="532" y2="244" stroke="#000" stroke-width="1"/><line x1="84" y1="220" x2="84" y2="244" stroke="#000" stroke-width="1.6"/><line x1="196" y1="220" x2="196" y2="244" stroke="#000" stroke-width="1"/><line x1="308" y1="220" x2="308" y2="244" stroke="#000" stroke-width="1"/><line x1="420" y1="220" x2="420" y2="244" stroke="#000" stroke-width="1"/><line x1="532" y1="220" x2="532" y2="244" stroke="#000" stroke-width="1.6"/><text x="74" y="256" text-anchor="end" font-family="Oswald" font-weight="700" font-size="13" letter-spacing=".5">PIANO</text><line x1="84" y1="256" x2="532" y2="256" stroke="#000" stroke-width="1"/><line x1="84" y1="262" x2="532" y2="262" stroke="#000" stroke-width="1"/><line x1="84" y1="268" x2="532" y2="268" stroke="#000" stroke-width="1"/><line x1="84" y1="274" x2="532" y2="274" stroke="#000" stroke-width="1"/><line x1="84" y1="280" x2="532" y2="280" stroke="#000" stroke-width="1"/><line x1="84" y1="256" x2="84" y2="280" stroke="#000" stroke-width="1.6"/><line x1="196" y1="256" x2="196" y2="280" stroke="#000" stroke-width="1"/><line x1="308" y1="256" x2="308" y2="280" stroke="#000" stroke-width="1"/><line x1="420" y1="256" x2="420" y2="280" stroke="#000" stroke-width="1"/><line x1="532" y1="256" x2="532" y2="280" stroke="#000" stroke-width="1.6"/><line x1="80" y1="54" x2="80" y2="186" stroke="#000" stroke-width="2.4"/><line x1="80" y1="220" x2="80" y2="280" stroke="#000" stroke-width="2.4"/><text x="88" y="49" font-family="Oswald" font-weight="500" font-size="11">1</text><text x="200" y="49" font-family="Oswald" font-weight="500" font-size="11">2</text><text x="312" y="49" font-family="Oswald" font-weight="500" font-size="11">3</text><text x="424" y="49" font-family="Oswald" font-weight="500" font-size="11">4</text><text x="88" y="30" font-family="Oswald" font-weight="700" font-size="14" letter-spacing=".5">ALLEGRO</text><rect x="312" y="8" width="20" height="20" fill="#fff" stroke="#000" stroke-width="1.6"/><text x="322" y="23" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="14">A</text><text x="92" y="85" font-family="Source Sans 3" font-style="italic" font-weight="700" font-size="10.5">p</text></svg><div class="part2" style="margin-top:2pt">Part B. Questions</div><div class="fl"><b>How many measures are shown?</b><span></span></div><div class="fl"><b>In which measure is the boxed letter?</b><span></span></div><div class="fl"><b>How many staves are for voices? How many are for the piano?</b><span></span></div><div class="chal"><span class="cl">Challenge · grades 9–12</span><div class="fl"><b>The tempo word at the top is Allegro. What does it mean?</b><span></span></div><div class="fl"><b>Is this an open score or a closed score? Say why.</b><span></span></div></div></div><div class="foot"><span>© 2026 Brian Lotze · Hudson Beat · For single-classroom use</span><span>Answer key on page 32 · Page 19</span></div></section><section class="page kk p-k1" data-grow="--kf,9,14,0.2" style="--kf:10.199999999999996pt"><div class="wm">PREVIEW</div><div class="top"><div class="h t">Choir Emergency Sub Plans<small>Answer key · Lesson 1 · Meet the Choir</small></div><div class="tag"><div class="lv ak">ANSWER KEY</div><div class="ln">lesson 1</div></div></div><div class="main"><div class="cols"><div><div class="kh">Reading 1A · grades 5–8</div><table class="k"><tr><td class="q1">A1</td><td class="q2">C</td><td>Soprano</td></tr><tr><td class="q1">A2</td><td class="q2">A</td><td>Soprano, alto, tenor, bass</td></tr><tr><td class="q1">A3</td><td class="q2">B</td><td>Sopranos and altos</td></tr><tr><td class="q1">A4</td><td class="q2">SA</td><td>The conductor leads the choir: sets the speed, gives the starting signal and shows when to sing louder or softer.</td></tr><tr><td class="q1">A5</td><td class="q2">SA</td><td>Soprano, alto, tenor, bass.</td></tr></table><div class="small">SA = short answer; accept any answer the reading supports.</div><div class="kh">Reading 1B · grades 9–12</div><table class="k"><tr><td class="q1">B1</td><td class="q2">A</td><td>Divided</td></tr><tr><td class="q1">B2</td><td class="q2">C</td><td>Baritone</td></tr><tr><td class="q1">B3</td><td class="q2">D</td><td>Two tenor lines and two bass lines</td></tr><tr><td class="q1">B4</td><td class="q2">SA</td><td>Their ranges overlap, so a note in the overlap can be sung by either part.</td></tr><tr><td class="q1">B5</td><td class="q2">SA</td><td>It sounds like one instrument rather than many separate voices.</td></tr></table></div><div><div class="kh">Worksheet 1A · Part A: order, 1 = highest</div><table class="k"><tr><td class="q1">Tenor</td><td class="q2">3</td><td></td></tr><tr><td class="q1">Soprano</td><td class="q2">1</td><td></td></tr><tr><td class="q1">Bass</td><td class="q2">4</td><td></td></tr><tr><td class="q1">Alto</td><td class="q2">2</td><td></td></tr></table><div class="kh">Part B: choir or voice type</div><table class="k"><tr><td class="q1">Treble choir</td><td class="q2">B</td><td>Sopranos and altos</td></tr><tr><td class="q1">Men’s choir</td><td class="q2">D</td><td>Tenors and basses</td></tr><tr><td class="q1">Mixed choir</td><td class="q2">A</td><td>Sopranos, altos, tenors and basses</td></tr><tr><td class="q1">Mezzo-soprano</td><td class="q2">C</td><td>A voice type between soprano and alto</td></tr></table><div class="kh">Challenge</div><table class="k"><tr><td class="q1">SSA</td><td class="q2"></td><td>two soprano lines and an alto line</td></tr><tr><td class="q1">TTBB</td><td class="q2"></td><td>two tenor lines and two bass lines</td></tr><tr><td class="q1">divisi</td><td class="q2"></td><td>divided: one part splits into two lines</td></tr></table><div class="kh">Worksheet 1B · Part A: the map</div><table class="k"><tr><td class="q1">Soprano</td><td class="q2">Front row</td><td>left</td></tr><tr><td class="q1">Alto</td><td class="q2">Front row</td><td>right</td></tr><tr><td class="q1">Tenor</td><td class="q2">Back row</td><td>left</td></tr><tr><td class="q1">Bass</td><td class="q2">Back row</td><td>right</td></tr></table><div class="kh">Part B</div><table class="k"><tr><td class="q1">Beside altos</td><td class="q2">Soprano</td><td></td></tr><tr><td class="q1">Behind altos</td><td class="q2">Bass</td><td></td></tr><tr><td class="q1">Back row</td><td class="q2">Tenor and Bass</td><td></td></tr></table><div class="kh">Challenge</div><table class="k"><tr><td class="q1">Equal parts</td><td class="q2">6</td><td>24 ÷ 4</td></tr><tr><td class="q1">Basses</td><td class="q2">8</td><td>36 − 12 − 10 − 6</td></tr></table></div></div><div class="box" style="margin-top:6pt;font-size:10pt;line-height:1.28;padding:5pt 9pt"><b>Marking tip.</b> The seating map is for practice only: real choirs stand in many arrangements, so accept any answer that follows the four clues. The challenge answers use only numbers and the reading.</div></div><div class="foot"><span>© 2026 Brian Lotze · Hudson Beat · For single-classroom use</span><span>Page 30</span></div></section></body></html>
