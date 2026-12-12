@@ -1,12 +1,24 @@
 {
-  "ran_at": "2026-12-12T14:46:41.459Z",
-  "published": [],
+  "ran_at": "2026-12-12T20:15:15.218Z",
+  "published": [
+    {
+      "item": "138-beat-from-nothing-bandlab",
+      "url": "https://www.teacherspayteachers.com/Product/Bandlab-Beat-Making-Unit-Drum-Machine-Beat-Project-Music-Tech-Gr-7-12-18747620"
+    },
+    {
+      "item": "139-valentines-day-music-bingo",
+      "url": "https://www.teacherspayteachers.com/Product/Valentines-Day-Music-Bingo-Rhythm-And-Symbols-Game-Music-Centers-Gr-2-5-18747643"
+    }
+  ],
   "failed": [],
   "needs_login": false,
   "paused": false,
-  "pending_before": [],
+  "pending_before": [
+    "138-beat-from-nothing-bandlab",
+    "139-valentines-day-music-bingo"
+  ],
   "reupload": {
-    "ran_at": "2026-12-12T14:46:41.598Z",
+    "ran_at": "2026-12-12T20:17:53.410Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -22,6 +34,7 @@
     ],
     "unverified": []
   },
-  "warning": "released items NOT published: 118-12-bar-blues-logic: QA.md last verdict is not APPROVE | SANITY: 0 pending but release files without `uploaded` exist (118-12-bar-blues-logic); check the repo is current and tools/tpt.js is up to date on this machine",
+  "warning": "released items NOT published: 118-12-bar-blues-logic: QA.md last verdict is not APPROVE",
+  "duplicate_check": "200 product links read, 0 duplicate title(s)",
   "ok": true
 }

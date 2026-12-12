@@ -1,0 +1,50 @@
+{
+  "at": "2026-12-12T20:17:38.713Z",
+  "outcome": "created",
+  "id": "18747643",
+  "ids": [
+    "18747643"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Valentines-Day-Music-Bingo-Rhythm-And-Symbols-Game-Music-Centers-Gr-2-5-18747643",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+9.3s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next",
+    "+19.9s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+19.9s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+19.9s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+19.9s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+19.9s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+19.9s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+19.9s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+19.9s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+19.9s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+19.9s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+19.9s POST https://www.teacherspayteachers.com/graph/graphql"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.5s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+7.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+8.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+9.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+19.3s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Valentines-Day-Music-Bingo-Rhythm-and-Symbols-Game-Music-Centers-Gr-2-5-18747643",
+    "+19.9s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+20.0s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+20.0s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+20.0s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+20.0s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+20.0s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+20.0s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+20.0s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+20.0s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+20.0s <- POST 200 https://www.teacherspayteachers.com/graph/graphql"
+  ]
+}

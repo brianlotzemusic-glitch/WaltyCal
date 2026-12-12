@@ -1,0 +1,49 @@
+{
+  "at": "2026-12-12T20:16:21.594Z",
+  "outcome": "created",
+  "id": "18747620",
+  "ids": [
+    "18747620"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Bandlab-Beat-Making-Unit-Drum-Machine-Beat-Project-Music-Tech-Gr-7-12-18747620",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+7.7s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next",
+    "+13.1s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+13.1s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.1s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+13.1s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+13.1s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.1s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.1s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.1s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+13.1s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+13.1s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.1s POST https://www.teacherspayteachers.com/graph/graphql"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.2s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.7s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+7.7s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+12.3s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/BandLab-Beat-Making-Unit-Drum-Machine-Beat-Project-Music-Tech-Gr-7-12-18747620",
+    "+13.2s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.2s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.2s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+13.2s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.3s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+13.3s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.3s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+13.3s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.3s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+13.3s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+13.3s <- POST 200 https://www.teacherspayteachers.com/graph/graphql"
+  ]
+}
