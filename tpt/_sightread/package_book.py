@@ -1,5 +1,5 @@
 """Package one sight-reading book as a TpT item (everything except `release`, which is written by hand after the visual check).
-   python3 package_book.py foundation|book1|book3|book4
+   python3 package_book.py foundation|book1|book2|book3|book4
 Writes into the book's item folder: <slug>.zip, READ-ME-FIRST.pdf (also inside the zip), <slug>-PREVIEW.pdf, cover.png, preview-1..3.png, tpt.json, UPLOAD.md.
 Nothing here touches TpT."""
 import os, sys, re, json, glob, shutil, subprocess, zipfile, tempfile, io
@@ -18,6 +18,11 @@ BOOKS = {
                title="The Daily Read: Band Sight-Reading Book 1 | 100 Examples | Full Concert Band",
                who="upper concert bands (high school), Level 3 to 5, with the flat-side keys in the lead",
                hook="Your good band still stumbles on the first read of anything with five flats, triplets or 5/4? These 100 original full-band sight-reading examples build from Level 3 to Level 5: flat-side keys (Eb, Ab, Db, Gb and their minors) in the lead, then every key, triplets, sixteenth runs, 12/8, 5/4, seventh chords and key changes."),
+ "book2": dict(set="book2", name="Book 2", short="Book 2", accent="#2E8B57", level="Level 3 to 5", lv_lo="3.0", lv_hi="5.0", grades=["9th-grade", "10th-grade", "11th-grade", "12th-grade"],
+               slug="the-daily-read-band-sight-reading-book-2", price="24.99",
+               title="The Daily Read: Band Sight-Reading Book 2 | 100 Examples | Full Concert Band",
+               who="upper concert bands (high school), Level 3 to 5, with the sharp-side keys in the lead",
+               hook="Does your band get nervous when the key signature fills up with sharps? These 100 original full-band sight-reading examples build from Level 3 to Level 5 with the sharp-side keys in the lead (D, A, E, B, F# and C# and their minors), then triplets, sixteenth runs, 12/8, 5/4, seventh chords and key changes."),
  "book3": dict(set="book3", name="Book 3", short="Book 3", accent="#7B3FA0", level="Level 3 to 5", lv_lo="3.0", lv_hi="5.0", grades=["9th-grade", "10th-grade", "11th-grade", "12th-grade"],
                slug="the-daily-read-band-sight-reading-book-3", price="24.99",
                title="The Daily Read: Band Sight-Reading Book 3 | 100 Examples | Full Concert Band",
