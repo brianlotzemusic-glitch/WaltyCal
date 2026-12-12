@@ -70,7 +70,7 @@
   cymc4->^\markup { \tiny \bold "Cr." }\!\mp r4 r2 | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 2" number = "2" opus = "Shaker and Tambourine. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play a gentle lilt on beats 2 and 3, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3/4 \tempo "Tempo di valse" 4 = 122 \mark \default mar8->^\markup { \tiny \bold "Shaker" }\mp mar8 mar8 mar8 mar8-> mar8 | % 1
+\score { \header { piece = "No. 2" number = "2" opus = "Shaker and Tambourine. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play a gentle lilt on beats 2 and 3, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3/4 \tempo "Tempo di valse" 4 = 116 \mark \default mar8->^\markup { \tiny \bold "Shaker" }\mp mar8 mar8 mar8 mar8-> mar8 | % 1
   mar8-> mar8 mar8 mar8 mar8-> mar8 | % 2
   mar8-> mar8 mar8 mar8 mar8-> mar8 | % 3
   mar16-> mar16 mar16 mar16 mar16 mar16 mar16 mar16 mar16-> mar16 mar16 mar16 | % 4
@@ -88,7 +88,7 @@
   mar8-> mar8 mar8 mar8 mar8-> mar8 | % 15
   mar16->\! mar16 mar16 mar16 mar16 mar16 mar16 mar16 mar16-> mar16 mar16 mar16 | % 16
   \break
-  \tempo "Più mosso" 4 = 131 \mark \default tamb4->^\markup { \tiny \bold "Tambourine" }\f r4 r4 | % 17
+  \tempo "Più mosso" 4 = 125 \mark \default tamb4->^\markup { \tiny \bold "Tambourine" }\f r4 r4 | % 17
   tamb4-> tamb4 tamb4 | % 18
   tamb4-> tamb4 tamb4 | % 19
   tamb4-> tamb4 tamb4 | % 20
@@ -109,7 +109,7 @@
  } }
 
 \bookpart {  \header { title = "No. 3" instrument = \markup { Auxiliary Percussion — The Daily Read: Book 1 } footer = "Hudson Beat · The Daily Read" }
-\score { \header { piece = "No. 3" number = "3" opus = "Suspended cymbal and Triangle. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3/4 \tempo "Adagio" 4 = 66 \mark \default cymr2.:32^\markup { \tiny \bold "Suspended cymbal" }\p | % 1
+\score { \header { piece = "No. 3" number = "3" opus = "Suspended cymbal and Triangle. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3/4 \tempo "Adagio" 4 = 58 \mark \default cymr2.:32^\markup { \tiny \bold "Suspended cymbal" }\p | % 1
   cymr4 r4 r4 | % 2
   cymr4 r4 r4 | % 3
   r2 cymr4 | % 4
@@ -146,7 +146,7 @@
   mar4->\!\mp r4 r4 | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 4" number = "4" opus = "Suspended cymbal and Triangle. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Play a steady two-step pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/2 \tempo "Allegro maestoso" 2 = 50 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\f | % 1
+\score { \header { piece = "No. 4" number = "4" opus = "Suspended cymbal and Triangle. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Play a steady two-step pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/2 \tempo "Allegro maestoso" 2 = 46 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\f | % 1
   cymr2 r2 | % 2
   cymr2 r2 | % 3
   r2 cymr2 | % 4
@@ -164,7 +164,7 @@
   cymr2 r2 | % 15
   r2 cymr2\! | % 16
   \break
-  \tempo "Più mosso" 2 = 54 \mark \default tri2->^\markup { \tiny \bold "Triangle" }\f r2 | % 17
+  \tempo "Più mosso" 2 = 49 \mark \default tri2->^\markup { \tiny \bold "Triangle" }\f r2 | % 17
   r2 tri2 | % 18
   tri2-> r2 | % 19
   tri2-> tri2:32 | % 20
@@ -185,7 +185,7 @@
  } }
 
 \bookpart {  \header { title = "No. 5" instrument = \markup { Auxiliary Percussion — The Daily Read: Book 1 } footer = "Hudson Beat · The Daily Read" }
-\score { \header { piece = "No. 5" number = "5" opus = "Suspended cymbal and Tambourine. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/2 \tempo "Allegretto" 4 = 90 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\mp | % 1
+\score { \header { piece = "No. 5" number = "5" opus = "Suspended cymbal and Tambourine. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/2 \tempo "Allegretto" 4 = 82 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\mp | % 1
   cymr2 r2 | % 2
   cymr2 r2 | % 3
   r2 cymr2 | % 4
@@ -222,7 +222,7 @@
   cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 6" number = "6" opus = "Shaker and Wood block. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Play a light, even, off-beat dance, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Latin groove" 4 = 106 \mark \default mar8->^\markup { \tiny \bold "Shaker" }\mf mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 1
+\score { \header { piece = "No. 6" number = "6" opus = "Shaker and Wood block. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Play a light, even, off-beat dance, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Latin groove" 4 = 102 \mark \default mar8->^\markup { \tiny \bold "Shaker" }\mf mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 1
   mar8-> mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 2
   mar8-> mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 3
   mar16-> mar16 mar16 mar16 mar16 mar16 mar16 mar16 mar16-> mar16 mar16 mar16 mar16 mar16 mar16 mar16 | % 4
@@ -240,7 +240,7 @@
   mar8-> mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 15
   mar16->\! mar16 mar16 mar16 mar16 mar16 mar16 mar16 mar16-> mar16 mar16 mar16 mar16 mar16 mar16 mar16 | % 16
   \break
-  \tempo "Più mosso" 4 = 114 \mark \default wbh4->^\markup { \tiny \bold "Wood block" }\mf r8 wbh8 r4 wbh8 r8 | % 17
+  \tempo "Più mosso" 4 = 110 \mark \default wbh4->^\markup { \tiny \bold "Wood block" }\mf r8 wbh8 r4 wbh8 r8 | % 17
   r4 wbh8 r8 wbh8 r8 r4 | % 18
   wbh8 r8 r8 wbh8 r4 wbh8 r8 | % 19
   r4 wbh8 r8 wbh8 r8 r4 | % 20
@@ -261,7 +261,7 @@
  } }
 
 \bookpart {  \header { title = "No. 7" instrument = \markup { Auxiliary Percussion — The Daily Read: Book 1 } footer = "Hudson Beat · The Daily Read" }
-\score { \header { piece = "No. 7" number = "7" opus = "Shaker and Suspended cymbal. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Play a steady backbeat, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Rock" 4 = 126 \mark \default mar8->^\markup { \tiny \bold "Shaker" }\mf mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 1
+\score { \header { piece = "No. 7" number = "7" opus = "Shaker and Suspended cymbal. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Play a steady backbeat, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Rock" 4 = 120 \mark \default mar8->^\markup { \tiny \bold "Shaker" }\mf mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 1
   mar8-> mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 2
   mar8-> mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 3
   mar16-> mar16 mar16 mar16 mar16 mar16 mar16 mar16 mar16-> mar16 mar16 mar16 mar16 mar16 mar16 mar16 | % 4
@@ -298,7 +298,7 @@
   cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 8" number = "8" opus = "Triangle and Tambourine. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 4 = 66 \mark \default tri4->^\markup { \tiny \bold "Triangle" }\p tri4 tri4 tri4 | % 1
+\score { \header { piece = "No. 8" number = "8" opus = "Triangle and Tambourine. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 4 = 64 \mark \default tri4->^\markup { \tiny \bold "Triangle" }\p tri4 tri4 tri4 | % 1
   r4 tri4 r4 tri4 | % 2
   tri4-> tri4 tri4 tri4 | % 3
   tri4-> tri4 tri4 tri4 | % 4
@@ -316,7 +316,7 @@
   r4 tri4 r4 tri4 | % 15
   r4 tri4\! r4 tri4 | % 16
   \break
-  \tempo "Più mosso" 4 = 71 \mark \default tri4->\mf tri4 tri4 tri4 | % 17
+  \tempo "Più mosso" 4 = 69 \mark \default tri4->\mf tri4 tri4 tri4 | % 17
   r4 tri4 r4 tri4 | % 18
   tri4-> tri4 tri4 tri4 | % 19
   tri4-> tri4 tri4 tri4 | % 20
@@ -337,7 +337,7 @@
  } }
 
 \bookpart {  \header { title = "No. 9" instrument = \markup { Auxiliary Percussion — The Daily Read: Book 1 } footer = "Hudson Beat · The Daily Read" }
-\score { \header { piece = "No. 9" number = "9" opus = "Triangle and Shaker. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/2 \tempo "Moderato" 4 = 84 \mark \default r2 tri2^\markup { \tiny \bold "Triangle" }\mp | % 1
+\score { \header { piece = "No. 9" number = "9" opus = "Triangle and Shaker. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/2 \tempo "Moderato" 4 = 96 \mark \default r2 tri2^\markup { \tiny \bold "Triangle" }\mp | % 1
   r2 tri2 | % 2
   r2 tri2 | % 3
   r2 tri2 | % 4
@@ -374,7 +374,7 @@
   mar4->\!\mp r4 r2 | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 10" number = "10" opus = "Shaker. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Play a syncopated, offbeat pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Allegro moderato" 4 = 112 \mark \default mar8->^\markup { \tiny \bold "Shaker" }\mf mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 1
+\score { \header { piece = "No. 10" number = "10" opus = "Shaker. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Play a syncopated, offbeat pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Allegro moderato" 4 = 118 \mark \default mar8->^\markup { \tiny \bold "Shaker" }\mf mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 1
   mar8-> mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 2
   mar8-> mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 3
   mar16-> mar16 mar16 mar16 mar16 mar16 mar16 mar16 mar16-> mar16 mar16 mar16 mar16 mar16 mar16 mar16 | % 4
@@ -392,7 +392,7 @@
   mar8-> mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 15
   mar16->\! mar16 mar16 mar16 mar16 mar16 mar16 mar16 mar16-> mar16 mar16 mar16 mar16 mar16 mar16 mar16 | % 16
   \break
-  \tempo "Più mosso" 4 = 120 \mark \default mar4->\mf mar8 mar8 mar8-> mar8 mar8 mar8 | % 17
+  \tempo "Più mosso" 4 = 127 \mark \default mar4->\mf mar8 mar8 mar8-> mar8 mar8 mar8 | % 17
   mar8-> mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 18
   mar8-> mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 19
   mar16-> mar16 mar16 mar16 mar16 mar16 mar16 mar16 mar16-> mar16 mar16 mar16 mar16 mar16 mar16 mar16 | % 20
@@ -413,7 +413,7 @@
  } }
 
 \bookpart {  \header { title = "No. 11" instrument = \markup { Auxiliary Percussion — The Daily Read: Book 1 } footer = "Hudson Beat · The Daily Read" }
-\score { \header { piece = "No. 11" number = "11" opus = "Triangle and Tambourine. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play a steady two-step pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/2 \tempo "Moderato" 2 = 48 \mark \default tri2->^\markup { \tiny \bold "Triangle" }\f tri2 | % 1
+\score { \header { piece = "No. 11" number = "11" opus = "Triangle and Tambourine. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play a steady two-step pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/2 \tempo "Moderato" 2 = 52 \mark \default tri2->^\markup { \tiny \bold "Triangle" }\f tri2 | % 1
   r2 tri2 | % 2
   tri2-> tri2 | % 3
   tri2-> tri2 | % 4
@@ -450,7 +450,7 @@
   tri1:32->\!\mp | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 12" number = "12" opus = "Suspended cymbal and Triangle. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/2 \tempo "Andante" 4 = 64 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\p | % 1
+\score { \header { piece = "No. 12" number = "12" opus = "Suspended cymbal and Triangle. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/2 \tempo "Andante" 4 = 76 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\p | % 1
   cymr2 r2 | % 2
   cymr2 r2 | % 3
   r2 cymr2 | % 4
@@ -468,7 +468,7 @@
   tri2-> r2 | % 15
   tri2->\! tri2:32 | % 16
   \break
-  \tempo "Più mosso" 4 = 69 \mark \default wbh4->^\markup { \tiny \bold "Wood block" }\f r4 r4 wbh8 r8 | % 17
+  \tempo "Più mosso" 4 = 82 \mark \default wbh4->^\markup { \tiny \bold "Wood block" }\f r4 r4 wbh8 r8 | % 17
   r4 wbh8 r8 wbh8 r8 r4 | % 18
   wbh8 r8 r8 wbh8 r4 wbh8 r8 | % 19
   r4 wbh8 r8 wbh8 r8 r4 | % 20
@@ -489,7 +489,7 @@
  } }
 
 \bookpart {  \header { title = "No. 13" instrument = \markup { Auxiliary Percussion — The Daily Read: Book 1 } footer = "Hudson Beat · The Daily Read" }
-\score { \header { piece = "No. 13" number = "13" opus = "Triangle and Wood block. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Andante" 4 = 74 \mark \default tri4->^\markup { \tiny \bold "Triangle" }\p r4 r2 | % 1
+\score { \header { piece = "No. 13" number = "13" opus = "Triangle and Wood block. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Andante" 4 = 72 \mark \default tri4->^\markup { \tiny \bold "Triangle" }\p r4 r2 | % 1
   r4 tri4 r4 tri4 | % 2
   tri4-> r4 r2 | % 3
   tri4-> r4 r4 tri4:32 | % 4
@@ -526,7 +526,7 @@
   tamb4:32->\!\mp r4 r2 | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 14" number = "14" opus = "Shaker. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Play a steady backbeat, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Straight eighths" 4 = 120 \mark \default mar8->^\markup { \tiny \bold "Shaker" }\mf mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 1
+\score { \header { piece = "No. 14" number = "14" opus = "Shaker. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Play a steady backbeat, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Straight eighths" 4 = 116 \mark \default mar8->^\markup { \tiny \bold "Shaker" }\mf mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 1
   mar8-> mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 2
   mar8-> mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 3
   mar16-> mar16 mar16 mar16 mar16 mar16 mar16 mar16 mar16-> mar16 mar16 mar16 mar16 mar16 mar16 mar16 | % 4
@@ -544,7 +544,7 @@
   mar8-> mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 15
   mar16->\! mar16 mar16 mar16 mar16 mar16 mar16 mar16 mar16-> mar16 mar16 mar16 mar16 mar16 mar16 mar16 | % 16
   \break
-  \tempo "Più mosso" 4 = 129 \mark \default mar4->\f mar8 mar8 mar8-> mar8 mar8 mar8 | % 17
+  \tempo "Più mosso" 4 = 125 \mark \default mar4->\f mar8 mar8 mar8-> mar8 mar8 mar8 | % 17
   mar8-> mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 18
   mar8-> mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 19
   mar16-> mar16 mar16 mar16 mar16 mar16 mar16 mar16 mar16-> mar16 mar16 mar16 mar16 mar16 mar16 mar16 | % 20
@@ -565,7 +565,7 @@
  } }
 
 \bookpart {  \header { title = "No. 15" instrument = \markup { Auxiliary Percussion — The Daily Read: Book 1 } footer = "Hudson Beat · The Daily Read" }
-\score { \header { piece = "No. 15" number = "15" opus = "Triangle and Suspended cymbal. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 4 = 82 \mark \default r4 tri4^\markup { \tiny \bold "Triangle" }\mp r4 tri4 | % 1
+\score { \header { piece = "No. 15" number = "15" opus = "Triangle and Suspended cymbal. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 4 = 98 \mark \default r4 tri4^\markup { \tiny \bold "Triangle" }\mp r4 tri4 | % 1
   r4 tri4 r4 tri4 | % 2
   r4 tri4 r4 tri4 | % 3
   r4 tri4 r4 tri4 | % 4
@@ -602,7 +602,7 @@
   cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 16" number = "16" opus = "Tambourine and Crash cymbals. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Hold the cymbals loosely, let them ring, and stop the sound on the rests; play the marked beats only. Play a steady two-step pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/4 \tempo "Alla marcia" 4 = 106 \mark \default tamb4->^\markup { \tiny \bold "Tambourine" }\mf tamb4-> | % 1
+\score { \header { piece = "No. 16" number = "16" opus = "Tambourine and Crash cymbals. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Hold the cymbals loosely, let them ring, and stop the sound on the rests; play the marked beats only. Play a steady two-step pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/4 \tempo "Alla marcia" 4 = 114 \mark \default tamb4->^\markup { \tiny \bold "Tambourine" }\mf tamb4-> | % 1
   tamb4-> tamb4-> | % 2
   tamb4-> tamb4-> | % 3
   tamb4-> tamb4-> | % 4
@@ -620,7 +620,7 @@
   tamb4-> tamb4 | % 15
   tamb4->\! tamb4 | % 16
   \break
-  \tempo "Più mosso" 4 = 114 \mark \default tamb4-> tamb4-> | % 17
+  \tempo "Più mosso" 4 = 123 \mark \default tamb4-> tamb4-> | % 17
   tamb4-> tamb4-> | % 18
   tamb4-> tamb4-> | % 19
   tamb4-> tamb4-> | % 20
@@ -641,7 +641,7 @@
  } }
 
 \bookpart {  \header { title = "No. 17" instrument = \markup { Auxiliary Percussion — The Daily Read: Book 1 } footer = "Hudson Beat · The Daily Read" }
-\score { \header { piece = "No. 17" number = "17" opus = "Wood block and Shaker. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Play a syncopated, offbeat pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Vivace" 4 = 108 \mark \default wbh8^\markup { \tiny \bold "Wood block" }\mf r8 r8 wbh8 r4 wbh8 r8 | % 1
+\score { \header { piece = "No. 17" number = "17" opus = "Wood block and Shaker. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Play a syncopated, offbeat pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Vivace" 4 = 116 \mark \default wbh8^\markup { \tiny \bold "Wood block" }\mf r8 r8 wbh8 r4 wbh8 r8 | % 1
   r4 wbh8 r8 wbh8 r8 r4 | % 2
   wbh8 r8 r8 wbh8 r4 wbh8 r8 | % 3
   r4 wbh8 r8 wbh8 r8 r4 | % 4
@@ -678,7 +678,7 @@
   wbh4->\!\mp r4 r2 | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 18" number = "18" opus = "Triangle. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3/4 \tempo "Adagio" 4 = 64 \mark \default r4 tri4^\markup { \tiny \bold "Triangle" }\p tri4 | % 1
+\score { \header { piece = "No. 18" number = "18" opus = "Triangle. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3/4 \tempo "Adagio" 4 = 58 \mark \default r4 tri4^\markup { \tiny \bold "Triangle" }\p tri4 | % 1
   r4 tri4 tri4 | % 2
   r4 tri4 tri4 | % 3
   r4 tri4 tri4 | % 4
@@ -696,7 +696,7 @@
   tri4-> r4 r4 | % 15
   tri4->\! r4 tri4:32 | % 16
   \break
-  \tempo "Più mosso" 4 = 69 \mark \default tri4->\mf tri4 tri4 | % 17
+  \tempo "Più mosso" 4 = 62 \mark \default tri4->\mf tri4 tri4 | % 17
   r4 tri4 tri4 | % 18
   r4 tri4 tri4 | % 19
   r4 tri4 tri4 | % 20
@@ -717,7 +717,7 @@
  } }
 
 \bookpart { \paper { system-system-spacing = #'((basic-distance . 11.5) (minimum-distance . 8) (padding . 1.5) (stretchability . 1)) } \header { title = "No. 19" instrument = \markup { Auxiliary Percussion — The Daily Read: Book 1 } footer = "Hudson Beat · The Daily Read" }
-\score { \header { piece = "No. 19" number = "19" opus = "Suspended cymbal and Tambourine. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Allegro" 4 = 80 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\mp | % 1
+\score { \header { piece = "No. 19" number = "19" opus = "Suspended cymbal and Tambourine. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Allegro" 4 = 82 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\mp | % 1
   cymr4 r4 r2 | % 2
   cymr4 r4 r2 | % 3
   r2 r4 cymr4 | % 4
@@ -754,7 +754,7 @@
   cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 20" number = "20" opus = "Tambourine and Suspended cymbal. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Play a gentle lilt on beats 2 and 3, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3/4 \tempo "Tempo di valse" 4 = 108 \mark \default tamb2.:32^\markup { \tiny \bold "Tambourine" }\mp | % 1
+\score { \header { piece = "No. 20" number = "20" opus = "Tambourine and Suspended cymbal. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Play a gentle lilt on beats 2 and 3, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3/4 \tempo "Tempo di valse" 4 = 132 \mark \default tamb2.:32^\markup { \tiny \bold "Tambourine" }\mp | % 1
   tamb4-> tamb4 tamb4 | % 2
   tamb4-> tamb4 tamb4 | % 3
   tamb4-> tamb4 tamb4 | % 4
@@ -772,7 +772,7 @@
   cymr4 cymr4 cymr4 | % 15
   cymr4\! cymr4 cymr4 | % 16
   \break
-  \tempo "Più mosso" 4 = 116 \mark \default tamb4->^\markup { \tiny \bold "Tambourine" }\f r4 r4 | % 17
+  \tempo "Più mosso" 4 = 142 \mark \default tamb4->^\markup { \tiny \bold "Tambourine" }\f r4 r4 | % 17
   tamb4-> tamb4 tamb4 | % 18
   tamb4-> tamb4 tamb4 | % 19
   tamb4-> tamb4 tamb4 | % 20
@@ -793,7 +793,7 @@
  } }
 
 \bookpart {  \header { title = "No. 21" instrument = \markup { Auxiliary Percussion — The Daily Read: Book 1 } footer = "Hudson Beat · The Daily Read" }
-\score { \header { piece = "No. 21" number = "21" opus = "Shaker. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Play a steady backbeat, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Driving rock" 4 = 120 \mark \default mar8->^\markup { \tiny \bold "Shaker" }\mf mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 1
+\score { \header { piece = "No. 21" number = "21" opus = "Shaker. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Play a steady backbeat, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Driving rock" 4 = 130 \mark \default mar8->^\markup { \tiny \bold "Shaker" }\mf mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 1
   mar8-> mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 2
   mar8-> mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 3
   mar16-> mar16 mar16 mar16 mar16 mar16 mar16 mar16 mar16-> mar16 mar16 mar16 mar16 mar16 mar16 mar16 | % 4
@@ -830,7 +830,7 @@
   mar4->\!\mp r4 r2 | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 22" number = "22" opus = "Triangle and Shaker. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Play a gentle lilt on beats 2 and 3, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3/4 \tempo "Adagio" 4 = 50 \mark \default tri4->^\markup { \tiny \bold "Triangle" }\pp r4 r4 | % 1
+\score { \header { piece = "No. 22" number = "22" opus = "Triangle and Shaker. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Play a gentle lilt on beats 2 and 3, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3/4 \tempo "Adagio" 4 = 52 \mark \default tri4->^\markup { \tiny \bold "Triangle" }\pp r4 r4 | % 1
   r4 tri4 tri4 | % 2
   tri4-> r4 r4 | % 3
   tri4-> r4 tri4:32 | % 4
@@ -848,7 +848,7 @@
   mar8-> mar8 mar8 mar8 mar8-> mar8 | % 15
   mar16->\! mar16 mar16 mar16 mar16 mar16 mar16 mar16 mar16-> mar16 mar16 mar16 | % 16
   \break
-  \tempo "Più mosso" 4 = 54 \mark \default tri4->^\markup { \tiny \bold "Triangle" }\mp r4 r4 | % 17
+  \tempo "Più mosso" 4 = 56 \mark \default tri4->^\markup { \tiny \bold "Triangle" }\mp r4 r4 | % 17
   r4 tri4 tri4 | % 18
   tri4-> r4 r4 | % 19
   tri4-> r4 tri4:32 | % 20
@@ -906,7 +906,7 @@
   mar4->\!\mp r4 r4 | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 24" number = "24" opus = "Suspended cymbal and Wood block. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Play a syncopated, offbeat pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Allegretto" 4 = 116 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\mf | % 1
+\score { \header { piece = "No. 24" number = "24" opus = "Suspended cymbal and Wood block. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Play a syncopated, offbeat pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Allegretto" 4 = 112 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\mf | % 1
   cymr4 r4 r2 | % 2
   cymr4 r4 r2 | % 3
   r2 r4 cymr4 | % 4
@@ -924,7 +924,7 @@
   r4 wbh8 r8 wbh8 r8 r4 | % 15
   wbh8\! r8 r8 wbh8 r4 wbh8 r8 | % 16
   \break
-  \tempo "Più mosso" 4 = 125 \mark \default mar4->^\markup { \tiny \bold "Shaker" }\mf mar8 mar8 mar8-> mar8 mar8 mar8 | % 17
+  \tempo "Più mosso" 4 = 120 \mark \default mar4->^\markup { \tiny \bold "Shaker" }\mf mar8 mar8 mar8-> mar8 mar8 mar8 | % 17
   mar8-> mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 18
   mar8-> mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 19
   mar16-> mar16 mar16 mar16 mar16 mar16 mar16 mar16 mar16-> mar16 mar16 mar16 mar16 mar16 mar16 mar16 | % 20
@@ -945,7 +945,7 @@
  } }
 
 \bookpart {  \header { title = "No. 25" instrument = \markup { Auxiliary Percussion — The Daily Read: Book 1 } footer = "Hudson Beat · The Daily Read" }
-\score { \header { piece = "No. 25" number = "25" opus = "Suspended cymbal and Tambourine. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/2 \tempo "Allegro" 4 = 84 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\mp | % 1
+\score { \header { piece = "No. 25" number = "25" opus = "Suspended cymbal and Tambourine. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/2 \tempo "Allegro" 4 = 90 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\mp | % 1
   cymr2 r2 | % 2
   cymr2 r2 | % 3
   r2 cymr2 | % 4
@@ -982,7 +982,7 @@
   tamb4:32->\!\mp r4 r2 | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 26" number = "26" opus = "Ride cymbal. Play the swing ride pattern: a quarter on 1, then 2 and the 'and' of 2 together, a quarter on 3, then 4 and the 'and' of 4; the pairs are swung (long-short), and the crash marked Cr. replaces the ride on the downbeat. Play a light, rolling pulse (swing the eighth notes), and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo \markup { \bold "Swing!" \concat { "(" \note {8} #UP \note {8} #UP " = " \note {4} #UP \raise #1 \tiny "3" \note {8} #UP ")" } } 4 = 100 \mark \default cymr4^\markup { \tiny \bold "Ride cymbal" }\mf cymr8 cymr8 cymr4 cymr8 cymr8 | % 1
+\score { \header { piece = "No. 26" number = "26" opus = "Ride cymbal. Play the swing ride pattern: a quarter on 1, then 2 and the 'and' of 2 together, a quarter on 3, then 4 and the 'and' of 4; the pairs are swung (long-short), and the crash marked Cr. replaces the ride on the downbeat. Play a light, rolling pulse (swing the eighth notes), and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo \markup { \bold "Swing!" \concat { "(" \note {8} #UP \note {8} #UP " = " \note {4} #UP \raise #1 \tiny "3" \note {8} #UP ")" } } 4 = 110 \mark \default cymr4^\markup { \tiny \bold "Ride cymbal" }\mf cymr8 cymr8 cymr4 cymr8 cymr8 | % 1
   cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 2
   cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 3
   cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 4
@@ -1000,7 +1000,7 @@
   cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 15
   cymr4\! cymr8 cymr8 cymr4 cymr8 cymr8 | % 16
   \break
-  \tempo "Più mosso" 4 = 108 \mark \default cymc4->^\markup { \tiny \bold "Cr." }\f cymr8 cymr8 cymr4 cymr8 cymr8 | % 17
+  \tempo "Più mosso" 4 = 118 \mark \default cymc4->^\markup { \tiny \bold "Cr." }\f cymr8 cymr8 cymr4 cymr8 cymr8 | % 17
   cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 18
   cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 19
   cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 20
@@ -1021,7 +1021,7 @@
  } }
 
 \bookpart {  \header { title = "No. 27" instrument = \markup { Auxiliary Percussion — The Daily Read: Book 1 } footer = "Hudson Beat · The Daily Read" }
-\score { \header { piece = "No. 27" number = "27" opus = "Tambourine and Triangle. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Play a gentle lilt on beats 2 and 3, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3/4 \tempo "Waltz" 4 = 104 \mark \default tamb8->^\markup { \tiny \bold "Tambourine" }\mp tamb8 tamb8 tamb8 tamb8 tamb8 | % 1
+\score { \header { piece = "No. 27" number = "27" opus = "Tambourine and Triangle. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Play a gentle lilt on beats 2 and 3, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3/4 \tempo "Waltz" 4 = 106 \mark \default tamb8->^\markup { \tiny \bold "Tambourine" }\mp tamb8 tamb8 tamb8 tamb8 tamb8 | % 1
   tamb8-> tamb8 tamb8 tamb8 tamb8 tamb8 | % 2
   tamb8-> tamb8 tamb8 tamb8 tamb8 tamb8 | % 3
   tamb8-> tamb8 tamb8 tamb8 tamb8 tamb8 | % 4
@@ -1058,7 +1058,7 @@
   tri2.:32->\!\mp | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 28" number = "28" opus = "Triangle and Wood block. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Andante" 4 = 66 \mark \default tri4->^\markup { \tiny \bold "Triangle" }\p r4 r2 | % 1
+\score { \header { piece = "No. 28" number = "28" opus = "Triangle and Wood block. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Andante" 4 = 72 \mark \default tri4->^\markup { \tiny \bold "Triangle" }\p r4 r2 | % 1
   r4 tri4 r4 tri4 | % 2
   tri4-> r4 r2 | % 3
   tri4-> r4 r4 tri4:32 | % 4
@@ -1076,7 +1076,7 @@
   wbh8 r8 r8 wbh8 r4 wbh8 r8 | % 15
   r4 wbh8\! r8 wbh8 r8 r4 | % 16
   \break
-  \tempo "Più mosso" 4 = 71 \mark \default wbh4->\mf wbh8 r8 wbh8 r8 r4 | % 17
+  \tempo "Più mosso" 4 = 77 \mark \default wbh4->\mf wbh8 r8 wbh8 r8 r4 | % 17
   wbh8 r8 r8 wbh8 r4 wbh8 r8 | % 18
   r4 wbh8 r8 wbh8 r8 r4 | % 19
   wbh8 r8 r8 wbh8 r4 wbh8 r8 | % 20
@@ -1097,7 +1097,7 @@
  } }
 
 \bookpart {  \header { title = "No. 29" instrument = \markup { Auxiliary Percussion — The Daily Read: Book 1 } footer = "Hudson Beat · The Daily Read" }
-\score { \header { piece = "No. 29" number = "29" opus = "Triangle and Wood block. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/2 \tempo "Allegretto" 4 = 92 \mark \default tri2->^\markup { \tiny \bold "Triangle" }\mp tri2 | % 1
+\score { \header { piece = "No. 29" number = "29" opus = "Triangle and Wood block. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/2 \tempo "Allegretto" 4 = 96 \mark \default tri2->^\markup { \tiny \bold "Triangle" }\mp tri2 | % 1
   r2 tri2 | % 2
   tri2-> tri2 | % 3
   tri2-> tri2 | % 4
@@ -1134,7 +1134,7 @@
   wbh4->\!\mp r4 r2 | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 30" number = "30" opus = "Suspended cymbal and Wood block. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Andante" 4 = 76 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\p | % 1
+\score { \header { piece = "No. 30" number = "30" opus = "Suspended cymbal and Wood block. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Andante" 4 = 62 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\p | % 1
   cymr4 r4 r2 | % 2
   cymr4 r4 r2 | % 3
   r2 r4 cymr4 | % 4
@@ -1152,7 +1152,7 @@
   r4 wbh8 r8 wbh8 r8 r4 | % 15
   wbh8\! r8 r8 wbh8 r4 wbh8 r8 | % 16
   \break
-  \tempo "Più mosso" 4 = 82 \mark \default wbh4->\f r8 wbh8 r4 wbh8 r8 | % 17
+  \tempo "Più mosso" 4 = 66 \mark \default wbh4->\f r8 wbh8 r4 wbh8 r8 | % 17
   r4 wbh8 r8 wbh8 r8 r4 | % 18
   wbh8 r8 r8 wbh8 r4 wbh8 r8 | % 19
   r4 wbh8 r8 wbh8 r8 r4 | % 20
@@ -1173,7 +1173,7 @@
  } }
 
 \bookpart {  \header { title = "No. 31" instrument = \markup { Auxiliary Percussion — The Daily Read: Book 1 } footer = "Hudson Beat · The Daily Read" }
-\score { \header { piece = "No. 31" number = "31" opus = "Suspended cymbal and Shaker. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Play a syncopated, offbeat pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Allegro moderato" 4 = 112 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\mf | % 1
+\score { \header { piece = "No. 31" number = "31" opus = "Suspended cymbal and Shaker. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Play a syncopated, offbeat pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Allegro moderato" 4 = 102 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\mf | % 1
   cymr4 r4 r2 | % 2
   cymr4 r4 r2 | % 3
   r2 r4 cymr4 | % 4
@@ -1210,7 +1210,7 @@
   wbh4->\!\mp r4 r2 | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 32" number = "32" opus = "Tambourine and Suspended cymbal. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Play a bouncy, dancing pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 12/8 \tempo "Allegretto" 4. = 40 \mark \default tamb1.:32^\markup { \tiny \bold "Tambourine" }\mf | % 1
+\score { \header { piece = "No. 32" number = "32" opus = "Tambourine and Suspended cymbal. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Play a bouncy, dancing pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 12/8 \tempo "Allegretto" 4. = 38 \mark \default tamb1.:32^\markup { \tiny \bold "Tambourine" }\mf | % 1
   tamb4.-> tamb4. tamb4. tamb4. | % 2
   tamb4.-> tamb4. tamb4. tamb4. | % 3
   tamb4.-> tamb4. tamb4. tamb4. | % 4
@@ -1228,7 +1228,7 @@
   cymr4. r4. r4. r4. | % 15
   r4. r4. r4. cymr4.\! | % 16
   \break
-  \tempo "Più mosso" 4. = 43 \mark \default tamb4->^\markup { \tiny \bold "Tambourine" }\f r8 r4. r4. r4. | % 17
+  \tempo "Più mosso" 4. = 41 \mark \default tamb4->^\markup { \tiny \bold "Tambourine" }\f r8 r4. r4. r4. | % 17
   tamb4.-> tamb4. tamb4. tamb4. | % 18
   tamb4.-> tamb4. tamb4. tamb4. | % 19
   tamb4.-> tamb4. tamb4. tamb4. | % 20
@@ -1249,7 +1249,7 @@
  } }
 
 \bookpart {  \header { title = "No. 33" instrument = \markup { Auxiliary Percussion — The Daily Read: Book 1 } footer = "Hudson Beat · The Daily Read" }
-\score { \header { piece = "No. 33" number = "33" opus = "Triangle and Tambourine. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Adagio" 4 = 76 \mark \default r4 tri4^\markup { \tiny \bold "Triangle" }\p r4 tri4 | % 1
+\score { \header { piece = "No. 33" number = "33" opus = "Triangle and Tambourine. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Adagio" 4 = 66 \mark \default r4 tri4^\markup { \tiny \bold "Triangle" }\p r4 tri4 | % 1
   r4 tri4 r4 tri4 | % 2
   r4 tri4 r4 tri4 | % 3
   r4 tri4 r4 tri4 | % 4
@@ -1286,7 +1286,7 @@
   tamb4:32->\!\mp r4 r2 | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 34" number = "34" opus = "Shaker and Suspended cymbal. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Play a gentle lilt on beats 2 and 3, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3/4 \tempo "Moderato waltz" 4 = 132 \mark \default mar8->^\markup { \tiny \bold "Shaker" }\mp mar8 mar8 mar8 mar8-> mar8 | % 1
+\score { \header { piece = "No. 34" number = "34" opus = "Shaker and Suspended cymbal. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Play a gentle lilt on beats 2 and 3, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3/4 \tempo "Moderato waltz" 4 = 110 \mark \default mar8->^\markup { \tiny \bold "Shaker" }\mp mar8 mar8 mar8 mar8-> mar8 | % 1
   mar8-> mar8 mar8 mar8 mar8-> mar8 | % 2
   mar8-> mar8 mar8 mar8 mar8-> mar8 | % 3
   mar16-> mar16 mar16 mar16 mar16 mar16 mar16 mar16 mar16-> mar16 mar16 mar16 | % 4
@@ -1304,7 +1304,7 @@
   mar8-> mar8 mar8 mar8 mar8-> mar8 | % 15
   mar16->\! mar16 mar16 mar16 mar16 mar16 mar16 mar16 mar16-> mar16 mar16 mar16 | % 16
   \break
-  \tempo "Più mosso" 4 = 142 \mark \default mar4->\f mar8 mar8 mar8-> mar8 | % 17
+  \tempo "Più mosso" 4 = 118 \mark \default mar4->\f mar8 mar8 mar8-> mar8 | % 17
   mar8-> mar8 mar8 mar8 mar8-> mar8 | % 18
   mar8-> mar8 mar8 mar8 mar8-> mar8 | % 19
   mar16-> mar16 mar16 mar16 mar16 mar16 mar16 mar16 mar16-> mar16 mar16 mar16 | % 20
@@ -1325,7 +1325,7 @@
  } }
 
 \bookpart {  \header { title = "No. 35" instrument = \markup { Auxiliary Percussion — The Daily Read: Book 1 } footer = "Hudson Beat · The Daily Read" }
-\score { \header { piece = "No. 35" number = "35" opus = "Triangle and Suspended cymbal. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Allegretto" 4 = 96 \mark \default tri4->^\markup { \tiny \bold "Triangle" }\mp tri4 tri4 tri4 | % 1
+\score { \header { piece = "No. 35" number = "35" opus = "Triangle and Suspended cymbal. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Allegretto" 4 = 98 \mark \default tri4->^\markup { \tiny \bold "Triangle" }\mp tri4 tri4 tri4 | % 1
   r4 tri4 r4 tri4 | % 2
   tri4-> tri4 tri4 tri4 | % 3
   tri4-> tri4 tri4 tri4 | % 4
@@ -1362,7 +1362,7 @@
   cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 36" number = "36" opus = "Suspended cymbal and Tambourine. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play a steady two-step pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/2 \tempo "Maestoso" 2 = 50 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\f | % 1
+\score { \header { piece = "No. 36" number = "36" opus = "Suspended cymbal and Tambourine. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play a steady two-step pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/2 \tempo "Maestoso" 2 = 54 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\f | % 1
   cymr2 r2 | % 2
   cymr2 r2 | % 3
   r2 cymr2 | % 4
@@ -1380,7 +1380,7 @@
   tamb2-> tamb2-> | % 15
   tamb2->\! tamb2-> | % 16
   \break
-  \tempo "Più mosso" 2 = 54 \mark \default wbh4->^\markup { \tiny \bold "Wood block" }\f r4 r4 wbh8 r8 | % 17
+  \tempo "Più mosso" 2 = 58 \mark \default wbh4->^\markup { \tiny \bold "Wood block" }\f r4 r4 wbh8 r8 | % 17
   r4 wbh8 r8 wbh8 r8 r4 | % 18
   wbh8 r8 r8 wbh8 r4 wbh8 r8 | % 19
   r4 wbh8 r8 wbh8 r8 r4 | % 20
@@ -1401,7 +1401,7 @@
  } }
 
 \bookpart { \paper { system-system-spacing = #'((basic-distance . 11.5) (minimum-distance . 8) (padding . 1.5) (stretchability . 1)) } \header { title = "No. 37" instrument = \markup { Auxiliary Percussion — The Daily Read: Book 1 } footer = "Hudson Beat · The Daily Read" }
-\score { \header { piece = "No. 37" number = "37" opus = "Suspended cymbal and Triangle. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/2 \tempo "Adagio" 4 = 60 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\p | % 1
+\score { \header { piece = "No. 37" number = "37" opus = "Suspended cymbal and Triangle. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/2 \tempo "Adagio" 4 = 58 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\p | % 1
   cymr2 r2 | % 2
   cymr2 r2 | % 3
   r2 cymr2 | % 4
@@ -1438,7 +1438,7 @@
   cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 38" number = "38" opus = "Suspended cymbal and Tambourine. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3,2 5/4 \tempo "Moderato" 4 = 58 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\p cymr4:32^\markup { \tiny \bold "Suspended cymbal" } | % 1
+\score { \header { piece = "No. 38" number = "38" opus = "Suspended cymbal and Tambourine. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3,2 5/4 \tempo "Moderato" 4 = 62 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\p cymr4:32^\markup { \tiny \bold "Suspended cymbal" } | % 1
   cymr2. r4 r4 | % 2
   cymr2. r4 r4 | % 3
   r2 r4 cymr2 | % 4
@@ -1456,7 +1456,7 @@
   tamb8-> r8 r4 r4 tamb8 r8 r4 | % 15
   tamb8->\! r8 r4 r4 tamb8 r8 r4 | % 16
   \break
-  \tempo "Più mosso" 4 = 62 \mark \default mar4->^\markup { \tiny \bold "Shaker" }\mf r4 r4 mar8 mar8 mar8 mar8 | % 17
+  \tempo "Più mosso" 4 = 66 \mark \default mar4->^\markup { \tiny \bold "Shaker" }\mf r4 r4 mar8 mar8 mar8 mar8 | % 17
   mar8-> mar8 mar8 mar8 mar8 mar8 mar8 mar8 mar8 mar8 | % 18
   mar8-> mar8 mar8 mar8 mar8 mar8 mar8 mar8 mar8 mar8 | % 19
   mar8-> mar8 mar8 mar8 mar8 mar8 mar8 mar8 mar8 mar8 | % 20
@@ -1514,7 +1514,7 @@
   cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 40" number = "40" opus = "Triangle and Tambourine. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play a gentle lilt on beats 2 and 3, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3/4 \tempo "Adagio" 4 = 52 \mark \default tri4->^\markup { \tiny \bold "Triangle" }\pp r4 r4 | % 1
+\score { \header { piece = "No. 40" number = "40" opus = "Triangle and Tambourine. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play a gentle lilt on beats 2 and 3, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3/4 \tempo "Adagio" 4 = 58 \mark \default tri4->^\markup { \tiny \bold "Triangle" }\pp r4 r4 | % 1
   r4 tri4 tri4 | % 2
   tri4-> r4 r4 | % 3
   tri4-> r4 tri4:32 | % 4
@@ -1532,7 +1532,7 @@
   tamb4-> tamb4 tamb4 | % 15
   tamb4->\! tamb4 tamb4 | % 16
   \break
-  \tempo "Più mosso" 4 = 56 \mark \default tri4->^\markup { \tiny \bold "Triangle" }\mp r4 r4 | % 17
+  \tempo "Più mosso" 4 = 62 \mark \default tri4->^\markup { \tiny \bold "Triangle" }\mp r4 r4 | % 17
   r4 tri4 tri4 | % 18
   tri4-> r4 r4 | % 19
   tri4-> r4 tri4:32 | % 20
@@ -1553,7 +1553,7 @@
  } }
 
 \bookpart {  \header { title = "No. 41" instrument = \markup { Auxiliary Percussion — The Daily Read: Book 1 } footer = "Hudson Beat · The Daily Read" }
-\score { \header { piece = "No. 41" number = "41" opus = "Shaker and Triangle. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Play a gentle lilt on beats 2 and 3, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3/4 \tempo "Tempo di valse" 4 = 120 \mark \default mar8->^\markup { \tiny \bold "Shaker" }\mp mar8 mar8 mar8 mar8-> mar8 | % 1
+\score { \header { piece = "No. 41" number = "41" opus = "Shaker and Triangle. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Play a gentle lilt on beats 2 and 3, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3/4 \tempo "Tempo di valse" 4 = 110 \mark \default mar8->^\markup { \tiny \bold "Shaker" }\mp mar8 mar8 mar8 mar8-> mar8 | % 1
   mar8-> mar8 mar8 mar8 mar8-> mar8 | % 2
   mar8-> mar8 mar8 mar8 mar8-> mar8 | % 3
   mar16-> mar16 mar16 mar16 mar16 mar16 mar16 mar16 mar16-> mar16 mar16 mar16 | % 4
@@ -1590,7 +1590,7 @@
   cymc2.:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 42" number = "42" opus = "Wood block and Shaker. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Play a gentle lilt on beats 2 and 3, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Allegretto" 4 = 88 \mark \default wbh8^\markup { \tiny \bold "Wood block" }\mf r8 r8 wbh8 r4 wbh8 r8 | % 1
+\score { \header { piece = "No. 42" number = "42" opus = "Wood block and Shaker. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Play a gentle lilt on beats 2 and 3, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Allegretto" 4 = 94 \mark \default wbh8^\markup { \tiny \bold "Wood block" }\mf r8 r8 wbh8 r4 wbh8 r8 | % 1
   r4 wbh8 r8 wbh8 r8 r4 | % 2
   wbh8 r8 r8 wbh8 r4 wbh8 r8 | % 3
   r4 wbh8 r8 wbh8 r8 r4 | % 4
@@ -1599,7 +1599,7 @@
   r4 wbh8 r8 wbh8 r8 r4 | % 7
   wbh8 r8 r8 wbh8 r4 wbh8 r8 | % 8
   \break
-  \time 3/4 \tempo "Tempo" 4 = 88 \mark \default mar4->^\markup { \tiny \bold "Shaker" }\mp mar8 mar8 mar8-> mar8 | % 9
+  \time 3/4 \tempo "Tempo" 4 = 94 \mark \default mar4->^\markup { \tiny \bold "Shaker" }\mp mar8 mar8 mar8-> mar8 | % 9
   mar8-> mar8 mar8 mar8 mar8-> mar8 | % 10
   mar8-> mar8 mar8 mar8 mar8-> mar8 | % 11
   mar16-> mar16 mar16 mar16 mar16 mar16 mar16 mar16 mar16-> mar16 mar16 mar16 | % 12
@@ -1608,7 +1608,7 @@
   mar8-> mar8 mar8 mar8 mar8-> mar8 | % 15
   mar16->\! mar16 mar16 mar16 mar16 mar16 mar16 mar16 mar16-> mar16 mar16 mar16 | % 16
   \break
-  \time 4/4 \tempo "Più mosso" 4 = 95 \mark \default wbh4->^\markup { \tiny \bold "Wood block" }\mf r8 wbh8 r4 wbh8 r8 | % 17
+  \time 4/4 \tempo "Più mosso" 4 = 101 \mark \default wbh4->^\markup { \tiny \bold "Wood block" }\mf r8 wbh8 r4 wbh8 r8 | % 17
   r4 wbh8 r8 wbh8 r8 r4 | % 18
   wbh8 r8 r8 wbh8 r4 wbh8 r8 | % 19
   r4 wbh8 r8 wbh8 r8 r4 | % 20
@@ -1629,7 +1629,7 @@
  } }
 
 \bookpart { \paper { system-system-spacing = #'((basic-distance . 11.5) (minimum-distance . 8) (padding . 1.5) (stretchability . 1)) } \header { title = "No. 43" instrument = \markup { Auxiliary Percussion — The Daily Read: Book 1 } footer = "Hudson Beat · The Daily Read" }
-\score { \header { piece = "No. 43" number = "43" opus = "Suspended cymbal and Tambourine. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3/4 \tempo "Andante" 4 = 76 \mark \default cymr2.:32^\markup { \tiny \bold "Suspended cymbal" }\p | % 1
+\score { \header { piece = "No. 43" number = "43" opus = "Suspended cymbal and Tambourine. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3/4 \tempo "Andante" 4 = 68 \mark \default cymr2.:32^\markup { \tiny \bold "Suspended cymbal" }\p | % 1
   cymr4 r4 r4 | % 2
   cymr4 r4 r4 | % 3
   r2 cymr4 | % 4
@@ -1666,7 +1666,7 @@
   wbh4->\!\mp r4 r4 | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 44" number = "44" opus = "Suspended cymbal and Wood block. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3,2 5/4 \tempo "Moderato" 4 = 72 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\p cymr4:32^\markup { \tiny \bold "Suspended cymbal" } | % 1
+\score { \header { piece = "No. 44" number = "44" opus = "Suspended cymbal and Wood block. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3,2 5/4 \tempo "Moderato" 4 = 62 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\p cymr4:32^\markup { \tiny \bold "Suspended cymbal" } | % 1
   cymr2. r4 r4 | % 2
   cymr2. r4 r4 | % 3
   r2 r4 cymr2 | % 4
@@ -1684,7 +1684,7 @@
   wbh4 wbh4 r2 r4 | % 15
   r4 wbh4\! r2 r4 | % 16
   \break
-  \tempo "Più mosso" 4 = 77 \mark \default wbh4->\f r4 r2 r4 | % 17
+  \tempo "Più mosso" 4 = 66 \mark \default wbh4->\f r4 r2 r4 | % 17
   r4 wbh4 r2 r4 | % 18
   wbh4 wbh4 r2 r4 | % 19
   r4 wbh4 r2 r4 | % 20
@@ -1705,7 +1705,7 @@
  } }
 
 \bookpart {  \header { title = "No. 45" instrument = \markup { Auxiliary Percussion — The Daily Read: Book 1 } footer = "Hudson Beat · The Daily Read" }
-\score { \header { piece = "No. 45" number = "45" opus = "Triangle and Wood block. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/2 \tempo "Moderato" 4 = 98 \mark \default r2 tri2^\markup { \tiny \bold "Triangle" }\mp | % 1
+\score { \header { piece = "No. 45" number = "45" opus = "Triangle and Wood block. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/2 \tempo "Moderato" 4 = 100 \mark \default r2 tri2^\markup { \tiny \bold "Triangle" }\mp | % 1
   r2 tri2 | % 2
   r2 tri2 | % 3
   r2 tri2 | % 4
@@ -1742,7 +1742,7 @@
   wbh4->\!\mp r4 r2 | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 46" number = "46" opus = "Suspended cymbal. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Play a steady backbeat, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Rock" 4 = 118 \mark \default cymr4^\markup { \tiny \bold "Suspended cymbal" }\mf cymr4 cymr4 cymr4 | % 1
+\score { \header { piece = "No. 46" number = "46" opus = "Suspended cymbal. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Play a steady backbeat, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Rock" 4 = 126 \mark \default cymr4^\markup { \tiny \bold "Suspended cymbal" }\mf cymr4 cymr4 cymr4 | % 1
   cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 | % 2
   cymr4 cymr4 cymr4 cymr4 | % 3
   cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 | % 4
@@ -1760,7 +1760,7 @@
   cymr2 cymr2 | % 15
   cymr2\! cymr2 | % 16
   \break
-  \tempo "Più mosso" 4 = 127 \mark \default cymc4->^\markup { \tiny \bold "Cr." }\f cymr4 cymr4 cymr4 | % 17
+  \tempo "Più mosso" 4 = 136 \mark \default cymc4->^\markup { \tiny \bold "Cr." }\f cymr4 cymr4 cymr4 | % 17
   cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 | % 18
   cymr4 cymr4 cymr4 cymr4 | % 19
   cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 | % 20
@@ -1818,7 +1818,7 @@
   cymc1.:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 48" number = "48" opus = "Triangle and Suspended cymbal. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Adagio" 4 = 62 \mark \default r4 tri4^\markup { \tiny \bold "Triangle" }\p r4 tri4 | % 1
+\score { \header { piece = "No. 48" number = "48" opus = "Triangle and Suspended cymbal. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Adagio" 4 = 72 \mark \default r4 tri4^\markup { \tiny \bold "Triangle" }\p r4 tri4 | % 1
   r4 tri4 r4 tri4 | % 2
   r4 tri4 r4 tri4 | % 3
   r4 tri4 r4 tri4 | % 4
@@ -1836,7 +1836,7 @@
   tri4-> r4 r2 | % 15
   tri4->\! r4 r4 tri4:32 | % 16
   \break
-  \tempo "Più mosso" 4 = 66 \mark \default tri4->\mf tri4 r4 tri4 | % 17
+  \tempo "Più mosso" 4 = 77 \mark \default tri4->\mf tri4 r4 tri4 | % 17
   r4 tri4 r4 tri4 | % 18
   r4 tri4 r4 tri4 | % 19
   r4 tri4 r4 tri4 | % 20
@@ -1857,7 +1857,7 @@
  } }
 
 \bookpart {  \header { title = "No. 49" instrument = \markup { Auxiliary Percussion — The Daily Read: Book 1 } footer = "Hudson Beat · The Daily Read" }
-\score { \header { piece = "No. 49" number = "49" opus = "Triangle and Shaker. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/2 \tempo "Allegro" 4 = 100 \mark \default tri2->^\markup { \tiny \bold "Triangle" }\mp r2 | % 1
+\score { \header { piece = "No. 49" number = "49" opus = "Triangle and Shaker. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/2 \tempo "Allegro" 4 = 84 \mark \default tri2->^\markup { \tiny \bold "Triangle" }\mp r2 | % 1
   r2 tri2 | % 2
   tri2-> r2 | % 3
   tri2-> tri2:32 | % 4
@@ -1894,7 +1894,7 @@
   mar4->\!\mp r4 r2 | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 50" number = "50" opus = "Triangle. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Play a bouncy, dancing pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 6/8 \tempo "Allegretto" 4. = 66 \mark \default tri4.->^\markup { \tiny \bold "Triangle" }\mf tri4. | % 1
+\score { \header { piece = "No. 50" number = "50" opus = "Triangle. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Play a bouncy, dancing pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 6/8 \tempo "Allegretto" 4. = 72 \mark \default tri4.->^\markup { \tiny \bold "Triangle" }\mf tri4. | % 1
   r4. tri4. | % 2
   tri4.-> tri4. | % 3
   tri4.-> tri4. | % 4
@@ -1912,7 +1912,7 @@
   r4. tri4. | % 15
   r4. tri4.\! | % 16
   \break
-  \tempo "Più mosso" 4. = 71 \mark \default tri4.->\f tri4. | % 17
+  \tempo "Più mosso" 4. = 77 \mark \default tri4.->\f tri4. | % 17
   r4. tri4. | % 18
   tri4.-> tri4. | % 19
   tri4.-> tri4. | % 20
@@ -1933,7 +1933,7 @@
  } }
 
 \bookpart {  \header { title = "No. 51" instrument = \markup { Auxiliary Percussion — The Daily Read: Book 1 } footer = "Hudson Beat · The Daily Read" }
-\score { \header { piece = "No. 51" number = "51" opus = "Triangle and Wood block. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Andante" 4 = 58 \mark \default r4 tri4^\markup { \tiny \bold "Triangle" }\p r4 tri4 | % 1
+\score { \header { piece = "No. 51" number = "51" opus = "Triangle and Wood block. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Andante" 4 = 70 \mark \default r4 tri4^\markup { \tiny \bold "Triangle" }\p r4 tri4 | % 1
   r4 tri4 r4 tri4 | % 2
   r4 tri4 r4 tri4 | % 3
   r4 tri4 r4 tri4 | % 4
@@ -1970,7 +1970,7 @@
   tri1:32->\!\mp | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 52" number = "52" opus = "Wood block and Shaker. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Play a light, even, off-beat dance, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Bossa nova" 4 = 116 \mark \default r4 wbh8^\markup { \tiny \bold "Wood block" }\mf r8 wbh8 r8 r4 | % 1
+\score { \header { piece = "No. 52" number = "52" opus = "Wood block and Shaker. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Play a light, even, off-beat dance, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Bossa nova" 4 = 108 \mark \default r4 wbh8^\markup { \tiny \bold "Wood block" }\mf r8 wbh8 r8 r4 | % 1
   wbh8 r8 r8 wbh8 r4 wbh8 r8 | % 2
   r4 wbh8 r8 wbh8 r8 r4 | % 3
   wbh8 r8 r8 wbh8 r4 wbh8 r8 | % 4
@@ -1979,7 +1979,7 @@
   wbh8 r8 r8 wbh8 r4 wbh8 r8 | % 7
   r4 wbh8 r8 wbh8 r8 r4 | % 8
   \break
-  \time 3/4 \tempo "Tempo" 4 = 116 \mark \default mar4->^\markup { \tiny \bold "Shaker" }\mp mar8 mar8 mar8-> mar8 | % 9
+  \time 3/4 \tempo "Tempo" 4 = 108 \mark \default mar4->^\markup { \tiny \bold "Shaker" }\mp mar8 mar8 mar8-> mar8 | % 9
   mar8-> mar8 mar8 mar8 mar8-> mar8 | % 10
   mar8-> mar8 mar8 mar8 mar8-> mar8 | % 11
   mar16-> mar16 mar16 mar16 mar16 mar16 mar16 mar16 mar16-> mar16 mar16 mar16 | % 12
@@ -1988,7 +1988,7 @@
   mar8-> mar8 mar8 mar8 mar8-> mar8 | % 15
   mar16->\! mar16 mar16 mar16 mar16 mar16 mar16 mar16 mar16-> mar16 mar16 mar16 | % 16
   \break
-  \time 4/4 \tempo "Più mosso" 4 = 125 \mark \default wbh4->^\markup { \tiny \bold "Wood block" }\mf wbh8 r8 wbh8 r8 r4 | % 17
+  \time 4/4 \tempo "Più mosso" 4 = 116 \mark \default wbh4->^\markup { \tiny \bold "Wood block" }\mf wbh8 r8 wbh8 r8 r4 | % 17
   wbh8 r8 r8 wbh8 r4 wbh8 r8 | % 18
   r4 wbh8 r8 wbh8 r8 r4 | % 19
   wbh8 r8 r8 wbh8 r4 wbh8 r8 | % 20
@@ -2009,7 +2009,7 @@
  } }
 
 \bookpart {  \header { title = "No. 53" instrument = \markup { Auxiliary Percussion — The Daily Read: Book 1 } footer = "Hudson Beat · The Daily Read" }
-\score { \header { piece = "No. 53" number = "53" opus = "Triangle. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3,2 5/4 \tempo "Moderato" 4 = 72 \mark \default tri2.->^\markup { \tiny \bold "Triangle" }\p tri2 | % 1
+\score { \header { piece = "No. 53" number = "53" opus = "Triangle. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3,2 5/4 \tempo "Moderato" 4 = 56 \mark \default tri2.->^\markup { \tiny \bold "Triangle" }\p tri2 | % 1
   r2 r4 tri2 | % 2
   tri2.-> tri2 | % 3
   tri2.-> tri2 | % 4
@@ -2046,7 +2046,7 @@
   tri1:32->\!\mp tri4:32 | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 54" number = "54" opus = "Triangle and Suspended cymbal. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Lento" 4 = 50 \mark \default r4 tri4^\markup { \tiny \bold "Triangle" }\pp r4 tri4 | % 1
+\score { \header { piece = "No. 54" number = "54" opus = "Triangle and Suspended cymbal. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Lento" 4 = 60 \mark \default r4 tri4^\markup { \tiny \bold "Triangle" }\pp r4 tri4 | % 1
   r4 tri4 r4 tri4 | % 2
   r4 tri4 r4 tri4 | % 3
   r4 tri4 r4 tri4 | % 4
@@ -2064,7 +2064,7 @@
   cymr4 r4 r2 | % 15
   r2 r4 cymr4\! | % 16
   \break
-  \tempo "Più mosso" 4 = 54 \mark \default tri4->^\markup { \tiny \bold "Triangle" }\mp tri4 r4 tri4 | % 17
+  \tempo "Più mosso" 4 = 64 \mark \default tri4->^\markup { \tiny \bold "Triangle" }\mp tri4 r4 tri4 | % 17
   r4 tri4 r4 tri4 | % 18
   r4 tri4 r4 tri4 | % 19
   r4 tri4 r4 tri4 | % 20
@@ -2085,7 +2085,7 @@
  } }
 
 \bookpart {  \header { title = "No. 55" instrument = \markup { Auxiliary Percussion — The Daily Read: Book 1 } footer = "Hudson Beat · The Daily Read" }
-\score { \header { piece = "No. 55" number = "55" opus = "Triangle and Tambourine. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Allegro" 4 = 82 \mark \default tri4->^\markup { \tiny \bold "Triangle" }\mp r4 r2 | % 1
+\score { \header { piece = "No. 55" number = "55" opus = "Triangle and Tambourine. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Allegro" 4 = 96 \mark \default tri4->^\markup { \tiny \bold "Triangle" }\mp r4 r2 | % 1
   r4 tri4 r4 tri4 | % 2
   tri4-> r4 r2 | % 3
   tri4-> r4 r4 tri4:32 | % 4
@@ -2122,7 +2122,7 @@
   tamb4:32->\!\mp r4 r2 | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 56" number = "56" opus = "Wood block. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Play a syncopated, offbeat pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3,2 5/4 \tempo "Vivace" 4 = 98 \mark \default wbh4^\markup { \tiny \bold "Wood block" }\mf wbh4 r2 r4 | % 1
+\score { \header { piece = "No. 56" number = "56" opus = "Wood block. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Play a syncopated, offbeat pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3,2 5/4 \tempo "Vivace" 4 = 106 \mark \default wbh4^\markup { \tiny \bold "Wood block" }\mf wbh4 r2 r4 | % 1
   r4 wbh4 r2 r4 | % 2
   wbh4 wbh4 r2 r4 | % 3
   r4 wbh4 r2 r4 | % 4
@@ -2140,7 +2140,7 @@
   wbh4 wbh4 r2 r4 | % 15
   r4 wbh4\! r2 r4 | % 16
   \break
-  \tempo "Più mosso" 4 = 105 \mark \default wbh4->\mf r4 r2 r4 | % 17
+  \tempo "Più mosso" 4 = 114 \mark \default wbh4->\mf r4 r2 r4 | % 17
   r4 wbh4 r2 r4 | % 18
   wbh4 wbh4 r2 r4 | % 19
   r4 wbh4 r2 r4 | % 20
@@ -2198,7 +2198,7 @@
   tri2.:32->\!\mp | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 58" number = "58" opus = "Triangle. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3/4 \tempo "Andante" 4 = 62 \mark \default tri4->^\markup { \tiny \bold "Triangle" }\p r4 r4 | % 1
+\score { \header { piece = "No. 58" number = "58" opus = "Triangle. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3/4 \tempo "Andante" 4 = 64 \mark \default tri4->^\markup { \tiny \bold "Triangle" }\p r4 r4 | % 1
   r4 tri4 tri4 | % 2
   tri4-> r4 r4 | % 3
   tri4-> r4 tri4:32 | % 4
@@ -2216,7 +2216,7 @@
   tri4-> tri4 tri4 | % 15
   tri4->\! tri4 tri4 | % 16
   \break
-  \tempo "Più mosso" 4 = 66 \mark \default tri4->\mf r4 r4 | % 17
+  \tempo "Più mosso" 4 = 69 \mark \default tri4->\mf r4 r4 | % 17
   r4 tri4 tri4 | % 18
   tri4-> r4 r4 | % 19
   tri4-> r4 tri4:32 | % 20
@@ -2237,7 +2237,7 @@
  } }
 
 \bookpart { \paper { system-system-spacing = #'((basic-distance . 11.5) (minimum-distance . 8) (padding . 1.5) (stretchability . 1)) } \header { title = "No. 59" instrument = \markup { Auxiliary Percussion — The Daily Read: Book 1 } footer = "Hudson Beat · The Daily Read" }
-\score { \header { piece = "No. 59" number = "59" opus = "Suspended cymbal and Shaker. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Allegretto" 4 = 80 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\mp | % 1
+\score { \header { piece = "No. 59" number = "59" opus = "Suspended cymbal and Shaker. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Allegretto" 4 = 96 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\mp | % 1
   cymr4 r4 r2 | % 2
   cymr4 r4 r2 | % 3
   r2 r4 cymr4 | % 4
@@ -2274,7 +2274,7 @@
   cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 60" number = "60" opus = "Shaker and Tambourine. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play an even pulse that never rushes, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Allegretto" 4 = 88 \mark \default mar8->^\markup { \tiny \bold "Shaker" }\mf mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 1
+\score { \header { piece = "No. 60" number = "60" opus = "Shaker and Tambourine. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play an even pulse that never rushes, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Allegretto" 4 = 92 \mark \default mar8->^\markup { \tiny \bold "Shaker" }\mf mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 1
   mar8-> mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 2
   mar8-> mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 3
   mar16-> mar16 mar16 mar16 mar16 mar16 mar16 mar16 mar16-> mar16 mar16 mar16 mar16 mar16 mar16 mar16 | % 4
@@ -2292,7 +2292,7 @@
   r4 tamb4-> r4 tamb4-> | % 15
   tamb4\! tamb4-> r4 tamb4-> | % 16
   \break
-  \tempo "Più mosso" 4 = 95 \mark \default mar4->^\markup { \tiny \bold "Shaker" }\mf mar8 mar8 mar8-> mar8 mar8 mar8 | % 17
+  \tempo "Più mosso" 4 = 99 \mark \default mar4->^\markup { \tiny \bold "Shaker" }\mf mar8 mar8 mar8-> mar8 mar8 mar8 | % 17
   mar8-> mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 18
   mar8-> mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 19
   mar16-> mar16 mar16 mar16 mar16 mar16 mar16 mar16 mar16-> mar16 mar16 mar16 mar16 mar16 mar16 mar16 | % 20
@@ -2313,7 +2313,7 @@
  } }
 
 \bookpart {  \header { title = "No. 61" instrument = \markup { Auxiliary Percussion — The Daily Read: Book 1 } footer = "Hudson Beat · The Daily Read" }
-\score { \header { piece = "No. 61" number = "61" opus = "Suspended cymbal and Shaker. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Play a gentle lilt on beats 2 and 3, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3/4 \tempo "Adagio" 4 = 56 \mark \default cymr2.:32^\markup { \tiny \bold "Suspended cymbal" }\pp | % 1
+\score { \header { piece = "No. 61" number = "61" opus = "Suspended cymbal and Shaker. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Play a gentle lilt on beats 2 and 3, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3/4 \tempo "Adagio" 4 = 54 \mark \default cymr2.:32^\markup { \tiny \bold "Suspended cymbal" }\pp | % 1
   cymr4 r4 r4 | % 2
   cymr4 r4 r4 | % 3
   r2 cymr4 | % 4
@@ -2389,7 +2389,7 @@
  } }
 
 \bookpart {  \header { title = "No. 63" instrument = \markup { Auxiliary Percussion — The Daily Read: Book 1 } footer = "Hudson Beat · The Daily Read" }
-\score { \header { piece = "No. 63" number = "63" opus = "Suspended cymbal and Tambourine. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Adagio" 4 = 60 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\p | % 1
+\score { \header { piece = "No. 63" number = "63" opus = "Suspended cymbal and Tambourine. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Adagio" 4 = 58 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\p | % 1
   cymr4 r4 r2 | % 2
   cymr4 r4 r2 | % 3
   r2 r4 cymr4 | % 4
@@ -2465,7 +2465,7 @@
  } }
 
 \bookpart {  \header { title = "No. 65" instrument = \markup { Auxiliary Percussion — The Daily Read: Book 1 } footer = "Hudson Beat · The Daily Read" }
-\score { \header { piece = "No. 65" number = "65" opus = "Triangle and Shaker. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/2 \tempo "Allegretto" 4 = 98 \mark \default tri2->^\markup { \tiny \bold "Triangle" }\mp tri2 | % 1
+\score { \header { piece = "No. 65" number = "65" opus = "Triangle and Shaker. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/2 \tempo "Allegretto" 4 = 92 \mark \default tri2->^\markup { \tiny \bold "Triangle" }\mp tri2 | % 1
   r2 tri2 | % 2
   tri2-> tri2 | % 3
   tri2-> tri2 | % 4
@@ -2502,7 +2502,7 @@
   mar4->\!\mp r4 r2 | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 66" number = "66" opus = "Tambourine and Suspended cymbal. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Play a gentle lilt on beats 2 and 3, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3/4 \tempo "Waltz" 4 = 134 \mark \default tamb8->^\markup { \tiny \bold "Tambourine" }\mp tamb8 tamb8 tamb8 tamb8 tamb8 | % 1
+\score { \header { piece = "No. 66" number = "66" opus = "Tambourine and Suspended cymbal. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Play a gentle lilt on beats 2 and 3, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3/4 \tempo "Waltz" 4 = 128 \mark \default tamb8->^\markup { \tiny \bold "Tambourine" }\mp tamb8 tamb8 tamb8 tamb8 tamb8 | % 1
   tamb8-> tamb8 tamb8 tamb8 tamb8 tamb8 | % 2
   tamb8-> tamb8 tamb8 tamb8 tamb8 tamb8 | % 3
   tamb8-> tamb8 tamb8 tamb8 tamb8 tamb8 | % 4
@@ -2520,7 +2520,7 @@
   r4 tamb4-> r4 | % 15
   tamb4\! tamb4-> r4 | % 16
   \break
-  \tempo "Più mosso" 4 = 144 \mark \default tamb4->\f tamb8 tamb8 tamb8 tamb8 | % 17
+  \tempo "Più mosso" 4 = 138 \mark \default tamb4->\f tamb8 tamb8 tamb8 tamb8 | % 17
   tamb8-> tamb8 tamb8 tamb8 tamb8 tamb8 | % 18
   tamb8-> tamb8 tamb8 tamb8 tamb8 tamb8 | % 19
   tamb8-> tamb8 tamb8 tamb8 tamb8 tamb8 | % 20
@@ -2541,7 +2541,7 @@
  } }
 
 \bookpart { \paper { system-system-spacing = #'((basic-distance . 11.5) (minimum-distance . 8) (padding . 1.5) (stretchability . 1)) } \header { title = "No. 67" instrument = \markup { Auxiliary Percussion — The Daily Read: Book 1 } footer = "Hudson Beat · The Daily Read" }
-\score { \header { piece = "No. 67" number = "67" opus = "Tambourine and Suspended cymbal. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Play an even pulse that never rushes, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/4 \tempo "Andante" 4 = 84 \mark \default tamb4->^\markup { \tiny \bold "Tambourine" }\mf tamb4-> | % 1
+\score { \header { piece = "No. 67" number = "67" opus = "Tambourine and Suspended cymbal. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Play an even pulse that never rushes, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/4 \tempo "Andante" 4 = 100 \mark \default tamb4->^\markup { \tiny \bold "Tambourine" }\mf tamb4-> | % 1
   tamb4-> tamb4-> | % 2
   tamb4-> tamb4-> | % 3
   tamb4-> tamb4-> | % 4
@@ -2578,7 +2578,7 @@
   cymc2:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 68" number = "68" opus = "Suspended cymbal and Tambourine. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3,2 5/4 \tempo "Moderato" 4 = 64 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\p cymr4:32^\markup { \tiny \bold "Suspended cymbal" } | % 1
+\score { \header { piece = "No. 68" number = "68" opus = "Suspended cymbal and Tambourine. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3,2 5/4 \tempo "Moderato" 4 = 72 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\p cymr4:32^\markup { \tiny \bold "Suspended cymbal" } | % 1
   cymr2. r4 r4 | % 2
   cymr2. r4 r4 | % 3
   r2 r4 cymr2 | % 4
@@ -2596,7 +2596,7 @@
   tamb8-> r8 r4 r4 tamb8 r8 r4 | % 15
   tamb8->\! r8 r4 r4 tamb8 r8 r4 | % 16
   \break
-  \tempo "Più mosso" 4 = 69 \mark \default tamb4->\mf r4 r2 r4 | % 17
+  \tempo "Più mosso" 4 = 77 \mark \default tamb4->\mf r4 r2 r4 | % 17
   tamb2.-> tamb2 | % 18
   tamb2.-> tamb2 | % 19
   tamb2.-> tamb2 | % 20
@@ -2617,7 +2617,7 @@
  } }
 
 \bookpart {  \header { title = "No. 69" instrument = \markup { Auxiliary Percussion — The Daily Read: Book 1 } footer = "Hudson Beat · The Daily Read" }
-\score { \header { piece = "No. 69" number = "69" opus = "Suspended cymbal and Wood block. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/2 \tempo "Moderato" 4 = 100 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\mp | % 1
+\score { \header { piece = "No. 69" number = "69" opus = "Suspended cymbal and Wood block. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/2 \tempo "Moderato" 4 = 96 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\mp | % 1
   cymr2 r2 | % 2
   cymr2 r2 | % 3
   r2 cymr2 | % 4
@@ -2654,7 +2654,7 @@
   cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 70" number = "70" opus = "Suspended cymbal and Wood block. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Play a light, even, off-beat dance, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Bossa nova" 4 = 106 \mark \default cymr4^\markup { \tiny \bold "Suspended cymbal" }\mf cymr4 cymr4 cymr4 | % 1
+\score { \header { piece = "No. 70" number = "70" opus = "Suspended cymbal and Wood block. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Play a light, even, off-beat dance, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Bossa nova" 4 = 110 \mark \default cymr4^\markup { \tiny \bold "Suspended cymbal" }\mf cymr4 cymr4 cymr4 | % 1
   cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 | % 2
   cymr4 cymr4 cymr4 cymr4 | % 3
   cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 cymr8 | % 4
@@ -2672,7 +2672,7 @@
   cymr2 cymr2 | % 15
   cymr2\! cymr2 | % 16
   \break
-  \tempo "Più mosso" 4 = 114 \mark \default wbh4->^\markup { \tiny \bold "Wood block" }\mf wbh8 r8 wbh8 r8 r4 | % 17
+  \tempo "Più mosso" 4 = 118 \mark \default wbh4->^\markup { \tiny \bold "Wood block" }\mf wbh8 r8 wbh8 r8 r4 | % 17
   wbh8 r8 r8 wbh8 r4 wbh8 r8 | % 18
   r4 wbh8 r8 wbh8 r8 r4 | % 19
   wbh8 r8 r8 wbh8 r4 wbh8 r8 | % 20
@@ -2693,7 +2693,7 @@
  } }
 
 \bookpart {  \header { title = "No. 71" instrument = \markup { Auxiliary Percussion — The Daily Read: Book 1 } footer = "Hudson Beat · The Daily Read" }
-\score { \header { piece = "No. 71" number = "71" opus = "Triangle and Crash cymbals. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Hold the cymbals loosely, let them ring, and stop the sound on the rests; play the marked beats only. Play a bouncy, dancing pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 6/8 \tempo "Allegretto" 4. = 62 \mark \default tri4.->^\markup { \tiny \bold "Triangle" }\mf tri4. | % 1
+\score { \header { piece = "No. 71" number = "71" opus = "Triangle and Crash cymbals. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Hold the cymbals loosely, let them ring, and stop the sound on the rests; play the marked beats only. Play a bouncy, dancing pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 6/8 \tempo "Allegretto" 4. = 72 \mark \default tri4.->^\markup { \tiny \bold "Triangle" }\mf tri4. | % 1
   r4. tri4. | % 2
   tri4.-> tri4. | % 3
   tri4.-> tri4. | % 4
@@ -2730,7 +2730,7 @@
   tri2.:32->\!\mp | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 72" number = "72" opus = "Ride cymbal and Tambourine. Play the swing ride pattern: a quarter on 1, then 2 and the 'and' of 2 together, a quarter on 3, then 4 and the 'and' of 4; the pairs are swung (long-short), and the crash marked Cr. replaces the ride on the downbeat. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play a light, rolling pulse (swing the eighth notes), and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Medium swing" 4 = 122 \mark \default cymr4^\markup { \tiny \bold "Ride cymbal" }\mf cymr8 cymr8 cymr4 cymr8 cymr8 | % 1
+\score { \header { piece = "No. 72" number = "72" opus = "Ride cymbal and Tambourine. Play the swing ride pattern: a quarter on 1, then 2 and the 'and' of 2 together, a quarter on 3, then 4 and the 'and' of 4; the pairs are swung (long-short), and the crash marked Cr. replaces the ride on the downbeat. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play a light, rolling pulse (swing the eighth notes), and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Medium swing" 4 = 112 \mark \default cymr4^\markup { \tiny \bold "Ride cymbal" }\mf cymr8 cymr8 cymr4 cymr8 cymr8 | % 1
   cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 2
   cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 3
   cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 4
@@ -2739,7 +2739,7 @@
   cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 7
   cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 8
   \break
-  \time 3/4 \tempo "Tempo" 4 = 122 \mark \default tamb4->^\markup { \tiny \bold "Tambourine" }\mp tamb8 tamb8 tamb8 tamb8 | % 9
+  \time 3/4 \tempo "Tempo" 4 = 112 \mark \default tamb4->^\markup { \tiny \bold "Tambourine" }\mp tamb8 tamb8 tamb8 tamb8 | % 9
   tamb8-> tamb8 tamb8 tamb8 tamb8 tamb8 | % 10
   tamb8-> tamb8 tamb8 tamb8 tamb8 tamb8 | % 11
   tamb8-> tamb8 tamb8 tamb8 tamb8 tamb8 | % 12
@@ -2748,7 +2748,7 @@
   r4 tamb4-> r4 | % 15
   tamb4\! tamb4-> r4 | % 16
   \break
-  \time 4/4 \tempo "Più mosso" 4 = 131 \mark \default cymc4->^\markup { \tiny \bold "Ride cymbal" }\f cymr8 cymr8 cymr4 cymr8 cymr8 | % 17
+  \time 4/4 \tempo "Più mosso" 4 = 120 \mark \default cymc4->^\markup { \tiny \bold "Ride cymbal" }\f cymr8 cymr8 cymr4 cymr8 cymr8 | % 17
   cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 18
   cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 19
   cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 20
@@ -2769,7 +2769,7 @@
  } }
 
 \bookpart {  \header { title = "No. 73" instrument = \markup { Auxiliary Percussion — The Daily Read: Book 1 } footer = "Hudson Beat · The Daily Read" }
-\score { \header { piece = "No. 73" number = "73" opus = "Triangle and Tambourine. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3/4 \tempo "Andante" 4 = 62 \mark \default tri4->^\markup { \tiny \bold "Triangle" }\p r4 r4 | % 1
+\score { \header { piece = "No. 73" number = "73" opus = "Triangle and Tambourine. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3/4 \tempo "Andante" 4 = 64 \mark \default tri4->^\markup { \tiny \bold "Triangle" }\p r4 r4 | % 1
   r4 tri4 tri4 | % 2
   tri4-> r4 r4 | % 3
   tri4-> r4 tri4:32 | % 4
@@ -2806,7 +2806,7 @@
   tri2.:32->\!\mp | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 74" number = "74" opus = "Wood block and Shaker. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Play an even pulse that never rushes, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3,2 5/4 \tempo "Moderato" 4 = 100 \mark \default wbh4^\markup { \tiny \bold "Wood block" }\mf wbh4 r2 r4 | % 1
+\score { \header { piece = "No. 74" number = "74" opus = "Wood block and Shaker. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Play an even pulse that never rushes, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3,2 5/4 \tempo "Moderato" 4 = 98 \mark \default wbh4^\markup { \tiny \bold "Wood block" }\mf wbh4 r2 r4 | % 1
   r4 wbh4 r2 r4 | % 2
   wbh4 wbh4 r2 r4 | % 3
   r4 wbh4 r2 r4 | % 4
@@ -2824,7 +2824,7 @@
   mar8-> mar8 mar8 mar8 mar8 mar8 mar8 mar8 mar8 mar8 | % 15
   mar8->\! mar8 mar8 mar8 mar8 mar8 mar8 mar8 mar8 mar8 | % 16
   \break
-  \tempo "Più mosso" 4 = 108 \mark \default wbh4->^\markup { \tiny \bold "Wood block" }\mf r4 r2 r4 | % 17
+  \tempo "Più mosso" 4 = 105 \mark \default wbh4->^\markup { \tiny \bold "Wood block" }\mf r4 r2 r4 | % 17
   r4 wbh4 r2 r4 | % 18
   wbh4 wbh4 r2 r4 | % 19
   r4 wbh4 r2 r4 | % 20
@@ -2845,7 +2845,7 @@
  } }
 
 \bookpart {  \header { title = "No. 75" instrument = \markup { Auxiliary Percussion — The Daily Read: Book 1 } footer = "Hudson Beat · The Daily Read" }
-\score { \header { piece = "No. 75" number = "75" opus = "Triangle and Wood block. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 4 = 88 \mark \default r4 tri4^\markup { \tiny \bold "Triangle" }\mp r4 tri4 | % 1
+\score { \header { piece = "No. 75" number = "75" opus = "Triangle and Wood block. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 4 = 82 \mark \default r4 tri4^\markup { \tiny \bold "Triangle" }\mp r4 tri4 | % 1
   r4 tri4 r4 tri4 | % 2
   r4 tri4 r4 tri4 | % 3
   r4 tri4 r4 tri4 | % 4
@@ -2882,7 +2882,7 @@
   mar4->\!\mp r4 r2 | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 76" number = "76" opus = "Triangle. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/2 \tempo "Adagio" 4 = 64 \mark \default tri2->^\markup { \tiny \bold "Triangle" }\p r2 | % 1
+\score { \header { piece = "No. 76" number = "76" opus = "Triangle. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/2 \tempo "Adagio" 4 = 62 \mark \default tri2->^\markup { \tiny \bold "Triangle" }\p r2 | % 1
   r2 tri2 | % 2
   tri2-> r2 | % 3
   tri2-> tri2:32 | % 4
@@ -2900,7 +2900,7 @@
   tri2-> tri2 | % 15
   tri2->\! tri2 | % 16
   \break
-  \tempo "Più mosso" 4 = 69 \mark \default tri2->\f r2 | % 17
+  \tempo "Più mosso" 4 = 66 \mark \default tri2->\f r2 | % 17
   r2 tri2 | % 18
   tri2-> r2 | % 19
   tri2-> tri2:32 | % 20
@@ -2921,7 +2921,7 @@
  } }
 
 \bookpart {  \header { title = "No. 77" instrument = \markup { Auxiliary Percussion — The Daily Read: Book 1 } footer = "Hudson Beat · The Daily Read" }
-\score { \header { piece = "No. 77" number = "77" opus = "Wood block and Tambourine. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play a light, even, off-beat dance, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Rhumba" 4 = 110 \mark \default wbh8^\markup { \tiny \bold "Wood block" }\mf r8 r8 wbh8 r4 wbh8 r8 | % 1
+\score { \header { piece = "No. 77" number = "77" opus = "Wood block and Tambourine. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play a light, even, off-beat dance, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Rhumba" 4 = 116 \mark \default wbh8^\markup { \tiny \bold "Wood block" }\mf r8 r8 wbh8 r4 wbh8 r8 | % 1
   r4 wbh8 r8 wbh8 r8 r4 | % 2
   wbh8 r8 r8 wbh8 r4 wbh8 r8 | % 3
   r4 wbh8 r8 wbh8 r8 r4 | % 4
@@ -2958,7 +2958,7 @@
   wbh4->\!\mp r4 r2 | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 78" number = "78" opus = "Suspended cymbal and Shaker. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Adagio" 4 = 58 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\p | % 1
+\score { \header { piece = "No. 78" number = "78" opus = "Suspended cymbal and Shaker. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Adagio" 4 = 72 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\p | % 1
   cymr4 r4 r2 | % 2
   cymr4 r4 r2 | % 3
   r2 r4 cymr4 | % 4
@@ -2976,7 +2976,7 @@
   mar8-> mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 15
   mar16->\! mar16 mar16 mar16 mar16 mar16 mar16 mar16 mar16-> mar16 mar16 mar16 mar16 mar16 mar16 mar16 | % 16
   \break
-  \tempo "Più mosso" 4 = 62 \mark \default wbh4->^\markup { \tiny \bold "Wood block" }\mf r8 wbh8 r4 wbh8 r8 | % 17
+  \tempo "Più mosso" 4 = 77 \mark \default wbh4->^\markup { \tiny \bold "Wood block" }\mf r8 wbh8 r4 wbh8 r8 | % 17
   r4 wbh8 r8 wbh8 r8 r4 | % 18
   wbh8 r8 r8 wbh8 r4 wbh8 r8 | % 19
   r4 wbh8 r8 wbh8 r8 r4 | % 20
@@ -3034,7 +3034,7 @@
   wbh4->\!\mp r4 r2 | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 80" number = "80" opus = "Triangle and Tambourine. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play a steady two-step pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Tempo di marcia" 4 = 112 \mark \default tri4->^\markup { \tiny \bold "Triangle" }\mf tri4 tri4 tri4 | % 1
+\score { \header { piece = "No. 80" number = "80" opus = "Triangle and Tambourine. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play a steady two-step pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Tempo di marcia" 4 = 110 \mark \default tri4->^\markup { \tiny \bold "Triangle" }\mf tri4 tri4 tri4 | % 1
   r4 tri4 r4 tri4 | % 2
   tri4-> tri4 tri4 tri4 | % 3
   tri4-> tri4 tri4 tri4 | % 4
@@ -3052,7 +3052,7 @@
   tamb8-> tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 | % 15
   tamb8->\! tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 tamb8 | % 16
   \break
-  \tempo "Più mosso" 4 = 120 \mark \default tri4->^\markup { \tiny \bold "Triangle" } tri4 tri4 tri4 | % 17
+  \tempo "Più mosso" 4 = 118 \mark \default tri4->^\markup { \tiny \bold "Triangle" } tri4 tri4 tri4 | % 17
   r4 tri4 r4 tri4 | % 18
   tri4-> tri4 tri4 tri4 | % 19
   tri4-> tri4 tri4 tri4 | % 20
@@ -3073,7 +3073,7 @@
  } }
 
 \bookpart {  \header { title = "No. 81" instrument = \markup { Auxiliary Percussion — The Daily Read: Book 1 } footer = "Hudson Beat · The Daily Read" }
-\score { \header { piece = "No. 81" number = "81" opus = "Shaker and Suspended cymbal. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Play an even pulse that never rushes, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Allegretto" 4 = 94 \mark \default mar8->^\markup { \tiny \bold "Shaker" }\mf mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 1
+\score { \header { piece = "No. 81" number = "81" opus = "Shaker and Suspended cymbal. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Play an even pulse that never rushes, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Allegretto" 4 = 98 \mark \default mar8->^\markup { \tiny \bold "Shaker" }\mf mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 1
   mar8-> mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 2
   mar8-> mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 3
   mar16-> mar16 mar16 mar16 mar16 mar16 mar16 mar16 mar16-> mar16 mar16 mar16 mar16 mar16 mar16 mar16 | % 4
@@ -3110,7 +3110,7 @@
   cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 82" number = "82" opus = "Triangle and Tambourine. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play a gentle lilt on beats 2 and 3, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Allegro maestoso" 2 = 48 \mark \default tri4->^\markup { \tiny \bold "Triangle" }\f r4 r2 | % 1
+\score { \header { piece = "No. 82" number = "82" opus = "Triangle and Tambourine. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play a gentle lilt on beats 2 and 3, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Allegro maestoso" 2 = 52 \mark \default tri4->^\markup { \tiny \bold "Triangle" }\f r4 r2 | % 1
   r4 tri4 r4 tri4 | % 2
   tri4-> r4 r2 | % 3
   tri4-> r4 r4 tri4:32 | % 4
@@ -3119,7 +3119,7 @@
   tri4-> tri4 tri4 tri4 | % 7
   tri4-> tri4 tri4 tri4 | % 8
   \break
-  \time 3/4 \tempo "Tempo" 4 = 48 \mark \default tri4->\mp r4 r4 | % 9
+  \time 3/4 \tempo "Tempo" 4 = 52 \mark \default tri4->\mp r4 r4 | % 9
   r4 tri4 tri4 | % 10
   tri4-> r4 r4 | % 11
   tri4-> r4 tri4:32 | % 12
@@ -3128,7 +3128,7 @@
   tri4-> tri4 tri4 | % 15
   tri4->\! tri4 tri4 | % 16
   \break
-  \time 4/4 \tempo "Più mosso" 2 = 51 \mark \default tri4->\f r4 r2 | % 17
+  \time 4/4 \tempo "Più mosso" 2 = 56 \mark \default tri4->\f r4 r2 | % 17
   r4 tri4 r4 tri4 | % 18
   tri4-> r4 r2 | % 19
   tri4-> r4 r4 tri4:32 | % 20
@@ -3186,7 +3186,7 @@
   tri1:32->\!\mp tri4:32 | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 84" number = "84" opus = "Suspended cymbal and Wood block. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Play a light, even, off-beat dance, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Latin groove" 4 = 110 \mark \default cymr4^\markup { \tiny \bold "Suspended cymbal" }\mf cymr4 cymr4 cymr4 | % 1
+\score { \header { piece = "No. 84" number = "84" opus = "Suspended cymbal and Wood block. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Play a light, even, off-beat dance, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Latin groove" 4 = 112 \mark \default cymr4^\markup { \tiny \bold "Suspended cymbal" }\mf cymr4 cymr4 cymr4 | % 1
   cymr4 cymr4 cymr4 cymr4 | % 2
   cymr4 cymr4 cymr4 cymr4 | % 3
   cymr4 cymr4 cymr4 cymr4 | % 4
@@ -3204,7 +3204,7 @@
   r4 wbh8 r8 wbh8 r8 r4 | % 15
   wbh8\! r8 r8 wbh8 r4 wbh8 r8 | % 16
   \break
-  \tempo "Più mosso" 4 = 118 \mark \default mar4->^\markup { \tiny \bold "Shaker" }\mf mar8 mar8 mar8-> mar8 mar8 mar8 | % 17
+  \tempo "Più mosso" 4 = 120 \mark \default mar4->^\markup { \tiny \bold "Shaker" }\mf mar8 mar8 mar8-> mar8 mar8 mar8 | % 17
   mar8-> mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 18
   mar8-> mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 19
   mar16-> mar16 mar16 mar16 mar16 mar16 mar16 mar16 mar16-> mar16 mar16 mar16 mar16 mar16 mar16 mar16 | % 20
@@ -3225,7 +3225,7 @@
  } }
 
 \bookpart {  \header { title = "No. 85" instrument = \markup { Auxiliary Percussion — The Daily Read: Book 1 } footer = "Hudson Beat · The Daily Read" }
-\score { \header { piece = "No. 85" number = "85" opus = "Triangle and Wood block. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/2 \tempo "Allegro" 4 = 92 \mark \default tri2->^\markup { \tiny \bold "Triangle" }\mp r2 | % 1
+\score { \header { piece = "No. 85" number = "85" opus = "Triangle and Wood block. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/2 \tempo "Allegro" 4 = 84 \mark \default tri2->^\markup { \tiny \bold "Triangle" }\mp r2 | % 1
   r2 tri2 | % 2
   tri2-> r2 | % 3
   tri2-> tri2:32 | % 4
@@ -3262,7 +3262,7 @@
   mar4->\!\mp r4 r2 | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 86" number = "86" opus = "Triangle and Suspended cymbal. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 12/8 \tempo "Andante" 4. = 38 \mark \default tri4.->^\markup { \tiny \bold "Triangle" }\pp tri4. tri4. tri4. | % 1
+\score { \header { piece = "No. 86" number = "86" opus = "Triangle and Suspended cymbal. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 12/8 \tempo "Andante" 4. = 36 \mark \default tri4.->^\markup { \tiny \bold "Triangle" }\pp tri4. tri4. tri4. | % 1
   r4. tri4. r4. tri4. | % 2
   tri4.-> tri4. tri4. tri4. | % 3
   tri4.-> tri4. tri4. tri4. | % 4
@@ -3280,7 +3280,7 @@
   cymr4. r4. r4. r4. | % 15
   r4. r4. r4. cymr4.\! | % 16
   \break
-  \tempo "Più mosso" 4. = 41 \mark \default tri4.->^\markup { \tiny \bold "Triangle" }\mp tri4. tri4. tri4. | % 17
+  \tempo "Più mosso" 4. = 38 \mark \default tri4.->^\markup { \tiny \bold "Triangle" }\mp tri4. tri4. tri4. | % 17
   r4. tri4. r4. tri4. | % 18
   tri4.-> tri4. tri4. tri4. | % 19
   tri4.-> tri4. tri4. tri4. | % 20
@@ -3301,7 +3301,7 @@
  } }
 
 \bookpart {  \header { title = "No. 87" instrument = \markup { Auxiliary Percussion — The Daily Read: Book 1 } footer = "Hudson Beat · The Daily Read" }
-\score { \header { piece = "No. 87" number = "87" opus = "Suspended cymbal. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Play a steady two-step pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/2 \tempo "March" 4 = 104 \mark \default cymr2^\markup { \tiny \bold "Suspended cymbal" }\mf cymr2 | % 1
+\score { \header { piece = "No. 87" number = "87" opus = "Suspended cymbal. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Play a steady two-step pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/2 \tempo "March" 4 = 106 \mark \default cymr2^\markup { \tiny \bold "Suspended cymbal" }\mf cymr2 | % 1
   cymr2 cymr2 | % 2
   cymr2 cymr2 | % 3
   cymr2 cymr2 | % 4
@@ -3338,7 +3338,7 @@
   cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 88" number = "88" opus = "Suspended cymbal and Wood block. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3/4 \tempo "Andante" 4 = 66 \mark \default cymr2.:32^\markup { \tiny \bold "Suspended cymbal" }\p | % 1
+\score { \header { piece = "No. 88" number = "88" opus = "Suspended cymbal and Wood block. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3/4 \tempo "Andante" 4 = 76 \mark \default cymr2.:32^\markup { \tiny \bold "Suspended cymbal" }\p | % 1
   cymr4 r4 r4 | % 2
   cymr4 r4 r4 | % 3
   r2 cymr4 | % 4
@@ -3356,7 +3356,7 @@
   wbh4 wbh4 wbh4 | % 15
   r4 wbh4\! r4 | % 16
   \break
-  \tempo "Più mosso" 4 = 71 \mark \default tri4->^\markup { \tiny \bold "Triangle" }\mf r4 r4 | % 17
+  \tempo "Più mosso" 4 = 82 \mark \default tri4->^\markup { \tiny \bold "Triangle" }\mf r4 r4 | % 17
   r4 tri4 tri4 | % 18
   tri4-> r4 r4 | % 19
   tri4-> r4 tri4:32 | % 20
@@ -3377,7 +3377,7 @@
  } }
 
 \bookpart {  \header { title = "No. 89" instrument = \markup { Auxiliary Percussion — The Daily Read: Book 1 } footer = "Hudson Beat · The Daily Read" }
-\score { \header { piece = "No. 89" number = "89" opus = "Triangle and Wood block. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/2 \tempo "Allegretto" 4 = 86 \mark \default tri2->^\markup { \tiny \bold "Triangle" }\mp tri2 | % 1
+\score { \header { piece = "No. 89" number = "89" opus = "Triangle and Wood block. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/2 \tempo "Allegretto" 4 = 98 \mark \default tri2->^\markup { \tiny \bold "Triangle" }\mp tri2 | % 1
   r2 tri2 | % 2
   tri2-> tri2 | % 3
   tri2-> tri2 | % 4
@@ -3414,7 +3414,7 @@
   wbh4->\!\mp r4 r2 | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 90" number = "90" opus = "Ride cymbal. Play the swing ride pattern: a quarter on 1, then 2 and the 'and' of 2 together, a quarter on 3, then 4 and the 'and' of 4; the pairs are swung (long-short), and the crash marked Cr. replaces the ride on the downbeat. Play a light, rolling pulse (swing the eighth notes), and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Medium swing" 4 = 112 \mark \default cymr4^\markup { \tiny \bold "Ride cymbal" }\mf cymr8 cymr8 cymr4 cymr8 cymr8 | % 1
+\score { \header { piece = "No. 90" number = "90" opus = "Ride cymbal. Play the swing ride pattern: a quarter on 1, then 2 and the 'and' of 2 together, a quarter on 3, then 4 and the 'and' of 4; the pairs are swung (long-short), and the crash marked Cr. replaces the ride on the downbeat. Play a light, rolling pulse (swing the eighth notes), and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Medium swing" 4 = 114 \mark \default cymr4^\markup { \tiny \bold "Ride cymbal" }\mf cymr8 cymr8 cymr4 cymr8 cymr8 | % 1
   cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 2
   cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 3
   cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 4
@@ -3432,7 +3432,7 @@
   cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 15
   cymr4\! cymr8 cymr8 cymr4 cymr8 cymr8 | % 16
   \break
-  \tempo "Più mosso" 4 = 120 \mark \default cymc4->^\markup { \tiny \bold "Cr." }\f cymr8 cymr8 cymr4 cymr8 cymr8 | % 17
+  \tempo "Più mosso" 4 = 123 \mark \default cymc4->^\markup { \tiny \bold "Cr." }\f cymr8 cymr8 cymr4 cymr8 cymr8 | % 17
   cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 18
   cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 19
   cymr4 cymr8 cymr8 cymr4 cymr8 cymr8 | % 20
@@ -3453,7 +3453,7 @@
  } }
 
 \bookpart {  \header { title = "No. 91" instrument = \markup { Auxiliary Percussion — The Daily Read: Book 1 } footer = "Hudson Beat · The Daily Read" }
-\score { \header { piece = "No. 91" number = "91" opus = "Tambourine and Wood block. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Play a light, even, off-beat dance, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Bossa nova" 4 = 106 \mark \default r4 tamb4->^\markup { \tiny \bold "Tambourine" }\mf r4 tamb4-> | % 1
+\score { \header { piece = "No. 91" number = "91" opus = "Tambourine and Wood block. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Strike the wood block near the edge with a medium stick; play short, dry notes that never cover the melody. Play a light, even, off-beat dance, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Bossa nova" 4 = 116 \mark \default r4 tamb4->^\markup { \tiny \bold "Tambourine" }\mf r4 tamb4-> | % 1
   r4 tamb4-> r4 tamb4-> | % 2
   r4 tamb4-> r4 tamb4-> | % 3
   tamb4 tamb4-> r4 tamb4-> | % 4
@@ -3490,7 +3490,7 @@
   wbh4->\!\mp r4 r2 | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 92" number = "92" opus = "Shaker and Triangle. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Play a steady backbeat, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Straight eighths" 4 = 122 \mark \default mar8->^\markup { \tiny \bold "Shaker" }\mf mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 1
+\score { \header { piece = "No. 92" number = "92" opus = "Shaker and Triangle. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Play a steady backbeat, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Straight eighths" 4 = 128 \mark \default mar8->^\markup { \tiny \bold "Shaker" }\mf mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 1
   mar8-> mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 2
   mar8-> mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 3
   mar16-> mar16 mar16 mar16 mar16 mar16 mar16 mar16 mar16-> mar16 mar16 mar16 mar16 mar16 mar16 mar16 | % 4
@@ -3499,7 +3499,7 @@
   mar8-> mar8 mar8 mar8 mar8-> mar8 mar8 mar8 | % 7
   mar16-> mar16 mar16 mar16 mar16 mar16 mar16 mar16 mar16-> mar16 mar16 mar16 mar16 mar16 mar16 mar16 | % 8
   \break
-  \time 3/4 \tempo "Tempo" 4 = 122 \mark \default tri4->^\markup { \tiny \bold "Triangle" }\mp tri4 tri4 | % 9
+  \time 3/4 \tempo "Tempo" 4 = 128 \mark \default tri4->^\markup { \tiny \bold "Triangle" }\mp tri4 tri4 | % 9
   r4 tri4 tri4 | % 10
   tri4-> tri4 tri4 | % 11
   tri4-> tri4 tri4 | % 12
@@ -3508,7 +3508,7 @@
   r4 tri4 tri4 | % 15
   r4 tri4\! tri4 | % 16
   \break
-  \time 4/4 \tempo "Più mosso" 4 = 131 \mark \default cymc4->^\markup { \tiny \bold "Suspended cymbal" }\f r4 cymr2 | % 17
+  \time 4/4 \tempo "Più mosso" 4 = 138 \mark \default cymc4->^\markup { \tiny \bold "Suspended cymbal" }\f r4 cymr2 | % 17
   cymr2 cymr2 | % 18
   cymr2 cymr2 | % 19
   cymr2 cymr2 | % 20
@@ -3529,7 +3529,7 @@
  } }
 
 \bookpart {  \header { title = "No. 93" instrument = \markup { Auxiliary Percussion — The Daily Read: Book 1 } footer = "Hudson Beat · The Daily Read" }
-\score { \header { piece = "No. 93" number = "93" opus = "Suspended cymbal and Triangle. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Adagio" 4 = 62 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\p | % 1
+\score { \header { piece = "No. 93" number = "93" opus = "Suspended cymbal and Triangle. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Adagio" 4 = 60 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\p | % 1
   cymr4 r4 r2 | % 2
   cymr4 r4 r2 | % 3
   r2 r4 cymr4 | % 4
@@ -3566,7 +3566,7 @@
   wbh4->\!\mp r4 r2 | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 94" number = "94" opus = "Triangle and Tambourine. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play a steady two-step pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/4 \tempo "Alla marcia" 4 = 108 \mark \default tri4->^\markup { \tiny \bold "Triangle" }\mf r4 | % 1
+\score { \header { piece = "No. 94" number = "94" opus = "Triangle and Tambourine. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Hold the tambourine at an angle, strike it with your fingertips or the heel of your hand, and shake it for the long notes. Play a steady two-step pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 2/4 \tempo "Alla marcia" 4 = 114 \mark \default tri4->^\markup { \tiny \bold "Triangle" }\mf r4 | % 1
   r4 tri4 | % 2
   tri4-> r4 | % 3
   tri4-> tri4:32 | % 4
@@ -3584,7 +3584,7 @@
   tri4-> tri4 | % 15
   tri4->\! tri4 | % 16
   \break
-  \tempo "Più mosso" 4 = 116 \mark \default tamb4->^\markup { \tiny \bold "Tambourine" } tamb4-> | % 17
+  \tempo "Più mosso" 4 = 123 \mark \default tamb4->^\markup { \tiny \bold "Tambourine" } tamb4-> | % 17
   tamb4-> tamb4-> | % 18
   tamb4-> tamb4-> | % 19
   tamb4-> tamb4-> | % 20
@@ -3605,7 +3605,7 @@
  } }
 
 \bookpart {  \header { title = "No. 95" instrument = \markup { Auxiliary Percussion — The Daily Read: Book 1 } footer = "Hudson Beat · The Daily Read" }
-\score { \header { piece = "No. 95" number = "95" opus = "Suspended cymbal and Shaker. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Allegretto" 4 = 84 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\mp | % 1
+\score { \header { piece = "No. 95" number = "95" opus = "Suspended cymbal and Shaker. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Allegretto" 4 = 98 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\mp | % 1
   cymr4 r4 r2 | % 2
   cymr4 r4 r2 | % 3
   r2 r4 cymr4 | % 4
@@ -3642,7 +3642,7 @@
   cymc1:32->^\markup { \tiny \bold "Cr." }\!\mp | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 96" number = "96" opus = "Triangle and Suspended cymbal. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Play a bouncy, dancing pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 12/8 \tempo "Jig tempo" 4. = 44 \mark \default r4. tri4.^\markup { \tiny \bold "Triangle" }\mf r4. tri4. | % 1
+\score { \header { piece = "No. 96" number = "96" opus = "Triangle and Suspended cymbal. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Play a bouncy, dancing pulse, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 12/8 \tempo "Jig tempo" 4. = 42 \mark \default r4. tri4.^\markup { \tiny \bold "Triangle" }\mf r4. tri4. | % 1
   r4. tri4. r4. tri4. | % 2
   r4. tri4. r4. tri4. | % 3
   r4. tri4. r4. tri4. | % 4
@@ -3660,7 +3660,7 @@
   cymr4. r4. r4. r4. | % 15
   r4. r4. r4. cymr4.\! | % 16
   \break
-  \tempo "Più mosso" 4. = 47 \mark \default tri4.->^\markup { \tiny \bold "Triangle" }\f tri4. r4. tri4. | % 17
+  \tempo "Più mosso" 4. = 45 \mark \default tri4.->^\markup { \tiny \bold "Triangle" }\f tri4. r4. tri4. | % 17
   r4. tri4. r4. tri4. | % 18
   r4. tri4. r4. tri4. | % 19
   r4. tri4. r4. tri4. | % 20
@@ -3718,7 +3718,7 @@
   cymc4->^\markup { \tiny \bold "Cr." }\!\mp r4 r2 | % 32
  \bar "|." } }
  }
-\score { \header { piece = "No. 98" number = "98" opus = "Suspended cymbal and Shaker. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3,2 5/4 \tempo "Moderato" 4 = 60 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\p cymr4:32^\markup { \tiny \bold "Suspended cymbal" } | % 1
+\score { \header { piece = "No. 98" number = "98" opus = "Suspended cymbal and Shaker. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Keep the shaker small and quick: the accented notes come from a firmer push, and the rest are barely heard. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 3,2 5/4 \tempo "Moderato" 4 = 66 \mark \default cymr1:32^\markup { \tiny \bold "Suspended cymbal" }\p cymr4:32^\markup { \tiny \bold "Suspended cymbal" } | % 1
   cymr2. r4 r4 | % 2
   cymr2. r4 r4 | % 3
   r2 r4 cymr2 | % 4
@@ -3736,7 +3736,7 @@
   mar8-> mar8 mar8 mar8 mar8 mar8 mar8 mar8 mar8 mar8 | % 15
   mar8->\! mar8 mar8 mar8 mar8 mar8 mar8 mar8 mar8 mar8 | % 16
   \break
-  \tempo "Più mosso" 4 = 64 \mark \default wbh4->^\markup { \tiny \bold "Wood block" }\mf r4 r2 r4 | % 17
+  \tempo "Più mosso" 4 = 71 \mark \default wbh4->^\markup { \tiny \bold "Wood block" }\mf r4 r2 r4 | % 17
   r4 wbh4 r2 r4 | % 18
   wbh4 wbh4 r2 r4 | % 19
   r4 wbh4 r2 r4 | % 20
@@ -3757,7 +3757,7 @@
  } }
 
 \bookpart {  \header { title = "No. 99" instrument = \markup { Auxiliary Percussion — The Daily Read: Book 1 } footer = "Hudson Beat · The Daily Read" }
-\score { \header { piece = "No. 99" number = "99" opus = "Triangle and Suspended cymbal. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 4 = 88 \mark \default r4 tri4^\markup { \tiny \bold "Triangle" }\mp r4 tri4 | % 1
+\score { \header { piece = "No. 99" number = "99" opus = "Triangle and Suspended cymbal. Hold the triangle by the clip and strike it near the bottom corner; let it ring and keep every stroke light and even. Use soft mallets or a stick: a roll swells from nothing, and a single stroke is a clean, short sound. Play quiet, long strokes under the melody, and listen so that you add colour without covering the melody." } \new DrumStaff \with { \override StaffSymbol.line-positions = #'(0) drumStyleTable = #(alist->hash-table '((crashcymbal cross #f 0) (ridecymbal cross #f 0) (triangle triangle #f 0) (tambourine xcircle #f 0) (maracas cross #f 0) (hiwoodblock default #f 0))) } \drummode { \compressMMRests { \time 4/4 \tempo "Moderato" 4 = 82 \mark \default r4 tri4^\markup { \tiny \bold "Triangle" }\mp r4 tri4 | % 1
   r4 tri4 r4 tri4 | % 2
   r4 tri4 r4 tri4 | % 3
   r4 tri4 r4 tri4 | % 4
