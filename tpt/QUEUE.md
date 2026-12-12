@@ -30,6 +30,16 @@ Format: `- [ ] title (grades; what's in it; price; season)`. Tick when released.
 - [x] [fix] 015 (P2 slide order 7,9,8 vs bar; cover text too small) — defects and tiers: tpt/AUDIT-2026-11-15.md, section 015
 - [x] [fix] 018 (P2 pacing callouts overlap the footer rule) — defects and tiers: tpt/AUDIT-2026-11-15.md, section 018
 
+## Owner priorities (owner, 12 Dec 2026, after a sales and TpT Keywords review): build these FIRST, in this order, one per classroom slot, before anything in "Classroom". The Season rule does not apply to this section; dates in the lines are listing deadlines.
+Why (no numbers here, the repo is public): sub plans and the core Logic Pro units earn the most per sale; music bingo and free sub plans are high-demand, low-competition searches; the holiday Logic kits have not sold. Owner approved this plan in chat: "Yes, queue it".
+- [ ] Valentine's Music Bingo: 30 boards with rhythms and music symbols, calling cards, 2 levels, hearts drawn in code (simple shapes only), title must start "Valentine's Day Music Bingo" (grades 2–5; $4.50; February, LIVE BY 15 JAN 2027)
+- [ ] Valentine's Day Color by Note: rhythm, treble and bass clef, 3 levels, answer keys; pictures from simple code-drawn shapes (hearts, envelope), no AI art needed; when live, add it to the 093 Color by Note Growing Bundle (grades 2–6; $4; February, LIVE BY 15 JAN 2027)
+- [ ] FREE Music Sub Plan K-5: one no-prep, no-tech day taken from the January or February monthly bundle, K-2 and 3-5 sheets; the last page and the description point to the monthly bundles and the Year-Long bundle; title starts "Free Music Sub Plan" (grades K–5; $0 (FREE); evergreen)
+- [ ] Middle School Music Sub Plans Grades 6-8: 5 no-prep, no-tech days a non-music sub can run (song form, film music, music careers, world music, listening log), readings, worksheets, keys; same rules as `tpt/SUB-PLAN-BUNDLES.md`; title starts "Middle School Music Sub Plans" (grades 6–8; $8; evergreen)
+- [ ] Instrument Families Bingo: 30 boards with instrument NAMES and family labels (no instrument pictures unless each is checked against a looked-at reference, per the 1 Dec quality rule), calling cards, strings, woodwinds, brass, percussion (grades 1–5; $5; evergreen)
+- [ ] Music Bingo Bundle (ZIP bundle, rules in TPT-FACTORY.md "Bundles"): 103 106 107 + Valentine's Music Bingo + Instrument Families Bingo, GROWING (the Summer bingo joins later), 30–35% off the sum. Condition: all five members are live
+- [ ] Summer and End of Year Music Bingo: 30 boards, calling cards, 2 levels, summer shapes drawn in code; when live, add to the Music Bingo Bundle (grades 2–5; $4.50; May, LIVE BY 15 APR 2027; build after 1 Mar 2027)
+
 ## Classroom (3 a day)
 - [x] [fix] 042 Winter Music Escape Room (LIVE): the cover art's two quarter notes were drawn wrong (stems floating a note-width to the right of the heads, one note on the middle line with its stem up, a snow dot on the clef). Source already fixed in tpt/042-winter-music-escape-room/gen.py (new stem_up() helper, notes moved below the middle line, dot moved). Do the 'Fixing a live product' steps: rebuild with python3 gen.py, gen.py --check, QA at full size on cover.png, the 4-page preview PDF and page 1 of the PDF (all contain the globe), then write the reupload marker. Owner reported it 15 Nov 2026.
 - [x] Christmas Color by Note: rhythm, treble and bass clef, 3 levels, Christmas pictures, answer keys (grades 2–6; same format as 029; $4; Christmas)
@@ -65,9 +75,7 @@ Format: `- [ ] title (grades; what's in it; price; season)`. Tick when released.
 - [x] Music Production Vocabulary Posters and Word Wall: DAW-neutral terms (EQ, compression, loop, MIDI, BPM…), quiz with key (grades 9–12; $5; evergreen)
 - [x] Listening Journal and Listening Glyphs: 10 reusable response pages, 4 glyphs, vocabulary bank (grades 2–8; $3.50; evergreen)
 - [x] Black History Month Musician Biographies: 8 one-page readings with questions and keys (Joplin, Ellington, Price, Still, Fitzgerald, Armstrong, Anderson, Coltrane); facts sourced in QA.md; typographic layouts, no portraits (grades 4–8; $5; February, list in January)
-- [ ] Valentine's Day Color by Note: rhythm, treble and bass clef, 3 levels, answer keys (grades 2–6; $4; February, list in January)
 - [x] No-Tech Music Sub Plan, How a Song Gets Made: reading plus worksheets on production and audio careers (grades 6–8; $5; evergreen)
-- [ ] Valentine's Rhythm Bingo: 30 boards, calling cards, 2 levels (grades 2–5; $4; February)
 - [x] Instrument Families Posters and Orchestra Lineup Colouring, original line art (grades 2–6; $5; evergreen)
 - [ ] Lunar New Year Pentatonic Composing: compose on the black-key pentatonic scale, 3 levels, sharing rubric (grades 3–6; $4; late January)
 - [ ] St. Patrick's Day Color by Note: rhythm, treble and bass clef, 3 levels, answer keys (grades 2–6; $4; March, list in February)
@@ -81,7 +89,6 @@ Format: `- [ ] title (grades; what's in it; price; season)`. Tick when released.
 - [ ] Dinosaur Color by Note: rhythm, treble and bass clef, 3 levels, dinosaur pictures, answer keys (grades K–4; $4.50; evergreen)
 - [x] Music Note Bingo, Treble and Bass Clef: 30 boards, calling cards, 2 levels, whole-class game (grades 3–6; $5.25; evergreen)
 - [x] Music Symbols and Terms Bingo (106, rescued and released 4 Dec 2026)
-- [ ] Instrument Families Bingo: 30 pictorial boards drawn in code, calling cards, strings, woodwinds, brass, percussion (grades 1–5; $5; evergreen)
 - [x] Rhythm Bingo, Quarter, Eighth and Half Notes: 30 boards, calling cards, clap-and-say key (grades K–3; $4.50; evergreen)
 - [x] Music Jeopardy-Style Review Game: printable game board, 5 categories, 25 question cards, score sheets (grades 3–6; $5; evergreen)
 - [x] Rhythm Reading Worksheets, Level 1: quarter, eighth and half notes, clap, tap and write the counts, 20 pages, keys (grades 1–3; $4.50; evergreen)
@@ -104,6 +111,7 @@ Format: `- [ ] title (grades; what's in it; price; season)`. Tick when released.
 - [ ] Rhythm I Have, Who Has: Animal Edition: two 24-card loop games, quarter, eighth and rest rhythms, animal art (grades K–3; $3.50; evergreen)
 
 ## Holiday Logic kits (1 a day; high school; original Hudson Beat projects; see "Holiday Logic kits" in TPT-FACTORY.md)
+PAUSED (owner, 12 Dec 2026): build NO more holiday Logic kits; they have not sold. The daily Logic slot now goes to "Free music software projects" (next section). Leave the unchecked lines below unbuilt.
 - [x] Carol Flip: remix a public-domain carol in any genre; melodies given as piano-roll note charts (Jingle Bells, Deck the Halls, Silent Night). First kit: add the ORIGINAL mode to dmp2.py ($9; winter)
 - [x] Lo-Fi Holiday Beat: lo-fi hip-hop version of a public-domain carol; swing, tape and bitcrush effects, vinyl noise ($8; winter)
 - [x] Trap Nutcracker: flip two Tchaikovsky themes (Sugar Plum Fairy, Trepak; 1892) with 808s and hi-hat rolls; note charts given ($9; December)
@@ -132,6 +140,17 @@ Format: `- [ ] title (grades; what's in it; price; season)`. Tick when released.
 - [ ] Lunar New Year Pentatonic Beat: pentatonic melody writing over a modern beat ($8; late January)
 - [ ] Second Line Groove: Mardi Gras parade rhythms, syncopated snare and bass drum programming ($8; February)
 - [ ] Jig in 6/8: a St. Patrick's Day study in compound metre programming ($8; March, list in February)
+
+## Free music software projects (owner, 12 Dec 2026: 1 a day, in the slot the holiday Logic kit used; in queue order)
+Ports of the core units that sell, for software schools can use for free. Name the software only as a compatibility word (no logos, no screenshots of the app, no claim of endorsement); every step must be a real, current feature of that app: check its help pages and write the sources in QA.md, as with Logic kits. Same structure as the DMP units (teacher plan, student steps, rubric, reflection, reference page, intro deck).
+- [ ] Beat From Nothing in BandLab: drum programming unit, port of 008 (grades 7–12; $8; evergreen)
+- [ ] Song Structure in BandLab: pop song form unit, port of 010 (grades 7–12; $8; evergreen)
+- [ ] Film Scoring in BandLab: music for visual media project, port of 017 (grades 8–12; $8; evergreen)
+- [ ] Royalty Free Music in BandLab: compose to a creative brief, port of 025 (grades 8–12; $8; evergreen)
+- [ ] Sample Flipping in BandLab: sampler project, port of 015 (grades 9–12; $8; evergreen)
+- [ ] Chrome Music Lab Song Maker Composing Projects: 6 short composing tasks (pentatonic, rhythm, ostinato, ABA form, chords, film cue), student steps, rubric, reflection; works on Chromebooks (grades 3–8; $5; evergreen)
+- [ ] Chrome Music Lab Rhythm and Melody Activities: 10 station cards, exit tickets, rubric (grades 2–6; $4.50; evergreen)
+- [ ] BandLab Music Production Bundle (ZIP bundle, rules in "Bundles"): the five BandLab units, 30–35% off the sum. Condition: all five are live
 
 ## Monthly Sub Plan Bundles: THE TOP PRIORITY (owner, 23 Nov 2026). Build these first, in this order. Spec: tpt/SUB-PLAN-BUNDLES.md. The Season rule does not apply to them
 - [x] December Music Sub Plans K-5 (monthly sub plan bundle): Winter holidays around the world; 8 no-prep, no-tech days, K-2 and 3-5 sheets; spec `tpt/SUB-PLAN-BUNDLES.md`; $15.00; live by 1 Dec 2026
