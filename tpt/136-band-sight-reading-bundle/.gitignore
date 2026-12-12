@@ -1,0 +1,2 @@
+# the zip is over GitHub's 100 MB limit; rebuild it with: python3 tpt/_sightread/package_bundle.py
+band-sight-reading-bundle.zip

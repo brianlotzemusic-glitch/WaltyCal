@@ -1,0 +1,42 @@
+{
+  "price": "85.00",
+  "license_price": "85.00",
+  "tax_code": "Other Digital Goods - No Physical Media",
+  "grades": [
+    "6th-grade",
+    "8th-grade",
+    "10th-grade",
+    "12th-grade"
+  ],
+  "subjects": [
+    "Music",
+    "Instrumental Music"
+  ],
+  "tags": [
+    "Workbooks",
+    "Printables",
+    "Activities",
+    "Assessment",
+    "Lessons"
+  ],
+  "formats": [
+    "PDF"
+  ],
+  "pages": 9682,
+  "zip_contents": [
+    "00 START HERE - Bundle Guide.pdf",
+    "1 Foundation/ (read-me, full score, 30 part books)",
+    "2 Book 1/ (read-me, full score, 30 part books)",
+    "3 Book 2/ (read-me, full score, 30 part books)",
+    "4 Book 3/ (read-me, full score, 30 part books)",
+    "5 Book 4/ (read-me, full score, 30 part books)"
+  ],
+  "files": {
+    "product": "band-sight-reading-bundle.zip",
+    "preview": "band-sight-reading-bundle-PREVIEW.pdf",
+    "thumb1": "cover.png",
+    "thumb2": "preview-1.png",
+    "thumb3": "preview-2.png",
+    "thumb4": "preview-3.png"
+  }
+}
