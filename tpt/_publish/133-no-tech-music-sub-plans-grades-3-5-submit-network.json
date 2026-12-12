@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-12T13:05:36.016Z",
+  "outcome": "created",
+  "id": "18742581",
+  "ids": [
+    "18742581"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/No-Tech-Music-Sub-Plans-For-The-Non-Music-Sub-5-Lessons-Grades-3-5-18742581",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+18.4s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next",
+    "+29.2s POST https://www.teacherspayteachers.com/cdn-cgi/challenge-platform/h/b/jsd/oneshot/9bc446e81c12/0.6325638154764572:1797075318:VOkwpqGN8nkOosElIQnnwtsXqGiC3xEt-m2q-ef6aXc/a68cf0fe991d99a2",
+    "+29.3s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+29.3s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+29.3s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+29.3s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+29.3s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+29.3s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+29.3s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+29.3s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+29.3s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+29.4s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+29.4s POST https://www.teacherspayteachers.com/graph/graphql"
+  ],
+  "blocked": [],
+  "network": [
+    "+10.3s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+10.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+11.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+12.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+13.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+14.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+15.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+16.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+17.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+18.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+28.5s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/No-Tech-Music-Sub-Plans-for-the-Non-Music-Sub-5-Lessons-Grades-3-5-18742581",
+    "+29.1s <- GET 302 https://www.teacherspayteachers.com/cdn-cgi/challenge-platform/scripts/jsd/main.js -> /cdn-cgi/challenge-platform/h/b/scripts/jsd/9bc446e81c12/main.js?ray=a68cf0fe991d99a2",
+    "+29.3s <- POST 200 https://www.teacherspayteachers.com/cdn-cgi/challenge-platform/h/b/jsd/oneshot/9bc446e81c12/0.6325638154764572:179707531",
+    "+29.4s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+29.4s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+29.4s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+29.5s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+29.5s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+29.5s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+29.5s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+29.5s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+29.5s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+29.6s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+29.6s <- POST 200 https://www.teacherspayteachers.com/graph/graphql"
+  ]
+}

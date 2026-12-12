@@ -1,12 +1,24 @@
 {
-  "ran_at": "2026-12-11T22:45:03.451Z",
-  "published": [],
+  "ran_at": "2026-12-12T12:19:14.857Z",
+  "published": [
+    {
+      "item": "133-no-tech-music-sub-plans-grades-3-5",
+      "url": "https://www.teacherspayteachers.com/Product/No-Tech-Music-Sub-Plans-For-The-Non-Music-Sub-5-Lessons-Grades-3-5-18742581"
+    },
+    {
+      "item": "134-choir-emergency-sub-plans",
+      "url": "https://www.teacherspayteachers.com/Product/Choir-Emergency-Sub-Plans-5-No-Singing-Lessons-For-A-Non-Music-Sub-Gr-5-12-18742757"
+    }
+  ],
   "failed": [],
   "needs_login": false,
   "paused": false,
-  "pending_before": [],
+  "pending_before": [
+    "133-no-tech-music-sub-plans-grades-3-5",
+    "134-choir-emergency-sub-plans"
+  ],
   "reupload": {
-    "ran_at": "2026-12-11T22:45:03.588Z",
+    "ran_at": "2026-12-12T13:24:10.080Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -22,6 +34,7 @@
     ],
     "unverified": []
   },
-  "warning": "released items NOT published: 118-12-bar-blues-logic: QA.md last verdict is not APPROVE | SANITY: 0 pending but release files without `uploaded` exist (118-12-bar-blues-logic); check the repo is current and tools/tpt.js is up to date on this machine",
+  "warning": "released items NOT published: 118-12-bar-blues-logic: QA.md last verdict is not APPROVE",
+  "duplicate_check": "200 product links read, 0 duplicate title(s)",
   "ok": true
 }
