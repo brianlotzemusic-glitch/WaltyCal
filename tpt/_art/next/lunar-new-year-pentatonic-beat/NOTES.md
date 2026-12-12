@@ -1,0 +1,2 @@
+Concept (Logic kit): one paper lantern with a tassel and one small laptop with an abstract waveform (Lunar New Year; no text, no zodiac animals, no characters; accent kept icy blue per the brief).
+Credits: 3 images (2.25). Picked variant 1 (clean lantern ribs, laptop beside not touching, margins 431px+ before enlargement). Rejected: variant 2 (fine but the laptop is small, kept as backup), variant 3 (laptop overlaps the tassel, antenna-like finial on the lantern). None crowded. Trimmed and enlarged to about 80% (no redraw).

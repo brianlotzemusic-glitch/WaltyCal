@@ -1,0 +1,51 @@
+{
+  "at": "2026-12-12T13:23:40.161Z",
+  "outcome": "created",
+  "id": "18742757",
+  "ids": [
+    "18742757"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Choir-Emergency-Sub-Plans-5-No-Singing-Lessons-For-A-Non-Music-Sub-Gr-5-12-18742757",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+6.3s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next",
+    "+11.2s POST https://www.teacherspayteachers.com/cdn-cgi/challenge-platform/h/b/jsd/oneshot/9bc446e81c12/0.7187495994995826:1797078934:2dIjI4wu0Hq2d69g2UajebpVIeXb6T-uyrP1PB4vOqs/a68d0b770fbef433",
+    "+11.3s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+11.3s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+11.3s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+11.3s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+11.3s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+11.3s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+11.3s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+11.4s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+11.4s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+11.4s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+11.4s POST https://www.teacherspayteachers.com/graph/graphql"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.2s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+10.6s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Choir-Emergency-Sub-Plans-5-No-Singing-Lessons-for-a-Non-Music-Sub-Gr-5-12-18742757",
+    "+11.1s <- GET 302 https://www.teacherspayteachers.com/cdn-cgi/challenge-platform/scripts/jsd/main.js -> /cdn-cgi/challenge-platform/h/b/scripts/jsd/9bc446e81c12/main.js?ray=a68d0b770fbef433",
+    "+11.3s <- POST 200 https://www.teacherspayteachers.com/cdn-cgi/challenge-platform/h/b/jsd/oneshot/9bc446e81c12/0.7187495994995826:179707893",
+    "+11.5s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+11.5s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+11.5s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+11.5s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+11.5s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+11.5s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+11.5s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+11.5s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+11.5s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+11.5s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+11.6s <- POST 200 https://www.teacherspayteachers.com/graph/graphql"
+  ]
+}
