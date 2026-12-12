@@ -94,7 +94,7 @@ Format: `- [ ] title (grades; what's in it; price; season)`. Tick when released.
 - [ ] Instrument Posters: 20 orchestra and band instrument posters in original line art, range and family labels, student reference sheet (grades 2–8; $5.50; evergreen)
 - [x] Elements of Music Posters and Anchor Charts: beat, rhythm, melody, harmony, form, timbre, dynamics, tempo, with quiz and key (grades 2–6; $4.50; evergreen)
 - [x] Music Rules and Classroom Management Posters: 12 posters, behaviour expectations, procedures, attention signals (K–6; $3.50; evergreen)
-- [ ] No-Tech Music Sub Plans for the Non-Music Sub, Grades 3–5: 5 no-prep lessons, readings, worksheets, keys (grades 3–5; $6.50; evergreen)
+- [x] No-Tech Music Sub Plans for the Non-Music Sub, Grades 3–5: 5 no-prep lessons, readings, worksheets, keys (grades 3–5; $6.50; evergreen)
 - [ ] Choir Emergency Sub Plans: 5 no-singing lessons a non-music sub can run, voice-part readings, worksheets, keys (grades 5–12; $6.50; evergreen)
 - [x] Music Bell-Ringers, Note Names and Rhythm: 30 no-prep daily warm-up pages, answer keys (grades 3–8; $5; evergreen)
 - [x] Music Task Cards, Rhythm Reading: 48 task cards, count and clap, record sheet, answer key (grades 2–5; $4.50; evergreen)

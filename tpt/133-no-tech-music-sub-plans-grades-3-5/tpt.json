@@ -1,0 +1,35 @@
+{
+  "price": "6.50",
+  "license_price": "6.50",
+  "tax_code": "Other Digital Goods - No Physical Media",
+  "grades": [
+    "3rd-grade",
+    "4th-grade",
+    "5th-grade"
+  ],
+  "subjects": [
+    "Music",
+    "Instrumental Music"
+  ],
+  "tags": [
+    "Lessons",
+    "Worksheets",
+    "Printables",
+    "Activities",
+    "Classroom Management",
+    "Handouts"
+  ],
+  "formats": [
+    "PDF"
+  ],
+  "pages": 31,
+  "answer_key": "Included",
+  "files": {
+    "product": "no-tech-music-sub-plans-grades-3-5.pdf",
+    "preview": "no-tech-music-sub-plans-grades-3-5-PREVIEW.pdf",
+    "thumb1": "cover.png",
+    "thumb2": "preview-1.png",
+    "thumb3": "preview-2.png",
+    "thumb4": "preview-3.png"
+  }
+}
