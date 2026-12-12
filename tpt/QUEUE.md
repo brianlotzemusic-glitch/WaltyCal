@@ -183,4 +183,5 @@ Not for the shift dispatcher: the engineer session builds the engraving pipeline
 - [x] Book 2: Upper Ensemble (Level 3 to 5), sharp-side emphasis
 - [x] Book 3: Upper Ensemble (Level 3 to 5), minor and modal emphasis
 - [x] Book 4: Upper Ensemble (Level 3 to 5), modulation and enharmonic emphasis
+- [ ] ENGINEER: commit The Daily Read: Book 2 (already live; no release marker) as a `tpt/NNN-band-sight-reading-book-2/` folder laid out like 125, so the five-book bundle can be built (owner, 12 Dec 2026, on who has the files: "Engineer has them").
 - [x] Five-Book Band Sight-Reading Bundle: moved to "Owner priorities" (owner, 12 Dec 2026: "Yes, queue it").
