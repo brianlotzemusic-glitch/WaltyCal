@@ -2,7 +2,7 @@
 
 Made 13 Dec 2026 in the planning session at the owner's request ("see if using Higgsfield to create
 the color-by- worksheets would look better"; after mock-ups: "Yes, use it"). Higgsfield, GPT Image 2.6,
-medium quality, 2k, 4:3. About 37 credits for the whole set, including test drawings and rejects.
+medium quality, 2k, 4:3. About 46 credits for the whole set, including test drawings and rejects.
 
 Per picture:
 - `NN-name-lines.png`: black line art (1-bit). This is what the worksheet prints.
