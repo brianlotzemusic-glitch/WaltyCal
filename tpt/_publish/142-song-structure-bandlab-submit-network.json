@@ -1,0 +1,49 @@
+{
+  "at": "2026-12-13T14:46:16.235Z",
+  "outcome": "created",
+  "id": "18757816",
+  "ids": [
+    "18757816"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Bandlab-Song-Structure-Unit-Pop-Song-Form-Project-Music-Tech-Gr-7-12-18757816",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+7.0s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next",
+    "+13.4s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+13.4s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.4s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+13.4s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+13.4s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.4s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.4s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.4s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+13.4s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+13.4s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.4s POST https://www.teacherspayteachers.com/graph/graphql"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.2s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+7.0s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+12.8s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/BandLab-Song-Structure-Unit-Pop-Song-Form-Project-Music-Tech-Gr-7-12-18757816",
+    "+13.5s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.5s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.5s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+13.5s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.5s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+13.5s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+13.5s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.5s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+13.5s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.5s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+13.6s <- POST 200 https://www.teacherspayteachers.com/graph/graphql"
+  ]
+}

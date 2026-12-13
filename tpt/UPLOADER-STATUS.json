@@ -1,26 +1,20 @@
 {
-  "ran_at": "2026-12-13T14:22:43.815Z",
+  "ran_at": "2026-12-13T14:45:06.355Z",
   "published": [
     {
-      "item": "136-band-sight-reading-bundle",
-      "url": "https://www.teacherspayteachers.com/Product/Band-Sight-Reading-Bundle-500-Examples-Foundation-Books-1-4-Full-Band-18757616"
+      "item": "142-song-structure-bandlab",
+      "url": "https://www.teacherspayteachers.com/Product/Bandlab-Song-Structure-Unit-Pop-Song-Form-Project-Music-Tech-Gr-7-12-18757816"
     }
   ],
   "failed": [],
   "needs_login": false,
   "paused": false,
   "pending_before": [
-    "136-band-sight-reading-bundle"
+    "142-song-structure-bandlab"
   ],
   "reupload": {
-    "ran_at": "2026-12-13T14:24:49.906Z",
-    "replaced": [
-      {
-        "item": "140-valentines-day-color-by-note",
-        "url": "https://www.teacherspayteachers.com/Product/Valentines-Day-Color-By-Note-Rhythm-Treble-Clef-Bass-Clef-Gr-2-6-18756743",
-        "files": 6
-      }
-    ],
+    "ran_at": "2026-12-13T14:46:31.086Z",
+    "replaced": [],
     "failed": [],
     "waiting": [],
     "skipped": [
