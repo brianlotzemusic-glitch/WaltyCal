@@ -14,7 +14,8 @@ import os
 
 from PIL import Image
 from shapely import wkt
-from shapely.geometry import box
+from shapely import affinity
+from shapely.geometry import box, Point
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ART_DIR = os.path.join(HERE, "art", "valentines")
@@ -41,6 +42,12 @@ _FILES = [
 # {slug: {region id in the JSON: colour}}
 RECOLOR = {"tulips": {13: "yellow", 14: "yellow"}, "owls": {21: "yellow", 22: "yellow"}}
 
+# The tulips source drawing is cut flat by its own bottom border: the vase has no base. Its lowest space (id 20) gets a
+# rounded closed bottom: everything of that space below an ellipse becomes solid ink (a foot), so the whole vase shows.
+# The space keeps its colour and its place in the key; only its lowest strip is printed black.
+# {slug: {region id: (cx, cy, rx, ry)}}
+TRIM = {"tulips": {20: (267.8, 400.0, 112.0, 38.0)}}
+
 ART = {}      # slug -> {"png": path, "x", "y", "w", "h": placement of the line PNG on the canvas, "json": path}
 
 
@@ -60,10 +67,28 @@ def _load(slug, stem):
         if r["area"] < MIN_SPACE:       # a sliver nobody can colour (two grass blades in the hedgehogs, two ribbon-end slivers on the gift box): printed black
             ink.append(wkt.loads(r["wkt"]).buffer(0.3))
             continue
+        g = wkt.loads(r["wkt"])
+        if r["id"] in TRIM.get(slug, {}):
+            cx, cy, rx, ry = TRIM[slug][r["id"]]
+            keep = g.intersection(affinity.scale(Point(cx, cy).buffer(1.0, 64), rx, ry))
+            ink.append(g.difference(keep).buffer(0.3))
+            g = keep
         color = RECOLOR.get(slug, {}).get(r["id"], r["color"])
         assert color in PALETTE, (slug, r["id"], color)
-        layers.append({"geom": wkt.loads(r["wkt"]), "color": color, "cuts": [], "src_id": r["id"], "src_color": r["color"]})
+        layers.append({"geom": g, "color": color, "cuts": [], "src_id": r["id"], "src_color": r["color"]})
     return layers, ink
+
+
+def trimmed_area(slug, rid):
+    """Area of a space of the source art after its TRIM (None if it is not trimmed)."""
+    if rid not in TRIM.get(slug, {}):
+        return None
+    for sl, _t, stem in _FILES:
+        if sl == slug:
+            for r in json.load(open(json_path(stem)))["regions"]:
+                if r["id"] == rid:
+                    cx, cy, rx, ry = TRIM[slug][rid]
+                    return wkt.loads(r["wkt"]).intersection(affinity.scale(Point(cx, cy).buffer(1.0, 64), rx, ry)).area
 
 
 def _make(slug, stem):
