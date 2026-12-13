@@ -18,3 +18,8 @@ Engineer self-inspection, 2026-12-07.
 **Verdict: APPROVED**
 
 Required fixes: none.
+
+## Re-check after the rework (2026-12-13)
+New tunes from the phrase-grammar composer (varied phrase types, no tune shared with the other books); score and all 30 part books re-engraved. Checks re-run on this build: automatic music checks pass, layout failures 0, rest-collision check 0, all 30 part books 50 pages plus cover, score 400 pages plus cover. The zip, cover, three previews, preview PDF and read-me were rebuilt and the cover, previews and a part-book page were viewed at full size: no clipped text or overlap. Listing text, price, grades and tags are unchanged; only the files are replaced.
+
+**Verdict: APPROVED**
