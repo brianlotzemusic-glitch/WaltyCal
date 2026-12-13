@@ -28,10 +28,10 @@ WHAT'S INCLUDED (58 pages, PDF, US Letter)
 • Level C: Bass clef note names, E2 to middle C with ledger lines, 9 worksheets + 9 answer keys (grades 4–6), 18 pages
 • Terms of use and credits (1 page)
 
-PICTURES: Big Heart, Envelope, Candy Box, Heart Balloons, Heart Bunting, Nested Hearts, Striped Heart, Valentine Card and Gift Box. Every picture is made of simple hearts and shapes, so the spaces are big and easy to color.
+PICTURES: Love Letter, Heart Balloon, Cupcake, Stained-Glass Heart, Tulips, Gift Box, Teddy Bear, Hedgehogs and Owls. Cheerful cartoon-style line art with hearts throughout, and big, easy-to-color spaces.
 
 HOW TO USE
-Students read the note or rest in each space, find it in the color key, and color the space. In levels B and C every space shows its note on a small staff with a clef, and the key uses letter names. Each worksheet has a matching full-color answer key, and every key is generated from the same data as its worksheet and verified in code. Great for early finishers, music centers, sub plans and February lessons.
+Students read the note or rest in each space, find it in the color key, and color the space. In levels B and C every space shows its note on a small staff with a clef, and the key uses letter names; the smallest spaces show the letter (level A: the name of the note or rest) instead, so every space can still be colored. Each worksheet has a matching full-color answer key, and every key is generated from the same data as its worksheet and verified in code. Great for early finishers, music centers, sub plans and February lessons.
 
 • Grades 2–6 (choose the level that fits)
 • Print in black and white: every color in the key is also written as a word
@@ -64,10 +64,10 @@ National Core Arts Standards, Music: MU:Pr4.2 (reading standard notation), grade
 
 ## 8. Free or paid / preview
 
-Paid. Preview PDF: Level A envelope worksheet, Level B heart balloons worksheet, Level C candy box worksheet and the Level C candy box answer key, all watermarked.
+Paid. Preview PDF: Level A love letter worksheet, Level B heart balloon worksheet, Level C cupcake worksheet and the Level C cupcake answer key, all watermarked.
 
 ## 9. Before you click publish
 
 - [ ] Must be live by 15 Jan 2027 (the set is for February; Valentine's Day searches build through January).
 - **Color by Note Growing Bundle (093):** this set is a candidate for the bundle. The bundle will add it later: once this listing is live, update the bundle's files and its description's set count and "Notify Buyers" as described in `tpt/093-color-by-note-growing-bundle/UPLOAD.md`. Do not promise a date in this listing.
-- Imagery: hearts and simple shapes only (envelope, candy box, balloons, card, gift box). No people, animals, characters or symbols from other holidays.
+- Imagery: love letter, heart balloon, cupcake, stained-glass heart, tulips, gift box, and cartoon animals (teddy bear, hedgehogs, owls). No people, characters or symbols from other holidays.
