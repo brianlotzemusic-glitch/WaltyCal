@@ -1,18 +1,18 @@
 #!/usr/bin/env python3
-"""BandLab project kit: Beat From Nothing in BandLab, a drum programming unit (TpT 138): the teacher resource, the intro deck and the listing files.
+"""BandLab project kit: Song Structure in BandLab, a pop song form unit (TpT 142): the teacher resource, the intro deck and the listing files.
 
     python3 gen.py            build everything into this folder (also writes UPLOAD.md)
     python3 gen.py --lowres   same, but square images at scale 1 and small page shots (self-check only; --check rejects it)
-    python3 gen.py --check    verify content and layout: the 16-step grids (four patterns, hit counts, counts 1 e & a), seconds per beat, per step, per bar and per 16 bars at four tempos
-                              (exact fractions, an independent float method and hand-typed values), the AABA form (four 4-bar sections at 96 BPM, 2.5 s a bar, 10 s a section, 40 s in all),
-                              the worked example (A differs from the starter in at least two steps, B differs from A in one row), the drawings recounted from the data, 'Step N' references,
-                              page references computed from the plan, class badges, drawings rendered alone on a transparent ground (no ink within 4 px of the edge), files, fonts, fit and overlap,
-                              dead space, footer gap, black-box padding, cover and preview edges, banned strings, tpt.json and UPLOAD.md
+    python3 gen.py --check    verify content and layout: the model 32-bar form (ten sections, bars add up to 32, start bars and start seconds at 120 BPM, 2 s a bar, 64 s in all),
+                              the layer plan (counts per section, the chorus has the most layers, the verse fewer, the outro fewer), seconds per beat, per bar, per 8 bars and per 32 bars at four tempos
+                              (exact fractions, an independent float method and hand-typed values), the drawings recounted from the data, 'Step N' references, page references computed from the plan,
+                              class badges, drawings rendered alone on a transparent ground (no ink within 4 px of the edge), files, fonts, fit and overlap, dead space, footer gap, black-box padding,
+                              cover and preview edges, banned strings, tpt.json and UPLOAD.md
 
-An ORIGINAL Hudson Beat project (dmp2.ORIGINAL = True), a port of the idea of 008 (drum programming from nothing, AABA form, a first mix) for the free, web-based BandLab Studio. Students program a
-one-bar beat on a 16-step grid in BandLab's Drum Machine, make an A groove and a B groove that differs by one change, arrange them A A B A over 16 bars at 96 BPM (40 seconds), mix with volume and pan,
-export a mixdown, present and reflect. No audio ships and no existing song is named. The hero is a drum-grid drawing made in code. The shared builder is forked here as dmp2.py (the shared copy in
-../_dmp2_common is untouched) so the kit can name another program, list grades 7-12 and skip the Logic-only wording.
+An ORIGINAL Hudson Beat project (dmp2.ORIGINAL = True), a port of the idea of 010 (song form: intro, verse, pre-chorus, chorus, bridge, outro) for the free, web-based BandLab Studio. Students learn an original
+"form map" vocabulary, map a song they hear by ear, plan a 32-bar form with a layer plan, build loops or their own beat in BandLab, arrange them over 32 bars at 120 BPM (64 seconds), label every section on
+the timeline, mix, export a mixdown, present and reflect. No audio ships and no existing song is named. The hero is a form-map drawing made in code. The shared builder is forked here as dmp2.py (the shared
+copy in ../_dmp2_common is untouched) so the kit can name another program and list grades 7-12.
 """
 import json
 import math
@@ -31,10 +31,10 @@ import dmp2 as D  # noqa: E402
 
 ORIGINAL = True
 DAW = "BandLab"
-SLUG = "beat-from-nothing-bandlab-project"
-TITLE = "Beat From Nothing"
-ACCENT = "#0E7C86"          # this product's single accent: deep teal
-ACC_LIGHT = "#D5EEF0"
+SLUG = "song-structure-bandlab-project"
+TITLE = "Song Structure"
+ACCENT = "#C2410C"          # this product's single accent: burnt orange
+ACC_LIGHT = "#FBE3D3"
 PRICE = "8.00"
 CLASSES = 4
 GRADES_TEXT = "7–12"
@@ -43,24 +43,25 @@ GRADE_SLUGS = ["7th-grade", "8th-grade", "9th-grade", "10th-grade"]     # TpT ta
 TAGS = ["Project-based Learning", "Projects", "Unit Plans", "Career and Technical Education", "Activities", "Printables"]     # exact entries of tpt/TAG-OPTIONS.json, none a heading
 SUBJECTS = ["Music", "Music Composition", "Computer Science - Technology"]     # all in SUBJECT-OPTIONS.json, none a heading
 ANSWER_KEY = None
-LISTING_TITLE = "BandLab Beat Making Unit | Drum Machine Beat Project | Music Tech Gr 7-12"
-DESC_START = "BandLab beat making unit for middle and high school music technology:"
-DESC_MUST = ["16-step", "96 BPM", "AABA", "16 bars", "40 seconds", "Drum Machine", "free", "no audio"]
-ZIP_DIR = "Beat From Nothing in BandLab - Hudson Beat"
-ZIP_DATE = (2026, 12, 12, 12, 0, 0)
+LISTING_TITLE = "BandLab Song Structure Unit | Pop Song Form Project | Music Tech Gr 7-12"
+DESC_START = "BandLab song structure unit for middle and high school music technology:"
+DESC_MUST = ["32 bars", "120 BPM", "64 seconds", "pre-chorus", "bridge", "free", "no audio"]
+ZIP_DIR = "Song Structure in BandLab - Hudson Beat"
+ZIP_DATE = (2026, 12, 13, 12, 0, 0)
 TYPE = "Original Project"
-PROJ_LINE = "Music Technology | <i>Program a beat from nothing, change one thing, build it into AABA form</i> | 4 class periods"
-DECK_STRAP = "A beat-programming unit"
+PROJ_LINE = "Music Technology | <i>Plan a 32-bar pop song form, build it from loops or your own beat, and label every section</i> | 4 class periods"
+DECK_STRAP = "A song form unit"
 REFLECT_ROW = "Presentation &amp; Reflection"
 TRADEMARK = ("BandLab is a trademark of its owner, named only to describe compatibility; this resource is not affiliated with or endorsed by BandLab. "
              "It contains no BandLab logos, screenshots or content.")
-REF_NOTE = ("Written from BandLab’s public help pages. BandLab changes its Studio from time to time and the web and phone apps differ, so check each step in your own Studio before you teach it. "
+REF_NOTE = ("Written from BandLab’s public help pages and blog. BandLab changes its Studio from time to time and the web and phone apps differ, so check each step in your own Studio before you teach it. "
             "BandLab is named only to describe what the project needs; this resource is not affiliated with or endorsed by BandLab, and it shows no BandLab logo or screenshot.")
 # split so this file never contains them (the --check scan reads every file in this folder)
 BANNED_EXTRA = ["Rud" + "olph", "Fro" + "sty", "Gri" + "nch", "Santa Claus " + "Is", "Jingle Bell " + "Rock", "Feliz " + "Navidad",
                 "Mari" + "ah Carey", "Spoti" + "fy", "You" + "Tube", "Nin" + "tendo", "Ro" + "land", "Ab" + "leton", "FL " + "Studio", "Sound" + "Cloud", "Tik" + "Tok",
                 "Pro " + "Tools", "Chat" + "GPT", "Ale" + "xa", "Si" + "ri", "Garage" + "Band", "Logic" + " Pro", "Apple" + " Loops", "Billie" + " Jean", "Michael" + " Jackson",
-                "Beat" + "les", "Dis" + "ney", "Bill" + "board", "Ben" + "sound", "Sound" + "trap", "Chrome" + "book", "Google" + " Drive", "Can" + "va", "Wik" + "ipedia"]
+                "Beat" + "les", "Dis" + "ney", "Bill" + "board", "Ben" + "sound", "Sound" + "trap", "Chrome" + "book", "Google" + " Drive", "Can" + "va", "Wik" + "ipedia",
+                "Blinding" + " Lights", "Anti" + "-Hero", "Uptown" + " Funk", "Levi" + "tating", "good 4" + " u", "Crazy" + " 8", "Taylor" + " Swift", "The" + " Weeknd"]
 
 # ================================================================ page plan (cover, teacher pages 2-9, student pages 10-21, terms 22)
 PLAN = ["cover", "howto", "overview", "setup", "pacing", "tn1", "tn2", "logicref", "example",
@@ -73,35 +74,28 @@ def pg(k):
 
 # ================================================================ the music (every number is verified in --check)
 F = Fraction
-BPM = 96
+BPM = 120
 BEATS_BAR = 4
-STEPS_BEAT = 4                              # sixteenth-note steps in a beat
-BAR_STEPS = BEATS_BAR * STEPS_BEAT          # 16
-COUNTS16 = ["1", "e", "&", "a"] * BEATS_BAR
-TOTAL_BARS = 16
-TEMPOS = (60, 80, 96, 120)                  # the timing table's rows
-ODD = list(range(1, BAR_STEPS, 2))          # steps 1 3 5 ... 15: the eighth notes
-# the four named patterns: (name, kick steps, snare steps, hi-hat steps); steps are counted 1 to 16
-PATTERNS = [("Backbeat", [1, 9], [5, 13], ODD),
-            ("Four on the floor", [1, 5, 9, 13], [5, 13], [3, 7, 11, 15]),
-            ("Syncopated kick", [1, 3, 11], [5, 13], ODD),
-            ("Half-time", [1], [9], ODD)]
-STARTER = PATTERNS[0]                       # built in Class 1 on page @KIT
-LISTENING = PATTERNS[1:]                    # heard in Class 1 (page @LISTEN); the key is on page @BEAT
-HITS = [len(k) + len(s) + len(h) for _, k, s, h in PATTERNS]       # 12 10 13 10
-# the worked example: a student's A groove (two changes from the starter) and B groove (one change from A)
-EX_A = ([1, 9, 11], [5, 13], ODD + [16])                           # kick added on step 11, hi-hat added on step 16
-EX_B = ([1, 9, 11], [5, 13], list(range(1, BAR_STEPS + 1)))        # the hi-hat plays every step
-# the form: four 4-bar sections, A A B A
-SECTIONS = [("A", 1, 4, "the groove"), ("A", 5, 8, "the groove again"), ("B", 9, 12, "one change"), ("A", 13, 16, "the groove returns")]
+TOTAL_BARS = 32
+TEMPOS = (80, 100, 120, 128)                # the timing table's rows
+# the model form: (name, letter, bars); the unit's worked example and the drawings use it
+FORM = [("Intro", "I", 2), ("Verse", "V", 4), ("Pre-chorus", "P", 2), ("Chorus", "C", 4), ("Verse", "V", 4),
+        ("Pre-chorus", "P", 2), ("Chorus", "C", 4), ("Bridge", "B", 4), ("Chorus", "C", 4), ("Outro", "O", 2)]
+SECTIONS = []
+_b = 1
+for _nm, _lt, _n in FORM:
+    SECTIONS.append((_nm, _lt, _b, _b + _n - 1, _n))
+    _b += _n
+TRACKS = [("D", "DRUMS"), ("B", "BASS"), ("C", "CHORDS"), ("L", "LEAD")]
+# the worked example's layer plan: which layers play in each section (the chords never stop, so their regions carry the section names)
+EX_LAYERS = ["C", "BC", "DBC", "DBCL", "BC", "DBC", "DBCL", "CL", "DBCL", "C"]
+LETTER_NAME = {"I": "Intro", "V": "Verse", "P": "Pre-chorus", "C": "Chorus", "B": "Bridge", "O": "Outro"}
+TINT = "#F2B48F"           # a light tint of the accent (pre-chorus blocks)
+GREY = "#D9D9D9"           # intro and outro blocks
 
 
 def spb_at(bpm):
     return F(60, bpm)
-
-
-def step_s(bpm):
-    return spb_at(bpm) / STEPS_BEAT
 
 
 def bar_len(bpm):
@@ -129,7 +123,7 @@ def padded(body, W, H, M=10):
 
 
 def bar_start(b):
-    """Seconds from the start to the start of bar b (b may be 17: the end of bar 16); every bar lasts 240 / 96 = 2.5 s."""
+    """Seconds from the start to the start of bar b (b may be 33: the end of bar 32); every bar lasts 240 / 120 = 2 s."""
     return (b - 1) * bar_len(BPM)
 
 
@@ -141,316 +135,279 @@ def beats_total():
     return TOTAL_BARS * BEATS_BAR
 
 
-def count_of(step):
-    return COUNTS16[step - 1]
-
-
-def beat_of(step):
-    return (step - 1) // STEPS_BEAT + 1
+def layers_of(i):
+    return len(EX_LAYERS[i])
 
 
 # ================================================================ the project text (original; students read these pages)
-OVERVIEW = ("Make a beat from nothing in BandLab. Students learn the parts of a drum beat, hear and map three patterns on a 16-step grid, then program a one-bar beat in BandLab’s Drum Machine and make it their own: "
-            "an A groove, and a B groove that changes one thing. They arrange the form A A B A over 16 bars at 96 BPM, which lasts 40 seconds, mix it with volume and pan, "
-            "export a mixdown, present it and reflect. Nobody needs to read notation, and no loops or ready-made grooves are used.")
-GOALS = ["Name the kick, snare and hi-hat, say what each does, and program them on a 16-step grid in BandLab’s Drum Machine",
-         "Count a bar as 1 e & a, 2 e & a, 3 e & a, 4 e & a, and work out the seconds in a beat, a step, a bar and 16 bars at 96 BPM",
-         "Make an A groove and a B groove that changes one thing, and arrange them A A B A over 16 bars, 40 seconds",
-         "Balance the drums with volume and pan, export a mixdown, and explain your choices to classmates"]
-VOCAB = [("Kick drum", "The low, deep drum sound; it keeps the pulse"),
-         ("Snare drum", "The sharp, cracking drum sound; it often marks beats 2 and 4"),
-         ("Hi-hat", "The short, ticking cymbal sound that fills in the small steps"),
-         ("Step", "One box on the grid; here a sixteenth note, a quarter of a beat"),
-         ("Pattern", "A group of drum hits on the grid that lasts a set number of bars"),
-         ("Tempo (BPM)", "The speed of the beat, in beats per minute; 96 BPM is 96 beats in 60 seconds"),
-         ("Loop", "A short pattern that repeats again and again"),
-         ("AABA form", "A plan of four sections: A, A again, a different B, and A returns")]
-REQS = ["Program the starter beat (Backbeat) in BandLab’s Drum Machine at 96 BPM and count its hits (page @KIT)",
-        "Hear three patterns and map them on 16-step grids (page @LISTEN)",
-        "Build your A groove: a kick, a snare and a hi-hat, with at least two steps changed from the starter (page @GROOVE)",
-        "Build your B groove: your A groove with one change (page @GROOVE)",
-        "Arrange A A B A over 16 bars, 40 seconds (page @FORM)",
-        "Balance the sounds with volume and pan, and export a mixdown (page @FORM)",
-        "Complete the reflection and present your beat (pages @PRESENT and @REFLECT)"]
-FILE_NAME = "“Your Name – Beat From Nothing”"
-STEP_NAMES = ["Learn the kit and the grid", "Build the starter pattern", "Build your A groove", "Build your B groove", "Arrange A A B A", "Mix and export", "Present &amp; get feedback"]
-STEPS = ["<b>Learn the kit and the grid</b> — Name the kick, snare and hi-hat, count a bar as 1 e &amp; a, 2 e &amp; a and so on, and map three patterns you hear (pages @KIT and @LISTEN)",
-         "<b>Build the starter pattern</b> — In BandLab’s Drum Machine, set 96 BPM and program the Backbeat on 16 steps; then build the three patterns from the key (pages @KIT and @BEAT)",
-         "<b>Build your A groove</b> — Change at least two steps of the starter and keep a kick, a snare and a hi-hat; plan it on the grid first (page @GROOVE)",
-         "<b>Build your B groove</b> — Copy your A groove into a second pattern, or draw the same boxes again, and change exactly one thing about it (page @GROOVE)",
-         "<b>Arrange A A B A</b> — Put your patterns on the track so A plays in bars 1–8, B in bars 9–12 and A again in bars 13–16: 16 bars, 40 seconds (page @FORM)",
-         "<b>Mix and export</b> — Set volume and pan so every drum can be heard, then export a mixdown of the 16 bars (page @FORM)",
-         "<b>Present &amp; get feedback</b> — Write three questions for classmates. Play your beat, point out the A and B sections, "
+OVERVIEW = ("Plan and build a song form in BandLab. Students learn an original form map (intro, verse, pre-chorus, chorus, bridge, outro), map a song they hear by ear, "
+            "then plan a 32-bar form at 120 BPM, which lasts 64 seconds, with a layer plan that builds into each chorus. They build loops or their own beat in BandLab, arrange them over the 32 bars, "
+            "label every section on the timeline, mix, export a mixdown, present it and reflect. Nobody needs to read notation.")
+GOALS = ["Name the six parts of a pop song form, say what each does, and spot them when you listen",
+         "Work out bars and seconds: at 120 BPM a bar lasts 2 seconds, so 32 bars last 64 seconds",
+         "Plan a 32-bar form and a layer plan, so the chorus is the biggest section and each section starts clearly",
+         "Build, arrange and label the form in BandLab, mix it, and explain your choices to classmates"]
+VOCAB = [("Song form", "The plan of a song: which sections it has, in what order, and how long each lasts"),
+         ("Section", "One part of a song that lasts a set number of bars, such as a verse or a chorus"),
+         ("Verse", "The steady part that sets the scene; it comes back with new words or small changes"),
+         ("Pre-chorus", "A short build that leans toward the chorus, often with more energy"),
+         ("Chorus", "The main idea of the song; the biggest, most repeated section"),
+         ("Bridge", "A late section that sounds different, to give contrast before the last chorus"),
+         ("Intro and outro", "The start that sets the mood, and the ending that winds the song down"),
+         ("Layer", "One sound or track that plays in a section, such as drums, bass, chords or a lead")]
+REQS = ["Hear a song your teacher plays and map its sections by ear (page @LISTEN)",
+        "Work out bars and seconds at 120 BPM and fill in the timing table (page @BEAT)",
+        "Plan a 32-bar form that uses all six section types, with the chorus at least twice (page @GROOVE)",
+        "Plan your layers: the chorus has more layers than the verse, and the outro has fewer than the chorus (page @GROOVE)",
+        "Build loops or your own beat in BandLab and arrange them over 32 bars, 64 seconds (page @FORM)",
+        "Label every section on the timeline in BandLab (page @FORM)",
+        "Mix, export a mixdown, present your song and complete the reflection (pages @FORM, @PRESENT and @REFLECT)"]
+FILE_NAME = "“Your Name – Song Structure”"
+STEP_NAMES = ["Learn the parts of a song", "Work out bars and seconds", "Plan your 32-bar form", "Build your sections", "Arrange and label", "Mix and export", "Present &amp; get feedback"]
+STEPS = ["<b>Learn the parts of a song</b> — Name the six parts of a form, say what each does, and map a song you hear by ear (pages @KIT and @LISTEN)",
+         "<b>Work out bars and seconds</b> — At 120 BPM a bar lasts 2 seconds; work out when each section starts and fill in the timing table (page @BEAT)",
+         "<b>Plan your 32-bar form</b> — Choose your sections and bar counts, make them add up to 32, and plan the layers in each section (page @GROOVE)",
+         "<b>Build your sections</b> — In BandLab, set 120 BPM, then add loops from the loop library or build a beat in the Drum Machine, a few short layers that fit together (page @FORM)",
+         "<b>Arrange and label</b> — Place the layers over bars 1–32 as planned, using copy, repeat and slice, and name each section on the timeline (page @FORM)",
+         "<b>Mix and export</b> — Set volume and pan so every layer can be heard, then export a mixdown of the 32 bars (page @FORM)",
+         "<b>Present &amp; get feedback</b> — Write three questions for classmates. Play your song, point out each section, "
          "and answer at least 2 of each classmate’s questions. Then reflect (page @REFLECT)."]
-TIPS = ["Say the count out loud as you click: 1 e & a, 2 e & a. If you can say it, you can place it.",
-        "Start with the kick and snare, listen, and add the hi-hat last.",
-        "Change one thing at a time and listen after each change, so you know what it did.",
+TIPS = ["Say the section names out loud as you listen. If you can name it, you can plan it.",
+        "Start small: build the verse and the chorus first, then add the rest.",
+        "Add or remove one layer at a time and listen after each change, so you know what it did.",
         "Turn things down before you turn anything up, and keep a little room in the volume."]
-CHECK = ["Exported mixdown of your 16 bars, about 40 seconds long",
+CHECK = ["Exported mixdown of your 32 bars, about 64 seconds long",
          "Your BandLab project saved in your account",
          f"Files named correctly: {FILE_NAME}",
-         "A groove and B groove planned on page @GROOVE",
+         "Form and layers planned on page @GROOVE",
          "Rubric self-score done (page @RUBRIC)",
-         "I can say what changed between my A and my B"]
+         "I can say what changes between my verse and my chorus"]
 RUBRIC_NOTE = "Each category is scored 1–5. Score yourself first; the final grade is the average of your score and your teacher’s."
 LEVELS = [1, 2, 3, 4, 5]
 RUBRIC = [
-    ("A Groove", ["No beat pattern", "A drum pattern, but it has no kick, snare or hi-hat, or it is not on 16 steps", "A kick, a snare and a hi-hat on the grid, at 96 BPM, with at least two steps changed from the starter",
-                  "Correct, and the kick and snare land on beats you can name", "Correct and confident; you can say each hit’s count (1 e & a) and the length of a step in milliseconds"]),
-    ("B Groove", ["No B section", "A B section, but it is the same as A or very different", "A B groove that changes exactly one thing from A",
-                  "One clear change that you can point out and hear", "One clear change that makes A feel fresh when it returns; you explain why you chose it"]),
-    ("Form & Time", ["No form", "Fewer than 16 bars, or the sections are unclear", "16 bars, 40 seconds, in the form A A B A",
-                     "Correct form, and the sections start at 0, 10, 20 and 30 seconds", "Correct and checked: you can give any section’s start time and the number of beats"]),
-    ("Mix & Sound", ["Nothing can be heard clearly", "Some drums are too loud or too quiet, or the sound is crunchy", "Every drum can be heard and nothing sounds crunchy or distorted",
-                     "Clear levels, with the kick and snare strong and the hi-hat softer; pan used on purpose", "A balanced mix with sounds chosen on purpose for the mood"]),
-    ("Presentation & Reflection", ["Presentation or reflection missing", "A short presentation, or a thin reflection", "A presentation that points out A and B, and a completed reflection",
+    ("Form & Sections", ["No form plan", "A form plan, but it has fewer than four of the six section types, or the bars do not add up to 32",
+                         "All six section types, the chorus at least twice, and the bars add up to 32",
+                         "Correct, and each section’s job is clear from how it sounds", "Correct and confident; you can say why each section has the length you chose"]),
+    ("Layers & Arrangement", ["No layer plan", "Layers added, but the sections sound alike",
+                              "The chorus has more layers than the verse, and the outro has fewer than the chorus",
+                              "A clear build into each chorus and a bridge that sounds different from the chorus",
+                              "Layers build and release on purpose; you can point to the bars where they change"]),
+    ("Timing & Labels", ["No labels on the timeline", "Some sections labeled, or the project is not 32 bars",
+                         "32 bars at 120 BPM, 64 seconds, and every section labeled on the timeline",
+                         "Correct, and the labels match your plan and the start time of every section", "Correct and checked: you can give any section’s start in bars and seconds"]),
+    ("Mix & Sound", ["Nothing can be heard clearly", "Some layers are too loud or too quiet, or the sound is crunchy", "Every layer can be heard and nothing sounds crunchy or distorted",
+                     "Clear levels, with the main layer strongest in each section; pan used on purpose", "A balanced mix with sounds chosen on purpose for the mood"]),
+    ("Presentation & Reflection", ["Presentation or reflection missing", "A short presentation, or a thin reflection", "A presentation that points out each section, and a completed reflection",
                                    "A clear presentation, specific answers to classmates and a thoughtful reflection", "A confident presentation, thoughtful answers and an insightful reflection"]),
 ]
 RUBRIC_TOTAL = 25
-RUBRIC_SHORT = ["A kick, snare and hi-hat on the right steps",
-                "One clear change in the B groove",
-                "A A B A over 16 bars, 40 seconds",
-                "Every drum heard, with nothing crunchy",
+RUBRIC_SHORT = ["All six sections, 32 bars, chorus twice",
+                "A build into each chorus, a different bridge",
+                "32 bars, 64 seconds, every section labeled",
+                "Every layer heard, with nothing crunchy",
                 "A clear talk and an insightful reflection"]
 RUBRIC_SLIDE_LINE = "Scored 1–5 · final grade = average of your score and mine, out of 25"
 RUBRIC_ROW_PITCH = 0.86
 RUBRIC_LINE_Y = 6.3
 
 # ================================================================ teacher notes
-TN_REINFORCES = ("Teaches the building blocks of a beat by making them audible. Students name the kick, snare and hi-hat, count a bar in sixteenth-note steps, work out what 96 BPM means in seconds, "
-                 "program their own groove in BandLab’s Drum Machine, change one thing to make a B section, and arrange the sections into A A B A. A first mixing lesson adds volume and pan.")
-STRUGGLES = ["Hits land on the wrong steps: have the student say the count (1 e & a) while pointing at the grid, and compare with the key on page @BEAT. Grid step 5 is the “1” of beat 2 and grid step 13 the “1” of beat 4.",
-             "The grid does not have 16 boxes in a bar: count the boxes in one bar before you teach (page @SETUP). If your Drum Machine shows another number, divide it by 4 to get the boxes in a beat and adjust the step numbers on the pages.",
-             "The B groove changes too much, or nothing: the rule is exactly one thing, such as one row, one sound or one kick; use the planning grids on page @GROOVE to circle the change.",
-             "The export is the wrong length or has silence at the end: BandLab exports the whole project, not a section, so keep everything within bars 1 to 16 and check the section starts on page @FORM."]
-VAR_EASY = ("Keep the starter pattern as A, make B by switching off one row, and arrange A A B A (page " + str(pg("form")) + "). "
-            "If time is short, use a shorter form, A B in 8 bars, and export that.")
-VAR_HARD = ("Add a second Drum Machine track with a different kit, or try the Swing slider (it applies to every pattern in a Drum Machine) and explain how each choice changes the feel; "
-            "or add a third pattern C and plan a longer form (page " + str(pg("groove")) + ").")
+TN_REINFORCES = ("Teaches song form by making it audible and buildable. Students name the six parts of a pop form, hear them in a song, work out what 120 BPM means in bars and seconds, "
+                 "plan a 32-bar form with a layer plan, arrange and label it in BandLab, and finish with a first mixing lesson in volume and pan.")
+STRUGGLES = ["The sections all sound alike: ask which layer changes at each section start, and use the layer plan on page @GROOVE; the chorus should have the most layers and the verse fewer.",
+             "The bars do not add up to 32: have the student add the bar counts down the plan on page @GROOVE and check that the last section ends at bar 32; the model form is on page @KIT.",
+             "The labels or section starts are in the wrong place: use the timing table on page @BEAT; bar b starts at (b − 1) × 2 seconds, so bar 9 starts at 16 seconds.",
+             "The export is the wrong length or has silence at the end: keep everything inside bars 1 to 32, and check the length of the exported file against 64 seconds (page @FORM)."]
+VAR_EASY = ("Use the model form on page " + str(pg("kit")) + " exactly, with three layers (bass, chords and drums), and have students only arrange and label it. "
+            "If time is short, use a 16-bar form with one chorus: intro 2, verse 4, pre-chorus 2, chorus 4, bridge 2 and outro 2, which lasts 32 seconds at 120 BPM.")
+VAR_HARD = ("Ask for a form the model does not use: a different order, a second bridge, or a section of a length not used in the model, and a layer plan that explains it; "
+            "or have students add automation of volume if their version has it (page " + str(pg("form")) + ").")
 RESOURCES = [("Kit and listen pages (pages @KIT and @LISTEN)",
-              "The parts of a beat, the 16-step grid, counts 1 e & a, three patterns to map by ear, and a starter pattern with its hit count."),
-             ("Beat page (page @BEAT)",
-              "Seconds per beat, step, bar and 16 bars at four tempos, the formulas, and the key to the three listening patterns."),
-             ("Groove page (page @GROOVE)",
-              "Blank 16-step grids to plan the A and B grooves, with a box to circle the one change."),
-             ("Form page (page @FORM)",
-              "The A A B A map with section times in seconds, practice questions, and mix and export checklists."),
+              "The six parts of a song with their jobs, the model 32-bar form map, and a listening page to map a song you choose."),
+             ("Bars page (page @BEAT)",
+              "Seconds per beat, bar, 8 bars and 32 bars at four tempos, the formulas, and the model form’s start bars and start seconds."),
+             ("Plan page (page @GROOVE)",
+              "A blank form-and-layer plan with the rules to check: 32 bars, six section types, chorus twice, the chorus with the most layers."),
+             ("Build page (page @FORM)",
+              "A blank 32-bar strip to label, the build, arrange and label steps in BandLab, and mix and export checklists."),
              ("BandLab quick reference and worked example (pages @LOGICREF and @EXAMPLE)",
-              "Where to find each tool, hedged where versions differ, and an invented plan with the answers to the listening patterns.")]
-TN_NOTE = ("A good listening day: play each beat and ask the class two questions. Where is the snare, and what changes in the B section? "
-           "If a student is lost, count the bars together on the form map. This resource includes no recordings and reproduces no existing song.")
+              "Where to find each tool, hedged where versions differ, and an invented plan with its layer map and section times.")]
+TN_NOTE = ("A good listening day: play about a minute of a song your class knows and ask two questions. Where does the energy change, and what would you call that part? "
+           "If a student is lost, count bars together, one two three four, and stop each time something new starts. This resource includes no recordings and names no song.")
 GRADING = ["The rubric: five categories, each scored 1–5, /25 (page @RUBRIC). Students score themselves first; the final grade is the "
            "average of their score and yours.",
-           "A Groove (rubric row 1): open the Drum Machine and compare the lit boxes with the plan on page @GROOVE.",
-           "B Groove (rubric row 2): compare the two patterns box by box; exactly one thing should differ (page @GROOVE).",
-           "Form & Time (rubric row 3): play the exported file and find A, A, B and A; check 16 bars and about 40 seconds (page @FORM).",
-           "Mix & Sound (rubric row 4): listen for a strong kick and snare, a softer hi-hat and no crunch (page @FORM).",
+           "Form & Sections (rubric row 1): compare the plan on page @GROOVE with the exported song; all six section types, a chorus at least twice, bars adding up to 32.",
+           "Layers & Arrangement (rubric row 2): listen for a build into each chorus; compare the layers with the plan (page @GROOVE).",
+           "Timing & Labels (rubric row 3): play the exported file and find each section; check about 64 seconds and that the timeline labels match the plan (page @FORM).",
+           "Mix & Sound (rubric row 4): listen for clear levels and no crunch (page @FORM).",
            "Presentation & Reflection (rubric row 5): the talk, the feedback questions and the Reflection page are the evidence (pages @PRESENT and @REFLECT)."]
 
-SONG_NOTE = ("No audio, recordings, lyrics, notation, drum kits, presets or BandLab project files are included, and no existing song is reproduced or named. Students make every sound themselves. "
-             "The grids, patterns, form map and the worked example are original to this kit.")
-VOICE_NOTE = ("Every pattern in this kit is original and described by its features (where the kick and snare fall). Students use only the sounds and drum kits that BandLab provides, "
-              "and they program their own grooves. They do not copy an existing song, and no song is named in this kit.")
-CREDITS = ["The grids, patterns, planning pages, form map, checklists and worked example: original work, Hudson Beat. The numbers are computed in code and checked. "
-           "No recording, notation of an existing song, drum kit, preset or BandLab project is included.",
-           "The cover drawing and the grids are made in code. No audio, video, album art, screenshots, logos, presets or templates from other sources are included. No student work is included."]
+SONG_NOTE = ("No audio, recordings, lyrics, notation, loops, drum kits, presets or BandLab project files are included, and no existing song is reproduced or named. "
+             "You choose any song for the listening page; students make every sound in BandLab themselves. "
+             "The form map vocabulary, the plan pages, the layer plan and the worked example are original to this kit.")
+VOICE_NOTE = ("Every form in this kit is original and described by its features (how long each section is and which layers play). Students use only the sounds and loops that BandLab provides, "
+              "and they plan their own songs. They do not copy an existing song, and no song is named in this kit.")
+CREDITS = ["The form map vocabulary, planning pages, layer plan, checklists and worked example: original work, Hudson Beat. The numbers are computed in code and checked. "
+           "No recording, notation of an existing song, loop, drum kit, preset or BandLab project is included.",
+           "The cover drawing and the form maps are made in code. No audio, video, album art, screenshots, logos, presets or templates from other sources are included. No student work is included."]
 LOGIC_INTRO = ("Where to find the tools this project uses in BandLab’s Studio. Demonstrate what your class needs on Classes 1 and 2 and then let students work. "
-               "Names come from BandLab’s public help pages; labels move between versions and between the web and the phone app, so check yours.")
+               "Names come from BandLab’s public help pages and blog; labels move between versions and between the web and the phone app, so check yours.")
 LOGIC_REF = [("Open the Studio", "BandLab’s Studio runs in a web browser, so nothing is installed. Students usually sign in to a BandLab account (check what your school allows), then start a new project. "
-              "Headphones are best. If your version asks, start from an empty project rather than a template."),
-             ("Tempo and metronome", "In the Studio on the web, open the arrow beside the Metronome icon in the transport bar to find the metronome and tempo settings, and enter 96 BPM in the tempo box, if your version has it. "
-              "On a phone the same settings are under the Studio’s Settings icon. BandLab may limit the tempo range, so check the range in your version; 96 BPM is well inside any usual range."),
-             ("Add a Drum Machine track", "Choose Add Track, then Drum Machine. BandLab offers many drum kits: pick one with a clear kick, a snare and a closed hi-hat, and use the same kit for A and B so the one change is easy to hear. "
-              "A kit may come with two ready-made patterns saved as A and B. This unit starts from nothing, so clear every lit box before students draw (if your version lets you), or draw in an empty letter, and do not use the ready-made patterns."),
-             ("The pattern grid", "Pick a pattern with the A to H selector, then click empty boxes in the grid to switch hits on. Each row is a drum sound and the columns are steps in time. "
-              "Click a lit box again to switch it off, if your version works that way. Before you teach, count the boxes in one bar and write the number on page " + str(pg("setup")) + "."),
-             ("Pattern length and swing", "A pattern can be 1, 2 or 4 bars long (the Length setting). This project uses 1-bar patterns. The Swing slider adds groove and applies to every pattern in that Drum Machine, "
-              "so leave it at zero while students match the grids, and offer it as an extra afterwards."),
-             ("Put the pattern on the track", "Choose Add, or drag the pattern onto the track, to place it. Then make it four bars long by repeating it: copy the region, or stretch it if your version lets you. "
-              "Use the ruler to check that A covers bars 1 to 8, B bars 9 to 12 and A bars 13 to 16."),
-             ("Volume and pan", "Each track has controls for volume and pan: in the track header or the mixer, depending on your version. Drag volume down before up and keep the kick and snare strong and the hi-hat softer. "
-              "Volume and pan changes over time (automation) are optional: the Automation button above the track headers, or the A key, if your version has it."),
+              "Headphones are best."),
+             ("Tempo and metronome", "In the Studio on the web, open the arrow beside the Metronome icon in the transport bar to find the metronome and tempo settings, and enter 120 BPM in the tempo box, if your version has it. "
+              "On a phone the same settings are under the Studio’s Settings icon. BandLab may limit the tempo range, so check that your version accepts 120 BPM."),
+             ("Add loops", "BandLab has a library of loops (called BandLab Sounds, with Loop Packs, in its help pages). In a project, open the loop library, if your version has it (for example BandLab Sounds or Browse Loops; the button’s name and place vary by version), and browse the Loop Packs, then add the loop you want; "
+              "on the web you can also drag or double-click a loop from the BandLab Sounds library into the Studio, if your version has it. On a phone, look for Browse Loops. Pick a few short loops that fit together."),
+             ("Or build your own beat", "Choose Add Track, then Drum Machine, pick a kit, then pick a pattern with the A to H selector and click boxes in the grid to switch hits on. "
+              "A kit may come with ready-made patterns; students can use them, change them or draw their own. A Drum Machine is one layer of the song, not the whole project."),
+             ("Name your tracks", "Use the three-dot menu beside each track in the track list (or in Mix View on a phone) and choose Rename, if your version has it. Names such as Drums, Bass, Chords and Lead make the plan easy to follow."),
+             ("Place and repeat regions", "Select a region, right-click and choose Copy (or press Ctrl or Cmd with C on the web), then paste it at a later bar. Or, on the web, drag the Loop control at the top right of a region to the right to repeat it, if your version has it. "
+              "Use the ruler to check where each region starts: bar 1 is the start of the project."),
+             ("Slice and label sections", "Move the playhead to where a section starts, right-click the region and choose Slice (on the web the S key does the same), if your version has it; on a phone tap the region and choose Slice. "
+              "To name a region, right-click it and choose Rename Region, or click its name (BandLab’s web Studio only). Name the regions on the track that plays all the way through. "
+              "If your version cannot rename regions, write the section names on the printed form map instead."),
+             ("Volume and pan", "Each track has a volume fader and a pan knob: in the track header or in Mix View, depending on your version. Drag volume down before up and keep the main layer in each section strongest. "
+              "Volume and pan changes over time (automation) are optional: the Automation button above the track headers, or the A key on the web, if your version has it."),
              ("Save and export a mixdown", "Check the project has saved to your BandLab account before closing the tab. For an audio file, use the project menu at the top left of the Studio, then Download, then Mixdown As, and pick a format from the list "
-              "(the formats vary, so tell students which one to choose). BandLab exports the whole project, not a section, so keep everything within bars 1 to 16."),
-             ("Loops and sounds (optional)", "BandLab also has a library of loops and sounds, if your version has it. This project uses no loops, so the beat starts from nothing; "
-              "if students ask what a loop is, play one from the library and compare it with a pattern they drew.")]
+              "(the formats vary, so tell students which one to choose). Keep everything within bars 1 to 32 and check the length of the file you get.")]
 PRESENT_CHECK = [f"Files named {FILE_NAME}; the exported mixdown handed in",
                  "Reflection page done (page @REFLECT)", "Three questions for classmates written",
                  "Rubric self-score done (page @RUBRIC)"]
-VOCAB_PROMPT = "Where it shows up in my beat:"
+VOCAB_PROMPT = "Where it shows up in my song:"
 TN1_EXTRA = (
     '<div class="box acc-b" style="margin-top:4pt"><span class="k">Where this kit helps with each struggle</span><ul style="margin:0">'
-    '<li style="font-size:12.4pt;margin-bottom:4pt">Hits on the wrong steps: the kit page (page @KIT) and the key on the beat page (page @BEAT) show every step with its count.</li>'
-    '<li style="font-size:12.4pt;margin-bottom:4pt">A grid that is not 16 boxes: the setup page (page @SETUP) has a box to write your own count.</li>'
-    '<li style="font-size:12.4pt;margin-bottom:4pt">A B groove that changes too much: the groove page (page @GROOVE) has a circle-the-change box.</li>'
-    '<li style="font-size:12.4pt;margin-bottom:0">The wrong length: the form page (page @FORM) gives every section’s start time.</li></ul></div>')
+    '<li style="font-size:12.4pt;margin-bottom:4pt">Sections that sound alike: the plan page (page @GROOVE) has a layer plan for every section.</li>'
+    '<li style="font-size:12.4pt;margin-bottom:4pt">Bars that do not add up: the plan page has a bars column and a total to check, and the model form is on page @KIT.</li>'
+    '<li style="font-size:12.4pt;margin-bottom:4pt">Labels in the wrong place: the bars page (page @BEAT) gives every start time.</li>'
+    '<li style="font-size:12.4pt;margin-bottom:0">The wrong length: the build page (page @FORM) has the export checklist.</li></ul></div>')
 TN1_SIZE = 12.6
 PROJ_SIZE = 11.9
 VOCAB_GAP = 5
-LOGIC_SIZE = 9.6
+LOGIC_SIZE = 8.9
 PROJ1_EXTRA = ""
 RUBRIC_EXTRA = ""
 
 # ================================================================ the worked example: an invented plan
-EX_WEAK = "I will make a really fast beat with lots of sounds. I will use a beat I know from a video and add a bunch of drums."
-EX_STRONG = (f"My beat is at 96 BPM, so a beat is 0.625 seconds, a step is 0.15625 seconds and a bar is 2.5 seconds. "
-             f"My A groove starts from the Backbeat: the kick is on steps 1, 9 and 11, the snare on 5 and 13, and the hi-hat on every odd step and on step 16. "
-             f"My B groove changes one thing: the hi-hat plays on all 16 steps. The form is A A B A, four bars each, so B starts at 20 seconds and the 16 bars last 40 seconds. "
-             f"I will keep the kick and snare louder than the hi-hat and pan the hi-hat a little to the right.")
-EX_QUESTIONS = ["Which section did you like best, and why?",
-                "Could you hear the one change in the B section?",
-                "Did the beat feel finished when A came back?"]
-EX_NOTE = ("A keeps the snare steps and most of the starter, so the groove stays familiar, and B changes only the hi-hat, so a listener can hear exactly what is different")
+EX_WEAK = "I will make a really long song with lots of parts. I will copy the parts of a song I like, put loops on top and make it as loud as I can."
+EX_STRONG = ("My song is at 120 BPM, so a beat is 0.5 seconds and a bar is 2 seconds. My form has ten sections in 32 bars: intro 2, verse 4, pre-chorus 2, chorus 4, verse 4, pre-chorus 2, chorus 4, bridge 4, chorus 4 and outro 2. "
+             "The first chorus starts at bar 9, which is 16 seconds, and the bridge starts at bar 23, which is 44 seconds. I have four layers: chords, bass, drums and a lead. "
+             "The chords play the whole way through, so I name the regions on the chords track with the section names. The verse adds the bass, the pre-chorus adds the drums, the chorus adds the lead, "
+             "the bridge drops the bass and drums, and the outro is the chords alone. I will keep the chorus layers balanced and pan the lead a little to the right.")
+EX_QUESTIONS = ["Could you hear the build into each chorus?",
+                "How did the bridge differ from the chorus?",
+                "Did the ending feel finished?"]
+EX_NOTE = ("the chords never stop, so the song holds together, and each new layer arrives at the start of a section, so a listener hears exactly where the parts begin")
 
 
 # ================================================================ drawings (all in code; labels logged for the fit check)
-HAT_TINT = "#9ED3D8"       # a light tint of the accent for the hi-hat cells
-GL = 200                   # width of the row-label column in the grids
-
-
-def _rows(pat):
-    _, k, s, h = pat if len(pat) == 4 else ("", *pat)
-    return [("KICK", k, "kick", ACCENT), ("SNARE", s, "snare", "#000"), ("HI-HAT", h, "hat", HAT_TINT)]
-
-
-def _cells(out, x0, y, cw, rh, rows):
-    for r, (ln, steps, cls, fill) in enumerate(rows):
-        yy = y + r * rh
-        out.append(D.t_(x0 - 16, yy + rh * 0.66, ln, 28, 700, anchor="end"))
-        D.lab(name_of.get("n", "grid") + " lanes", "HI-HAT", 28, x0 - 24)
-        for t in range(BAR_STEPS):
-            x = x0 + t * cw
-            out.append(f'<rect x="{x:.1f}" y="{yy}" width="{cw:.1f}" height="{rh}" fill="{"#EDEDED" if (t // 4) % 2 == 0 else "#fff"}" stroke="#000" stroke-width="{3 if t % 4 == 0 else .9}"/>')
-            if t + 1 in steps:
-                out.append(f'<rect class="{cls}" x="{x + 7:.1f}" y="{yy + 8}" width="{cw - 14:.1f}" height="{rh - 16}" rx="8" fill="{fill}" stroke="#000" stroke-width="3"/>')
-    out.append(f'<rect x="{x0}" y="{y}" width="{cw * BAR_STEPS:.1f}" height="{3 * rh}" fill="none" stroke="#000" stroke-width="4"/>')
-
-
-name_of = {}
-
-
-def _header(out, name, W, top=0):
-    gw = W - GL - 10
-    cw = gw / BAR_STEPS
-    for beat in range(BEATS_BAR):
-        out.append(D.t_(GL + (beat * 4 + 2) * cw, top + 26, f"beat {beat + 1}", 26, 700))
-        D.lab(name + " beats", "beat 4", 26, 4 * cw - 20)
-    for t in range(BAR_STEPS):
-        out.append(D.t_(GL + (t + .5) * cw, top + 58, str(t + 1), 22, 600, fill_="#555"))
-    return cw, gw
-
-
-def _counts(out, cw, y, big=True):
-    for t in range(BAR_STEPS):
-        out.append(D.t_(GL + (t + .5) * cw, y, COUNTS16[t], 28 if (t % 4 == 0 and big) else 24, 700 if t % 4 == 0 else 500, fill_="#000" if t % 4 == 0 else "#666"))
-
-
-def beat_body(name="beat", W=1500, pat=None):
-    """One bar on 16 steps: three rows (kick, snare, hi-hat), the step numbers above and the count (1 e & a) below."""
-    pat = pat or STARTER
-    name_of["n"] = name
-    out = []
-    cw, gw = _header(out, name, W)
-    top, rh = 74, 64
-    _cells(out, GL, top, cw, rh, _rows(pat))
-    yb = top + 3 * rh
-    _counts(out, cw, yb + 36)
-    cap = f"{pat[0]} · {len(pat[1]) + len(pat[2]) + len(pat[3])} hits in a bar: {len(pat[1])} kick{'s' if len(pat[1]) > 1 else ''}, {len(pat[2])} snare{'s' if len(pat[2]) > 1 else ''} and {len(pat[3])} hi-hats"
-    out.append(D.t_(GL + gw / 2, yb + 84, cap, 26, 600, "Source Sans 3"))
-    D.lab(name + " cap", cap, 26, gw)
-    return padded("".join(out), W, yb + 98, 16)
-
-
-def grids_body(name, items, W=1500, counts=True):
-    """Several one-bar grids stacked under one header: items is a list of (title, (kick, snare, hat))."""
-    name_of["n"] = name
-    out = []
-    cw, gw = _header(out, name, W)
-    rh = 42
-    y = 76
-    for title, pat in items:
-        out.append(D.t_(GL, y + 22, title, 28, 700, anchor="start"))
-        D.lab(name + " title", title, 28, gw)
-        _cells(out, GL, y + 34, cw, rh, _rows(pat))
-        y += 34 + 3 * rh
-        if counts:
-            _counts(out, cw, y + 28, big=False)
-            y += 44
-        y += 22
-    return padded("".join(out), W, y - 10, 16)
-
-
-def patterns_body(name="patterns", W=1500):
-    return grids_body(name, [(f"{n}  ·  {len(k) + len(s) + len(h)} hits", (k, s, h)) for n, k, s, h in LISTENING], W)
-
-
-def example_body(name="example", W=1500):
-    ha, hb = sum(len(x) for x in EX_A), sum(len(x) for x in EX_B)
-    return grids_body(name, [(f"My A groove  ·  {ha} hits", EX_A), (f"My B groove (the hi-hat plays every step)  ·  {hb} hits", EX_B)], W)
+GL = 170                   # width of the row-label column in the maps
+BLOCK_FILL = {"I": GREY, "V": "#000", "P": TINT, "C": ACCENT, "B": "#fff", "O": GREY}
+BLOCK_INK = {"I": "#000", "V": "#fff", "P": "#000", "C": "#fff", "B": "#000", "O": "#000"}
 
 
 def form_body(W=1600, name="form"):
-    """The form map: four 4-bar sections A A B A, the 16 bars numbered, and the start time of each section in seconds."""
+    """The model form map: ten blocks (one letter and the bar count), the 32 bars numbered, the start time of every section, and a legend."""
     out = []
-    gl = 170
-    gw = W - gl - 12
+    gw = W - GL - 12
     bw = gw / TOTAL_BARS
     y1, y2, y3 = 10, 108, 168
-    for nm, a, z, job in SECTIONS:
-        x = gl + (a - 1) * bw
-        w = (z - a + 1) * bw
-        fill = ACCENT if nm == "A" else "#000"
-        out.append(f'<rect class="sec" x="{x + 2:.1f}" y="{y1}" width="{w - 4:.1f}" height="84" rx="10" fill="{fill}" stroke="#000" stroke-width="3"/>')
-        out.append(D.t_(x + w / 2, y1 + 40, nm, 44, 700, fill_="#fff"))
-        out.append(D.t_(x + w / 2, y1 + 70, job, 24, 500, "Source Sans 3", fill_="#fff"))
-        D.lab(name + " jobs", job, 24, w - 24)
+    for nm, lt, a, z, n in SECTIONS:
+        x = GL + (a - 1) * bw
+        w = n * bw
+        out.append(f'<rect class="sec" x="{x + 2:.1f}" y="{y1}" width="{w - 4:.1f}" height="84" rx="10" fill="{BLOCK_FILL[lt]}" stroke="#000" stroke-width="3"/>')
+        out.append(D.t_(x + w / 2, y1 + 44, lt, 44, 700, fill_=BLOCK_INK[lt]))
+        out.append(D.t_(x + w / 2, y1 + 72, str(n), 26, 600, "Source Sans 3", fill_=BLOCK_INK[lt]))
+        D.lab(name + " blocks", lt, 44, w - 24)
     for b in range(1, TOTAL_BARS + 1):
-        x = gl + (b - 1) * bw
-        out.append(f'<rect class="bar" x="{x:.1f}" y="{y2}" width="{bw:.1f}" height="44" fill="{"#EDEDED" if ((b - 1) // 4) % 2 == 0 else "#fff"}" stroke="#000" stroke-width="{3 if (b - 1) % 4 == 0 else .9}"/>')
-        out.append(D.t_(x + bw / 2, y2 + 31, str(b), 26, 700))
-    out.append(f'<rect x="{gl}" y="{y2}" width="{gw:.1f}" height="44" fill="none" stroke="#000" stroke-width="4"/>')
-    for i, (lbl, yy) in enumerate((("FORM", y1 + 52), ("BAR", y2 + 31), ("TIME", y3 + 20))):
-        out.append(D.t_(gl - 16, yy, lbl, 28, 700, anchor="end"))
-        D.lab(name + " lanes", "FORM", 28, gl - 24)
-    for k in range(5):
-        x = gl + k * 4 * bw
-        anchor = "start" if k == 0 else ("end" if k == 4 else "middle")
-        s = f"{fmt(bar_start(4 * k + 1))} s"
+        x = GL + (b - 1) * bw
+        out.append(f'<rect class="bar" x="{x:.1f}" y="{y2}" width="{bw:.1f}" height="44" fill="{"#EDEDED" if ((b - 1) // 2) % 2 == 0 else "#fff"}" stroke="#000" stroke-width="{3 if b in (s[2] for s in SECTIONS) else .9}"/>')
+        out.append(D.t_(x + bw / 2, y2 + 31, str(b), 22, 700))
+    out.append(f'<rect x="{GL}" y="{y2}" width="{gw:.1f}" height="44" fill="none" stroke="#000" stroke-width="4"/>')
+    for lbl, yy in (("FORM", y1 + 52), ("BAR", y2 + 31), ("TIME", y3 + 20)):
+        out.append(D.t_(GL - 16, yy, lbl, 28, 700, anchor="end"))
+        D.lab(name + " lanes", "FORM", 28, GL - 24)
+    marks = [s[2] for s in SECTIONS] + [TOTAL_BARS + 1]
+    for k, b in enumerate(marks):
+        x = GL + (b - 1) * bw
+        anchor = "start" if k == 0 else ("end" if k == len(marks) - 1 else "middle")
+        s = f"{fmt(bar_start(b))} s"
         out.append(f'<line x1="{x:.1f}" y1="{y2 + 44}" x2="{x:.1f}" y2="{y3 - 6}" stroke="#000" stroke-width="3"/>')
-        out.append(D.t_(x, y3 + 22, s, 28, 700, anchor=anchor))
-        D.lab(name + " times", s, 28, 4 * bw - 20)
-    cap = f"16 bars = 64 beats = 16 × 2.5 s = 40 s at 96 BPM"
-    out.append(D.t_(gl + gw / 2, y3 + 78, cap, 26, 600, "Source Sans 3"))
+        out.append(D.t_(x, y3 + 22, s, 26, 700, anchor=anchor))
+    # legend: the six letters with their names
+    ly = y3 + 70
+    lx = GL
+    step = gw / 6
+    for i, lt in enumerate("IVPCBO"):
+        x = lx + i * step
+        out.append(f'<rect class="key" x="{x:.1f}" y="{ly}" width="34" height="34" rx="6" fill="{BLOCK_FILL[lt]}" stroke="#000" stroke-width="3"/>')
+        out.append(D.t_(x + 17, ly + 26, lt, 24, 700, fill_=BLOCK_INK[lt]))
+        out.append(D.t_(x + 46, ly + 26, LETTER_NAME[lt], 26, 600, "Source Sans 3", anchor="start"))
+        D.lab(name + " legend", LETTER_NAME[lt], 26, step - 58)
+    cap = "The number in each block is its bars. 32 bars = 128 beats = 32 × 2 s = 64 s at 120 BPM"
+    out.append(D.t_(GL + gw / 2, ly + 78, cap, 26, 600, "Source Sans 3"))
     D.lab(name + " cap", cap, 26, gw)
-    return padded("".join(out), W, y3 + 92, 14)
+    return padded("".join(out), W, ly + 92, 14)
+
+
+def layers_body(W=1600, name="layers"):
+    """The worked example's layer map: four layer rows over the 32 bars, the section letters above and the layer count of each section below."""
+    out = []
+    gw = W - GL - 12
+    bw = gw / TOTAL_BARS
+    rh = 54
+    top = 70
+    for nm, lt, a, z, n in SECTIONS:
+        x = GL + (a - 1) * bw
+        w = n * bw
+        out.append(f'<rect x="{x + 2:.1f}" y="6" width="{w - 4:.1f}" height="50" rx="8" fill="{BLOCK_FILL[lt]}" stroke="#000" stroke-width="3"/>')
+        out.append(D.t_(x + w / 2, 42, lt, 36, 700, fill_=BLOCK_INK[lt]))
+    for r, (tk, tn) in enumerate(TRACKS):
+        yy = top + r * rh
+        out.append(D.t_(GL - 16, yy + rh * 0.66, tn, 26, 700, anchor="end"))
+        D.lab(name + " lanes", "CHORDS", 26, GL - 24)
+        for b in range(TOTAL_BARS):
+            x = GL + b * bw
+            out.append(f'<rect x="{x:.1f}" y="{yy}" width="{bw:.1f}" height="{rh}" fill="{"#EDEDED" if (b // 2) % 2 == 0 else "#fff"}" stroke="#000" stroke-width=".9"/>')
+        for i, (nm, lt, a, z, n) in enumerate(SECTIONS):
+            if tk in EX_LAYERS[i]:
+                x = GL + (a - 1) * bw
+                out.append(f'<rect class="lay" x="{x + 3:.1f}" y="{yy + 7}" width="{n * bw - 6:.1f}" height="{rh - 14}" rx="8" fill="{ACCENT if tk == "L" else (TINT if tk == "D" else "#555")}" stroke="#000" stroke-width="3"/>')
+    yb = top + 4 * rh
+    out.append(f'<rect x="{GL}" y="{top}" width="{gw:.1f}" height="{4 * rh}" fill="none" stroke="#000" stroke-width="4"/>')
+    out.append(D.t_(GL - 16, yb + 34, "LAYERS", 26, 700, anchor="end"))
+    for i, (nm, lt, a, z, n) in enumerate(SECTIONS):
+        x = GL + (a - 1) * bw + n * bw / 2
+        out.append(D.t_(x, yb + 38, str(layers_of(i)), 34, 700))
+    cap = "Layers playing in each section: 1, 2, 3, 4, 2, 3, 4, 2, 4, 1. The chords never stop"
+    out.append(D.t_(GL + gw / 2, yb + 92, cap, 26, 600, "Source Sans 3"))
+    D.lab(name + " cap", cap, 26, gw)
+    return padded("".join(out), W, yb + 106, 14)
 
 
 def hero_body():
-    """The hero: a drum-pad panel drawn in code, four rows of eight pads with beat dots above (no text, no instruments)."""
+    """The hero: the model form drawn as blocks over layered rows (no text, no instruments)."""
     W, H = 760, 520
     out = [f'<rect x="3" y="3" width="{W - 6}" height="{H - 6}" rx="40" fill="#fff" stroke="#000" stroke-width="8"/>']
-    for i in range(4):
-        out.append(f'<circle cx="{150 + i * 153.3:.1f}" cy="62" r="17" fill="{ACCENT if i == 0 else "#fff"}" stroke="#000" stroke-width="5"/>')
-    pad, gap = 70, 16
-    x0, y0 = (W - (8 * pad + 7 * gap)) / 2, 118
-    rows = [([0, 4], ACCENT), ([2, 6], "#000"), ([0, 2, 4, 6], HAT_TINT), ([3, 7], "#fff")]
-    for r, (on, fill) in enumerate(rows):
-        for c in range(8):
-            x, y = x0 + c * (pad + gap), y0 + r * (pad + gap)
-            if c in on:
-                out.append(f'<rect x="{x:.1f}" y="{y:.1f}" width="{pad}" height="{pad}" rx="14" fill="{fill}" stroke="#000" stroke-width="5"/>')
-            else:
-                out.append(f'<rect x="{x:.1f}" y="{y:.1f}" width="{pad}" height="{pad}" rx="14" fill="#F1F1F1" stroke="#000" stroke-width="2.5"/>')
+    gx, gw = 52, W - 104
+    bw = gw / TOTAL_BARS
+    for nm, lt, a, z, n in SECTIONS:
+        x = gx + (a - 1) * bw
+        out.append(f'<rect x="{x + 2:.1f}" y="62" width="{n * bw - 4:.1f}" height="92" rx="9" fill="{BLOCK_FILL[lt]}" stroke="#000" stroke-width="5"/>')
+    for r, (tk, tn) in enumerate(TRACKS):
+        yy = 190 + r * 70
+        out.append(f'<rect x="{gx}" y="{yy}" width="{gw}" height="52" rx="10" fill="#F1F1F1" stroke="#000" stroke-width="2.5"/>')
+        for i, (nm, lt, a, z, n) in enumerate(SECTIONS):
+            if tk in EX_LAYERS[i]:
+                x = gx + (a - 1) * bw
+                out.append(f'<rect x="{x + 3:.1f}" y="{yy + 6}" width="{n * bw - 6:.1f}" height="40" rx="8" fill="{ACCENT if tk == "L" else (TINT if tk == "D" else "#555")}" stroke="#000" stroke-width="4"/>')
     return padded("".join(out), W, H, 12)
 
 
-DRAWINGS = {"hero": hero_body, "beat": lambda: beat_body("beat deck", 1500), "patterns": lambda: patterns_body("patterns deck", 1500), "form": lambda: form_body(1600, "form deck")}
-DRAWING_PX = {"hero": 1300, "beat": 2000, "patterns": 2000, "form": 2000}
-SIDE = {"beat": ["Backbeat: 12 hits in a bar", "Kick on 1 and 9, snare on 5 and 13"],
-        "form": ["16 bars at 96 BPM last 40 seconds", "Sections start at 0, 10, 20 and 30 seconds"]}
+DRAWINGS = {"hero": hero_body, "form": lambda: form_body(1600, "form deck"), "layers": lambda: layers_body(1600, "layers deck")}
+DRAWING_PX = {"hero": 1300, "form": 2000, "layers": 2000}
+SIDE = {"form": ["32 bars at 120 BPM last 64 seconds", "First chorus: bar 9, at 16 seconds"],
+        "layers": ["The verse has 2 layers, the chorus 4", "The chords play all 32 bars"]}
 # extra drawings used on pages only, rendered alone on a transparent ground by --check as well
-PAGE_DRAWINGS = {"kit-page": lambda: beat_body("kit page", 1500), "beat-page": lambda: patterns_body("beat page", 1500),
-                 "form-page": lambda: form_body(1600, "form page"), "ex-page": lambda: example_body("ex page", 1500)}
+PAGE_DRAWINGS = {"kit-page": lambda: form_body(1600, "kit page"), "ex-page": lambda: layers_body(1600, "ex page")}
 
 
 def label_extras():
@@ -465,68 +422,67 @@ def fig(drawing, pct=100, mb=3):
 
 # ================================================================ intro deck: (class, kind, title, body, speaker notes)
 SLIDES = [
-    (1, "title", "Beat From Nothing", "Drum programming in BandLab",
-     "Class 1, the first minute. No audio is included in this deck. Open with the idea: you will build a beat from nothing in BandLab, a music program that runs in a web browser, with no loops and no ready-made grooves. "
-     "By the end you will have a 16-bar beat in the form A A B A, and you will have mixed it and played it for the class. Nobody needs to read music. "
+    (1, "title", "Song Structure", "A song form unit in BandLab",
+     "Class 1, the first minute. No audio is included in this deck. Open with the idea: songs are built from parts, and you will plan a song form and build it in BandLab, a music program that runs in a web browser. "
+     "By the end you will have a 32-bar song in the form you planned, with every section labeled on the timeline, and you will have mixed it and played it for the class. Nobody needs to read music. "
      "BandLab is named only to describe the program this project needs; check each step in your own Studio before class."),
-    (1, "listen", "Count the beat", "Think, then share|Teacher: play your prepared pattern A twice, or clap it. No recording is played.|"
-     "How many beats are in one bar?|Where do you hear the snare?|What one thing would you change?",
-     "Before class, build the Backbeat in pattern A of a Drum Machine track (the steps are on the kit page and the starter pattern is on slide 6) and play it at 96 BPM. Ask the three questions. "
-     "Students will say four beats, that the snare is on 2 and 4, and suggest adding or removing something; write their words on the board. "
-     "By the end of Class 1 they will say the same things with the count, 1 e & a, and with step numbers on a grid."),
-    (1, "bullets", "What is Beat From Nothing?", "Program a beat on a 16-step grid in BandLab|Make an A groove and a B groove with one change|Arrange A A B A: 16 bars, 40 seconds|Mix, export, present and reflect",
-     "The project in four lines. Every student programs a one-bar beat in BandLab's Drum Machine, makes it their own as an A groove, makes a B groove by changing exactly one thing, arranges A A B A over 16 bars at 96 BPM, which lasts 40 seconds, "
-     "balances the sounds with volume and pan, and exports a mixdown. Then they play it for the class and reflect. No audio ships with this resource: students make every sound, and no loops or ready-made grooves are used."),
+    (1, "listen", "Where does it change?", "Think, then share|Teacher: play about a minute of a song you choose. No recording is included.|"
+     "Where did the music change?|Which part felt the biggest?|What would you call each part?",
+     "Before class, pick a song your school allows, in four beats to a bar, and cue about a minute. Play it and ask the three questions. "
+     "Students will say it got louder, the singing changed, or the drums came in; write their words on the board. "
+     "By the end of Class 1 they will use the six names of a form map and count how many bars each part lasts."),
+    (1, "bullets", "What is Song Structure?", "Learn the parts of a pop song form|Plan a 32-bar form with layers|Build and arrange it in BandLab|Label every section, mix, export and present",
+     "The project in four lines. Every student learns the parts of a song form, plans a form of exactly 32 bars at 120 BPM, which lasts 64 seconds, and a layer plan that builds into each chorus, "
+     "builds loops or their own beat in BandLab, arranges them over the 32 bars, labels every section on the timeline, mixes, exports a mixdown, and plays it for the class. "
+     "No audio ships with this resource: students make every sound with BandLab's own loops or their own beat."),
     (1, "days", "Four classes", "",
-     "The shape of the unit. Class 1: learn the kit and the grid, hear three patterns and build the starter pattern. Class 2: practice patterns, then plan and build your A groove. "
-     "Class 3: make the B groove, arrange A A B A, mix and export. Class 4: present, give feedback and reflect. The badge on this slide reads Classes 1 to 4 because it covers all four. "
+     "The shape of the unit. Class 1: learn the parts of a song, map one by ear and work out bars and seconds. Class 2: plan the 32-bar form and the layers, then start building. "
+     "Class 3: arrange, label, mix and export. Class 4: present, give feedback and reflect. The badge on this slide reads Classes 1 to 4 because it covers all four. "
      "With three periods, present in the last 15 minutes of Class 3; with two, see the pacing page. Hand out the kit and listen pages now."),
-    (1, "bullets", "The parts of a beat", "Kick: low and deep, it keeps the pulse|Snare: sharp, often on beats 2 and 4|Hi-hat: short and ticking, it fills the small steps|Together they make a groove",
-     f"Class 1. Name the three sounds and say what each does. The kick is the low, deep drum that keeps the pulse, the snare is the sharp, cracking drum that often marks beats 2 and 4, and the hi-hat is the short, ticking sound that fills in the small steps. "
-     f"Play each alone from your Drum Machine track if you can, then together. Ask where in a bar each one tends to fall. The kit page is page {pg('kit')}."),
-    (1, "pic", "A bar on sixteen steps", "beat",
-     f"Class 1. A bar of 4/4 has 16 steps, four to a beat, counted 1 e & a, 2 e & a, 3 e & a, 4 e & a. In the Backbeat the kick is on steps 1 and 9, which are beats 1 and 3, and the snare is on steps 5 and 13, which are beats 2 and 4. "
-     f"The hi-hat is on every odd step, the eighth notes: eight hits. That is 2 + 2 + 8 = 12 hits in the bar. Each box is one sixteenth note. Count the boxes in your own Drum Machine first, because the pages assume 16 in a bar. The kit page is page {pg('kit')}."),
-    (1, "bullets", "Bars, beats and seconds", "At 96 BPM a beat lasts 0.625 seconds|A bar of 4 beats lasts 2.5 seconds|A step lasts 0.15625 seconds, about 156 milliseconds|16 bars last 40 seconds",
-     f"Class 1. Beats per minute, BPM, says how many beats fit in 60 seconds, so one beat lasts 60 divided by the BPM: 0.625 seconds at 96 BPM. A bar of four beats lasts 240 divided by the BPM, 2.5 seconds. "
-     f"A step is a quarter of a beat, 0.15625 seconds or 156.25 milliseconds. Sixteen bars last 16 times 2.5, 40 seconds, and each four-bar section lasts 10 seconds. "
-     f"Ask what 16 bars would last at 120 BPM: 32 seconds. The table is on page {pg('beat')}."),
-    (1, "steps", "Build the Backbeat in BandLab", "Open the Studio, start a new project, set the tempo to 96 BPM|Choose Add Track, then Drum Machine; pick a kit and clear any ready-made hits|In pattern A click the kick on steps 1 and 9, the snare on 5 and 13|Click the hi-hat on every odd step: 1, 3, 5 up to 15|Add the pattern to the track, press play and count along",
-     f"Class 1. Demonstrate on the projector, using the names on BandLab's own help pages: in the Studio, Add Track, then Drum Machine. A kit may come with two ready-made patterns saved as A and B; clear them, because this unit starts from nothing. Pick a pattern with the A to H selector and click empty boxes in the grid to draw it; "
-     f"use Add or drag the pattern onto the track. The tempo and metronome settings are behind the arrow beside the Metronome icon on the web. Where your version differs, say what it does instead. "
-     f"Remind students to count the boxes first and to leave the Swing slider at zero. The quick reference is page {pg('logicref')}."),
-    (2, "pic", "Three patterns to know", "patterns",
-     f"Class 2. The key to the three listening patterns from Class 1. Four on the floor puts the kick on every beat, steps 1, 5, 9 and 13, with the snare on 5 and 13 and the hi-hat on the off-beats, steps 3, 7, 11 and 15: 10 hits. "
-     f"Syncopated kick has the kick on steps 1, 3 and 11, so one lands on the 'and' of beat 1 and one on the 'and' of beat 3, with the snare on 5 and 13 and the hi-hat on every odd step: 13 hits. "
-     f"Half-time moves the snare to step 9, beat 3, with the kick on step 1 and the hi-hat on every odd step: 10 hits. Students build them in their own Drum Machine tracks. The beat page is page {pg('beat')}."),
-    (2, "bullets", "Make it yours", "Start from the Backbeat and change at least two steps|Keep a kick, a snare and a hi-hat|Plan it on the groove page before you click|A loop is a short pattern that repeats",
-     f"Class 2. The A groove is the student's own: they change at least two steps of the Backbeat and keep all three drums. Planning on paper first stops random clicking. "
-     f"A loop is a short pattern that repeats again and again; in this project students make their own, and no loops from a library are used. Walk the room with one question: which step did you change, and what did it do to the feel? The groove page is page {pg('groove')}."),
-    (2, "steps", "Build your A groove", "Plan your A groove on the grid on the groove page|Click it into pattern A of your Drum Machine track|Listen to it with the metronome and fix any step that sounds wrong|Copy A into pattern B, or draw it again there|Check that your project has saved",
-     f"Class 2. Students work from the plan they wrote on page {pg('groove')}. They draw the A groove in pattern A, listen on a loop, and correct any step that sounds wrong by checking its count. "
-     f"Copying the finished A groove into pattern B (draw the same boxes again if your version has no copy) gives them a starting point for Class 3. Remind everyone to check that the project has saved to their account before they close the tab. "
+    (1, "bullets", "The parts of a song", "Intro and outro: the start and the ending|Verse: the steady part that sets the scene|Pre-chorus: a short build toward the chorus|Chorus: the biggest, most repeated part|Bridge: a change before the last chorus",
+     f"Class 1. Name the six parts and say what each does. The intro sets the mood and the tempo, the verse is the steady part that sets the scene, the pre-chorus is a short build that leans toward the chorus, "
+     f"the chorus is the main idea and usually the biggest part, the bridge is a late change that gives contrast, and the outro winds the song down. Songs differ, so treat these as common patterns, not rules. "
+     f"Ask which parts the class heard in the opening song. The kit page is page {pg('kit')}."),
+    (1, "pic", "A 32-bar form map", "form",
+     f"Class 1. The model form: intro 2 bars, verse 4, pre-chorus 2, chorus 4, verse 4, pre-chorus 2, chorus 4, bridge 4, chorus 4, outro 2. That adds up to 32 bars. At 120 BPM a bar lasts 2 seconds, so the sections start at "
+     f"0, 4, 12, 16, 24, 32, 36, 44, 52 and 60 seconds, and the song ends at 64 seconds. The first chorus starts at bar 9. Students may choose other lengths for their own song if the bars add up to 32. The kit page is page {pg('kit')}."),
+    (1, "bullets", "Bars and seconds", "At 120 BPM a beat lasts 0.5 seconds|A bar of 4 beats lasts 2 seconds|8 bars last 16 seconds|32 bars last 64 seconds",
+     f"Class 1. Beats per minute, BPM, says how many beats fit in 60 seconds, so one beat lasts 60 divided by the BPM: 0.5 seconds at 120 BPM. A bar of four beats lasts 240 divided by the BPM, 2 seconds. "
+     f"Thirty-two bars last 32 times 2, 64 seconds. Ask what 32 bars would last at 100 BPM: 76.8 seconds. The table is on page {pg('beat')}. Students then map the song from the opening on the listen page, counting bars as they listen."),
+    (2, "bullets", "Layers: build and release", "A layer is one sound that plays in a section|Add a layer to build energy|Take layers away for a break|The chorus should have the most layers",
+     f"Class 2. A layer is one sound or track playing in a section: drums, bass, chords, a lead. Adding a layer builds energy and taking one away releases it. A common plan is a chorus with the most layers and a verse with fewer, "
+     f"so the chorus feels bigger. In the model form the verse has 2 layers and the chorus 4. Ask students to say what they would add for the pre-chorus. The plan page is page {pg('groove')}."),
+    (2, "pic", "The model layer map", "layers",
+     f"Class 2. The layer map for the model form. The chords play all 32 bars, so their regions can carry the section names. The verse adds the bass, the pre-chorus adds the drums, the chorus adds the lead, "
+     f"the bridge drops the bass and the drums, and the outro is the chords alone. The layer counts are 1, 2, 3, 4, 2, 3, 4, 2, 4 and 1. This is one invented plan; students make their own. The plan page is page {pg('groove')}."),
+    (2, "steps", "Plan your form", "List your sections in order, with their bars|Add the bar counts: they must total 32|Work out each start bar and start time in seconds|Plan the layers in every section|Check the rules at the bottom of the plan page",
+     f"Class 2. Students fill in the plan page before they touch BandLab. The rules to check are: the bars add up to 32, all six section types appear, the chorus appears at least twice, "
+     f"the chorus has more layers than the verse, and the outro has fewer layers than the chorus. A start time is (start bar minus 1) times 2 seconds. Walk the room and ask each student where their first chorus starts. The plan page is page {pg('groove')}."),
+    (2, "steps", "Build your sections in BandLab", "Set 120 BPM in the tempo settings, if your version has them|Add loops from the loop library, or draw a Drum Machine beat|Build a few layers that fit: chords, bass, drums, a lead|Rename each track, if your version has it|Listen, then check the project is saved",
+     f"Class 2. Demonstrate on the projector, using the names on BandLab's own help pages. The loop library is called BandLab Sounds, with Loop Packs; in a track area, open the loop library, if your version has it (for example BandLab Sounds or Browse Loops; the button’s name and place vary by version), and on the web you can drag a loop in. "
+     f"Or choose Add Track, then Drum Machine, pick a pattern with the A to H selector and click boxes in the grid. Tracks have a menu with Rename. Where your version differs, say what it does instead. Remind students that a loop here is a short repeating sound, not a finished song. "
      f"The quick reference is page {pg('logicref')}."),
-    (3, "pic", "A A B A: 16 bars", "form",
-     f"Class 3. The form map. The A groove plays in bars 1 to 4 and again in bars 5 to 8, the B groove plays in bars 9 to 12, and A returns in bars 13 to 16. Every bar lasts 2.5 seconds, so the sections start at 0, 10, 20 and 30 seconds and the piece ends at 40 seconds. "
-     f"16 bars is 64 beats. Page {pg('form')} has the map, the times and practice questions."),
-    (3, "steps", "Make B and arrange", "In pattern B change exactly one thing about your A groove|Put pattern A on the track for bars 1 to 8, B for 9 to 12, A for 13 to 16|Check the ruler: bar 9 should start at 20 seconds|Listen to all 16 bars and fix any join between sections|Keep everything inside bars 1 to 16",
-     f"Class 3. Demonstrate the arrangement. The change in B must be exactly one thing: a row switched off, a different sound, one kick moved, or the hi-hat on every step. Placing patterns uses Add or a drag onto the track, then repeating the region until it fills the bars; "
-     f"use the ruler to check the starts. BandLab exports the whole project, not a section, so nothing should sit after bar 16. If your version shows time as well as bars, check that bar 9 starts at 20 seconds. The form page is page {pg('form')}."),
-    (3, "bullets", "Mix: volume and pan", "Turn things down before you turn anything up|Keep the kick and snare strong and the hi-hat softer|Pan the hi-hat a little to one side|Export a mixdown of bars 1 to 16",
-     f"Class 3. A first mixing lesson with two controls. Volume sets how loud each sound is: turn the loud one down before turning the quiet one up, so there is room left. Pan moves a sound left or right. "
-     f"Listen on headphones and on speakers if you can. The export is from the project menu at the top left of the Studio: Download, then Mixdown As, then a format from the list your version offers; use the one you asked for. "
+    (3, "steps", "Arrange the 32 bars", "Place your layers at the bars your plan says|Copy and paste a region, or use its Loop control, if available|Slice a region where a section ends|Keep each layer only where the plan says it plays|Check the ruler: your first chorus should start where the plan says",
+     f"Class 3. Demonstrate the arrangement. Select a region, right-click and choose Copy, then paste it later in the timeline; on the web you can instead drag the Loop control at the top right of a region to repeat it. "
+     f"To end a region at a section start, put the playhead there, right-click and choose Slice (the S key on the web). Use the ruler to check bar numbers. If your version differs, describe what it does. The build page is page {pg('form')}."),
+    (3, "steps", "Label every section", "Name each region on the chords track with its section|Rename Region: right-click it (web), if your version has it|Write the same names on your printed form map|Play the song and check each label against the sound|Fix any section that starts early or late",
+     f"Class 3. The labels are the point of the unit: a listener should see Intro, Verse, Pre-chorus, Chorus, Bridge and Outro on the timeline. In BandLab's web Studio you can rename a region by right-clicking it, or by clicking its name. "
+     f"The phone app may not offer this, so students there write the names on the printed form map instead. Ask each student to play one section start and have the class call out the label. The build page is page {pg('form')}."),
+    (3, "bullets", "Mix: volume and pan", "Turn things down before you turn anything up|Keep the main layer in each section strongest|Pan a layer a little to one side|Export a mixdown of bars 1 to 32",
+     f"Class 3. A first mixing lesson with two controls. Volume sets how loud each track is: turn the loud one down before turning the quiet one up, so there is room left. Pan moves a sound left or right. "
+     f"Listen on headphones. The export is from the project menu at the top left of the Studio: Download, then Mixdown As, then a format from the list your version offers. "
      f"A crunchy or crackly sound means something is too loud: turn it down and export again. The mix checks are on page {pg('form')}."),
-    (3, "check", "What you turn in", "Exported mixdown, 16 bars, about 40 seconds|Your BandLab project saved in your account|Named: Your Name – Beat From Nothing|A and B grooves planned on the groove page|Rubric self-score|Reflection page",
-     "Class 3. The submission checklist, shortened to fit the slide. Show where students hand in the exported file. The file name is Your Name, then Beat From Nothing. Check the length before students export: "
-     "the mixdown should run all 16 bars, which is 40 seconds at 96 BPM, and nothing should sit after bar 16."),
+    (3, "check", "What you turn in", "Exported mixdown, 32 bars, about 64 seconds|Your BandLab project saved in your account|Named: Your Name – Song Structure|Form and layers planned on the plan page|Rubric self-score|Reflection page",
+     "Class 3. The submission checklist, shortened to fit the slide. Show where students hand in the exported file. The file name is Your Name, then Song Structure. Check the length before students export: "
+     "the mixdown should run all 32 bars, which is 64 seconds at 120 BPM, and nothing should sit after bar 32."),
     (3, "rubric", "How it’s scored", "",
      "The rubric: five categories, each scored 1 to 5, for a total out of 25. Students score themselves first; the final grade is the average of their score and yours. "
      "The slide reads the 5 column of each category aloud. Hand out the rubric page so students can self-score before they present."),
-    (4, "bullets", "Presentation day", "Play your beat from the top|Point out the A and B sections|Say what changed in B|Answer at least 2 of each classmate’s questions",
-     "Class 4, presentations. Each student plays the beat and points out the four sections, says the one change they made in B and why, and answers questions. Students write three "
+    (4, "bullets", "Presentation day", "Play your song from the top|Point out each section as it starts|Say how the layers change into the chorus|Answer at least 2 of each classmate’s questions",
+     "Class 4, presentations. Each student plays the song and points out each section as it starts, says how the layers change into the chorus and why, and answers questions. Students write three "
      "questions they want classmates to answer, and answer at least two of each classmate's. Keep each share to two or three minutes; with a large class, share in groups and then pick a few for the whole room."),
-    (4, "closer", "One last thing…", "Start from nothing.|Change one thing.|Bring it back.|Say why you chose it.",
-     "Close with a listening round: play one beat and ask the class where the B section began and what changed. Then return to the opening: the beat started from nothing and now it has a form. "
+    (4, "closer", "One last thing…", "Name the parts.|Plan the layers.|Label the sections.|Say why you chose it.",
+     "Close with a listening round: play one song and ask the class where the chorus began and what layer arrived. Then return to the opening: the song had parts all along, and now you can name and build them. "
      "Ask a few students what they would try next. No audio is included in this resource; the music is the students' own."),
 ]
 SL = {}
@@ -539,46 +495,46 @@ def sl(c):
 
 
 PACING = [
-    {"n": 1, "owner": "Hear the idea, learn the kit and the grid, build the starter pattern and work out the seconds.",
-     "do": f"Slides {sl(1)[0]}–{sl(1)[1]}: think-and-share, the project, the parts of a beat, the grid, seconds and the Backbeat in BandLab. Play your three prepared patterns for the listening page.",
+    {"n": 1, "owner": "Hear the parts of a song, map one by ear and work out bars and seconds.",
+     "do": f"Slides {sl(1)[0]}–{sl(1)[1]}: think-and-share, the project, the parts of a song, the model form and bars and seconds. Play your chosen song for the listening page.",
      "slides": sl(1), "pages": ["kit", "listen", "beat", "proj1", "proj2", "proj3", "vocab"],
-     "deck": "The kit · the grid · seconds"},
-    {"n": 2, "owner": "Practice patterns, then plan and build the A groove.",
-     "do": f"Slides {sl(2)[0]}–{sl(2)[1]}: the key, making it yours, building A. Check the listening page, then students build a pattern or two and plan A.",
-     "slides": sl(2), "pages": ["beat", "groove", "proj2"], "deck": "Patterns · your A groove"},
-    {"n": 3, "owner": "Make the B groove, arrange A A B A, mix and export.",
-     "do": f"Slides {sl(3)[0]}–{sl(3)[1]}: the form map, making B, mixing, what to turn in, the rubric. Students make B, arrange, mix and export.",
-     "slides": sl(3), "pages": ["groove", "form", "present", "rubric"], "deck": "B groove · form · mix and export"},
+     "deck": "Parts of a song · the form map · bars and seconds"},
+    {"n": 2, "owner": "Plan the 32-bar form and the layers, then start building the sections.",
+     "do": f"Slides {sl(2)[0]}–{sl(2)[1]}: layers, the model layer map, planning and building in BandLab. Check each plan before students open BandLab.",
+     "slides": sl(2), "pages": ["groove", "form", "proj2"], "deck": "Layers · plan your form · build"},
+    {"n": 3, "owner": "Arrange, label, mix and export.",
+     "do": f"Slides {sl(3)[0]}–{sl(3)[1]}: arranging, labeling, mixing, what to turn in and the rubric. Students arrange, label, mix and export.",
+     "slides": sl(3), "pages": ["form", "present", "rubric"], "deck": "Arrange · label · mix and export"},
     {"n": 4, "owner": "Present, give feedback and reflect.",
-     "do": f"Slides {sl(4)[0]}–{sl(4)[1]}: presentation day and the wrap-up. Students play their beats and answer questions.",
+     "do": f"Slides {sl(4)[0]}–{sl(4)[1]}: presentation day and the wrap-up. Students play their songs and answer questions.",
      "slides": sl(4), "pages": ["present", "rubric"], "deck": "Presentations · reflection"},
 ]
 PACING_EXTRA = (
-    '<div class="cols" style="margin-top:4pt;gap:14pt"><div class="box acc-b"><span class="k">The one thing to do on Class 1</span>'
-    '<p style="margin:0;font-size:11.4pt">Make sure every student leaves with the Backbeat looping at 96 BPM and has counted the boxes in one bar of the grid, so that Class 2 '
-    'is all about their own groove. Play the beat through and ask which step the snare is on.</p></div>'
-    '<div class="box"><span class="k">With two, three or five periods</span><p style="margin:0;font-size:11.4pt"><b>Three:</b> do Classes 1 and 2 as written, make B, arrange and export in Class 3, and share in two-minute turns in the last 15 minutes. '
-    '<b>Two:</b> Class 1 is the kit, the grid and the A groove; Class 2 is B, the arrangement, the export and short shares. <b>Five:</b> add a period for a second kit or the Swing slider as an extension.</p></div></div>')
+    '<div class="cols" style="margin-top:4pt;gap:14pt"><div class="box acc-b"><span class="k">The one thing to do on Class 2</span>'
+    '<p style="margin:0;font-size:11.4pt">Check every plan before students open BandLab: the bars add up to 32, all six section types appear, and the chorus has the most layers. '
+    'A good plan on paper saves most of Class 3.</p></div>'
+    '<div class="box"><span class="k">With two, three or five periods</span><p style="margin:0;font-size:11.4pt"><b>Three:</b> do Classes 1 and 2 as written, arrange, label, mix and export in Class 3, and share in two-minute turns in the last 15 minutes. '
+    '<b>Two:</b> Class 1 is the parts, the model form and the plan; Class 2 is building, labeling, the export and short shares. <b>Five:</b> add a period for a second form, such as a different order of sections.</p></div></div>')
 PACING_SIZE = 11.8
 TN2_SIZE = 9.6
 
-SHOTS1 = [("pacing", "Pacing guide", "4 class periods, slide by slide"), ("kit", "The kit page", "parts of a beat, 16 steps"), ("beat", "Seconds", "beat, step, bar and 16 bars"),
-          ("form", "Form map", "A A B A, 16 bars, 40 seconds"), ("groove", "Plan your grooves", "A and B on the grid"), ("listen", "Hear it, map it", "three patterns by ear")]     # 120 dpi page shots: the cover mockup and thumbnails 2 and 3
-SHOTS2 = [1, 6, 9, 12, 13, 16]
-SHOTS3 = [("tn1", "Teacher notes"), ("example", "Worked example"), ("rubric", "Rubric"), ("groove", "Plan your grooves"), ("form", "Form map"), ("listen", "Hear it, map it")]     # 80 dpi page shots for thumbnail 4
+SHOTS1 = [("pacing", "Pacing guide", "4 class periods, slide by slide"), ("kit", "The kit page", "six parts, one form map"), ("beat", "Bars and seconds", "beat, bar, 8 and 32 bars"),
+          ("form", "Build page", "32 bars, 64 seconds"), ("groove", "Plan your form", "sections and layers"), ("listen", "Hear it, map it", "a song by ear")]     # 120 dpi page shots: the cover mockup and thumbnails 2 and 3
+SHOTS2 = [1, 6, 9, 11, 12, 16]
+SHOTS3 = [("tn1", "Teacher notes"), ("example", "Worked example"), ("rubric", "Rubric"), ("groove", "Plan your form"), ("form", "Build page"), ("listen", "Hear it, map it")]     # 80 dpi page shots for thumbnail 4
 PREVIEW_PICKS = ["pacing", "kit", "beat", "form"]
 
-COVER_A = "A BandLab beat-making unit"
-COVER_C = "BandLab · drum machine · AABA form"
+COVER_A = "A BandLab song form unit"
+COVER_C = "BandLab · form map · 32 bars"
 PDF_COVER = dict(a=24, b=56, c=17, art=6.0)
 SQ_COVER = dict(a=32, b=136, c=24, art=500, gap=18)
-SQ_B_LINES = ["Beat From", "Nothing"]
-SQ_SUB = "4 class periods · 16 steps · AABA form"
-SQ_HEADS = {1: ("Ready to teach Monday", 76, "Pacing, kit, beat and form pages and the /25 rubric in one PDF", 28),
-            2: ("How it works", 80, "Three steps from nothing to a finished beat", 28),
+SQ_B_LINES = ["Song", "Structure"]
+SQ_SUB = "4 class periods · 6 sections · 32 bars"
+SQ_HEADS = {1: ("Ready to teach Monday", 76, "Pacing, form, plan and build pages and the /25 rubric in one PDF", 28),
+            2: ("How it works", 80, "Three steps from a blank timeline to a song form", 28),
             3: ("Everything inside", 72, f"Teacher notes, rubric, worked example and a {len(SLIDES)}-slide deck", 28)}
-SQ_BANDS = {1: "96 BPM <em>·</em> 16 bars <em>·</em> 40 seconds",
-            2: "Grid <em>·</em> groove <em>·</em> form",
+SQ_BANDS = {1: "120 BPM <em>·</em> 32 bars <em>·</em> 64 seconds",
+            2: "Parts <em>·</em> layers <em>·</em> form",
             3: f"{len(PLAN)} pages <em>·</em> US Letter PDF <em>·</em> no audio included"}
 
 
@@ -609,23 +565,24 @@ def checks(items, size=9.8, mb=2):
 
 
 
+
 # ================================================================ the teacher pages
 def howto_page(n, wm=False):
     parts = [("Teacher pages", "howto", "example", "How to use, overview, setup, pacing, teacher notes, BandLab quick reference, worked example"),
-             ("Student pages", "kit", "reflect", "Kit, listen, beat, groove and form pages, project sheet (3 pages), rubric, vocabulary, feedback planner, reflection page"),
+             ("Student pages", "kit", "reflect", "Kit, listen, bars, plan and build pages, project sheet (3 pages), rubric, vocabulary, feedback planner, reflection page"),
              ("Intro deck (separate file)", None, None, f"{len(SLIDES)} slides, .pptx + PDF, speaker notes on every slide")]
     trs = "".join(f"<tr><td><b>{a}</b></td><td style='white-space:nowrap'>{('pages ' + str(D.IX(f)) + '–' + str(D.IX(l))) if f else 'deck'}</td>"
                   f"<td>{u}</td></tr>" for a, f, l, u in parts)
     inner = (f'<div class="cols"><div>'
              f'{D.H2("What this is", True)}'
-             f'<p style="font-size:11.4pt;line-height:1.42">A {CLASSES}-class-period unit on drum programming for middle and high school music technology, written for BandLab’s Studio, which runs in a web browser. Every '
-             f'student builds a beat from nothing: they learn the kick, snare and hi-hat, program a one-bar beat on a 16-step grid in the Drum Machine at 96 BPM, '
-             f'make an A groove and a B groove that changes one thing, and arrange them A A B A over 16 bars, 40 seconds. A first mix with volume and pan, an exported mixdown, a short talk and a reflection finish the unit. '
+             f'<p style="font-size:11.4pt;line-height:1.42">A {CLASSES}-class-period unit on pop song form for middle and high school music technology, written for BandLab’s Studio, which runs in a web browser. Every '
+             f'student learns the six parts of a song form (intro, verse, pre-chorus, chorus, bridge, outro), maps a song by ear, plans a 32-bar form with a layer plan at 120 BPM, '
+             f'builds it from BandLab loops or their own beat, and labels every section on the timeline. A first mix with volume and pan, an exported mixdown, a short talk and a reflection finish the unit. '
              f'It is an original Hudson Beat unit.</p>'
              f'{D.H2("Quick start")}<ol>'
              f'<li style="margin-bottom:3pt">Read the pacing guide (page {D.IX("pacing")}) and the teacher notes (pages {D.IX("tn1")}–{D.IX("tn2")}).</li>'
              f'<li style="margin-bottom:3pt">Read the setup page (page {D.IX("setup")}), try the steps on the BandLab quick reference (page {D.IX("logicref")}) in your own Studio, and look at the worked example (page {D.IX("example")}).</li>'
-             f'<li style="margin-bottom:3pt">Look at the kit, listen, beat, groove and form pages (pages {D.IX("kit")}–{D.IX("form")}).</li>'
+             f'<li style="margin-bottom:3pt">Look at the kit, listen, bars, plan and build pages (pages {D.IX("kit")}–{D.IX("form")}).</li>'
              f'<li style="margin-bottom:3pt">Print the student pages (pages {D.IX("kit")}–{D.IX("reflect")}), one set per student.</li>'
              f'<li>Open the intro deck and read the speaker notes for Class 1.</li></ol>'
              f'{D.H2("The intro deck")}'
@@ -637,11 +594,11 @@ def howto_page(n, wm=False):
              f'<div class="box acc-b" style="margin-top:6pt"><span class="k">No audio included</span><p style="margin:0">{D.fill(SONG_NOTE)}</p></div>'
              f'{D.H2("Make it fit your class")}<ul>'
              f'<li><b>Easier or harder:</b> see the variations on page {D.IX("tn1")}.</li>'
-             f'<li><b>Pace:</b> Class 1 the kit and the starter pattern; Class 2 the A groove; Class 3 the B groove, the form and the mix; Class 4 presentations (page {D.IX("pacing")}, which also shows two, three and five periods).</li>'
+             f'<li><b>Pace:</b> Class 1 the parts and the bars; Class 2 the plan and the build; Class 3 arrange, label, mix and export; Class 4 presentations (page {D.IX("pacing")}, which also shows two, three and five periods).</li>'
              f'<li><b>Software:</b> BandLab’s Studio, on a computer with a web browser and headphones. Check the account and sharing rules at your school before Class 1.</li>'
              f'<li><b>Grading:</b> the rubric, /{RUBRIC_TOTAL}, the average of the student’s and your score (page {D.IX("rubric")}).</li></ul>'
              f'<div class="box" style="margin-top:6pt"><span class="k">In one sentence</span><p style="margin:0;font-size:12pt">Students learn that '
-             f'a tempo is a number of seconds in disguise, that a whole beat is a handful of boxes on a grid, and that changing exactly one thing is how a second section is born.</p></div>'
+             f'a song is a plan of parts, that a tempo turns bars into seconds, and that adding or removing one layer is how a chorus feels bigger.</p></div>'
              f'</div></div>')
     return D.page("How to use this resource", "START HERE", "Teacher", inner, n, key="howto")
 
@@ -649,49 +606,49 @@ def howto_page(n, wm=False):
 def overview_page(n, wm=False):
     inner = (f'<div class="cols"><div>'
              f'<div class="box inv" style="margin-bottom:6pt"><span class="k">The unit in one line</span><p style="margin:0;font-size:12pt">'
-             f'<b>{TITLE}</b> · a drum programming unit in BandLab<br>A 16-step beat at 96 BPM, an A and a B groove, 16 bars in the form A A B A.</p></div>'
+             f'<b>{TITLE}</b> · a pop song form unit in BandLab<br>A 32-bar form at 120 BPM, six kinds of section and a layer plan, labeled on the timeline.</p></div>'
              f'{D.H2("What students make")}'
-             f'<p style="font-size:12.4pt;line-height:1.46">A 40-second beat. A kick, a snare and a hi-hat play a one-bar groove on 16 steps; the groove is the student’s own, changed from a starter pattern in at least two steps. '
-             f'A second pattern, the B groove, changes exactly one thing. The form is four 4-bar sections: A, A, B and A. '
-             f'Students hand in an exported mixdown and the reflection, then play the beat and take questions.</p>'
+             f'<p style="font-size:12.4pt;line-height:1.46">A 64-second song form. Students plan their own order of sections, with intro, verse, pre-chorus, chorus, bridge and outro all present and the chorus at least twice, '
+             f'in exactly 32 bars. They plan which layers (drums, bass, chords, a lead) play in each section so the chorus is the biggest, build the layers from BandLab loops or their own beat, '
+             f'arrange them, and label every section on the timeline. Students hand in an exported mixdown and the reflection, then play the song and take questions.</p>'
              f'{D.H2("What this unit reinforces")}<p style="font-size:12.4pt;line-height:1.46">{TN_REINFORCES}</p>'
              f'{D.H2("Standards")}<p style="font-size:12.4pt">Supports the National Core Arts Standards for Music (Music Technology): generating '
              f'and developing ideas (MU:Cr2.1), refining work (MU:Cr3.1), presenting work (MU:Pr6.1) and analyzing what is heard (MU:Re7.2).</p>'
              f'</div><div>'
              f'{D.H2("Goals", True)}<ul>' + "".join(f"<li style='font-size:12.4pt;line-height:1.44'>{g}</li>" for g in GOALS) + '</ul>'
-             f'{D.H2("About the software")}<div class="box acc-b" style="padding:5pt 9pt"><p style="margin:0;font-size:11.2pt;line-height:1.4">BandLab’s Studio is a music program that runs in a web browser. This unit uses its Drum Machine (a grid of boxes in which each row is a drum sound), '
-             f'the tempo and metronome settings, the track volume and pan controls, and the mixdown download. It does not use loops, recording or any paid feature that this resource knows of; '
+             f'{D.H2("About the software")}<div class="box acc-b" style="padding:5pt 9pt"><p style="margin:0;font-size:11.2pt;line-height:1.4">BandLab’s Studio is a music program that runs in a web browser. This unit uses its loop library or its Drum Machine for sounds, '
+             f'the tempo and metronome settings, copying, repeating and slicing regions, naming regions, the track volume and pan controls, and the mixdown download. It does not use recording or any paid feature that this resource knows of; '
              f'check what your students’ accounts can use before Class 1.</p></div>'
              f'<div class="box" style="margin-top:6pt;padding:5pt 9pt"><span class="k">At a glance</span><p style="margin:0;font-size:11.4pt;line-height:1.42"><b>Grades</b> {GRADES_TEXT}, music technology, general music or music production · '
-             f'<b>Length</b> {CLASSES} class periods (two, three and five also shown) · <b>Software</b> BandLab Studio · <b>You supply</b> computers with a web browser and headphones; no recording or keyboard needed · '
+             f'<b>Length</b> {CLASSES} class periods (two, three and five also shown) · <b>Software</b> BandLab Studio · <b>You supply</b> computers with a web browser, headphones and one song of your choice for the listening page; no recording or keyboard needed · '
              f'<b>Assessment</b> rubric, 5 categories scored 1–5, /{RUBRIC_TOTAL} (page {D.IX("rubric")})</p></div>'
              f'</div></div>')
-    return D.page("Unit overview", "OVERVIEW", "Beat From Nothing unit", inner, n, key="overview")
+    return D.page("Unit overview", "OVERVIEW", "Song Structure unit", inner, n, key="overview")
 
 
 def setup_page(n, wm=False):
     inner = (f'<style>.sb p, .sb li {{ font-size: 11.6pt; line-height: 1.4; margin-bottom: 5pt; }}</style><div class="cols"><div class="big sb">'
              f'{D.H2("You need", True)}<ul>'
-             f'<li><b>A computer with a web browser</b> for each student, a BandLab account for each student (check what your school allows) and <b>headphones</b> for everyone. No keyboard or microphone is needed: every sound is drawn on the grid.</li>'
-             f'<li><b>BandLab’s own sounds:</b> a Drum Machine track with a kit that has a clear kick, a snare and a closed hi-hat. Nobody needs to read notation.</li>'
-             f'<li><b>No loops, no ready-made patterns and no recording.</b> This unit uses only the Drum Machine with empty patterns, so the beat starts from nothing.</li>'
+             f'<li><b>A computer with a web browser</b> for each student, a BandLab account for each student (check what your school allows) and <b>headphones</b> for everyone. No keyboard or microphone is needed.</li>'
+             f'<li><b>BandLab’s own sounds:</b> loops from its loop library, or a Drum Machine track you build yourself, or both. Nobody needs to read notation.</li>'
+             f'<li><b>One song of your choice</b> to play for the listening page, in four beats to a bar. This kit includes no song and names none.</li>'
              f'<li><b>A place to hand in</b> the exported mixdown (the file and the reflection).</li>'
              f'<li><b>Printed student pages</b>, one set each (pages {D.IX("kit")}–{D.IX("reflect")}).</li></ul>'
              f'{D.H2("Before Class 1")}'
              + "".join(D.chk(c, 13, "font-size:11.6pt;margin-bottom:6pt") for c in [
                  f"Open the Studio and try each step on the BandLab quick reference (page {D.IX('logicref')}) in your own version.",
-                 "Count the boxes across one bar of the Drum Machine grid. The pages assume 16 (see the box below).",
-                 f"Build the three listening patterns in patterns A, B and C of one Drum Machine track, from the key on page {D.IX('beat')}, so you can play them for page {D.IX('listen')}.",
+                 "Type 120 into the tempo settings and check that your version accepts it (see the box below).",
+                 f"Choose a song for the listen page (page {D.IX('listen')}), cue about a minute of it, and map it yourself first so you know where the parts start.",
                  "Check the account, privacy and sharing rules with your school, and how students will hand in the exported file."]) +
-             f'<div class="box acc-b" style="margin-top:6pt"><span class="k">My grid</span>'
-             + blank_fl([("b", "Boxes in one bar of my grid:"), ("s", "0.7in"), ("b", "(16 expected)")]) +
-             f'<p style="margin:0;font-size:10.4pt;line-height:1.36">If it is not 16, divide your number by 4 to get the boxes in a beat and change the step numbers on the pages to match.</p></div>'
+             f'<div class="box acc-b" style="margin-top:6pt"><span class="k">My tempo check</span>'
+             + blank_fl([("b", "Tempo shown after I type 120:"), ("s", "0.7in"), ("b", "BPM")]) +
+             f'<p style="margin:0;font-size:10.4pt;line-height:1.36">If your version will not take 120, pick the nearest tempo it offers and use the bars page (page {D.IX("beat")}) to work out new section times.</p></div>'
              f'</div><div class="big sb">'
              f'{D.H2("What to watch", True)}'
-             f'<p style="font-size:11.4pt">Watch for hits on the wrong steps, a B groove that changes more than one thing, a project that runs past bar 16, a hi-hat louder than the kick and snare, and a crunchy sound from turning everything up. {TN_NOTE}</p>'
+             f'<p style="font-size:11.4pt">Watch for forms whose bars do not add up to 32, a chorus that is not the biggest section, a project that runs past bar 32, labels that do not match the sound, and a crunchy sound from turning everything up. {TN_NOTE}</p>'
              f'{D.H2("Original music only")}'
              f'<div class="box"><p style="margin:0;font-size:11.2pt;line-height:1.4">{VOICE_NOTE}</p></div>'
-             f'<div class="box acc-b" style="margin-top:6pt"><span class="k">The software can change</span><p style="margin:0;font-size:11.2pt;line-height:1.4">The steps in this resource come from BandLab’s public help pages. '
+             f'<div class="box acc-b" style="margin-top:6pt"><span class="k">The software can change</span><p style="margin:0;font-size:11.2pt;line-height:1.4">The steps in this resource come from BandLab’s public help pages and blog. '
              f'BandLab updates its Studio, and the web and phone versions differ, so every step is written with the name BandLab uses and, where a control may be somewhere else, with “if your version has it”. '
              f'Try the unit once yourself before you teach it.</p></div>'
              f'<div class="box" style="margin-top:6pt"><span class="k">Sharing and privacy</span><p style="margin:0;font-size:11.2pt;line-height:1.4">Students only need to hand you a file. '
@@ -705,155 +662,169 @@ def beat_rows():
     rows = []
     for bpm in TEMPOS:
         cls = ' class="hi"' if bpm == BPM else ""
-        rows.append(f"<tr{cls}><td><b>{bpm}</b></td><td>{dec(spb_at(bpm), 3)}</td><td>{fmt(float(step_s(bpm)) * 1000)}</td><td>{dec(bar_len(bpm), 3)}</td><td>{fmt(TOTAL_BARS * bar_len(bpm))}</td></tr>")
+        rows.append(f"<tr{cls}><td><b>{bpm}</b></td><td>{dec(spb_at(bpm), 3)}</td><td>{dec(bar_len(bpm), 3)}</td><td>{fmt(8 * bar_len(bpm))}</td><td>{fmt(TOTAL_BARS * bar_len(bpm))}</td></tr>")
     return "".join(rows)
 
 
+PARTS = [("Intro", "sets the mood and the tempo", "few layers, short", "2 bars in the model"),
+         ("Verse", "the steady part that sets the scene", "a few layers; comes back", "4 bars each"),
+         ("Pre-chorus", "a short build toward the chorus", "a layer arrives", "2 bars each"),
+         ("Chorus", "the main idea, the biggest part", "the most layers", "4 bars each"),
+         ("Bridge", "a late change for contrast", "different layers", "4 bars"),
+         ("Outro", "the ending that winds down", "layers drop away", "2 bars")]
+
+
 def kit_page(n, wm=False):
-    parts = [("Kick", "low and deep, a “boom”", "keeps the pulse", "steps 1 and 9 (beats 1 and 3)"),
-             ("Snare", "sharp, a “crack”", "marks the backbeat", "steps 5 and 13 (beats 2 and 4)"),
-             ("Hi-hat", "short, a “tss”", "ticks the small steps", "every odd step, or every step")]
-    prow = "".join(f"<tr><td class='l'><b>{a}</b></td><td class='l'>{b}</td><td class='l'>{c}</td><td class='l'>{d}</td></tr>" for a, b, c, d in parts)
+    prow = "".join(f"<tr><td class='l'><b>{a}</b></td><td class='l'>{b}</td><td class='l'>{c}</td><td class='l'>{d}</td></tr>" for a, b, c, d in PARTS)
     inner = (CSS_CC +
-             P_('Step 1: learn the kit and the grid. A drum beat is built from a few sounds. Each sound gets a row on the grid, and a bar of 4/4 is 16 steps, four to a beat, counted 1 e &amp; a, 2 e &amp; a, 3 e &amp; a, 4 e &amp; a. '
-                'Then Step 2: build the starter pattern, the Backbeat, in BandLab’s Drum Machine at 96 BPM.', 10.2, 3) +
-             f'<span class="k">The three sounds</span><table class="t cc" style="margin-top:1pt"><tr><th>Drum</th><th>Sound</th><th>Job</th><th>A place to start</th></tr>{prow}</table>'
+             P_('Step 1: learn the parts of a song. A pop song is built from sections, and each section lasts a set number of bars. Your <b>form map</b> names the sections in order. '
+                'Common patterns are below; real songs vary, and you may use your own order in your project.', 10.2, 3) +
+             f'<span class="k">The six parts</span><table class="t cc" style="margin-top:1pt"><tr><th>Section</th><th>Its job</th><th>What you often hear</th><th>Bars in the model</th></tr>{prow}</table>'
              f'<div style="height:5pt"></div>' +
-             fig(beat_body("kit page", 1500), 100, 4) +
-             f'<div class="cols" style="gap:10pt;align-items:flex-start"><div class="box" style="padding:5pt 9pt;flex:1"><span class="k">How to count</span>'
-             f'<p style="margin:0;font-size:9.6pt;line-height:1.34">Each beat is four steps: <b>1 e &amp; a</b>. The number is the beat, the &amp; is the middle of the beat and the e and a are in between. '
-             f'The kick on step 9 is on count 3; the snare on step 5 is on count 2.</p></div>'
+             f'<span class="k">The model form: 32 bars, 64 seconds at 120 BPM</span>' +
+             fig(form_body(1600, "kit page"), 100, 4) +
+             f'<div class="cols" style="gap:10pt;align-items:flex-start"><div class="box" style="padding:5pt 9pt;flex:1"><span class="k">How to read the map</span>'
+             f'<p style="margin:0;font-size:9.6pt;line-height:1.34">Each block is a section: the letter is its type and the number is its bars. The numbers under the blocks are the bars (1 to 32) and the start time in seconds. '
+             f'The first chorus (C) starts at bar 9, 16 seconds in.</p></div>'
              f'<div class="box acc-b" style="padding:5pt 9pt;flex:1"><span class="k">Try it (answers below)</span><p style="margin:0 0 2pt;font-size:9.4pt;line-height:1.32">'
-             f'1. How many steps are in one beat? 2. Which count is the snare on at step 13? 3. How many hi-hat hits are in the Backbeat?</p>'
-             f'<p class="small" style="margin:0;font-size:8.6pt">Answers: 1. 4 steps. 2. The count 4 (step 13 is the “1” of beat 4). 3. 8 hits (every odd step).</p></div></div>'
-             f'<div class="box" style="margin-top:5pt;padding:4pt 9pt"><span class="k">Count it (answers below)</span>'
-             + blank_fl([("b", "Grid step 3 is the count"), ("s", "0.5in"), ("b", "step 7:"), ("s", "0.5in"), ("b", "step 10:"), ("s", "0.5in"), ("b", "step 16:"), ("s", None)]) +
-             f'<p class="small" style="margin:0;font-size:8.6pt">Answers: step 3 is the &amp;, step 7 is the &amp;, step 10 is the e and step 16 is the a.</p></div>'
-             f'<div class="box acc-b" style="margin-top:5pt;padding:4pt 9pt"><span class="k">My starter pattern</span>'
-             + blank_fl([("b", "Drum kit I chose:"), ("s", "2.6in"), ("b", "Tempo:"), ("s", "0.8in"), ("b", "BPM")])
-             + blank_fl([("b", "Boxes I counted in one bar:"), ("s", "0.8in"), ("b", "Hits in my Backbeat:"), ("s", None)]) + '</div>'
-             f'<div class="box" style="margin-top:5pt;padding:4pt 9pt"><span class="k">Check my Backbeat</span>'
-             + checks(["The kick is on steps 1 and 9, the snare on 5 and 13, and the hi-hat on every odd step.", "I cleared any ready-made hits first, so every hit is mine.", "The tempo is 96 BPM and the pattern loops without a gap.",
-                       "I can say the count for every kick and snare hit."], 9.4, 1) + '</div>')
-    return D.page("Kit page · the parts of a beat and the 16-step grid", "STUDENT", "Class 1", inner, n, wm, name=True, key="kit")
+             f'1. How many bars is the first verse? 2. Which section comes right after the bridge? 3. How many choruses are in the model form?</p>'
+             f'<p class="small" style="margin:0;font-size:8.6pt">Answers: 1. 4 bars. 2. A chorus (bars 27 to 30). 3. Three (3 × 4 = 12 bars).</p></div></div>'
+             f'<div class="box" style="margin-top:5pt;padding:4pt 9pt"><span class="k">Name it (answers below)</span>'
+             + blank_fl([("b", "Bars 7 to 8 are the"), ("s", "1.1in"), ("b", "Bars 23 to 26 are the"), ("s", "1.0in"), ("b", "Bars 31 to 32 are the"), ("s", None)]) +
+             f'<p class="small" style="margin:0;font-size:8.6pt">Answers: bars 7 to 8 are a pre-chorus, bars 23 to 26 the bridge and bars 31 to 32 the outro.</p></div>'
+             f'<div class="box acc-b" style="margin-top:5pt;padding:4pt 9pt"><span class="k">My sound source</span>'
+             + blank_fl([("b", "I will use:"), ("s", "3.4in"), ("b", "(loops, my own beat, or both)")]) + '</div>'
+             f'<div class="box" style="margin-top:5pt;padding:4pt 9pt"><span class="k">Check my understanding</span>'
+             + checks(["I can name the six parts and say what each one does.", "I can say why the chorus is usually the biggest part.",
+                       "I can read the model map: where each section starts, in bars and in seconds."], 9.4, 1) + '</div>')
+    return D.page("Kit page · the parts of a song and the form map", "STUDENT", "Class 1", inner, n, wm, name=True, key="kit")
 
 
-def blank_grid(rows=("KICK", "SNARE", "HI-HAT"), h=25):
-    head = ("<tr><th style='width:0.62in'></th>" + "".join(f"<th style='padding:1pt 0;font-size:7.6pt;border-left:{'1.8pt solid #000' if i % 4 == 0 else '0.5pt solid #999'}'>{i + 1}</th>" for i in range(BAR_STEPS)) + "</tr>")
-    body = ""
-    for nm in rows:
-        cells = "".join(f"<td style='height:{h}pt;padding:0;border-left:{'1.8pt solid #000' if i % 4 == 0 else '0.5pt solid #999'}'></td>" for i in range(BAR_STEPS))
-        body += f"<tr><td style='font-family:Oswald;font-weight:700;font-size:8.6pt;padding:0 2pt'>{nm}</td>{cells}</tr>"
-    cnt = ("<tr><td></td>" + "".join(f"<td style='padding:0;text-align:center;font-size:7.4pt;color:#444;border-left:{'1.8pt solid #000' if i % 4 == 0 else '0.5pt solid #999'}'>{COUNTS16[i]}</td>" for i in range(BAR_STEPS)) + "</tr>")
-    return f'<table class="t" style="margin-top:1pt;table-layout:fixed;width:100%">{head}{body}{cnt}</table>'
+def listen_rows(k=10):
+    cells = "".join(f"<tr><td style='height:21pt;text-align:center'>{i + 1}</td><td></td><td></td><td></td><td></td></tr>" for i in range(k))
+    return (f'<table class="t cc" style="margin-top:1pt;table-layout:fixed;width:100%"><tr><th style="width:6%">#</th><th style="width:15%">Starts at bar</th><th style="width:24%">Section (name it)</th>'
+            f'<th style="width:13%">Bars</th><th>The clue that told me</th></tr>{cells}</table>')
 
 
 def listen_page(n, wm=False):
-    blocks = ""
-    for i in range(3):
-        blocks += (f'<div style="margin-bottom:5pt"><div class="fl" style="margin:2pt 0 1pt;font-size:10.4pt"><b style="font-family:Oswald;font-size:12pt">PATTERN {i + 1}</b>'
-                   f'<b>&nbsp; Hits I counted:</b><span style="flex:0 0 0.7in"></span><b>The snare is on counts:</b><span></span></div>{blank_grid()}</div>')
     inner = (CSS_CC +
-             P_('Step 1, part 2: hear it and map it. Your teacher plays three patterns, each for one bar of 16 steps, over and over. For each one, listen for the kick, the snare and the hi-hat and mark an X in the box for every hit you hear. '
-                'Say the count under your breath: 1 e &amp; a, 2 e &amp; a. Replay as many times as you need, then compare with a partner.', 10.2, 4) +
-             blocks +
-             f'<div class="box acc-b" style="margin-top:4pt;padding:4pt 9pt"><span class="k">What I noticed</span>'
-             + blank_fl([("b", "The pattern with the most hits was:"), ("s", None)]) + blank_fl([("b", "One thing that was the same in all three:"), ("s", None)]) + '</div>'
-             f'<div class="box" style="margin-top:5pt;padding:4pt 9pt"><span class="k">Check my map</span>'
-             + checks(["I marked the kick, snare and hi-hat in every pattern.", "I counted the hits in each pattern.", "I checked my map against the key on page @BEAT when my teacher handed it out."], 9.4, 1) + '</div>')
+             P_('Step 1, part 2: hear it and map it. Your teacher plays a song, a few times. Count the beats out loud, 1 2 3 4, in every bar, and write down the bar number where something new starts. '
+                'Name each section with one of the six names, count its bars, and note the clue that told you. Compare your map with a partner.', 10.2, 4) +
+             f'<span class="k">My song map</span>' + listen_rows(10) +
+             f'<div class="cols" style="gap:10pt;align-items:flex-start;margin-top:5pt"><div class="box acc-b" style="padding:4pt 9pt;flex:1.2"><span class="k">Clues to listen for</span>'
+             f'<ul style="margin:0;font-size:9.6pt;line-height:1.36"><li>Drums or bass start, stop or change</li><li>The energy rises or falls</li><li>A new sound arrives</li>'
+             f'<li>A tune or words come back</li><li>Everything drops away for a moment</li></ul></div>'
+             f'<div class="box" style="padding:4pt 9pt;flex:1"><span class="k">Count check</span>'
+             + blank_fl([("b", "Total bars I counted:"), ("s", None)]) + blank_fl([("b", "At about this tempo:"), ("s", "0.7in"), ("b", "BPM")]) + '</div></div>'
+             f'<div class="box" style="margin-top:5pt;padding:4pt 9pt"><span class="k">What I noticed</span>'
+             + blank_fl([("b", "The section with the most going on was:"), ("s", None)]) + blank_fl([("b", "One section that came back more than once:"), ("s", None)]) + '</div>'
+             f'<div class="box acc-b" style="margin-top:5pt;padding:4pt 9pt"><span class="k">Check my map</span>'
+             + checks(["I used the six names and counted the bars of every section.", "Each section starts on a bar I can point to.", "I wrote a clue for every change."], 9.4, 1) + '</div>')
     return D.page("Listen page · hear it, map it", "STUDENT", "Class 1", D.fill(inner), n, wm, name=True, key="listen")
+
+
+def time_rows():
+    rows = []
+    for nm, lt, a, z, nb in SECTIONS:
+        rows.append(f"<tr><td class='l'><b>{lt}</b> {nm}</td><td>{nb}</td><td>{a}–{z}</td><td>{fmt(bar_start(a))}</td><td>{fmt(bar_start(z + 1))}</td></tr>")
+    return "".join(rows)
 
 
 def beat_page(n, wm=False):
     inner = (CSS_CC +
-             P_('Step 2, part 2: build the three patterns from the key below in your Drum Machine, one pattern at a time, so you can hear how each one feels. The key is also the answer to the listening page. '
-                'Then work out how long a step, a beat and a bar last at your tempo.', 10.0, 3) +
-             fig(patterns_body("beat page", 1500), 94, 2) +
-             f'<div class="cols" style="gap:10pt;align-items:flex-start"><div style="flex:1.35"><span class="k">The beat at four tempos (seconds; this project: 96 BPM, shaded)</span>'
-             f'<table class="t cc" style="margin-top:1pt"><tr><th>BPM</th><th>Beat (s)</th><th>Step (ms)</th><th>Bar (s)</th><th>16 bars (s)</th></tr>{beat_rows()}</table>'
-             f'<p class="small" style="margin:1pt 0 0;font-size:8.6pt">A step is a quarter of a beat. It gets shorter as the tempo rises.</p></div>'
+             P_('Step 2: work out bars and seconds. A bar of four beats lasts 240 ÷ BPM seconds, so you can turn any bar number into a time. '
+                'Use the tables to fill in your own plan on the next pages.', 10.0, 3) +
+             f'<div class="cols" style="gap:10pt;align-items:flex-start"><div style="flex:1.35"><span class="k">The song at four tempos (seconds; this project: 120 BPM, shaded)</span>'
+             f'<table class="t cc" style="margin-top:1pt"><tr><th>BPM</th><th>Beat (s)</th><th>Bar (s)</th><th>8 bars (s)</th><th>32 bars (s)</th></tr>{beat_rows()}</table>'
+             f'<p class="small" style="margin:1pt 0 0;font-size:8.6pt">The faster the tempo, the shorter the song.</p></div>'
              f'<div class="box acc-b" style="padding:5pt 9pt;flex:1"><span class="k">The formulas</span>'
              f'<p style="margin:0 0 2pt;font-size:9.4pt;line-height:1.32"><b>Beat</b> = 60 ÷ BPM s</p>'
-             f'<p style="margin:0 0 2pt;font-size:9.4pt;line-height:1.32"><b>Step</b> = beat ÷ 4</p>'
              f'<p style="margin:0 0 2pt;font-size:9.4pt;line-height:1.32"><b>Bar</b> = 4 beats = 240 ÷ BPM s</p>'
-             f'<p style="margin:0;font-size:9.4pt;line-height:1.32"><b>16 bars</b> = 16 × bar</p></div></div>'
+             f'<p style="margin:0 0 2pt;font-size:9.4pt;line-height:1.32"><b>Start of bar b</b> = (b − 1) × bar</p>'
+             f'<p style="margin:0;font-size:9.4pt;line-height:1.32"><b>32 bars</b> = 32 × bar</p></div></div>'
+             f'<span class="k" style="margin-top:5pt">The model form at 120 BPM: where each section starts and ends (seconds)</span>'
+             f'<table class="t cc" style="margin-top:1pt"><tr><th>Section</th><th>Bars</th><th>Bar numbers</th><th>Starts (s)</th><th>Ends (s)</th></tr>{time_rows()}</table>'
+             f'<p class="small" style="margin:1pt 0 0;font-size:8.6pt">Every bar lasts 2 s. The bar numbers add up: 2 + 4 + 2 + 4 + 4 + 2 + 4 + 4 + 4 + 2 = 32.</p>'
              f'<div class="box" style="margin-top:5pt;padding:5pt 9pt"><span class="k">Try it (answers below)</span><p style="margin:0 0 2pt;font-size:9.8pt;line-height:1.34">'
-             f'1. How long is one beat at 90 BPM? &nbsp; 2. How long is it from the kick on step 1 to the snare on step 5 at 96 BPM? &nbsp; 3. How many hits are in the Syncopated kick pattern?</p>'
-             f'<p class="small" style="margin:0;font-size:8.6pt">Answers: 1. 0.667 s (60 ÷ 90). 2. 0.625 s (4 steps × 0.15625 s, one beat). 3. 13 hits (3 kick + 2 snare + 8 hi-hat).</p></div>'
-             f'<div class="box acc-b" style="margin-top:5pt;padding:4pt 9pt"><span class="k">My patterns</span>'
-             + blank_fl([("b", "The pattern I liked best:"), ("s", "2.4in"), ("b", "Why:"), ("s", None)]) + '</div>'
-             f'<div class="box" style="margin-top:5pt;padding:4pt 9pt"><span class="k">Check my patterns</span>'
-             + checks(["I built at least two of the three patterns and they match the key.", "I can say how long a step lasts at 96 BPM, in milliseconds."], 9.4, 1) + '</div>')
-    return D.page("Beat page · the key and the seconds", "STUDENT", "Classes 1–2", inner, n, wm, name=True, key="beat")
+             f'1. How long is one bar at 100 BPM? &nbsp; 2. At 120 BPM, how many seconds does a 4-bar chorus last? &nbsp; 3. At what second does bar 23 (the bridge) start?</p>'
+             f'<p class="small" style="margin:0;font-size:8.6pt">Answers: 1. 2.4 s (240 ÷ 100). 2. 8 s (4 × 2). 3. 44 s ((23 − 1) × 2).</p></div>'
+             f'<div class="box acc-b" style="margin-top:5pt;padding:4pt 9pt"><span class="k">My timing</span>'
+             + blank_fl([("b", "My tempo:"), ("s", "0.7in"), ("b", "BPM. One bar lasts"), ("s", "0.8in"), ("b", "seconds; my 32 bars last"), ("s", None)]) + '</div>'
+             f'<div class="box" style="margin-top:5pt;padding:4pt 9pt"><span class="k">Check my timing</span>'
+             + checks(["I can work out a bar in seconds from any tempo.", "I can find the start time of any bar."], 9.4, 1) + '</div>')
+    return D.page("Bars page · bars and seconds", "STUDENT", "Class 1", inner, n, wm, name=True, key="beat")
+
+
+def blank_plan(rows=11):
+    head = ("<tr><th style='width:4%'>#</th><th style='width:18%'>Section</th><th style='width:8%'>Bars</th><th style='width:9%'>Start bar</th><th style='width:10%'>Start (s)</th>"
+            "<th>Layer 1<br>name:</th><th>Layer 2<br>name:</th><th>Layer 3<br>name:</th><th>Layer 4<br>name:</th></tr>")
+    body = "".join(f"<tr><td style='height:22pt;text-align:center'>{i + 1}</td>" + "<td></td>" * 8 + "</tr>" for i in range(rows))
+    return f'<table class="t cc" style="margin-top:1pt;table-layout:fixed;width:100%">{head}{body}</table>'
 
 
 def groove_page(n, wm=False):
     inner = (CSS_CC +
-             P_('Step 3: build your A groove. Start from the Backbeat (kick on steps 1 and 9, snare on 5 and 13, hi-hat on every odd step) and change at least two steps. Keep a kick, a snare and a hi-hat. '
-                'Plan it here, then click it into pattern A of your Drum Machine.', 10.0, 3) +
-             f'<span class="k" style="margin-top:2pt">My A groove: write X in a box for every hit</span>' + blank_grid(h=30) +
-             f'<div class="box acc-b" style="margin-top:4pt;padding:4pt 9pt"><span class="k">What I changed from the Backbeat</span>'
-             + blank_fl([("b", "Change 1:"), ("s", None)]) + blank_fl([("b", "Change 2:"), ("s", None)]) + '</div>'
-             f'{P_("Step 4: build your B groove. Copy your A groove into pattern B (or draw the same boxes again), then change <b>exactly one thing</b>: switch a row off, move one kick, add or remove one sound, or change the hi-hat. Everything else stays the same.", 10.0, 3, "margin-top:6pt")}'
-             f'<span class="k" style="margin-top:2pt">My B groove: write X in a box for every hit, and circle the one change</span>' + blank_grid(h=30) +
-             f'<div class="box acc-b" style="margin-top:4pt;padding:4pt 9pt"><span class="k">The one thing I changed</span>'
-             + blank_fl([("b", "In B, I changed:"), ("s", None)]) + blank_fl([("b", "It sounds different because:"), ("s", None)]) + '</div>'
-             f'<div class="cols" style="gap:10pt;align-items:flex-start;margin-top:5pt"><div class="box" style="padding:4pt 9pt"><span class="k">My sounds</span>'
-             + blank_fl([("b", "Drum kit:"), ("s", None)]) + blank_fl([("b", "Tempo:"), ("s", "0.7in"), ("b", "BPM")]) + '</div>'
-             f'<div class="box" style="padding:4pt 9pt"><span class="k">Check my grooves</span>'
-             + checks(["A has a kick, a snare and a hi-hat, and at least 2 steps changed.", "B changes exactly one thing from A."], 9.4, 1) + '</div></div>')
-    return D.page("Groove page · plan your A and B grooves", "STUDENT", "Classes 2–3", inner, n, wm, name=True, key="groove")
+             P_('Step 3: plan your 32-bar form. List your sections in order and give each a bar count. Work out its start bar and its start time in seconds (page @BEAT), then tick which layers play in it. '
+                'Name your layers in the column heads, for example Drums, Bass, Chords and Lead.', 10.0, 3) +
+             f'<span class="k" style="margin-top:2pt">My form and layer plan</span>' + blank_plan(11) +
+             f'<div class="cols" style="gap:10pt;align-items:flex-start;margin-top:5pt"><div class="box acc-b" style="padding:4pt 9pt;flex:1.1"><span class="k">Add it up</span>'
+             + blank_fl([("b", "My bars add up to:"), ("s", "0.6in"), ("b", "(32 needed)")]) + blank_fl([("b", "My last section ends at second:"), ("s", "0.6in"), ("b", "(64 at 120 BPM)")]) + '</div>'
+             f'<div class="box" style="padding:4pt 9pt;flex:1"><span class="k">Layers in my sections</span>'
+             + blank_fl([("b", "Verse:"), ("s", "0.5in"), ("b", "Chorus:"), ("s", "0.5in"), ("b", "Outro:"), ("s", None)]) + '</div></div>'
+             f'<div class="box" style="margin-top:5pt;padding:4pt 9pt"><span class="k">The plan rules</span>'
+             + checks(["The bars add up to 32 and the last section ends at bar 32.", "All six types are used: intro, verse, pre-chorus, chorus, bridge and outro.",
+                       "The chorus appears at least twice and has more layers than the verse.", "The outro has fewer layers than the chorus.",
+                       "The bridge has different layers from the chorus."], 9.4, 1) + '</div>'
+             f'<div class="box acc-b" style="margin-top:5pt;padding:4pt 9pt"><span class="k">One thing I want a listener to notice</span>'
+             + blank_fl([("b", "I want them to hear:"), ("s", None)]) + blank_fl([("b", "It happens at bar:"), ("s", "0.6in"), ("b", "which is second:"), ("s", None)]) + '</div>')
+    return D.page("Plan page · your 32-bar form and layers", "STUDENT", "Class 2", D.fill(inner), n, wm, name=True, key="groove")
 
 
-def form_rows():
-    rows = []
-    for nm, a, z, job in SECTIONS:
-        s0, s1 = bar_start(a), bar_start(z + 1)
-        rows.append(f"<tr><td class='l'><b>{nm}</b></td><td>{a}–{z}</td><td>{fmt(s0)} to {fmt(s1)}</td><td class='l'>Pattern {nm}: {job}</td></tr>")
-    return "".join(rows)
+def blank_strip():
+    """Two rows of 16 bars (1-16 and 17-32), each with a tall empty cell above the bar numbers to write the section name in."""
+    def row(a):
+        cells = "".join(f"<td style='padding:0;height:40pt;border-left:{'1.8pt solid #000' if i % 4 == 0 else '0.5pt solid #999'}'></td>" for i in range(16))
+        nums = "".join(f"<td style='padding:0;text-align:center;font-size:8pt;font-weight:700;border-left:{'1.8pt solid #000' if i % 4 == 0 else '0.5pt solid #999'}'>{a + i}</td>" for i in range(16))
+        return f"<tr><td style='font-family:Oswald;font-weight:700;font-size:8pt;width:0.5in'>NAME</td>{cells}</tr><tr><td style='font-family:Oswald;font-weight:700;font-size:8pt'>BAR</td>{nums}</tr>"
+    return f'<table class="t" style="margin-top:1pt;table-layout:fixed;width:100%">{row(1)}<tr><td colspan="17" style="height:5pt;border:0"></td></tr>{row(17)}</table>'
 
 
 def form_page(n, wm=False):
-    mine = "".join("<tr><td style='height:27pt'></td><td></td><td></td><td></td></tr>" for _ in range(4))
     inner = (CSS_CC +
-             P_('Step 5: arrange A A B A. Your A groove plays in bars 1 to 4 and again in bars 5 to 8, your B groove in bars 9 to 12, and A returns in bars 13 to 16. '
-                '16 bars = 64 beats = 16 × 2.5 = 40 seconds. Check the section starts in your Studio before you export.', 10.2, 3) +
-             f'<div style="margin:0 auto 3pt;width:94%">{D.body_svg(form_body(1600, "form page"))}</div>'
-             f'<div class="cols" style="gap:10pt;align-items:flex-start"><div style="flex:1.6"><span class="k">Where each section starts and ends</span>'
-             f'<table class="t cc" style="margin-top:1pt"><tr><th>Section</th><th>Bars</th><th>Seconds</th><th>What plays</th></tr>{form_rows()}</table>'
-             f'<p class="small" style="margin:1pt 0 0;font-size:8.6pt">Start of bar b = (b − 1) × 2.5 s. Bar 5 starts at 10 s, bar 9 at 20 s and bar 13 at 30 s.</p></div>'
-             f'<div class="box" style="padding:4pt 9pt;flex:1"><span class="k">Try it (answers below)</span><p style="margin:0 0 1pt;font-size:9.4pt;line-height:1.3">1. When does the B section start? 2. How long do bars 13 to 16 last? 3. How many beats are in the whole piece?</p>'
-             f'<p class="small" style="margin:0;font-size:8.6pt">Answers: 1. 20 s (the start of bar 9). 2. 10 s (4 × 2.5). 3. 64 beats (16 bars × 4).</p></div></div>'
-             f'<span class="k" style="margin-top:5pt">My form (my drum kit: ____________)</span>'
-             f'<table class="t cc" style="margin-top:1pt"><tr><th style="width:22%">Section</th><th>Bars</th><th>Pattern (A or B)</th><th>Starts at (s)</th></tr>{mine}</table>'
-             f'{P_("Step 6: mix and export. Balance the sounds, then export a mixdown of bars 1 to 16.", 10.2, 3, "margin-top:5pt")}'
+             P_('Step 4: build your sections. In BandLab set 120 BPM, then add a few short layers that fit together: loops from the loop library, a Drum Machine beat, or both. '
+                'Rename each track (Drums, Bass, Chords, Lead). Step 5: arrange and label. Place the layers as your plan says, using copy, repeat and slice, then name each section on the timeline.', 10.8, 4) +
+             f'<span class="k" style="margin-top:2pt">My 32 bars: write each section’s name above its bars</span>' + blank_strip() +
+             f'<div class="cols" style="gap:10pt;align-items:flex-start;margin-top:5pt"><div class="box acc-b" style="padding:5pt 9pt"><span class="k">Build</span>'
+             + checks(["My project is at 120 BPM (or the tempo my plan used).", "I have three or four layers that fit together.", "I renamed my tracks.", "I used no loops or beat that belongs to someone else’s song."], 10.6) + '</div>'
+             f'<div class="box" style="padding:5pt 9pt"><span class="k">Arrange and label</span>'
+             + checks(["Each layer plays only where my plan says.", "I sliced regions at section starts.", "Every section is named on the timeline, or on this page if my version cannot name regions.", "I checked each section start against the ruler."], 10.6) + '</div></div>'
+             f'<div class="box" style="margin-top:5pt;padding:4pt 9pt"><span class="k">Try it (answers below)</span><p style="margin:0 0 1pt;font-size:9.4pt;line-height:1.3">'
+             f'1. In the model form, at what second does the second chorus start? 2. How many bars are between the start of the bridge and the end of the song? 3. How many beats are in the whole song?</p>'
+             f'<p class="small" style="margin:0;font-size:8.6pt">Answers: 1. 36 s (bar 19, (19 − 1) × 2). 2. 10 bars (bars 23 to 32). 3. 128 beats (32 bars × 4).</p></div>'
+             f'{P_("Step 6: mix and export. Balance the layers, then export a mixdown of bars 1 to 32.", 10.8, 4, "margin-top:5pt")}'
              f'<div class="cols" style="gap:10pt;align-items:flex-start"><div class="box acc-b" style="padding:5pt 9pt"><span class="k">Mix</span>'
-             + checks(["I can hear the kick, snare and hi-hat in every section.", "The kick and snare are stronger than the hi-hat, and nothing sounds crunchy.", "I turned things down before turning anything up."], 9.6) + '</div>'
+             + checks(["I can hear every layer in every section.", "Nothing sounds crunchy; I turned things down before turning anything up.", "The main layer is strongest in each section."], 10.6) + '</div>'
              f'<div class="box" style="padding:5pt 9pt"><span class="k">Export</span>'
-             + checks(["Nothing sits after bar 16, so the mixdown is about 40 seconds.", "My project is saved in my account.", f"The file is named {FILE_NAME}."], 9.6) + '</div></div>')
-    return D.page("Form page · A A B A, 16 bars, 40 seconds", "STUDENT", "Class 3", inner, n, wm, name=True, key="form")
+             + checks(["Nothing sits after bar 32, so the mixdown is about 64 seconds.", "My project is saved in my account.", f"The file is named {FILE_NAME}."], 10.6) + '</div></div>')
+    return D.page("Build page · build, arrange, label, mix and export", "STUDENT", "Classes 2–3", inner, n, wm, name=True, key="form")
 
 
 # ================================================================ worked example (1 page)
 def example_page(n, wm=False):
     qs = " ".join(f"{i + 1}. {q}" for i, q in enumerate(EX_QUESTIONS))
-    key_rows = "".join(f"<tr><td class='l'><b>{i + 1}. {nm}</b></td><td>{', '.join(map(str, k))}</td><td>{', '.join(map(str, s))}</td><td>{', '.join(map(str, h))}</td><td>{len(k) + len(s) + len(h)}</td></tr>"
-                       for i, (nm, k, s, h) in enumerate(LISTENING))
-    tm = "".join(f"<tr><td class='l'><b>{nm}</b></td><td>{a}–{z}</td><td>{fmt(bar_start(a))}</td><td>{fmt(bar_start(z + 1))}</td></tr>" for nm, a, z, job in SECTIONS)
+    tm = "".join(f"<tr><td class='l'><b>{lt}</b> {nm}</td><td>{a}–{z}</td><td>{nb}</td><td>{fmt(bar_start(a))}</td><td>{layers_of(i)}</td></tr>" for i, (nm, lt, a, z, nb) in enumerate(SECTIONS))
     inner = (CSS_CC +
-             f'<p style="margin:0 0 5pt;font-size:10.4pt">An <b>invented plan on paper</b>: a student’s plan for the unit and the answers to the listening page. No audio is included. Student projects will differ.</p>'
+             f'<p style="margin:0 0 5pt;font-size:10.4pt">An <b>invented plan on paper</b>: a student’s plan for the unit, with its layer map. No audio is included. Student projects will differ.</p>'
              f'<div class="cols" style="gap:10pt;align-items:flex-start"><div class="box"><span class="k">1 · A weak plan</span><p style="margin:0;font-size:10.4pt">{EX_WEAK}</p>'
-             f'<p style="margin:3pt 0 0;font-size:9.4pt">It has no tempo, steps or numbers, and it copies a beat someone else made.</p></div>'
-             f'<div class="box acc-b"><span class="k">2 · A clear plan</span><p style="margin:0;font-size:8.8pt;line-height:1.3">{EX_STRONG}</p></div></div>'
-             f'{D.H2("3 · The two grooves")}'
-             f'<div style="width:96%;margin:0 auto">{D.body_svg(example_body("ex page", 1500))}</div>'
-             f'<div class="cols" style="gap:10pt;align-items:flex-start;margin-top:3pt"><div style="flex:1.3">{D.H2("4 · The sections")}'
-             f'<table class="t cc" style="font-size:9.2pt"><tr><th>Section</th><th>Bars</th><th>Starts (s)</th><th>Ends (s)</th></tr>{tm}</table></div>'
-             f'<div style="flex:1.7">{D.H2("5 · Key to the listening page (steps)")}'
-             f'<table class="t cc" style="font-size:9.0pt"><tr><th>Pattern</th><th>Kick</th><th>Snare</th><th>Hi-hat</th><th>Hits</th></tr>{key_rows}</table></div></div>'
-             f'<p style="margin:4pt 0 0;font-size:9.4pt;line-height:1.32"><b>6 · Feedback questions (invented):</b> {qs}</p>'
-             f'<p style="margin:3pt 0 0;font-size:9.4pt;line-height:1.32"><b>7 · Why these choices:</b> in this plan, {EX_NOTE}.</p>')
-    return D.page("Worked example · the plan, the grooves and the key", "EXAMPLE", "Teacher", inner, n, wm, ak=True, key="example")
+             f'<p style="margin:3pt 0 0;font-size:9.4pt">It has no tempo, bars or numbers, and it copies someone else’s song.</p></div>'
+             f'<div class="box acc-b"><span class="k">2 · A clear plan</span><p style="margin:0;font-size:8.6pt;line-height:1.3">{EX_STRONG}</p></div></div>'
+             f'{D.H2("3 · The layer map")}'
+             f'<div style="width:96%;margin:0 auto">{D.body_svg(layers_body(1600, "ex page"))}</div>'
+             f'{D.H2("4 · The sections")}'
+             f'<table class="t cc" style="font-size:8.8pt"><tr><th>Section</th><th>Bar numbers</th><th>Bars</th><th>Starts (s)</th><th>Layers</th></tr>{tm}</table>'
+             f'<p style="margin:4pt 0 0;font-size:9.4pt;line-height:1.32"><b>5 · Feedback questions (invented):</b> {qs}</p>'
+             f'<p style="margin:3pt 0 0;font-size:9.4pt;line-height:1.32"><b>6 · Why these choices:</b> in this plan, {EX_NOTE}.</p>')
+    return D.page("Worked example · the plan, the layer map and the times", "EXAMPLE", "Teacher", inner, n, wm, ak=True, key="example")
 
 
 PAGES = {"howto": howto_page, "overview": overview_page, "setup": setup_page, "example": example_page,
@@ -1089,51 +1060,27 @@ DECK_BOX_PAD_IN = 16 / 96        # --check: least padding below the last text li
 
 
 # ================================================================ the checks
-BADGE = {"beat": "Class 1", "scale": "Classes 1–2", "melody": "Class 2", "form": "Class 3", "card": "Class 3", "present": f"Classes {CLASSES - 1}–{CLASSES}"}
-EXPECT_STEP = {"beat": {1}, "scale": {2, 4}, "melody": {3}, "form": {5, 6}, "card": {6}}
+BADGE = {"kit": "Class 1", "listen": "Class 1", "beat": "Class 1", "groove": "Class 2", "form": "Classes 2–3", "present": f"Classes {CLASSES - 1}–{CLASSES}"}
+EXPECT_STEP = {"kit": {1}, "listen": {1}, "beat": {2}, "groove": {3}, "form": {4, 5, 6}}
 # hand-typed expectations, worked out on paper before the code
-# BPM: beat (s), sixteenth step (ms), bar (s), 16 bars (s)
-WANT_TEMPO = {60: ("1.000", "250", "4.000", "64"), 80: ("0.750", "187.5", "3.000", "48"), 100: ("0.600", "150", "2.400", "38.4"), 120: ("0.500", "125", "2.000", "32")}
-WANT_MAP = [("CALL", 1, 4, "C", "0", "9.6"), ("ANSWER", 5, 8, "C", "9.6", "9.6"), ("TURN", 9, 12, "A", "19.2", "9.6"), ("HOME", 13, 16, "C", "28.8", "9.6")]    # name, bars, home, start (s), length (s)
-WANT_PENT = {("C", "maj"): "C D E G A", ("A", "min"): "A C D E G", ("G", "maj"): "G A B D E", ("E", "min"): "E G A B D", ("F", "maj"): "F G A C D", ("D", "min"): "D F G A C"}
+# BPM: beat (s), bar (s), 8 bars (s), 32 bars (s)
+WANT_TEMPO = {80: ("0.750", "3.000", "24", "96"), 100: ("0.600", "2.400", "19.2", "76.8"), 120: ("0.500", "2.000", "16", "64"), 128: ("0.469", "1.875", "15", "60")}
+# letter, bars, first bar, last bar, start (s)
+WANT_FORM = [("I", 2, 1, 2, "0"), ("V", 4, 3, 6, "4"), ("P", 2, 7, 8, "12"), ("C", 4, 9, 12, "16"), ("V", 4, 13, 16, "24"),
+             ("P", 2, 17, 18, "32"), ("C", 4, 19, 22, "36"), ("B", 4, 23, 26, "44"), ("C", 4, 27, 30, "52"), ("O", 2, 31, 32, "60")]
+WANT_LAYER_COUNTS = [1, 2, 3, 4, 2, 3, 4, 2, 4, 1]
 NEGATIONS = ("not", "no ", "never", "nor ", "n’t", "without", "none")
 
 
 def svg_count(svg, cls):
     return len(re.findall(rf'class="{cls}"', svg))
-
-
-
-
-
-# ================================================================ the checks
-BADGE = {"kit": "Class 1", "listen": "Class 1", "beat": "Classes 1–2", "groove": "Classes 2–3", "form": "Class 3", "present": f"Classes {CLASSES - 1}–{CLASSES}"}
-EXPECT_STEP = {"kit": {1, 2}, "listen": {1}, "beat": {2}, "groove": {3, 4}, "form": {5, 6}}
-# hand-typed expectations, worked out on paper before the code
-# BPM: beat (s), sixteenth step (ms), bar (s), 16 bars (s)
-WANT_TEMPO = {60: ("1.000", "250", "4.000", "64"), 80: ("0.750", "187.5", "3.000", "48"), 96: ("0.625", "156.25", "2.500", "40"), 120: ("0.500", "125", "2.000", "32")}
-WANT_MAP = [("A", 1, 4, "0", "10"), ("A", 5, 8, "10", "10"), ("B", 9, 12, "20", "10"), ("A", 13, 16, "30", "10")]    # name, bars, start (s), length (s)
-WANT_PATTERNS = [("Backbeat", [1, 9], [5, 13], [1, 3, 5, 7, 9, 11, 13, 15], 12),
-                 ("Four on the floor", [1, 5, 9, 13], [5, 13], [3, 7, 11, 15], 10),
-                 ("Syncopated kick", [1, 3, 11], [5, 13], [1, 3, 5, 7, 9, 11, 13, 15], 13),
-                 ("Half-time", [1], [9], [1, 3, 5, 7, 9, 11, 13, 15], 10)]
-WANT_COUNTS = {"Backbeat": (["1", "1"], [2, 4], [1, 3]), "Syncopated kick": (["1", "&", "&"], [1, 1, 3], None)}    # kick counts and snare beats, spelled out by hand
-NEGATIONS = ("not", "no ", "never", "nor ", "n’t", "without", "none")
-
-
-def svg_count(svg, cls):
-    return len(re.findall(rf'class="{cls}"', svg))
-
-
-def cell_steps(svg, cls, cw):
-    return [round((float(x) - 7 - GL) / cw) + 1 for x in re.findall(rf'class="{cls}" x="([\d.]+)"', svg)]
 
 
 def verify_content():
     errs = []
     counts = dict(goals=(GOALS, 4), vocab=(VOCAB, 8), reqs=(REQS, 7), steps=(STEPS, 7), tips=(TIPS, 4), check=(CHECK, 6),
                   rubric=(RUBRIC, 5), struggles=(STRUGGLES, 4), resources=(RESOURCES, 5), slides=(SLIDES, 18), plan=(PLAN, 22),
-                  logic=(LOGIC_REF, 9), sections=(SECTIONS, 4), steps_names=(STEP_NAMES, 7), patterns=(PATTERNS, 4), pacing=(PACING, 4))
+                  logic=(LOGIC_REF, 9), sections=(SECTIONS, 10), steps_names=(STEP_NAMES, 7), form=(FORM, 10), pacing=(PACING, 4), parts=(PARTS, 6))
     for nm, (lst, nexp) in counts.items():
         if len(lst) != nexp:
             errs.append(f"{nm}: {len(lst)} items, expected {nexp}")
@@ -1141,98 +1088,81 @@ def verify_content():
         errs.append("rubric is /25, levels 1-5")
     if FILE_NAME not in CHECK[2]:
         errs.append("file name format must be on the checklist")
-    # ---- the patterns, against hand-typed steps and hit counts
-    if BAR_STEPS != 16 or COUNTS16 != ["1", "e", "&", "a"] * 4:
-        errs.append("a bar is 16 steps counted 1 e & a, four times")
-    for (nm, k, s, h), (wn, wk, ws, wh, whits) in zip(PATTERNS, WANT_PATTERNS):
-        if (nm, k, s, h) != (wn, wk, ws, wh):
-            errs.append(f"pattern {nm}: steps differ from the hand-typed {wn} {wk} {ws} {wh}")
-        if len(k) + len(s) + len(h) != whits:
-            errs.append(f"pattern {nm}: {len(k) + len(s) + len(h)} hits, hand-typed {whits}")
-        for row in (k, s, h):
-            if row != sorted(set(row)) or not row or not all(1 <= x <= BAR_STEPS for x in row):
-                errs.append(f"pattern {nm}: steps must be unique, in order and inside 1-16")
-    if HITS != [12, 10, 13, 10]:
-        errs.append("hits per pattern: 12, 10, 13, 10")
-    st = PATTERNS[0]
-    if [count_of(x) for x in st[1]] != ["1", "1"] or [beat_of(x) for x in st[1]] != [1, 3] or [beat_of(x) for x in st[2]] != [2, 4] or [count_of(x) for x in st[2]] != ["1", "1"]:
-        errs.append("Backbeat: the kick is on counts 1 of beats 1 and 3; the snare on counts 1 of beats 2 and 4")
-    sk = PATTERNS[2]
-    if [count_of(x) for x in sk[1]] != ["1", "&", "&"] or [beat_of(x) for x in sk[1]] != [1, 1, 3]:
-        errs.append("Syncopated kick: kick on the 1 and the & of beat 1 and the & of beat 3")
-    if [beat_of(x) for x in PATTERNS[1][1]] != [1, 2, 3, 4] or any(count_of(x) != "&" for x in PATTERNS[1][3]):
-        errs.append("Four on the floor: the kick on every beat and the hi-hat on the &s")
-    if [beat_of(x) for x in PATTERNS[3][2]] != [3] or count_of(9) != "1":
-        errs.append("Half-time: the snare on beat 3")
-    if STARTER is not PATTERNS[0] or LISTENING != PATTERNS[1:]:
-        errs.append("the starter is the Backbeat; the listening patterns are the other three")
-    # ---- the worked example: A is two or more steps from the starter, B is one row from A
-    def cells(p):
-        return {("k", x) for x in p[0]} | {("s", x) for x in p[1]} | {("h", x) for x in p[2]}
-    a_cells, b_cells, s_cells = cells(EX_A), cells(EX_B), cells(STARTER[1:])
-    if len(a_cells ^ s_cells) < 2 or not EX_A[0] or not EX_A[1] or not EX_A[2]:
-        errs.append("worked example: A has all three drums and differs from the starter in at least two steps")
-    if {r for r, _ in (a_cells ^ b_cells)} != {"h"} or EX_A[:2] != EX_B[:2] or EX_B[2] != list(range(1, 17)):
-        errs.append("worked example: B differs from A in the hi-hat row only (and plays every step)")
-    if sum(len(x) for x in EX_A) != 14 or sum(len(x) for x in EX_B) != 21:
-        errs.append("worked example: A has 14 hits and B has 21 hits")
-    # ---- the tempo table and the form: exact fractions, an independent float method and hand-typed values
+    # ---- the model form, against hand-typed bars, starts and seconds
+    if [(lt, n_, a, z, fmt(bar_start(a))) for _, lt, a, z, n_ in SECTIONS] != [(lt, n_, a, z, s) for lt, n_, a, z, s in WANT_FORM]:
+        errs.append("the model form: letters, bars, first and last bar and start seconds differ from the hand-typed table")
+    if sum(n_ for _, _, n_ in FORM) != 32 or SECTIONS[-1][3] != 32 or SECTIONS[0][2] != 1:
+        errs.append("the model form adds up to 32 bars, bar 1 to bar 32")
+    for (nm, lt, a, z, n_), nxt in zip(SECTIONS, SECTIONS[1:] + [None]):
+        if z - a + 1 != n_ or (nxt and nxt[2] != z + 1):
+            errs.append(f"section {nm} at bar {a}: sections must follow each other with no gap")
+    if {lt for _, lt, _ in FORM} != set("IVPCBO") or sum(1 for _, lt, _ in FORM if lt == "C") < 2:
+        errs.append("the model form uses all six section types and the chorus at least twice")
+    if SECTIONS[0][1] != "I" or SECTIONS[-1][1] != "O":
+        errs.append("the model form opens with the intro and ends with the outro")
+    if {LETTER_NAME[lt] for lt in LETTER_NAME} != {nm for nm, _, _ in FORM}:
+        errs.append("letter names match the section names")
+    if [p[0] for p in PARTS] != ["Intro", "Verse", "Pre-chorus", "Chorus", "Bridge", "Outro"]:
+        errs.append("the kit page lists the six parts in order")
+    # ---- the layer plan
+    if [layers_of(i) for i in range(10)] != WANT_LAYER_COUNTS or sum(layers_of(i) * SECTIONS[i][4] for i in range(10)) != 88:
+        errs.append("the layer plan: counts 1 2 3 4 2 3 4 2 4 1, 88 layer-bars")
+    chor = [i for i, (_, lt, _, _, _) in enumerate(SECTIONS) if lt == "C"]
+    verse = [i for i, (_, lt, _, _, _) in enumerate(SECTIONS) if lt == "V"]
+    if max(layers_of(i) for i in range(10)) != 4 or any(layers_of(i) != 4 for i in chor):
+        errs.append("the chorus has the most layers (4)")
+    if any(layers_of(i) >= layers_of(chor[0]) for i in verse) or layers_of(9) >= layers_of(chor[0]):
+        errs.append("the verse and the outro have fewer layers than the chorus")
+    if set(EX_LAYERS[7]) == set(EX_LAYERS[3]) or any("C" not in s_ for s_ in EX_LAYERS):
+        errs.append("the bridge's layers differ from the chorus's, and the chords play in every section")
+    if any(not set(s_) <= set("DBCL") for s_ in EX_LAYERS) or len(EX_LAYERS) != len(SECTIONS):
+        errs.append("EX_LAYERS: one string of D B C L per section")
+    # ---- the tempo table and the timing: exact fractions, an independent float method and hand-typed values
     for bpm in TEMPOS:
         beat = 60 / bpm
-        got = (dec(spb_at(bpm), 3), fmt(float(step_s(bpm)) * 1000), dec(bar_len(bpm), 3), fmt(TOTAL_BARS * bar_len(bpm)))
-        flo = (dec(beat, 3), fmt(round(beat / 4 * 1000, 4)), dec(240 / bpm, 3), fmt(round(16 * 240 / bpm, 4)))
+        got = (dec(spb_at(bpm), 3), dec(bar_len(bpm), 3), fmt(8 * bar_len(bpm)), fmt(TOTAL_BARS * bar_len(bpm)))
+        flo = (dec(beat, 3), dec(240 / bpm, 3), fmt(round(8 * 240 / bpm, 4)), fmt(round(32 * 240 / bpm, 4)))
         if got != WANT_TEMPO[bpm] or flo != WANT_TEMPO[bpm]:
             errs.append(f"timing at {bpm} BPM: {got}, hand-typed {WANT_TEMPO[bpm]}")
-    if BPM != 96 or TOTAL_BARS != 16 or beats_total() != 64 or BEATS_BAR * STEPS_BEAT != 16:
-        errs.append("the piece is 96 BPM, 16 bars, 64 beats")
-    if [(n_, a, z) for n_, a, z, _ in SECTIONS] != [(n_, a, z) for n_, a, z, _, _ in WANT_MAP]:
-        errs.append("form: A 1-4, A 5-8, B 9-12, A 13-16")
-    if "".join(n_ for n_, _, _, _ in SECTIONS) != "AABA":
-        errs.append("the form is A A B A")
-    for nm, a, z, st_, ln in WANT_MAP:
-        if fmt(bar_start(a)) != st_ or fmt(bar_start(z + 1) - bar_start(a)) != ln:
-            errs.append(f"section {nm} bars {a}-{z}: starts {fmt(bar_start(a))} s, lasts {fmt(bar_start(z + 1) - bar_start(a))} s; hand-typed {st_} and {ln}")
-    if fmt(piece_len()) != "40" or piece_len() != F(40) or abs(float(piece_len()) - 16 * 240 / 96) > 1e-9:
-        errs.append("the piece: 16 bars = 64 beats = 16 x 2.5 = 40 seconds")
-    if dec(spb_at(90), 3) != "0.667" or fmt(4 * float(step_s(96))) != "0.625" or HITS[2] != 13:
-        errs.append("the beat page 'Try it' answers")
-    if fmt(bar_start(9)) != "20" or fmt(4 * bar_len(96)) != "10" or beats_total() != 64:
-        errs.append("the form page 'Try it' answers")
-    if beat_of(13) != 4 or count_of(13) != "1" or len(STARTER[3]) != 8 or BAR_STEPS // STEPS_BEAT != 4:
-        errs.append("the kit page 'Try it' answers")
-    if (COUNTS16[2], COUNTS16[6], COUNTS16[9], COUNTS16[15]) != ("&", "&", "e", "a"):
-        errs.append("the kit page 'Count it' answers: step 3 &, step 7 &, step 10 e, step 16 a")
-    if fmt(TOTAL_BARS * bar_len(120)) != "32":
-        errs.append("the slide note: 16 bars at 120 BPM last 32 seconds")
+    if BPM != 120 or TOTAL_BARS != 32 or beats_total() != 128 or bar_len(BPM) != 2:
+        errs.append("the piece is 120 BPM, 32 bars, 128 beats, 2 s a bar")
+    if fmt(piece_len()) != "64" or piece_len() != F(64) or abs(float(piece_len()) - 32 * 240 / 120) > 1e-9:
+        errs.append("the piece: 32 bars = 128 beats = 32 x 2 = 64 seconds")
+    if dec(bar_len(100), 1) != "2.4" or fmt(4 * bar_len(120)) != "8" or fmt(bar_start(23)) != "44":
+        errs.append("the bars page 'Try it' answers: 2.4 s, 8 s, 44 s")
+    if fmt(bar_start(19)) != "36" or 32 - 23 + 1 != 10 or beats_total() != 128:
+        errs.append("the build page 'Try it' answers: 36 s, 10 bars, 128 beats")
+    if SECTIONS[0][4] + 0 != 2 or SECTIONS[1][4] != 4 or SECTIONS[8][3] != 30 or SECTIONS[9][2] != 31 or sum(1 for s_ in SECTIONS if s_[1] == "C") != 3:
+        errs.append("the kit page 'Try it' answers: 4 bars, a chorus at bars 27-30, three choruses; bars 7-8 pre-chorus, 23-26 bridge, 31-32 outro")
+    if (SECTIONS[2][1], SECTIONS[2][2], SECTIONS[2][3]) != ("P", 7, 8) or (SECTIONS[7][1], SECTIONS[7][2], SECTIONS[7][3]) != ("B", 23, 26) or (SECTIONS[9][1], SECTIONS[9][2], SECTIONS[9][3]) != ("O", 31, 32):
+        errs.append("the kit page 'Name it' answers")
+    if fmt(32 * bar_len(100)) != "76.8" or fmt(16 * bar_len(BPM)) != "32":
+        errs.append("the slide notes: 32 bars at 100 BPM last 76.8 s; the 16-bar short form lasts 32 s")
+    if fmt(bar_start(9)) != "16":
+        errs.append("the first chorus starts at bar 9, 16 seconds")
     # ---- drawings recounted from the data
-    cw = (1500 - GL - 10) / BAR_STEPS
-    bsvg = D.body_svg(beat_body("recount beat"))
-    if (svg_count(bsvg, "kick"), svg_count(bsvg, "snare"), svg_count(bsvg, "hat")) != (2, 2, 8):
-        errs.append("beat drawing: 2 kick, 2 snare, 8 hi-hat")
-    for cls, steps in (("kick", STARTER[1]), ("snare", STARTER[2]), ("hat", STARTER[3])):
-        if cell_steps(bsvg, cls, cw) != steps:
-            errs.append(f"beat drawing: {cls} cells at steps {cell_steps(bsvg, cls, cw)}, data says {steps}")
-    psvg = D.body_svg(patterns_body("recount patterns"))
-    for cls, idx in (("kick", 1), ("snare", 2), ("hat", 3)):
-        want = [x for p in LISTENING for x in p[idx]]
-        if cell_steps(psvg, cls, cw) != want:
-            errs.append(f"patterns drawing: {cls} cells at {cell_steps(psvg, cls, cw)}, data says {want}")
-    esvg = D.body_svg(example_body("recount example"))
-    for cls, idx in (("kick", 0), ("snare", 1), ("hat", 2)):
-        want = EX_A[idx] + EX_B[idx]
-        if cell_steps(esvg, cls, cw) != want:
-            errs.append(f"example drawing: {cls} cells at {cell_steps(esvg, cls, cw)}, data says {want}")
     fsvg = D.body_svg(form_body(1600, "recount form"))
-    bw = (1600 - 170 - 12) / TOTAL_BARS
-    if svg_count(fsvg, "sec") != 4 or svg_count(fsvg, "bar") != 16:
-        errs.append("form map: 4 section blocks and 16 bar cells")
-    secx = [round((float(x) - 2 - 170) / bw) + 1 for x in re.findall(r'class="sec" x="([\d.]+)"', fsvg)]
-    if secx != [1, 5, 9, 13]:
-        errs.append(f"form map: sections start at bars {secx}")
-    if re.findall(r'class="sec"[^>]*/><text[^>]*>([AB])</text>', fsvg) != list("AABA"):
-        errs.append("form map: the section letters are A A B A")
-    if re.findall(r">(\d+ s)<", fsvg) != ["0 s", "10 s", "20 s", "30 s", "40 s"]:
-        errs.append("form map: the time marks are 0, 10, 20, 30 and 40 seconds")
+    bw = (1600 - GL - 12) / TOTAL_BARS
+    if svg_count(fsvg, "sec") != 10 or svg_count(fsvg, "bar") != 32 or svg_count(fsvg, "key") != 6:
+        errs.append("form map: 10 section blocks, 32 bar cells and 6 legend keys")
+    secx = [round((float(x) - 2 - GL) / bw) + 1 for x in re.findall(r'class="sec" x="([\d.]+)"', fsvg)]
+    secw = [round((float(w) + 4) / bw) for w in re.findall(r'class="sec" x="[\d.]+" y="\d+" width="([\d.]+)"', fsvg)]
+    if secx != [a for _, _, a, _, _ in SECTIONS] or secw != [n_ for _, _, _, _, n_ in SECTIONS]:
+        errs.append(f"form map: sections start at bars {secx} with widths {secw}")
+    if re.findall(r'class="sec"[^>]*/><text[^>]*>([A-Z])</text>', fsvg) != [lt for _, lt, _, _, _ in SECTIONS]:
+        errs.append("form map: the section letters are I V P C V P C B C O")
+    if re.findall(r">(\d+ s)<", fsvg) != ["0 s", "4 s", "12 s", "16 s", "24 s", "32 s", "36 s", "44 s", "52 s", "60 s", "64 s"]:
+        errs.append("form map: the time marks are 0, 4, 12, 16, 24, 32, 36, 44, 52, 60 and 64 seconds")
+    lsvg = D.body_svg(layers_body(1600, "recount layers"))
+    got = {}
+    for x, y, w in re.findall(r'class="lay" x="([\d.]+)" y="([\d.]+)" width="([\d.]+)"', lsvg):
+        r = round((float(y) - 7 - 70) / 54)
+        got.setdefault("DBCL"[r], []).append((round((float(x) - 3 - GL) / bw) + 1, round((float(w) + 6) / bw)))
+    want = {tk: [(SECTIONS[i][2], SECTIONS[i][4]) for i in range(10) if tk in EX_LAYERS[i]] for tk, _ in TRACKS}
+    if got != want:
+        errs.append(f"layer map drawing differs from EX_LAYERS: {got} vs {want}")
+    if re.findall(r">(\d)<", lsvg)[-10:] != [str(c) for c in WANT_LAYER_COUNTS]:
+        errs.append("layer map: the layer counts under the sections")
     # ---- the title and the metadata
     if re.search(r"january|february|christmas|halloween|winter|spring|summer|fall|autumn|valentine|thanksgiving", LISTING_TITLE, re.I):
         errs.append("LISTING_TITLE must not carry a season word")
@@ -1246,7 +1176,7 @@ def verify_content():
 def count_claim_errors(texts):
     """Every stated number of bars equals a bar count from the plan."""
     errs = []
-    allowed_bars = {1, 2, 3, 4, 5, 6, 8, 9, 12, 13, 16, 17}
+    allowed_bars = {1, 2, 3, 4, 8, 10, 12, 16, 32}
     for label, t in texts:
         for m in re.finditer(r"(?<![\d.–])\b(\d+) bars\b", t):
             if int(m.group(1)) not in allowed_bars:
@@ -1260,24 +1190,24 @@ def verify_outputs(flat, stext, notes):
     txt = " ".join(flat)
     if "No audio" not in notes[0]:
         errs.append("deck slide 1 notes must say 'No audio'")
-    for need in ("No audio, recordings, lyrics, notation, drum kits", "invented plan on paper", "Drum Machine", "Add Track", "Mixdown As", "Metronome", "96 BPM", "40 seconds", "16 bars", "if your version",
-                 "A A B A", "AABA", "1 e & a", "Swing", "volume", "pan", "Backbeat", "Four on the floor", "Syncopated kick", "Half-time", "0.625", "156.25", "2.5", "BandLab"):
+    for need in ("No audio, recordings, lyrics, notation, loops", "invented plan on paper", "loop library", "Slice", "Rename Region", "Mixdown As", "Metronome", "120 BPM", "64 seconds", "32 bars", "if your version",
+                 "pre-chorus", "Bridge", "Chorus", "Intro", "Outro", "Verse", "0.5", "form map", "BandLab"):
         if need.lower() not in txt.lower().replace("- ", "-") and need.lower() not in alldeck.lower():
             errs.append(f"PDF must say: '{need}'")
-    for need in ("Drum Machine", "96 BPM", "40 seconds", "No audio", "A A B A", "BandLab"):
+    for need in ("120 BPM", "64 seconds", "No audio", "pre-chorus", "BandLab", "Rename Region", "Slice"):
         if need.lower() not in alldeck.lower():
             errs.append(f"the deck must say: '{need}'")
     if "What changed" in txt or "Kept as I wrote it" in txt or "my project menu" in txt or "my Digital Music Production" in txt:
         errs.append("ORIGINAL kit: no wording about changes to an owner's sheet")
     if GRADES_TEXT != "7–12" or "Grades 7–12" not in txt:
         errs.append("PDF: 'Grades 7–12'")
-    for w in ("colour", "favour", "centre", "licence", "grey", "metre", "organis", "recognis", "practise", "analyse", "whilst", "crotchet", "quaver", "initialis", "neighbour"):
+    for w in ("colour", "favour", "centre", "licence", "grey", "metre", "organis", "recognis", "practise", "analyse", "whilst", "crotchet", "quaver", "initialis", "neighbour", "labelled", "labelling"):
         if w in txt.lower().replace("greyscale", ""):
             errs.append(f"US spelling: '{w}' in the PDF")
     if re.search(r"\b(QA|inspector|gen\.py|--check)\b", txt + " " + alldeck):
         errs.append("internal QA wording in buyer-facing text")
-    if re.search(r"\bAI\b|artificial intelligence|AI tools|AI-generated|handmade|hand-checked|classroom-tested", txt + " " + alldeck, re.I):
-        errs.append("no AI wording and no handmade / hand-checked / classroom-tested claims anywhere")
+    if re.search(r"\bAI\b|artificial intelligence|AI tools|AI-generated|handmade|hand-checked|classroom-tested|generated", txt + " " + alldeck, re.I):
+        errs.append("no AI wording, no 'generated', and no handmade / hand-checked / classroom-tested claims anywhere")
     low = (txt + " " + alldeck).lower()
     for bad in ("logic" + " pro", "garage" + "band", "logo", "screenshot"):
         for m in re.finditer(bad, low):
@@ -1285,13 +1215,16 @@ def verify_outputs(flat, stext, notes):
             if bad in ("logo", "screenshot") and ("no bandlab" in ctx or "no audio" in ctx or "shows no" in ctx or "logos, screenshots" in ctx or "no logos" in ctx or "logo or screenshot" in ctx or "no screenshots" in ctx or "logos," in ctx):
                 continue
             errs.append(f"wording: '{bad}' in '{ctx.strip()}'")
-    for bad in ("official", "endorses", "partnered", "approved by bandlab", "free for schools", "free for all"):
+    for bad in ("official", "endorses", "partnered", "approved by bandlab", "free for schools", "free for all", "royalty-free", "royalty free"):
         if bad in low:
             errs.append(f"unverifiable claim: '{bad}'")
     for m in re.finditer(r"endorse", low):
         ctx = low[max(0, m.start() - 30): m.end() + 10]
         if "not affiliated with or endorsed" not in low[max(0, m.start() - 40): m.end() + 10]:
             errs.append(f"endorsement wording: '{ctx}'")
+    # never a numeric limit of the Studio itself (tempo range, track count, region count)
+    for m in re.finditer(r"(\d+)\s*(?:to|-|–)\s*(\d+)\s*bpm|up to \d+ tracks|\d+ tracks (?:max|at most)|maximum of \d+|limit of \d+", low):
+        errs.append(f"numeric limit stated: '{m.group(0)}'")
     for k in PLAN:
         t = flat[D.IX(k) - 1]
         errs += step_ref_errors(t, f"page {D.IX(k)} ({k})")
@@ -1318,37 +1251,37 @@ def verify_outputs(flat, stext, notes):
             if need.lower() not in rtxt.lower():
                 errs.append(f"{label} must say '{need}'")
     rk = raw("kit")
-    need_all(rk, "kit page", ("Step 1: learn the kit and the grid", "KICK", "SNARE", "HI-HAT", "Backbeat · 12 hits in a bar", "How to count", "Answers: 1. 4 steps. 2. The count 4 (step 13 is the “1” of beat 4). 3. 8 hits (every odd step).",
-                              "Count it", "Answers: step 3 is the &, step 7 is the &, step 10 is the e and step 16 is the a.", "My starter pattern", "Check my Backbeat", "96 BPM"))
+    need_all(rk, "kit page", ("Step 1: learn the parts of a song", "The six parts", "Intro", "Verse", "Pre-chorus", "Chorus", "Bridge", "Outro", "The model form: 32 bars, 64 seconds at 120 BPM",
+                              "How to read the map", "Answers: 1. 4 bars. 2. A chorus (bars 27 to 30). 3. Three (3 × 4 = 12 bars).",
+                              "Answers: bars 7 to 8 are a pre-chorus, bars 23 to 26 the bridge and bars 31 to 32 the outro.", "My sound source", "Check my understanding",
+                              "32 bars = 128 beats = 32 × 2 s = 64 s at 120 BPM"))
     rl = raw("listen")
-    need_all(rl, "listen page", ("Step 1, part 2: hear it and map it", "PATTERN 1", "PATTERN 2", "PATTERN 3", "KICK", "SNARE", "HI-HAT", "Check my map", "What I noticed"))
+    need_all(rl, "listen page", ("Step 1, part 2: hear it and map it", "My song map", "Starts at bar", "Clues to listen for", "Count check", "What I noticed", "Check my map"))
     rb = raw("beat")
     for bpm in TEMPOS:
         w = WANT_TEMPO[bpm]
         row = f"{bpm} {w[0]} {w[1]} {w[2]} {w[3]}"
         if row not in rb:
-            errs.append(f"beat page: row '{row}' is not printed")
-    need_all(rb, "beat page", ("Step 2, part 2: build the three patterns", "Beat = 60 ÷ BPM s", "Step = beat ÷ 4", "Bar = 4 beats = 240 ÷ BPM s", "16 bars = 16 × bar",
-                               "Answers: 1. 0.667 s (60 ÷ 90). 2. 0.625 s (4 steps × 0.15625 s, one beat). 3. 13 hits (3 kick + 2 snare + 8 hi-hat).",
-                               "Four on the floor", "Syncopated kick", "Half-time", "10 hits", "13 hits", "My patterns", "Check my patterns"))
+            errs.append(f"bars page: row '{row}' is not printed")
+    for nm, lt, a, z, nb in SECTIONS:
+        row = f"{lt} {nm} {nb} {a}–{z} {fmt(bar_start(a))} {fmt(bar_start(z + 1))}"
+        if row not in rb:
+            errs.append(f"bars page: section row '{row}' is not printed")
+    need_all(rb, "bars page", ("Step 2: work out bars and seconds", "Beat = 60 ÷ BPM s", "Bar = 4 beats = 240 ÷ BPM s", "Start of bar b = (b − 1) × bar", "32 bars = 32 × bar",
+                               "Answers: 1. 2.4 s (240 ÷ 100). 2. 8 s (4 × 2). 3. 44 s ((23 − 1) × 2).", "2 + 4 + 2 + 4 + 4 + 2 + 4 + 4 + 4 + 2 = 32", "My timing", "Check my timing"))
     rg = raw("groove")
-    need_all(rg, "groove page", ("Step 3: build your A groove", "Step 4: build your B groove", "exactly one thing", "What I changed from the Backbeat", "The one thing I changed", "Check my grooves"))
+    need_all(rg, "plan page", ("Step 3: plan your 32-bar form", "My form and layer plan", "Add it up", "(32 needed)", "The plan rules", "at least twice", "fewer layers than the chorus", "One thing I want a listener to notice"))
     rf = raw("form")
-    for nm, a, z, job in SECTIONS:
-        s0, s1 = bar_start(a), bar_start(z + 1)
-        row = f"{nm} {a}–{z} {fmt(s0)} to {fmt(s1)} Pattern {nm}: {job}"
-        if row not in rf:
-            errs.append(f"form page: row '{row}' is not printed")
-    need_all(rf, "form page", ("Step 5: arrange A A B A", "Step 6: mix and export", "16 bars = 64 beats = 16 × 2.5 = 40 seconds", "Answers: 1. 20 s (the start of bar 9). 2. 10 s (4 × 2.5). 3. 64 beats (16 bars × 4).",
-                               "FORM", "TIME", "Mix", "Export", "My form"))
+    need_all(rf, "build page", ("Step 4: build your sections", "Step 5: arrange and label", "Step 6: mix and export", "write each section’s name above its bars", "Build", "Arrange and label", "Mix", "Export",
+                                "Answers: 1. 36 s (bar 19, (19 − 1) × 2). 2. 10 bars (bars 23 to 32). 3. 128 beats (32 bars × 4)."))
     rx = raw("example")
-    need_all(rx, "worked example", ("an invented plan on paper", "0.625 seconds", "2.5 seconds", "40 seconds", "copies a beat someone else made", "My A groove", "My B groove", "14 hits", "21 hits"))
-    for i, (nm, k, s, h) in enumerate(LISTENING):
-        row = f"{i + 1}. {nm} {', '.join(map(str, k))} {', '.join(map(str, s))} {', '.join(map(str, h))} {len(k) + len(s) + len(h)}"
+    need_all(rx, "worked example", ("an invented plan on paper", "0.5 seconds", "2 seconds", "bar 9, which is 16 seconds", "bar 23, which is 44 seconds", "copies someone else’s song", "The layer map", "Layers playing in each section: 1, 2, 3, 4, 2, 3, 4, 2, 4, 1"))
+    for i, (nm, lt, a, z, nb) in enumerate(SECTIONS):
+        row = f"{lt} {nm} {a}–{z} {nb} {fmt(bar_start(a))} {layers_of(i)}"
         if row not in rx:
-            errs.append(f"worked example: key row '{row}' is not printed")
+            errs.append(f"worked example: section row '{row}' is not printed")
     rr = raw("logicref")
-    need_all(rr, "BandLab quick reference", ("Add Track", "Drum Machine", "Metronome", "tempo range", "Swing slider", "Mixdown As", "Download", "A to H", "1, 2 or 4 bars", "if your version"))
+    need_all(rr, "BandLab quick reference", ("loop library", "Drum Machine", "Metronome", "tempo range", "Slice", "Rename Region", "Copy", "Mixdown As", "Download", "A to H", "if your version"))
     up = open(os.path.join(HERE, "UPLOAD.md"), encoding="utf8").read()
     errs += step_ref_errors(up, "UPLOAD.md")
     errs += count_claim_errors([("UPLOAD.md", up)])
@@ -1356,8 +1289,8 @@ def verify_outputs(flat, stext, notes):
         errs.append("UPLOAD.md: grades 7-12 in the description and the four grade slugs in section 3")
     if "no audio" not in up.lower() or "Open questions" not in up or "Sources" not in up:
         errs.append("UPLOAD.md: must say no audio is included, point to the sources and list the open questions")
-    if re.search(r"\bAI\b", up) or "AI tools" in up or re.search(r"handmade|hand-checked|classroom-tested", up, re.I):
-        errs.append("UPLOAD.md: no AI wording and no handmade claims")
+    if re.search(r"\bAI\b", up) or "AI tools" in up or re.search(r"handmade|hand-checked|classroom-tested|generated", up, re.I):
+        errs.append("UPLOAD.md: no AI wording, no 'generated' and no handmade claims")
     for closing in ("Part of the Hudson Beat BandLab project series", "Please leave a rating: you earn TpT credits for feedback, and it helps other teachers find this", "Follow the Hudson Beat store for new music resources every week"):
         if closing not in up:
             errs.append(f"UPLOAD.md: closing line missing: {closing}")
@@ -1376,6 +1309,9 @@ def verify_outputs(flat, stext, notes):
     for c in range(1, CLASSES + 1):
         if f"Class {c}:" not in up:
             errs.append(f"UPLOAD.md: the class list must name Class {c}")
+    for d_ in DESC_MUST:
+        if d_.lower() not in up.lower():
+            errs.append(f"UPLOAD.md: description must say '{d_}'")
     from pptx import Presentation
     prs = Presentation(D.files()["deck"])
     for i, s in enumerate(prs.slides, start=1):
@@ -1418,12 +1354,12 @@ def verify_outputs(flat, stext, notes):
 
 
 def check_summary():
-    return ("the four 16-step patterns (hand-typed steps, hit counts 12, 10, 13 and 10, counts 1 e & a and beats of the kick and snare); seconds per beat, per sixteenth step, per bar and per 16 bars at four tempos "
-            "(exact fractions, an independent float method and hand-typed values: 0.625 s a beat, 156.25 ms a step and 2.5 s a bar at 96 BPM); the form (A A B A, four 4-bar sections starting at 0, 10, 20 and 30 seconds, 64 beats in 40 seconds); "
-            "the worked example (A differs from the starter in at least two steps, B differs from A in the hi-hat row only); the grids and the form map recounted from the data; 'Step N' references, page references and class badges agree "
+    return ("the model 32-bar form (ten sections, hand-typed bars, first and last bars and start seconds; 32 bars = 128 beats = 64 s at 120 BPM, 2 s a bar; all six section types, the chorus three times); "
+            "the layer plan (counts 1, 2, 3, 4, 2, 3, 4, 2, 4, 1; the chorus has the most layers, the verse and outro fewer, the bridge differs, the chords never stop); seconds per beat, per bar, per 8 bars and per 32 bars at four tempos "
+            "(exact fractions, an independent float method and hand-typed values); the form map and layer map recounted from the data; 'Step N' references, page references and class badges agree "
             "with the plan; every drawing renders alone on a transparent ground with no ink at its edges; footer gap and dark-box padding on pages and slides; edges of cover.png and previews clear; "
-            "no audio, lyrics, existing tune or student work; BandLab named only as a compatibility word, with no logo, screenshot or endorsement claim and every feature hedged where unverified; QA.md has the sources; "
-            "no AI wording; grades 7-12 text with four grade slugs; tags and subjects are not headings; no 'what changed' page (ORIGINAL); outputs newer than gen.py.")
+            "no audio, lyrics, existing song or student work; BandLab named only as a compatibility word, with no logo, screenshot or endorsement claim, no numeric Studio limit, and every feature hedged where unverified; "
+            "QA.md has the sources; no AI wording and no 'generated'; grades 7-12 text with four grade slugs; tags and subjects are not headings; no 'what changed' page (ORIGINAL); outputs newer than gen.py.")
 
 def vocab8_page(n, wm=False):
     cells = "".join(
@@ -1461,6 +1397,7 @@ PAGES["proj2"] = proj2_roomy
 
 
 
+
 # ================================================================ UPLOAD.md, written by gen.py so every number matches the build
 def write_upload():
     np_, ns = len(PLAN), len(SLIDES)
@@ -1468,33 +1405,33 @@ def write_upload():
     n_student = (PLAN.index("reflect") + 1) - (PLAN.index("kit") + 1) + 1
     assert 2 + n_teacher + n_student == np_, "page-count list must total the PDF"
     nt = len(LISTING_TITLE)
-    desc = (f"{DESC_START} students program a drum beat from nothing in BandLab’s free web-based Studio, with no loops and no ready-made grooves. In this {CLASSES}-class-period unit they learn the kick, snare and hi-hat, "
-            f"the 16-step grid and the count 1 e & a, then build an A groove in BandLab’s Drum Machine, change exactly one thing to make a B groove, and arrange them in AABA form over 16 bars at 96 BPM, which lasts 40 seconds. "
+    desc = (f"{DESC_START} students plan and build a 32-bar pop song form in BandLab’s free web-based Studio, using an original form map: intro, verse, pre-chorus, chorus, bridge and outro. In this {CLASSES}-class-period unit they hear the parts in a song, "
+            f"plan a form of exactly 32 bars at 120 BPM, which lasts 64 seconds, with a layer plan that makes the chorus the biggest section, build it from BandLab’s loops or their own beat, arrange it, and label every section on the timeline. "
             f"A first mix with volume and pan and an exported mixdown finish the project, and a short talk and a reflection close the unit.\n\n"
-            f"Short on a tech unit that runs in a browser? Everything students need is the Studio, headphones and the printed pages. There is no audio in this resource, no loops and no song to license: students hear three original patterns, map them on a 16-step grid, "
-            f"program the Backbeat, change at least two steps to make their own A groove and exactly one thing to make B, and plan every hit on paper before they click.\n\n"
-            f"Every number is worked out and checked: a beat at 96 BPM is 60 ÷ 96 = 0.625 seconds, a step is 0.15625 seconds, a bar is 2.5 seconds, four bars last 10 seconds and 16 bars last 40 seconds, so the sections start at 0, 10, 20 and 30 seconds. "
-            f"The steps are written for BandLab’s Studio (Add Track and the Drum Machine, patterns A to H, the tempo and metronome settings, volume and pan, and the Download and Mixdown As menu); "
-            f"where a control may sit somewhere else in your version, the pages say “if your version has it”. The music ideas (a 16-step grid, a backbeat, AABA form) carry over to other music software.\n\n"
+            f"Short on a tech unit that runs in a browser? Everything students need is the Studio, headphones and the printed pages. There is no audio in this resource and no song to license: you choose one song for the listening page, "
+            f"and students map its sections by ear, plan every section and layer on paper, and then build their own.\n\n"
+            f"Every number is worked out and checked: a beat at 120 BPM is 60 ÷ 120 = 0.5 seconds, a bar is 2 seconds, 8 bars last 16 seconds and 32 bars last 64 seconds, so in the model form the first chorus starts at bar 9, 16 seconds in, and the bridge at bar 23, 44 seconds in. "
+            f"The steps are written for BandLab’s Studio (the loop library, the Drum Machine, the tempo and metronome settings, copying, repeating and slicing regions, renaming regions, volume and pan, and the Download and Mixdown As menu); "
+            f"where a control may sit somewhere else in your version, the pages say “if your version has it”. The music ideas (song form, layers, bars and seconds) carry over to other music software.\n\n"
             f"WHAT'S INCLUDED (ZIP: {np_}-page PDF = 1 cover + {n_teacher} teacher + {n_student} student + 1 terms page, plus {ns}-slide intro deck as .pptx and PDF)\n"
-            f"• Teacher pages: how to use, unit overview, setup (with a box to write your own grid count), a {CLASSES}-class pacing guide with the deck slides for each class, two pages of teacher notes (struggles, variations, resources, grading), a BandLab quick reference and a worked example with the key to the listening page ({n_teacher} pages)\n"
-            f"• Student pages: a kit page (the parts of a beat, the 16-step grid, the Backbeat), a listen page (three blank grids to map by ear), a beat page (the key, seconds per beat, step, bar and 16 bars at four tempos, practice questions with answers), "
-            f"a groove page (blank grids to plan the A and B grooves), a form page (the AABA map, section times, mix and export checklists), the 3-page project sheet (overview, goals, vocabulary, requirements, steps, tips, submission checklist), "
+            f"• Teacher pages: how to use, unit overview, setup (with a tempo check box), a {CLASSES}-class pacing guide with the deck slides for each class, two pages of teacher notes (struggles, variations, resources, grading), a BandLab quick reference and a worked example with its layer map and section times ({n_teacher} pages)\n"
+            f"• Student pages: a kit page (the six parts of a song and the 32-bar model form map), a listen page (a blank map to fill in for a song you choose), a bars page (seconds per beat, bar, 8 and 32 bars at four tempos, section start times, practice questions with answers), "
+            f"a plan page (a blank form and layer plan with the rules to check), a build page (a blank 32-bar strip to label, build, arrange, label, mix and export checklists), the 3-page project sheet (overview, goals, vocabulary, requirements, steps, tips, submission checklist), "
             f"the /{RUBRIC_TOTAL} rubric, a vocabulary page, a feedback planner and a reflection page ({n_student} pages)\n"
-            f"• Teacher-presented intro deck, {ns} slides with speaker notes on every slide: a think-and-share, the parts of a beat, the 16-step grid, beats and seconds, the BandLab steps, the three patterns, the AABA form, mixing, what to turn in and the rubric\n\n"
+            f"• Teacher-presented intro deck, {ns} slides with speaker notes on every slide: a think-and-share, the parts of a song, the 32-bar form map, bars and seconds, layers, planning, the BandLab steps, labeling, mixing, what to turn in and the rubric\n\n"
             f"THE FOUR CLASS PERIODS\n"
-            f"• Class 1: learn the kit and the grid, hear and map three patterns, build the Backbeat in the Drum Machine and work out the seconds\n"
-            f"• Class 2: build the practice patterns, plan and build your A groove\n"
-            f"• Class 3: make the B groove, arrange A A B A, mix with volume and pan, export a mixdown\n"
+            f"• Class 1: learn the parts of a song, map one by ear and work out bars and seconds\n"
+            f"• Class 2: plan the 32-bar form and the layers, then start building the sections in BandLab\n"
+            f"• Class 3: arrange, label every section, mix with volume and pan, export a mixdown\n"
             f"• Class 4: present, give feedback and reflect\n\n"
             f"WHAT STUDENTS LEARN\n"
-            f"• Rhythm and tempo: a sixteenth-note grid, counting 1 e & a, and BPM as seconds per beat, step, bar and 16 bars\n"
-            f"• Beat design: what a kick, snare and hi-hat do, and how moving one hit changes the feel\n"
-            f"• Form: A, A, B and A, and why a B section works best when it changes only one thing\n"
+            f"• Song form: intro, verse, pre-chorus, chorus, bridge and outro, and what each one does\n"
+            f"• Bars and tempo: BPM as seconds per beat and per bar, and the start time of any bar\n"
+            f"• Layers: building energy into the chorus by adding a layer, and releasing it by taking one away\n"
             f"• A first mix: volume before pan, turning things down before turning anything up\n\n"
             f"GOOD TO KNOW\n"
-            f"• There is no audio in this resource, no loops, no drum kits, no lyrics, no existing song, no BandLab project files and no student work. Every pattern is original and students make every sound themselves\n"
-            f"• Needs BandLab’s Studio in a web browser, a BandLab account for each student (check what your school allows) and headphones; nobody has to read notation. Features are written from BandLab’s public help pages and the pages ask you to try each step in your own version first\n"
+            f"• There is no audio in this resource, no loops, no drum kits, no lyrics, no existing song, no BandLab project files and no student work. Every form and plan is original and students make every sound themselves\n"
+            f"• Needs BandLab’s Studio in a web browser, a BandLab account for each student (check what your school allows) and headphones; nobody has to read notation. Features are written from BandLab’s public help pages and blog and the pages ask you to try each step in your own version first\n"
             f"• Rubric: 5 categories scored 1-5, /{RUBRIC_TOTAL}; the final grade is the average of the student's and the teacher's score\n"
             f"• Grades 7-12; 4 class periods; music technology, general music and music production classes\n"
             f"• The deck uses the free Oswald and Source Sans 3 fonts (built into Google Slides); install them for PowerPoint or Keynote, or present the PDF copy, which shows the intended look\n"
@@ -1503,7 +1440,7 @@ def write_upload():
             f"Part of the Hudson Beat BandLab project series\n"
             f"Please leave a rating: you earn TpT credits for feedback, and it helps other teachers find this\n"
             f"Follow the Hudson Beat store for new music resources every week")
-    md = f"""# UPLOAD: Beat From Nothing in BandLab, original drum programming unit (TpT 138)
+    md = f"""# UPLOAD: Song Structure in BandLab, original pop song form unit (TpT 142)
 
 These fields follow the order of TpT's "Add a resource" form. `tools/tpt.js publish` reads the title and description from the code blocks under 1 and 2, and everything else from `tpt.json`. This file is written by `gen.py`; edit the text there.
 
@@ -1515,7 +1452,7 @@ These fields follow the order of TpT's "Add a resource" form. `tools/tpt.js publ
 - Thumbnails, in this order: `cover.png`, `preview-1.png`, `preview-2.png`, `preview-3.png` (all 2000 × 2000).
 - Preview file: `{SLUG}-PREVIEW.pdf`, 4 watermarked pages.
 
-TpT takes one product file, so the PDF, the .pptx and the deck PDF go up together as the ZIP (`files.product` in tpt.json; `zip_contents` lists what is inside). **No audio, video, lyrics, existing songs, recordings, drum kits, presets, logos, screenshots, student work or BandLab project files are in the ZIP.**
+TpT takes one product file, so the PDF, the .pptx and the deck PDF go up together as the ZIP (`files.product` in tpt.json; `zip_contents` lists what is inside). **No audio, video, lyrics, existing songs, recordings, loops, drum kits, presets, logos, screenshots, student work or BandLab project files are in the ZIP.**
 
 **Page count, adding up to the PDF:** 1 cover + {n_teacher} teacher + {n_student} student + 1 terms page = {np_} pages; plus {ns} slides = {np_ + ns} for TpT's "Number of pages or slides".
 
@@ -1524,7 +1461,7 @@ TpT takes one product file, so the PDF, the .pptx and the deck PDF go up togethe
 ```
 {LISTING_TITLE}
 ```
-({nt} characters; the limit is 80.) "BandLab" opens the title (within the first 30 characters), as a compatibility word only; the plain search phrases follow ("Beat Making", "Drum Machine", "Music Tech"). No season word.
+({nt} characters; the limit is 80.) "BandLab" opens the title (within the first 30 characters), as a compatibility word only; the plain search phrases follow ("Song Structure", "Pop Song Form", "Music Tech"). No season word.
 
 ## 2. Description
 
@@ -1541,7 +1478,7 @@ TpT takes one product file, so the PDF, the .pptx and the deck PDF go up togethe
 - Subjects in tpt.json: {"; ".join(SUBJECTS)} (all are in `tpt/SUBJECT-OPTIONS.json` and none is a heading)
 - Tags in tpt.json: {", ".join(TAGS)} (six exact entries of `tpt/TAG-OPTIONS.json`, checked with `tools/tpt-validate.py`; the limit is 6).
 - Formats: PDF (add PowerPoint or ZIP if TpT offers it)
-- Answer key: left out of tpt.json (the practice answers are printed under each "Try it" box and the key to the listening page is on the beat page and the worked example)
+- Answer key: left out of tpt.json (the practice answers are printed under each "Try it" box and the worked example gives the model form's start bars and seconds)
 
 ## 5. Resource type
 
@@ -1555,21 +1492,21 @@ National Core Arts Standards, Music (Music Technology): MU:Cr2.1, MU:Cr3.1, MU:P
 
 ## 7. Price
 
-**${PRICE}** (paid), multiple-license price ${PRICE}. Set by the queue ($8, evergreen) for a unit with {np_} pages + {ns} slides, three original patterns with a key, a 16-step grid on every relevant page, and an AABA form map.
+**${PRICE}** (paid), multiple-license price ${PRICE}. Set by the queue ($8, evergreen) for a unit with {np_} pages + {ns} slides, a 32-bar model form map with computed start times, a layer plan and a worked example.
 
 ## 8. Free or paid / free preview pages
 
-Paid. Preview PDF (4 watermarked pages): the {CLASSES}-class pacing guide, the kit page, the beat page and the form page. "Number of pages or slides" is {np_ + ns} ({np_} pages + {ns} slides).
+Paid. Preview PDF (4 watermarked pages): the {CLASSES}-class pacing guide, the kit page, the bars page and the build page. "Number of pages or slides" is {np_ + ns} ({np_} pages + {ns} slides).
 
 ## 9. Before you click publish
 
 - [ ] **Needs QA approval first.** This is a new unit (not yet on TpT); the Manager releases it only after a QA `**Verdict: APPROVED**`. Evergreen: no season rule.
 - [ ] Cover and previews show "HUDSON BEAT" in type; PDF footers read "© 2026 Brian Lotze · Hudson Beat · For single-classroom use".
 - [ ] No school name, logo, student names or work, audio, video, lyrics, recording, BandLab logo, BandLab screenshot or project file anywhere (`gen.py --check` scans every output and every file in this folder). BandLab is named only as a compatibility word and the terms page and the quick reference say it is not affiliated with or endorsed by BandLab.
-- [ ] **Every BandLab feature is sourced.** QA.md has a "Sources" section listing each feature named (Add Track and Drum Machine, patterns A to H, clicking boxes in the grid, 1/2/4-bar patterns, the Swing slider, Add, drum kits, the metronome and tempo arrow, automation, Download and Mixdown As) with the public BandLab help page that confirms it. Anything the pages could not confirm (the number of boxes in a bar, the exact place of the volume and pan controls, how to copy or extend a region) is written as an action with "if your version has it" or as a teacher check.
-- [ ] **Numbers checked (all recomputed in `gen.py --check`).** Beat = 60 / BPM, bar = 240 / BPM, step = beat / 4: at 96 BPM a beat is 0.625 s, a step 0.15625 s (156.25 ms) and a bar 2.5 s. Four-bar sections last 10 s and start at 0, 10, 20 and 30 s; 16 bars = 64 beats = 40 s. The Backbeat has 12 hits, Four on the floor 10, Syncopated kick 13 and Half-time 10; the worked example's A groove has 14 hits and its B groove 21.
-- [ ] **Original project.** Built with `ORIGINAL = True` in this folder's copy of the builder (`dmp2.py`, forked from `tpt/_dmp2_common/dmp2.py` so the kit can say BandLab and list grades 7-12; the shared copy is untouched): no "what changed" page and no disclosure line. The reflection page is the shared Reflection element, scored in the rubric's "Presentation & Reflection" row.
-- [ ] **Open questions for the owner:** (1) **Grades.** TpT allows four, so tpt.json lists 7th-10th while the text says 7-12; say if you want 9th-12th instead. (2) **Series line.** The closing line says "Part of the Hudson Beat BandLab project series"; the BandLab Music Production Bundle is queued but not built, so no bundle is promised. (3) **Free account.** The description says BandLab's Studio is free and needs an account for each student; confirm that matches your own school's BandLab setup. (4) **Grid count.** BandLab's help pages do not state how many boxes a 1-bar pattern shows; the pages assume 16 and give the teacher a box to write the real number.
+- [ ] **Every BandLab feature is sourced or hedged.** QA.md has a "Sources" section listing each feature named (the loop library (BandLab Sounds, Loop Packs, Browse Loops), the Drum Machine, copying regions, the Loop control, Slice, Rename Region, track rename, volume and pan, the metronome and tempo arrow, Download and Mixdown As) with the public BandLab page that confirms it. Section markers were searched for and not confirmed, so they are not named: sections are labeled by renaming regions (web) and on the printed form map. No numeric limit of the Studio is stated.
+- [ ] **Numbers checked (all recomputed in `gen.py --check`).** Beat = 60 / BPM, bar = 240 / BPM: at 120 BPM a beat is 0.5 s and a bar 2 s. The model form is 2 + 4 + 2 + 4 + 4 + 2 + 4 + 4 + 4 + 2 = 32 bars = 128 beats = 64 s, with sections starting at 0, 4, 12, 16, 24, 32, 36, 44, 52 and 60 s. The layer counts are 1, 2, 3, 4, 2, 3, 4, 2, 4, 1.
+- [ ] **Original project.** Built with `ORIGINAL = True` in this folder's copy of the builder (`dmp2.py`, forked from the BandLab sibling 138 so the kit can say BandLab and list grades 7-12; the shared copy is untouched): no "what changed" page and no disclosure line. The reflection page is the shared Reflection element, scored in the rubric's "Presentation & Reflection" row. The form vocabulary and the plan are original; no song from the owner's DMP1 song-form sheets is named.
+- [ ] **Open questions for the owner:** (1) **Grades.** TpT allows four, so tpt.json lists 7th-10th while the text says 7-12; say if you want 9th-12th instead. (2) **Series line.** The closing line says "Part of the Hudson Beat BandLab project series"; no bundle is promised. (3) **Free account.** The description says BandLab's Studio is free and needs an account for each student; confirm that matches your own school's BandLab setup. (4) **Listening song.** The listen page has no song and no key: the teacher picks any song. Say if you want a suggested-songs list like the DMP1 unit (that would name real songs). (5) **Section labels.** Sections are labeled with Rename Region (web Studio) because markers were not confirmed; say if you want markers added after checking a live Studio.
 """
     with open(os.path.join(HERE, "UPLOAD.md"), "w", encoding="utf8") as f:
         f.write(md)
@@ -1770,9 +1707,9 @@ def preview2_1(img):
 
 def preview2_2(slides):
     """Thumbnail 3: how it works, three numbered steps with a page crop each."""
-    steps = [("1", "Learn the grid", "kit.png", "Sixteen steps, three sounds"),
-             ("2", "Plan A and B", "groove.png", "Change exactly one thing"),
-             ("3", "Arrange A A B A", "form.png", "16 bars, 40 seconds")]
+    steps = [("1", "Learn the parts", "kit.png", "Six sections, one form map"),
+             ("2", "Plan the layers", "groove.png", "Who plays, and when"),
+             ("3", "Build and label", "form.png", "32 bars, 64 seconds")]
     cols = ""
     for i, (n, t, img, cap) in enumerate(steps):
         x = 30 + i * 322
@@ -1788,7 +1725,7 @@ def preview2_2(slides):
 
 def preview2_3(imgs):
     """Thumbnail 4: what is included: three pages side by side, each whole, and a deck slide with the list."""
-    items = ("Kit, listen, beat and groove pages", "Form map and worked example", f"{len(SLIDES)}-slide intro deck, .pptx + PDF", "No audio files")
+    items = ("Kit, listen, bars, plan and build pages", "Form map and worked example", f"{len(SLIDES)}-slide intro deck, .pptx + PDF", "No audio files")
     lst = "".join(f'<div style="margin-bottom:14px;display:flex;gap:12px"><span style="color:{ACCENT}">■</span><span>{t}</span></div>' for t in items)
     pages = ("tn1", "Teacher notes"), ("example", "Worked example"), ("rubric", "Rubric")
     row = "".join(_shot(f"{k}.png", f"left:{44 + i * 316}px;top:224px;width:286px", 44) +
