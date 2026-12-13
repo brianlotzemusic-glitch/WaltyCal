@@ -31,7 +31,7 @@ WHAT'S INCLUDED (58 pages, PDF, US Letter)
 PICTURES: Love Letter, Heart Balloon, Cupcake, Stained-Glass Heart, Tulips, Gift Box, Teddy Bear, Hedgehogs and Owls. Cheerful cartoon-style line art with hearts throughout, and big, easy-to-color spaces.
 
 HOW TO USE
-Students read the note or rest in each space, find it in the color key, and color the space. In levels B and C every space shows its note on a small staff with a clef, and the key uses letter names; the smallest spaces show the letter (level A: the name of the note or rest) instead, so every space can still be colored. Each worksheet has a matching full-color answer key, and every key is generated from the same data as its worksheet and verified in code. Great for early finishers, music centers, sub plans and February lessons.
+Students read the note or rest in each space, find it in the color key, and color the space. In levels B and C every space shows its note on a small staff with a clef, and the key uses letter names; the smallest spaces show the letter (level A: the name of the note or rest) instead, so every space can still be colored. Each worksheet has a matching full-color answer key, and every key is built from the same data as its worksheet and verified in code. Great for early finishers, music centers, sub plans and February lessons.
 
 • Grades 2–6 (choose the level that fits)
 • Print in black and white: every color in the key is also written as a word

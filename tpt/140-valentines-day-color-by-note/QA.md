@@ -1,28 +1,22 @@
-# QA: 140 Valentine's Day Color by Note
+# QA: 140 Valentine's Day Color by Note (rebuild on the nine pictures)
 
 Independent review. Nothing was fixed or rebuilt.
 
 ## Checks run
-- `python3 gen.py --check`: OK (27 worksheets + 27 keys, 162 regions, 292 symbols, PDF 58 Letter pages, preview 4 pages, fonts embedded, images 2000x2000, UPLOAD.md ok).
-- All 58 pages rendered and looked at (contact sheets of every page, then full-page and 300 dpi crops of sampled pages). Cover and the 3 preview images, and the 4 PREVIEW.pdf pages, also looked at. Preview PDF is watermarked.
-- Page text scan: no AI mention, no handmade / hand-checked / classroom-tested wording in the PDF or UPLOAD.md.
+- `python3 gen.py --check`: OK (27 worksheets + 27 keys, 642 regions, 415 symbols + 227 letters/names, one per region, inside it, key colour = JSON colour; PDF 58 pages, preview 4 pages, UPLOAD ok).
+- All 58 pages rendered at 40 dpi (3 contact sheets) and looked at; cover, preview-1..3 and the 4 preview PDF pages looked at.
+- Decoded from the picture and compared with the key page: Level A teddy bear (p10/p19: whole=yellow, half=pink, quarter note=red, eighth=blue, rest=purple; every space incl. ears, muzzle, held heart matches), Level A hedgehogs (p11/p20: all matched, incl. mouths, feet, flowers), Level A owls (p12/p21: head quarter=purple, eyes/beaks half=yellow, bellies whole=pink, hearts eighth=red, leaves yellow), Level B teddy (p28/p37: sampled staves read G, E, G, C, D, G, A: colours match), Level B owls (p30/p39), Level C hedgehogs (p47/p56: feet F=yellow, mouths and petals G=pink, C heart=red). Clefs, ledger lines (middle C, A5), stem direction, letters and rhythm names are correct in every one I read.
+- No space with two symbols or none in what I looked at; letters and names sit inside their space, none touches ink (tightest: owl eyes and beaks, tiny ear spaces, rotated labels on the bear feet; all legible).
+- Tulips and owls leaves: yellow, distinct from the blue/pink neighbours; key reads unambiguously.
+- How-to: A "Small spaces show the name: just color them."; B and C "Small spaces show the letter: just color them." Level A wording matches its sheets (names printed); teacher page matches.
+- Slivers turned into ink (two grass blades in hedgehogs, two ribbon ends on gift box): no visible gap on worksheets or keys.
+- Counts agree: 9 pictures, 27 worksheets, 27 keys, 58 pages, preview 4 pages across cover, previews, teacher page (page map), UPLOAD.md (1+1+1+18+18+18+1 = 58) and tpt.json (58). Title unchanged (71 chars). Product code does not reference tpt/_art (gen.py has only a function named cover_art, no path; pictures come from the local art/ folder).
+- No AI / Higgsfield / "artificial" in any PDF text or UPLOAD.md.
 
-## Independent decode (read from the picture, colour from the key, compared with the answer key page)
-- Level A, 2. Envelope (p5 / key p14): heart = quarter rest = purple; top flap quarter notes = red; side triangles half notes = white; bottom triangle whole notes = yellow; outside eighth notes = pink. Key matches. Also 9. Gift Box (p12 / p21): all regions match (bow and ribbon half = yellow, band whole = purple, body rests = red, floor quarter notes = white, outside eighths = pink).
-- Level B, 3. Candy Box (p24 / p33): ring notes A (ledger-free, space) = red, inner heart D below the staff = pink, circles B / E / E / B = brown / yellow / yellow / brown, outside G, G = white. Every head sits on the right line or space; stems up (right) below the middle line, down (left) on or above it; A5 ledger line present. Key matches.
-- Level C, 7. Striped Heart (p46 / p55): E2 on its ledger line = red stripe, G2 and G3 = pink stripe, B2 and B3 = yellow stripe, D3 x3 = purple stripe, E3 x2 = red stripe, outside F2 / F2 / F3 = white. Bass clef correct, ledger line on E2, stems correct. Key matches (red, pink, yellow, purple, red).
-- Boundaries: in every sampled sheet each staff block sits wholly inside one region, no note on a boundary line, each region has one answer. Each key colour maps to one symbol and no two symbols share a colour.
-- Rhythm (Level A) is shown without a staff, so there are no bars to add up. Note and rest glyphs (whole, half, quarter, eighth with flag, quarter rest) are correct and match the key labels.
+## Findings
+1. UPLOAD.md (HOW TO USE paragraph, buyer-facing description) says "every key is generated from the same data as its worksheet and verified in code". This uses the banned word "generated" in product text. (The preview image footer says "built from", which is fine.)
 
-## Counts and listing
-- 9 pictures, 3 levels, 27 worksheets, 27 keys, 58 pages agree across cover (27 worksheets / 27 keys), previews (27 + 27, 9 pictures, 58 pages, 54 pages), teacher page (page map 3 / 4-12 / 13-21 / 22-30 / 31-39 / 40-48 / 49-57 / 58), UPLOAD.md and tpt.json. UPLOAD bullets: 1+1+1+18+18+18+1 = 58.
-- Title is 71 characters (limit 80).
-- Tag "Valentine's Day", "Worksheets", "Activities", "Printables" are in TAG-OPTIONS.json; subject "Music" is in SUBJECT-OPTIONS.json. Grades 2nd-5th (four, as allowed; description says 2-6).
-- Pictures are hearts, envelope, candy box, balloons, bunting, card, gift box: simple shapes only, no people, animals or instruments.
-- "Growing Bundle" wording: points to the existing Color by Note Growing Bundle (093, live) and the UPLOAD checklist says not to promise a date. No false promise.
-- Distinct from 035 (Hanukkah): different theme, pictures and colour set; same 58-page format as the series by design.
+**Verdict: REJECTED**
 
-## Notes (not blocking)
-- Treble and bass staves are small (about 0.5 in wide) on the worksheets; readable when printed, same as the rest of the series.
-
-**Verdict: APPROVED**
+Required fixes
+1. In UPLOAD.md description, remove or reword "generated" (e.g. "every key is built from the same data as its worksheet"). Re-run `gen.py --check`.
