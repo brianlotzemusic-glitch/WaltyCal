@@ -1,20 +1,26 @@
 {
-  "ran_at": "2026-12-13T13:51:53.113Z",
+  "ran_at": "2026-12-13T14:22:43.815Z",
   "published": [
     {
-      "item": "135-band-sight-reading-book-2",
-      "url": "https://www.teacherspayteachers.com/Product/The-Daily-Read-Band-Sight-Reading-Book-2-100-Examples-Full-Concert-Band-18757342"
+      "item": "136-band-sight-reading-bundle",
+      "url": "https://www.teacherspayteachers.com/Product/Band-Sight-Reading-Bundle-500-Examples-Foundation-Books-1-4-Full-Band-18757616"
     }
   ],
   "failed": [],
   "needs_login": false,
   "paused": false,
   "pending_before": [
-    "135-band-sight-reading-book-2"
+    "136-band-sight-reading-bundle"
   ],
   "reupload": {
-    "ran_at": "2026-12-13T13:53:21.951Z",
-    "replaced": [],
+    "ran_at": "2026-12-13T14:24:49.906Z",
+    "replaced": [
+      {
+        "item": "140-valentines-day-color-by-note",
+        "url": "https://www.teacherspayteachers.com/Product/Valentines-Day-Color-By-Note-Rhythm-Treble-Clef-Bass-Clef-Gr-2-6-18756743",
+        "files": 6
+      }
+    ],
     "failed": [],
     "waiting": [],
     "skipped": [
