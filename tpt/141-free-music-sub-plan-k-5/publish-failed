@@ -1,6 +1,0 @@
-{
-  "at": "2026-12-13T12:51:07.165Z",
-  "release_sha256": "a5b88b9d8f8ecf26162ab2199fd4100e2703f41ec330f08ab84fed0b25b82014",
-  "count": 1,
-  "error": "publish stopped at step \"open the listing form\" (nothing was submitted): page.goto: Navigation to \"https://www.teacherspayteachers.com/My-Products/New/Digital-Next\" is interrupted by another navigation to \"about:blank\" Screenshot: tpt/_publish/141-free-music-sub-plan-k-5-failed.png File inputs on the page: #ItemDigitalProduct name=- (hidden), #ItemDigitalPreview name=- (hidden), #UploadVideoprevie"
-}

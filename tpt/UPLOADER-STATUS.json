@@ -1,16 +1,16 @@
 {
-  "ran_at": "2026-12-13T12:17:52.558Z",
-  "published": [],
-  "failed": [
+  "ran_at": "2026-12-13T12:53:39.726Z",
+  "published": [
     {
       "item": "140-valentines-day-color-by-note",
-      "error": "publish stopped at step \"open the listing form\" (nothing was submitted): page.goto: Timeout 90000ms exceeded. Screenshot: tpt/_publish/140-valentines-day-color-by-note-failed.png File inputs on the page: (unreadable)"
+      "url": "https://www.teacherspayteachers.com/Product/Valentines-Day-Color-By-Note-Rhythm-Treble-Clef-Bass-Clef-Gr-2-6-18756743"
     },
     {
       "item": "141-free-music-sub-plan-k-5",
-      "error": "publish stopped at step \"open the listing form\" (nothing was submitted): page.goto: Navigation to \"https://www.teacherspayteachers.com/My-Products/New/Digital-Next\" is interrupted by another navigation to \"about:blank\" Screenshot: tpt/_publish/141-free-music-sub-plan-k-5-failed.png File inputs on the page: #ItemDigitalProduct name=- (hidden), #ItemDigitalPreview name=- (hidden), #UploadVideoprevie"
+      "url": "https://www.teacherspayteachers.com/Product/Free-Music-Sub-Plan-K-5-One-No-Prep-No-Tech-Day-Music-Jobs-18756755"
     }
   ],
+  "failed": [],
   "needs_login": false,
   "paused": false,
   "pending_before": [
@@ -18,7 +18,7 @@
     "141-free-music-sub-plan-k-5"
   ],
   "reupload": {
-    "ran_at": "2026-12-13T12:52:08.270Z",
+    "ran_at": "2026-12-13T12:57:51.703Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -35,5 +35,15 @@
     "unverified": []
   },
   "warning": "released items NOT published: 118-12-bar-blues-logic: QA.md last verdict is not APPROVE",
+  "live_mismatch": [
+    {
+      "item": "141-free-music-sub-plan-k-5",
+      "url": "https://www.teacherspayteachers.com/Product/Free-Music-Sub-Plan-K-5-One-No-Prep-No-Tech-Day-Music-Jobs-18756755",
+      "problems": [
+        "previewUrl: live page has no preview file (tpt.json declares one)"
+      ]
+    }
+  ],
+  "duplicate_check": "200 product links read, 0 duplicate title(s)",
   "ok": false
 }

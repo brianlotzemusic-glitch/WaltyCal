@@ -1,6 +1,0 @@
-{
-  "at": "2026-12-13T12:42:25.599Z",
-  "release_sha256": "a5b88b9d8f8ecf26162ab2199fd4100e2703f41ec330f08ab84fed0b25b82014",
-  "count": 1,
-  "error": "publish stopped at step \"open the listing form\" (nothing was submitted): page.goto: Timeout 90000ms exceeded. Screenshot: tpt/_publish/140-valentines-day-color-by-note-failed.png File inputs on the page: (unreadable)"
-}

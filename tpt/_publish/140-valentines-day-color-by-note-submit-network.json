@@ -1,0 +1,52 @@
+{
+  "at": "2026-12-13T12:54:52.268Z",
+  "outcome": "created",
+  "id": "18756743",
+  "ids": [
+    "18756743"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Valentines-Day-Color-By-Note-Rhythm-Treble-Clef-Bass-Clef-Gr-2-6-18756743",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+7.4s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next",
+    "+18.9s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+18.9s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+18.9s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+18.9s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+18.9s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+18.9s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+18.9s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+19.0s POST https://www.teacherspayteachers.com/cdn-cgi/challenge-platform/h/b/jsd/oneshot/9bc446e81c12/0.5697778755048349:1797161713:HiqtObZPXyDgwjL910AcII6felVRrnd8OjLyrlDxTrw/a6951ea60f975f74",
+    "+19.0s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+19.0s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+19.0s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+19.0s POST https://www.teacherspayteachers.com/graph/graphql"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.2s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.7s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.7s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+7.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+18.3s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Valentines-Day-Color-by-Note-Rhythm-Treble-Clef-Bass-Clef-Gr-2-6-18756743",
+    "+18.8s <- GET 302 https://www.teacherspayteachers.com/cdn-cgi/challenge-platform/scripts/jsd/main.js -> /cdn-cgi/challenge-platform/h/b/scripts/jsd/9bc446e81c12/main.js?ray=a6951ea60f975f74",
+    "+19.0s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+19.0s <- POST 200 https://www.teacherspayteachers.com/cdn-cgi/challenge-platform/h/b/jsd/oneshot/9bc446e81c12/0.5697778755048349:179716171",
+    "+19.0s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+19.0s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+19.0s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+19.0s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+19.0s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+19.0s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+19.1s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+19.1s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+19.1s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+19.2s <- POST 200 https://www.teacherspayteachers.com/graph/graphql"
+  ]
+}

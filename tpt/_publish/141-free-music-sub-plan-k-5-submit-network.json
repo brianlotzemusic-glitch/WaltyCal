@@ -1,0 +1,27 @@
+{
+  "at": "2026-12-13T12:56:06.014Z",
+  "outcome": "created",
+  "id": "18756755",
+  "ids": [
+    "18756755"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Free-Music-Sub-Plan-K-5-One-No-Prep-No-Tech-Day-Music-Jobs-18756755",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+7.6s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.3s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.7s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.7s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.7s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+7.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+11.2s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Free-Music-Sub-Plan-K-5-One-No-Prep-No-Tech-Day-Music-Jobs-18756755"
+  ]
+}
