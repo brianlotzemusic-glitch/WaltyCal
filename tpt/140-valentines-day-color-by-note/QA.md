@@ -1,22 +1,26 @@
-# QA: 140 Valentine's Day Color by Note (rebuild on the nine pictures)
+# QA: 140 Valentine's Day Color by Note (re-review after rebuild on the Higgsfield pictures)
 
-Independent review. Nothing was fixed or rebuilt.
-
-## Checks run
-- `python3 gen.py --check`: OK (27 worksheets + 27 keys, 642 regions, 415 symbols + 227 letters/names, one per region, inside it, key colour = JSON colour; PDF 58 pages, preview 4 pages, UPLOAD ok).
-- All 58 pages rendered at 40 dpi (3 contact sheets) and looked at; cover, preview-1..3 and the 4 preview PDF pages looked at.
-- Decoded from the picture and compared with the key page: Level A teddy bear (p10/p19: whole=yellow, half=pink, quarter note=red, eighth=blue, rest=purple; every space incl. ears, muzzle, held heart matches), Level A hedgehogs (p11/p20: all matched, incl. mouths, feet, flowers), Level A owls (p12/p21: head quarter=purple, eyes/beaks half=yellow, bellies whole=pink, hearts eighth=red, leaves yellow), Level B teddy (p28/p37: sampled staves read G, E, G, C, D, G, A: colours match), Level B owls (p30/p39), Level C hedgehogs (p47/p56: feet F=yellow, mouths and petals G=pink, C heart=red). Clefs, ledger lines (middle C, A5), stem direction, letters and rhythm names are correct in every one I read.
-- No space with two symbols or none in what I looked at; letters and names sit inside their space, none touches ink (tightest: owl eyes and beaks, tiny ear spaces, rotated labels on the bear feet; all legible).
-- Tulips and owls leaves: yellow, distinct from the blue/pink neighbours; key reads unambiguously.
-- How-to: A "Small spaces show the name: just color them."; B and C "Small spaces show the letter: just color them." Level A wording matches its sheets (names printed); teacher page matches.
-- Slivers turned into ink (two grass blades in hedgehogs, two ribbon ends on gift box): no visible gap on worksheets or keys.
-- Counts agree: 9 pictures, 27 worksheets, 27 keys, 58 pages, preview 4 pages across cover, previews, teacher page (page map), UPLOAD.md (1+1+1+18+18+18+1 = 58) and tpt.json (58). Title unchanged (71 chars). Product code does not reference tpt/_art (gen.py has only a function named cover_art, no path; pictures come from the local art/ folder).
-- No AI / Higgsfield / "artificial" in any PDF text or UPLOAD.md.
+Independent re-review. Nothing was fixed or rebuilt.
 
 ## Findings
-1. UPLOAD.md (HOW TO USE paragraph, buyer-facing description) says "every key is generated from the same data as its worksheet and verified in code". This uses the banned word "generated" in product text. (The preview image footer says "built from", which is fine.)
+1. `python3 gen.py --check`: CHECK OK. 27 worksheets + 27 keys, 642 regions, one symbol or letter per region, each inside its region, key colour = JSON colour. 58 PDF pages, preview 4 pages, fonts embedded, images 2000x2000, UPLOAD.md ok.
+2. Banned words: pdftotext of both PDFs, UPLOAD.md, tpt.json and the .py sources contain no "generated", "AI" or "Higgsfield".
+3. Level A initials: the map is W=whole, H=half, Q=quarter note, E=eighth, R=rest, with the in-picture word for the rest being "rest". Each initial belongs to one rhythm value, so two values on one sheet cannot share an initial. Q (quarter note) and the quarter rest (printed "rest" or "R") do not collide. The Level A how-to reads "Small spaces show the name (or its first letter): just color them." and the teacher page explains name or letter for level A. The reference page lists only the full names, which is fine because each initial is the first letter of a word printed elsewhere on the same sheet. Checked on hedgehogs (W in the two mouths = pink = whole, key pink) and owls (Q in the beaks = yellow = quarter, H in the gaps = blue = half), both matching the key picture and the `*-coloured.png`.
+4. Decoded from the pictures, symbol/letter -> colour matches the key box and the key page, notation correct:
+   - Tulips B (p26/35): A red, B pink, D purple, E blue, F yellow.
+   - Gift box A (p9/18): whole purple, half yellow, eighth pink, quarter blue, rest red.
+   - Hedgehogs A (p11/20).
+   - Owls A (p12/21) and owls C (p48/57): purple, yellow, pink, blue and red all agree.
+   - Stained-glass heart B (p25/34, zoomed): clef body F yellow, inner loops E red and A pink, C purple corner, all agree.
+   - Heart balloon B (p23), cupcake C (preview): letters and clefs correct.
+   The leaf and band colour clash in the source art is handled by a deliberate yellow recolour of tulip and owl leaves. The worksheet symbols and the key both use yellow.
+5. Tulips foot: the lowest space (region 20) keeps its purple colour and key letter (D). Only the strip under the ellipse is printed black. All other region colours are unchanged versus `05-tulips-coloured.png`, apart from the yellow leaf recolour above. The key and preview thumbnail show the whole vase with a closed base.
+6. Counts agree across cover ("27 WORKSHEETS"), preview-1 ("27 WORKSHEETS + 27 KEYS", "9 PICTURES, 58 PAGES"), preview-3 ("9 PICTURES", "54 pages of worksheets and keys" plus teacher, reference and terms), the teacher page, UPLOAD.md (1+1+1+18+18+18+1 = 58) and tpt.json (pages 58). The preview PDF has 4 pages and UPLOAD.md says 4.
 
-**Verdict: REJECTED**
+## NOTES (not blocking)
+- A blank band of about 1 inch sits between the key row and the picture on the worksheets.
+- Level A key boxes say "quarter rest" while a rest space prints "rest" or "R". That is consistent on each sheet.
 
-Required fixes
-1. In UPLOAD.md description, remove or reword "generated" (e.g. "every key is built from the same data as its worksheet"). Re-run `gen.py --check`.
+**Verdict: APPROVED**
+
+Required fixes: none.
