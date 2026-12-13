@@ -50,3 +50,4 @@
 2026-12-10 | 126 | hero.png (valentines-lo-fi-love-song)
 2026-12-11 | 131 | hero.png (heartbeat)
 2026-12-12 | 137 | hero.png (lunar-new-year-pentatonic-beat)
+2026-12-13 | 141 | hero.png (free-music-sub-plan-k-5)
