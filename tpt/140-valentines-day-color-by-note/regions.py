@@ -6,7 +6,7 @@ from shapely.ops import unary_union, split, polylabel
 
 from pictures import FRAME
 
-MIN_SLIVER = 120.0      # pt^2; anything smaller is a numerical sliver and is merged away
+MIN_SLIVER = 30.0      # pt^2; anything smaller is a numerical sliver and is merged away
 BIG_AREA = 21000.0    # pt^2 per extra symbol in a large region
 
 
@@ -40,7 +40,7 @@ def build_regions(layers, ink):
         for p in pieces:
             p = p.buffer(0)
             if p.area >= MIN_SLIVER:
-                regions.append({"poly": p, "color": layer["color"]})
+                regions.append({"poly": p, "color": layer["color"], "src_id": layer.get("src_id")})
     regions.reverse()  # painter's order again, bottom first
     for i, r in enumerate(regions):
         r["id"] = i
@@ -48,17 +48,17 @@ def build_regions(layers, ink):
 
 
 def n_symbols(poly):
-    return int(min(3, 1 + poly.area // BIG_AREA))
+    """Every space of the nine pictures carries exactly one symbol (or one letter / name)."""
+    return 1
 
 
-def place(poly, obstacles, bw, bh, count):
+def place(poly, obstacles, bw, bh, count, step=2.0):
     """Find up to `count` centres where a bw x bh box fits inside poly, away from obstacles.
 
     Returns list of (cx, cy). Deterministic: grid search, best clearance first.
     """
     avail = poly.difference(obstacles) if not obstacles.is_empty else poly
     minx, miny, maxx, maxy = avail.bounds
-    step = 2.0
     xs, ys = np.meshgrid(np.arange(minx, maxx, step), np.arange(miny, maxy, step))
     xs, ys = xs.ravel(), ys.ravel()
     inside = shapely.contains_xy(avail, xs, ys)
@@ -80,3 +80,60 @@ def place(poly, obstacles, bw, bh, count):
             if len(chosen) >= count:
                 break
     return chosen
+
+
+# ---------------------------------------------------------------- letters / names for small spaces
+import os
+from fontTools.ttLib import TTFont
+from fontTools.pens.boundsPen import BoundsPen
+
+_FONT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "fonts", "source-sans-3-latin-700-normal.woff2")
+_tt = TTFont(_FONT)
+_gs, _cmap, _hmtx = _tt.getGlyphSet(), _tt.getBestCmap(), _tt["hmtx"]
+_UPM = _tt["head"].unitsPerEm
+LABEL_MIN, LABEL_MAX, LABEL_PAD = 6.0, 17.0, 0.8   # font size range (pt) and clearance to the region edge (pt)
+
+
+def _line_ink(text):
+    """Ink bounds (x0, y0, x1, y1) of one line in font units, y up, origin at the first pen position."""
+    x, box_ = 0, None
+    for ch in text:
+        g = _cmap[ord(ch)]
+        bp = BoundsPen(_gs)
+        _gs[g].draw(bp)
+        if bp.bounds:
+            b = (bp.bounds[0] + x, bp.bounds[1], bp.bounds[2] + x, bp.bounds[3])
+            box_ = b if box_ is None else (min(box_[0], b[0]), min(box_[1], b[1]), max(box_[2], b[2]), max(box_[3], b[3]))
+        x += _hmtx[g][0]
+    return box_
+
+
+def label_layout(text, size):
+    """Where the text is drawn so that its INK is centred on (0, 0): returns (x_start, baseline_y, half_w, half_h)
+    in pt, y down (SVG), for text-anchor start."""
+    x0, y0, x1, y1 = _line_ink(text)
+    k = size / _UPM
+    return -(x0 + x1) / 2 * k, (y0 + y1) / 2 * k, (x1 - x0) / 2 * k, (y1 - y0) / 2 * k
+
+
+def fit_label(poly, text):
+    """Largest font size (LABEL_MAX..LABEL_MIN, 0.25 pt steps) at which the text's ink box, plus LABEL_PAD all round,
+    fits inside poly. Centred at the region's polylabel; if the box does not fit there (long words in odd shapes),
+    at the best spot place() finds. Words that do not fit across a tall narrow space are turned 90 degrees (read
+    bottom to top); single letters always stand upright. Returns (cx, cy, size, rot) with rot 0 or -90, or None."""
+    main = max(explode(poly), key=lambda p: p.area)
+    pl = polylabel(main, 0.1)
+    size = LABEL_MAX
+    rots = (0, -90) if len(text) > 1 else (0,)
+    while size >= LABEL_MIN - 1e-9:
+        _, _, hw, hh = label_layout(text, size)
+        for rot in rots:
+            w, h = (hw, hh) if rot == 0 else (hh, hw)
+            bw, bh = 2 * (w + LABEL_PAD), 2 * (h + LABEL_PAD)
+            if box(pl.x - bw / 2, pl.y - bh / 2, pl.x + bw / 2, pl.y + bh / 2).within(poly):
+                return pl.x, pl.y, size, rot
+            pts = place(poly, Polygon(), bw, bh, 1, step=1.0)
+            if pts:
+                return pts[0][0], pts[0][1], size, rot
+        size -= 0.25
+    return None

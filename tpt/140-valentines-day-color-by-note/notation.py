@@ -89,7 +89,7 @@ def rhythm_svg(sym, cx, cy, s=A_SPACE):
 
 
 # ---------- Levels B and C: one note on a mini staff with clef ----------
-B_SPACE = 5.4
+B_SPACE = 4.6        # owner, 13 Dec 2026: 4.6 pt staff spaces are fine for these pictures (was 5.4)
 STAFF_LEN = 6.6                       # spaces
 NOTE_X = 4.0                          # notehead left edge, spaces from staff start
 BLOCK_LO, BLOCK_HI = -1.64, 5.5       # vertical extent (spaces above bottom line) covering clef + notes C4..A5 / E2..C4

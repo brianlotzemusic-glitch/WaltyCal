@@ -29,8 +29,10 @@ from shapely.geometry import box as sbox  # noqa: E402
 from shapely.ops import unary_union  # noqa: E402
 
 import notation as N  # noqa: E402
-from pictures import PICTURES, W, H  # noqa: E402
-from regions import build_regions, place, n_symbols  # noqa: E402
+from pictures import PICTURES, ART, RECOLOR, MIN_SPACE, json_path, W, H  # noqa: E402
+from regions import build_regions, place, n_symbols, fit_label, label_layout, LABEL_MIN  # noqa: E402
+from shapely.geometry import Polygon  # noqa: E402
+from shapely import affinity  # noqa: E402
 
 TPT = os.path.dirname(HERE)
 FONTS = os.path.join(TPT, "fonts")
@@ -51,17 +53,17 @@ ACCENT = "#D6336C"  # this product's single accent (raspberry rose, as 139)
 
 COLORS = {  # crayon name -> answer-key fill
     "orange": "#F39234", "black": "#2E2E2E", "green": "#5DB04C", "purple": "#9467C9",
-    "yellow": "#FFD94A", "pink": "#F7A8C4", "brown": "#9A6434", "gray": "#A8A8A8", "white": "#FFFFFF", "blue": "#4F88DA", "red": "#D6402F", "accent": ACCENT,
+    "yellow": "#FFD94A", "pink": "#F48FB1", "brown": "#9A6434", "gray": "#A8A8A8", "white": "#FFFFFF", "blue": "#74B9FF", "red": "#D6402F", "accent": ACCENT,
     # cover-only tints of the accent (the cover stays black + one accent, per STYLE.md)
     "accent_lt": "#F0A9C3", "accent_xlt": "#FBE3EC", "accent_dk": "#8A1A44",
 }
 LEVELS = {
     "A": {"name": "Rhythm values", "kind": "rhythm", "grades": "2–3",
-          "how": "Find the note or rest in each space. Match it to the key, then color the space."},
+          "how": "Find the note or rest in each space. Match it to the key, then color the space. Small spaces show the name: just color them."},
     "B": {"name": "Treble clef notes", "kind": "treble", "grades": "3–5",
-          "how": "Name the note in each space. Find that letter in the key, then color the space."},
+          "how": "Name the note in each space. Find that letter in the key, then color the space. Small spaces show the letter: just color them."},
     "C": {"name": "Bass clef notes", "kind": "bass", "grades": "4–6",
-          "how": "Name the note in each space. Find that letter in the key, then color the space."},
+          "how": "Name the note in each space. Find that letter in the key, then color the space. Small spaces show the letter: just color them."},
 }
 HELPER = {"treble": "Treble clef — lines: E G B D F · spaces: F A C E",
           "bass": "Bass clef — lines: G B D F A · spaces: A C E G"}
@@ -93,9 +95,27 @@ class Sheet:
     def answer_color(self, region):
         """Colour for the answer key, derived from the symbols printed on the worksheet."""
         inv = self.inverse()
-        cols = {inv[self.symbol_class(sym)] for _, _, sym in region["symbols"]}
+        cols = {inv[self.symbol_class(sym)] for _, _, sym in region["symbols"]} | {inv[e["key"]] for e in region["extras"]}
         assert len(cols) == 1, f"region {region['id']} has symbols of different colours"
         return cols.pop()
+
+
+RHYTHM_WORD = {"whole": "whole", "half": "half", "quarter": "quarter", "eighth": "eighth", "qrest": "rest"}
+GLYPH_MIN_S = 3.4     # smallest staff-space size for a rhythm symbol shrunk into a small space
+
+
+def small_glyph(poly, sym):
+    """Level A last resort: the rhythm symbol itself, shrunk (staff space 9 down to GLYPH_MIN_S) until it fits."""
+    g = N.RHYTHM[sym][0]
+    (x0, y0), (x1, y1) = N.GLYPH[g][1], N.GLYPH[g][2]
+    s = N.A_SPACE
+    while s >= GLYPH_MIN_S - 1e-9:
+        bw, bh = (x1 - x0) * s + 2.0, (y1 - y0) * s + 2.0
+        pts = place(poly, Polygon(), bw, bh, 1, step=1.0)
+        if pts:
+            return pts[0][0], pts[0][1], s
+        s -= 0.2
+    return None
 
 
 def box_for(level):
@@ -112,45 +132,96 @@ _GEOM = {}
 def picture_regions(slug, fn):
     if slug not in _GEOM:
         layers, ink = fn()
-        _GEOM[slug] = build_regions(layers, ink)
+        regions, _ = build_regions(layers, [])      # the spaces are exactly the polygons of the art
+        _GEOM[slug] = (regions, unary_union(ink))
     return _GEOM[slug]
 
 
+_FIT = {}
+
+
+def small_space_entry(slug, r, level, entry):
+    """The letter / name (or, level A last resort, shrunk symbol) for a space too small for the level's symbol."""
+    k = (slug, r["id"], level, entry)
+    if k not in _FIT:
+        text = RHYTHM_WORD[entry] if level == "A" else entry
+        fit = fit_label(r["poly"], text)
+        e = None
+        if fit:
+            e = {"kind": "label", "text": text, "key": entry, "cx": fit[0], "cy": fit[1], "size": fit[2], "rot": fit[3]}
+        elif level == "A":
+            sg = small_glyph(r["poly"], entry)
+            if sg:
+                e = {"kind": "glyph", "key": entry, "cx": sg[0], "cy": sg[1], "s": sg[2]}
+        _FIT[k] = e
+    return _FIT[k]
+
+
+_BIG = {}
+
+
+def big_place(slug, r, level, bw, bh):
+    k = (slug, r["id"], level)
+    if k not in _BIG:
+        _BIG[k] = place(r["poly"], Polygon(), bw, bh, n_symbols(r["poly"]))
+    return _BIG[k]
+
+
+def build_sheet(level, slug, title, i, regions, ink, attempt):
+    bw, bh = box_for(level)
+    colours = sorted({r["color"] for r in regions}, key=list(COLORS).index)
+    rng = random.Random(f"{level}-{slug}-v{attempt}")
+    if level == "A":
+        pool = list(N.RHYTHM)
+    else:
+        pool = list(N.LETTERS)
+        rng.shuffle(pool)
+        pool = sorted(pool[:len(colours)], key=N.LETTERS.index)
+    syms = pool[:len(colours)]
+    rng.shuffle(syms)
+    key = dict(zip(colours, syms))
+    clef = LEVELS[level]["kind"]
+    octave_cycle = {}
+    regs, bad, shrunk = [], 0, 0
+    for r in regions:
+        pts = big_place(slug, r, level, bw, bh)
+        symbols, extras = [], []
+        for cx, cy in pts:
+            if level == "A":
+                symbols.append((cx, cy, key[r["color"]]))
+            else:
+                letter = key[r["color"]]
+                options = [p for p in N.CLEFS[clef]["range"] if p[0] == letter]
+                k = octave_cycle.get(letter, 0)
+                octave_cycle[letter] = k + 1
+                symbols.append((cx, cy, options[k % len(options)]))
+        if not pts:   # small space: the letter name (levels B, C) or the key's symbol name (level A)
+            e = small_space_entry(slug, r, level, key[r["color"]])
+            if e:
+                extras.append(e)
+                shrunk += e["kind"] == "glyph"
+            else:
+                bad += 1
+        regs.append({"id": r["id"], "poly": r["poly"], "color": r["color"], "symbols": symbols, "extras": extras,
+                     "src_id": r["src_id"]})
+    return Sheet(level, slug, title, key, regs, ink, number=i + 1), (bad, shrunk)
+
+
 def make_sheets():
+    """Level A: the rhythm names have different lengths, so the key (which colour gets which symbol) is the first of
+    the first 40 shuffles (seeded, so the build never changes) that puts a symbol, name or small symbol in every space."""
     sheets = []
     for level in LEVELS:
-        bw, bh = box_for(level)
         for i, (slug, title, fn) in enumerate(PICTURES):
             regions, ink = picture_regions(slug, fn)
-            colours = sorted({r["color"] for r in regions}, key=list(COLORS).index)
-            rng = random.Random(f"{level}-{slug}-v1")
-            if level == "A":
-                pool = list(N.RHYTHM)
-            else:
-                pool = list(N.LETTERS)
-                rng.shuffle(pool)
-                pool = sorted(pool[:len(colours)], key=N.LETTERS.index)
-            syms = pool[:len(colours)]
-            rng.shuffle(syms)
-            key = dict(zip(colours, syms))
-            clef = LEVELS[level]["kind"]
-            octave_cycle = {}
-            regs = []
-            for r in regions:
-                taken = unary_union([sbox(cx - bw / 2, cy - bh / 2, cx + bw / 2, cy + bh / 2) for rr in regs for cx, cy, _ in rr["symbols"]] or [sbox(-9, -9, -8, -8)])
-                pts = place(r["poly"], unary_union([ink, taken]), bw, bh, n_symbols(r["poly"]))
-                symbols = []
-                for cx, cy in pts:
-                    if level == "A":
-                        symbols.append((cx, cy, key[r["color"]]))
-                    else:
-                        letter = key[r["color"]]
-                        options = [p for p in N.CLEFS[clef]["range"] if p[0] == letter]
-                        k = octave_cycle.get(letter, 0)
-                        octave_cycle[letter] = k + 1
-                        symbols.append((cx, cy, options[k % len(options)]))
-                regs.append({"id": r["id"], "poly": r["poly"], "color": r["color"], "symbols": symbols})
-            sheets.append(Sheet(level, slug, title, key, regs, ink, number=i + 1))
+            best = None
+            for attempt in range(1, 41):
+                sh, score = build_sheet(level, slug, title, i, regions, ink, attempt)
+                if best is None or score < best[1]:
+                    best = (sh, score)
+                if score == (0, 0) or (level != "A" and score[0] == 0):
+                    break
+            sheets.append(best[0])
     return sheets
 
 
@@ -173,16 +244,55 @@ def symbol_svg(level, sym, cx, cy):
     return N.mini_staff_svg(sym, LEVELS[level]["kind"], cx, cy)
 
 
+def lines_png(slug):
+    """Name (inside build/) of the line art with a transparent background: black ink, nothing else."""
+    from PIL import Image
+    import numpy as np
+    name = f"lines-{slug}.png"
+    path = os.path.join(BUILD, name)
+    if not os.path.exists(path) or os.path.getmtime(path) < os.path.getmtime(ART[slug]["png"]):
+        g = np.array(Image.open(ART[slug]["png"]).convert("L"))
+        rgba = np.zeros(g.shape + (4,), np.uint8)
+        rgba[..., 3] = 255 - g          # alpha = darkness; colour stays black
+        Image.fromarray(rgba, "RGBA").save(path, optimize=True)
+    return name
+
+
+def label_svg(e):
+    """Letter or symbol name printed in a small space: Source Sans 3 bold, ink centred on (cx, cy)."""
+    x, y, _, _ = label_layout(e["text"], e["size"])
+    rot = f' transform="rotate({e["rot"]} {e["cx"]:.2f} {e["cy"]:.2f})"' if e["rot"] else ""
+    return (f'<text x="{e["cx"] + x:.2f}" y="{e["cy"] + y:.2f}" style="font-family:\'Source Sans 3\',sans-serif;font-weight:700" '
+            f'font-size="{e["size"]:.2f}" fill="#000"{rot}>{e["text"]}</text>')
+
+
+def label_box(e):
+    """The label's ink box on the page, as a polygon (for the fit checks)."""
+    _, _, hw, hh = label_layout(e["text"], e["size"])
+    b = sbox(e["cx"] - hw, e["cy"] - hh, e["cx"] + hw, e["cy"] + hh)
+    return affinity.rotate(b, -e["rot"], origin=(e["cx"], e["cy"])) if e["rot"] else b
+
+
+def glyph_box(e):
+    g = N.RHYTHM[e["key"]][0]
+    (x0, y0), (x1, y1) = N.GLYPH[g][1], N.GLYPH[g][2]
+    return sbox(e["cx"] - (x1 - x0) * e["s"] / 2, e["cy"] - (y1 - y0) * e["s"] / 2, e["cx"] + (x1 - x0) * e["s"] / 2, e["cy"] + (y1 - y0) * e["s"] / 2)
+
+
 def picture_svg(sheet, answer=False, fills=None, show_symbols=None, width="100%", stroke=1.6, frame=True):
-    """fills: optional {region_id: colour name} override (cover art)."""
+    """The line art (PNG) on top of the coloured spaces. fills: optional {region_id: colour name} override (cover art).
+    stroke is kept for callers; the weight of the lines is that of the art."""
     show_symbols = (not answer) if show_symbols is None else show_symbols
-    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 {W + 4} {H + 4}" width="{width}" style="display:block">']
+    a = ART[sheet.slug]
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{a["x"] - 2:.1f} {a["y"] - 2:.1f} {a["w"] + 4:.1f} {a["h"] + 4:.1f}" '
+           f'width="{width}" style="display:block"><rect x="{a["x"] - 2:.1f}" y="{a["y"] - 2:.1f}" width="{a["w"] + 4:.1f}" height="{a["h"] + 4:.1f}" fill="#fff"/>']
     for r in sheet.regions:
         if fills is not None:
             col = COLORS[fills[r["id"]]] if r["id"] in fills else "#fff"
         else:
             col = COLORS[sheet.answer_color(r)] if answer else "#fff"
-        out.append(f'<path d="{poly_path(r["poly"])}" fill="{col}" fill-rule="evenodd" stroke="#000" stroke-width="{stroke}" stroke-linejoin="round"/>')
+        out.append(f'<path d="{poly_path(r["poly"])}" fill="{col}" fill-rule="evenodd" stroke="{col}" stroke-width="1.2" stroke-linejoin="round"/>')
+    out.append(f'<image href="{lines_png(sheet.slug)}" x="{a["x"]:.2f}" y="{a["y"]:.2f}" width="{a["w"]:.2f}" height="{a["h"]:.2f}"/>')
     out.append(f'<path d="{geom_path(sheet.ink)}" fill="#000" fill-rule="evenodd"/>')
     if show_symbols:
         for r in sheet.regions:
@@ -190,8 +300,8 @@ def picture_svg(sheet, answer=False, fills=None, show_symbols=None, width="100%"
                 continue
             for cx, cy, sym in r["symbols"]:
                 out.append(symbol_svg(sheet.level, sym, cx, cy))
-    if frame:
-        out.append(f'<rect x="0" y="0" width="{W}" height="{H}" rx="28" ry="28" fill="none" stroke="#000" stroke-width="{stroke * 1.4}"/>')
+            for e in r["extras"]:
+                out.append(label_svg(e) if e["kind"] == "label" else N.rhythm_svg(e["key"], e["cx"], e["cy"], e["s"]))
     out.append("</svg>")
     return "".join(out)
 
@@ -261,7 +371,7 @@ body { font-family: 'Source Sans 3', sans-serif; -webkit-print-color-adjust: exa
 .sw { display: inline-block; width: 20pt; height: 20pt; border-radius: 50%; border: 1.2pt solid #000; }
 .cname { font-family: 'Oswald'; font-weight: 500; font-size: 10pt; text-transform: uppercase; letter-spacing: .03em; }
 .helper { text-align: center; font-size: 9.5pt; margin: 1pt 0 5pt; font-style: italic; }
-.pic { margin-top: 4pt; flex: 1; display: flex; align-items: flex-start; justify-content: center; }
+.pic { margin-top: 4pt; flex: 1; display: flex; align-items: center; justify-content: center; }
 .pic svg { width: 7.5in; }
 .foot { display: flex; justify-content: space-between; font-size: 8.5pt; color: #333; border-top: .8pt solid #000; padding-top: 3pt; }
 .wm { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%) rotate(-38deg); font-family: 'Oswald'; font-weight: 700;
@@ -328,23 +438,30 @@ def answer_page(sh, watermark=False):
     return (f'<section class="page">{wm}'
             f'<div class="top"><div class="h t">Answer Key<small>{sh.number}. {escape(sh.title)} — Level {sh.level}, {lv["name"].lower()}</small></div>'
             f'<div class="tag"><div class="lv ak">ANSWER KEY</div><div class="ln">Level {sh.level} · {lv["name"]}</div></div></div>'
-            f'<div class="how" style="margin-top:9pt">Every space is colored from the symbol printed in it on the worksheet (page {sh.page}).</div>'
+            f'<div class="how" style="margin-top:9pt">Every space is colored from the symbol, letter or name printed in it on the worksheet (page {sh.page}).</div>'
             f'{key_html(sh)}<div class="helper">&nbsp;</div>'
             f'<div class="pic">{picture_svg(sh, answer=True)}</div>'
             f'{foot(COPY, f"Level {sh.level} answer key · Page {sh.key_page}")}</section>')
 
 
+COVER_PIC = ("B", "teddybear")
+
+
+def cover_sheet(sheets):
+    return next(s for s in sheets if (s.level, s.slug) == COVER_PIC)
+
+
 def cover_art(sheet):
-    """The candy box filled in the accent and its tints (one-accent rule); the corner hearts
-    stay as line art, and the chocolates keep their notes so the cover still shows the activity."""
-    tone = {"red": "accent", "pink": "accent_lt"}
+    """The teddy bear half colored in the accent and its tints (one-accent rule); the other spaces stay white with their
+    notes, so the cover still shows the activity."""
+    tone = {"red": "accent", "pink": "accent_lt", "yellow": "accent_xlt"}
     return {r["id"]: tone[r["color"]] for r in sheet.regions if r["color"] in tone}
 
 
 def cover_page(sheets):
-    pump = next(s for s in sheets if s.level == "A" and s.slug == "candybox")
+    pic = cover_sheet(sheets)
     return (f'<section class="page cover"><div class="store">{BRAND}</div>'
-            f'<div style="width:6.2in">{picture_svg(pump, fills=cover_art(pump), stroke=2.2)}</div>'
+            f'<div style="width:7.3in">{picture_svg(pic, fills=cover_art(pic))}</div>'
             f'<div class="ctitle"><div class="a">VALENTINE’S DAY</div><div class="b">COLOR BY NOTE</div>'
             f'<div class="c">Rhythm values · Treble clef · Bass clef — 3 levels with answer keys</div></div>'
             f'<div class="cband">Grades 2–6 <em>·</em> 27 worksheets <em>·</em> 27 answer keys</div></section>')
@@ -358,7 +475,7 @@ def teacher_page(sheets, toc):
             f'<div class="cols"><div>'
             f'<h2>How to use</h2><ul>'
             f'<li>Pick a level for each student or group, print the worksheets single-sided, and hand out crayons or colored pencils.</li>'
-            f'<li>Students read the symbol in each space, find it in the color key, and color the space. Every space has a symbol in it.</li>'
+            f'<li>Students read the symbol in each space, find it in the color key, and color the space. Every space has a symbol in it, or, in small spaces, a letter (levels B and C) or the symbol’s name (level A): just color those by the key.</li>'
             f'<li><b>White</b> in a key means leave the space white. <b>Gray</b> can be a gray crayon or a light pencil shade.</li>'
             f'<li>Check with the answer key that follows each level. Keys are full-color pages you can print or project.</li>'
             f'<li>All three levels use the same nine Valentine’s Day pictures, so one class can color the same picture at three different reading levels.</li></ul>'
@@ -373,7 +490,7 @@ def teacher_page(sheets, toc):
             f'Supports the National Core Arts Standards for Music, Performing (reading notation, MU:Pr4.2) in grades 2–6.</p>'
             f'<h2>What’s inside</h2><p class="small">Page 3: student reference (note values and note names). {toc["all"]}. '
             f'Last page: terms of use and credits. Pictures: {pics}.</p>'
-            f'<p class="small">No songs, lyrics or copyrighted characters are used. All pictures are original line art made of simple shapes.</p>'
+            f'<p class="small">No songs, lyrics or copyrighted characters are used. The nine pictures are cartoon-style line art: a love letter, a heart balloon, a cupcake, a stained-glass heart, tulips, a gift box, a teddy bear, hedgehogs and owls.</p>'
             f'</div></div>'
             f'{foot(COPY, "Page 2")}</section>')
 
@@ -453,7 +570,7 @@ def full_pages(sheets):
     return pages, terms_no
 
 
-PREVIEW_PICKS = [("A", "envelope", "ws"), ("B", "balloons", "ws"), ("C", "candybox", "ws"), ("C", "candybox", "key")]
+PREVIEW_PICKS = [("A", "loveletter", "ws"), ("B", "balloon", "ws"), ("C", "cupcake", "ws"), ("C", "cupcake", "key")]
 
 
 def preview_pages(sheets):
@@ -501,21 +618,21 @@ SQ_CSS = """
 
 def sq_doc(body):
     return (f'<!doctype html><html><head><meta charset="utf-8"><style>{font_css()}'
-            f'html,body{{margin:0;background:#fff}}{SQ_CSS}</style></head><body>{body}</body></html>')
+            f'html,body{{margin:0;background:#fff}}{SQ_CSS}</style></head><body><span style="position:absolute;left:-99px;top:0;font:700 10px \'Source Sans 3\'">A</span>{body}</body></html>')
 
 
 def cover_square(sheets, page_img):
-    cb = next(s for s in sheets if s.level == "A" and s.slug == "candybox")
+    cb = cover_sheet(sheets)
     return sq_doc(
         f'<div class="sq"><div class="store">{BRAND}</div>'
-        f'<div class="blk"></div>'
-        f'<div style="position:absolute;left:40px;top:90px;width:490px;background:#fff;border-radius:22px;box-shadow:0 0 0 2px #000">{picture_svg(cb, fills=cover_art(cb), stroke=2.4)}</div>'
-        f'<div class="rib" style="top:110px;font-size:46px">3 levels</div>'
-        f'<div class="rib" style="top:184px;font-size:33px">Answer keys included</div>'
-        f'<div class="mock" style="left:640px;top:276px;width:260px;transform:rotate(5deg)"><img src="{page_img}"></div>'
-        f'<div class="hd" style="font-size:60px;position:absolute;top:632px">Valentine’s Day</div>'
-        f'<div class="hd" style="font-size:126px;position:absolute;top:688px">Color by Note</div>'
-        f'<div class="sub" style="font-size:29px;position:absolute;top:812px">Rhythm values · Treble clef · Bass clef</div>'
+        f'<div class="blk" style="top:70px;height:590px"></div>'
+        f'<div style="position:absolute;left:44px;top:152px;width:640px;background:#fff;box-shadow:8px 8px 0 #000">{picture_svg(cb, fills=cover_art(cb))}</div>'
+        f'<div class="rib" style="top:84px;font-size:46px">3 levels</div>'
+        f'<div class="rib" style="top:156px;font-size:32px">Answer keys</div>'
+        f'<div class="mock" style="left:712px;top:318px;width:236px;transform:rotate(5deg)"><img src="{page_img}"></div>'
+        f'<div class="hd" style="font-size:60px;position:absolute;top:668px">Valentine’s Day</div>'
+        f'<div class="hd" style="font-size:126px;position:absolute;top:722px">Color by Note</div>'
+        f'<div class="sub" style="font-size:29px;position:absolute;top:840px">Rhythm values · Treble clef · Bass clef</div>'
         f'<div class="series">{BRAND} · Color by Note series</div>'
         f'<div class="band">Grades 2–6 <em>·</em> 3 levels <em>·</em> 27 worksheets</div></div>')
 
@@ -550,13 +667,13 @@ def preview_square_2(crops):
 
 def preview_square_3(sheets):
     cells = "".join(
-        f'<div style="width:236px"><div style="border:2px solid #000">{picture_svg(s, answer=True, stroke=2.0, frame=False)}</div>'
-        f'<div class="lbl" style="font-size:15px;margin-top:4px">{s.number}. {escape(s.title)}</div></div>'
+        f'<div style="width:262px"><div style="border:2px solid #000">{picture_svg(s, answer=True, stroke=2.0, frame=False)}</div>'
+        f'<div class="lbl" style="font-size:18px;margin-top:3px">{s.number}. {escape(s.title)}</div></div>'
         for s in sheets if s.level == "B")
     return sq_doc(
         f'<div class="sq"><div class="store">{BRAND}</div>'
         f'<div class="hd" style="font-size:60px;margin-top:12px">What\u2019s inside: 9 pictures</div>'
-        f'<div style="position:relative;display:flex;flex-wrap:wrap;gap:8px 22px;width:800px;margin-top:12px;justify-content:center">{cells}'
+        f'<div style="position:relative;display:flex;flex-wrap:wrap;gap:10px 22px;width:840px;margin-top:16px;justify-content:center">{cells}'
         f'<div class="swm" style="font-size:150px">PREVIEW</div></div>'
         f'<div class="band">Teacher notes <em>·</em> reference page <em>·</em> 54 pages of worksheets and keys</div></div>')
 
@@ -598,8 +715,8 @@ def build():
     for i in range(1, 5):
         subprocess.run(["pdftoppm", "-png", "-r", "110", "-f", str(i), "-l", str(i), "-singlefile", PREVIEW_PDF,
                         os.path.join(BUILD, f"pv{i}")], check=True)
-    plain = write("plain.html", html_doc([worksheet_page(next(x for x in sheets if x.level == "B" and x.slug == "balloons")),
-                                          answer_page(next(x for x in sheets if x.level == "B" and x.slug == "balloons"))], "plain"))
+    plain = write("plain.html", html_doc([worksheet_page(next(x for x in sheets if x.level == "B" and x.slug == "balloon")),
+                                          answer_page(next(x for x in sheets if x.level == "B" and x.slug == "balloon"))], "plain"))
     render([{"html": plain, "pdf": os.path.join(BUILD, "plain.pdf")}])
     subprocess.run(["pdftoppm", "-png", "-r", "220", "-f", "1", "-l", "1", "-singlefile", os.path.join(BUILD, "plain.pdf"), os.path.join(BUILD, "ws")], check=True)
     subprocess.run(["pdftoppm", "-png", "-r", "220", "-f", "2", "-l", "2", "-singlefile", os.path.join(BUILD, "plain.pdf"), os.path.join(BUILD, "ak")], check=True)
@@ -635,9 +752,9 @@ def verify_data(sheets):
         bw, bh = box_for(sh.level)
         boxes = []
         for r in sh.regions:
-            if not r["symbols"]:
-                errs.append(f"{tag}: region {r['id']} ({r['color']}, {r['poly'].area:.0f}pt2) has no room for a symbol")
-                continue
+            n_sym = len(r["symbols"]) + len(r["extras"])
+            if n_sym != 1:
+                errs.append(f"{tag}: region {r['id']} ({r['color']}, {r['poly'].area:.0f}pt2) has {n_sym} symbols/letters, expected exactly 1")
             for cx, cy, sym in r["symbols"]:
                 cls = sh.symbol_class(sym)
                 used.add(cls)
@@ -646,9 +763,10 @@ def verify_data(sheets):
                 elif sh.inverse()[cls] != r["color"]:
                     errs.append(f"{tag}: region {r['id']} symbol {sym} maps to {sh.inverse()[cls]}, picture says {r['color']}")
                 b = sbox(cx - bw / 2, cy - bh / 2, cx + bw / 2, cy + bh / 2)
+                inner = sbox(cx - bw / 2 + MARGIN, cy - bh / 2 + MARGIN, cx + bw / 2 - MARGIN, cy + bh / 2 - MARGIN)
                 if not b.within(r["poly"]):
                     errs.append(f"{tag}: region {r['id']} symbol box spills outside its region")
-                if b.intersects(sh.ink):
+                if inner.intersects(sh.ink):
                     errs.append(f"{tag}: region {r['id']} symbol overlaps printed detail")
                 if any(b.intersects(o) for o in boxes):
                     errs.append(f"{tag}: region {r['id']} symbol overlaps another symbol")
@@ -666,10 +784,60 @@ def verify_data(sheets):
                         errs.append(f"{tag}: stem direction wrong for {sym}")
                     if len(N.ledger_steps(st)) != EXPECTED_LEDGERS.get((clef, sym), 0):
                         errs.append(f"{tag}: ledger lines wrong for {sym}")
-            if r["symbols"] and sh.answer_color(r) != r["color"]:
+            for e in r["extras"]:
+                used.add(e["key"])
+                if e["key"] not in sh.inverse():
+                    errs.append(f"{tag}: region {r['id']} small-space entry {e['key']} is not in the key")
+                elif sh.inverse()[e["key"]] != r["color"]:
+                    errs.append(f"{tag}: region {r['id']} small-space entry {e['key']} maps to {sh.inverse()[e['key']]}, picture says {r['color']}")
+                if e["kind"] == "label":
+                    want = N.LETTERS if sh.level != "A" else None
+                    if sh.level == "A":
+                        if e["text"] != RHYTHM_WORD[e["key"]]:
+                            errs.append(f"{tag}: region {r['id']} label {e['text']} is not the key's name for {e['key']}")
+                    elif e["text"] != e["key"] or e["text"] not in want:
+                        errs.append(f"{tag}: region {r['id']} letter {e['text']} is not the key letter {e['key']}")
+                    if e["size"] < LABEL_MIN - 1e-6:
+                        errs.append(f"{tag}: region {r['id']} label is only {e['size']:.1f}pt")
+                    bx = label_box(e)
+                else:
+                    if sh.level != "A" or e["s"] < GLYPH_MIN_S - 1e-6:
+                        errs.append(f"{tag}: region {r['id']} shrunk symbol not allowed here")
+                    bx = glyph_box(e)
+                if not bx.buffer(0.5).within(r["poly"]):
+                    errs.append(f"{tag}: region {r['id']} letter/name does not fit inside its region")
+                if bx.intersects(sh.ink):
+                    errs.append(f"{tag}: region {r['id']} letter/name overlaps printed detail")
+                if any(bx.intersects(o) for o in boxes):
+                    errs.append(f"{tag}: region {r['id']} letter/name overlaps another symbol")
+                boxes.append(bx)
+            if sh.answer_color(r) != r["color"]:
                 errs.append(f"{tag}: answer key colour for region {r['id']} disagrees with the picture")
         if used != set(sh.key.values()):
             errs.append(f"{tag}: key entries never used: {set(sh.key.values()) - used}")
+    # the regions are the JSON spaces: same count (minus slivers printed as ink), same colour (plus the leaf recolour)
+    from shapely import wkt as _wkt
+    for slug, _, _ in PICTURES:
+        data = json.load(open(json_path(next(f for sl, _t, f in __import__("pictures")._FILES if sl == slug))))
+        src = {r["id"]: r for r in data["regions"]}
+        kept = {i: r for i, r in src.items() if r["area"] >= MIN_SPACE}
+        for sh in (x for x in sheets if x.slug == slug):
+            got = {r["src_id"]: r for r in sh.regions}
+            if set(got) != set(kept):
+                errs.append(f"{sh.level}/{slug}: regions {sorted(set(kept) ^ set(got))} differ from the JSON")
+            for i, r in got.items():
+                if i not in kept:
+                    continue
+                want = RECOLOR.get(slug, {}).get(i, kept[i]["color"])
+                if r["color"] != want:
+                    errs.append(f"{sh.level}/{slug}: region {i} colour {r['color']}, JSON (with recolour) says {want}")
+                if abs(r["poly"].area - kept[i]["area"]) > 0.02 * kept[i]["area"] + 1:
+                    errs.append(f"{sh.level}/{slug}: region {i} shape differs from the JSON")
+        for i, c in RECOLOR.get(slug, {}).items():     # a recoloured leaf must not share its colour with a neighbour
+            me = _wkt.loads(src[i]["wkt"])
+            for j, r in kept.items():
+                if j != i and me.distance(_wkt.loads(r["wkt"])) < 10 and RECOLOR.get(slug, {}).get(j, r["color"]) == c:
+                    errs.append(f"{slug}: recoloured region {i} ({c}) touches region {j} of the same colour")
     # same pictures and region sets across levels
     for slug, _, _ in PICTURES:
         ids = {tuple(r["id"] for r in s.regions) for s in sheets if s.slug == slug}
@@ -748,12 +916,13 @@ def check():
     errs = verify_data(sheets)
     n_regions = sum(len(s.regions) for s in sheets)
     n_syms = sum(len(r["symbols"]) for s in sheets for r in s.regions)
+    n_lets = sum(len(r["extras"]) for s in sheets for r in s.regions)
     errs += verify_files()
     if errs:
         print("CHECK FAILED")
         print("\n".join(" - " + e for e in errs))
         sys.exit(1)
-    print(f"CHECK OK: {len(sheets)} worksheets + {len(sheets)} answer keys, {n_regions} regions, {n_syms} symbols; "
+    print(f"CHECK OK: {len(sheets)} worksheets + {len(sheets)} answer keys, {n_regions} regions, {n_syms} symbols + {n_lets} letters/names (one per region, inside it, key colour = JSON colour); "
           f"every symbol maps to its region's key colour; answer keys derived from printed symbols; "
           f"PDF {3 + 54 + 1} Letter pages, preview 4 pages, fonts embedded; images 2000x2000; UPLOAD.md ok.")
 
