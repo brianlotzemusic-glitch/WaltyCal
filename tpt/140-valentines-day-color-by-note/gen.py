@@ -482,7 +482,7 @@ SQ_CSS = """
        letter-spacing: .05em; padding: 8px 26px 10px 34px; line-height: 1; white-space: nowrap; border-radius: 6px 0 0 6px; }
 .mock { position: absolute; background: #fff; border: 2px solid #000; box-shadow: 6px 6px 0 rgba(0,0,0,.55); overflow: hidden; }
 .mock img { display: block; width: 100%; }
-.series { position: absolute; left: 0; right: 0; bottom: 64px; height: 44px; background: #FBE3EC; color: #000; text-align: center;
+.series { position: absolute; left: 0; right: 0; bottom: 76px; height: 44px; background: #FBE3EC; color: #000; text-align: center;
           font-family: 'Oswald'; font-weight: 500; font-size: 22px; letter-spacing: .24em; text-transform: uppercase; line-height: 44px; }
 .lvl { border: 2.5px solid #000; border-radius: 10px; padding: 14px 16px; margin-bottom: 18px; background: #fff; }
 .lvl b { display: block; font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 32px; }
@@ -493,6 +493,7 @@ SQ_CSS = """
              font-family: 'Oswald'; font-weight: 700; font-size: 34px; line-height: 52px; }
 .crop { width: 290px; height: 376px; border: 2px solid #000; box-shadow: 8px 8px 0 #000; overflow: hidden; position: relative; background: #fff; }
 .crop img { position: absolute; display: block; }
+.crop.z::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 9px; background: #fff; z-index: 2; }
 .swm { position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%) rotate(-38deg); font-family: 'Oswald'; font-weight: 700;
        color: rgba(0,0,0,.14); white-space: nowrap; letter-spacing: .06em; }
 """.replace("ACCENT", ACCENT)
@@ -537,7 +538,7 @@ def preview_square_2(crops):
              ("Color the space", "Fill the space with that color.")]
     cells = "".join(
         f'<div class="step"><div class="num">{i + 1}</div>'
-        f'<div class="crop" style="height:{ch}px"><img src="{src}" style="{css}"></div>'
+        f'<div class="crop{' z' if css.find('top:-96') > 0 else ''}" style="height:{ch}px"><img src="{src}" style="{css}"></div>'
         f'<div class="lbl">{t}<span>{d}</span></div></div>' for i, ((t, d), (src, css, ch)) in enumerate(zip(steps, crops)))
     return sq_doc(
         f'<div class="sq"><div class="store">{BRAND}</div>'
@@ -603,8 +604,8 @@ def build():
     subprocess.run(["pdftoppm", "-png", "-r", "220", "-f", "1", "-l", "1", "-singlefile", os.path.join(BUILD, "plain.pdf"), os.path.join(BUILD, "ws")], check=True)
     subprocess.run(["pdftoppm", "-png", "-r", "220", "-f", "2", "-l", "2", "-singlefile", os.path.join(BUILD, "plain.pdf"), os.path.join(BUILD, "ak")], check=True)
     # crops: image scaled so the page is 640 px wide; offsets pick the part of the page shown
-    crops = [("ws.png", "width:290px;left:0;top:-110px", 270), ("ws.png", "width:290px;left:0;top:0", 376),
-             ("ak.png", "width:290px;left:0;top:-110px", 270)]
+    crops = [("ws.png", "width:290px;left:0;top:-96px", 286), ("ws.png", "width:290px;left:0;top:0", 376),
+             ("ak.png", "width:290px;left:0;top:-86px", 286)]
     sq = [write("cover.html", cover_square(sheets, "pv2.png")), write("p1.html", preview_square_1("pv3.png")),
           write("p2.html", preview_square_2(crops)), write("p3.html", preview_square_3(sheets))]
     outs = [COVER_PNG] + PREVIEW_PNGS

@@ -306,7 +306,7 @@ def valentine_card():
 
 # 9 ----------------------------------------------------------------- gift box
 def gift_box():
-    layers = [L(FRAME, "pink"), L(box(-10, 436, 550, 510), "white")]
+    layers = [L(FRAME, "pink")]
     bx0, bx1 = 92, 448
     layers.append(L(rrect(bx0 + 14, 262, bx1 - 14, 428, 6), "red"))
     layers.append(L(rrect(bx0 - 8, 190, bx1 + 8, 274, 8), "purple"))
