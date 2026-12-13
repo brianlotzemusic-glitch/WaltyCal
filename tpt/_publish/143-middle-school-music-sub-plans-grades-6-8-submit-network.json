@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-13T20:16:29.118Z",
+  "outcome": "created",
+  "id": "18761764",
+  "ids": [
+    "18761764"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Middle-School-Music-Sub-Plans-Grades-6-8-5-Days-No-Prep-No-Tech-18761764",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+10.8s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.2s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.7s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+10.8s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+15.6s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Middle-School-Music-Sub-Plans-Grades-6-8-5-Days-No-Prep-No-Tech-18761764"
+  ]
+}
