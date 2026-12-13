@@ -9,7 +9,7 @@ project kits.
 
 ## Daily output (Eastern day)
 - **3 classroom products** (2 is acceptable if one fails QA), from `tpt/QUEUE.md` "Classroom".
-- **1 music tech project a day**, from `tpt/QUEUE.md` "Free music software projects" (owner, 12 Dec 2026: holiday Logic kits are PAUSED, they have not sold). Wherever this file or the shift prompt says "the Logic kit" or "Logic kit", it now means this project; the Logic kit rules (real features only, sources in QA.md) apply to the app it is written for.
+- **1 music tech project a WEEK** (owner, 13 Dec 2026: "let's make a logic pro product once a week, I don't think they have legs"; he chose to alternate). Build it on Monday's 1:42pm shift (if that shift is missed, the next shift that week; never two in one week). Alternate, checking LOG.md for which kind was last: (a) the next "Weekly Logic Pro units" item in `tpt/QUEUE.md`, (b) the next "Free music software projects" item. Holiday Logic kits stay PAUSED (owner, 12 Dec 2026). Wherever this file or the shift prompt says "the Logic kit" or "Logic kit", it means this weekly project; on the other six days there is none, and that shift builds classroom products only (the day still has 3).
 - **OWNER PRIORITIES FIRST (owner, 12 Dec 2026):** the "Owner priorities" section at the top of `tpt/QUEUE.md` takes the classroom slots, in order, before any "Classroom" item; the Season rule does not apply to it (its lines carry listing deadlines).
 - **CURRENT PRIORITY (owner, 23 Nov 2026): the Monthly Sub Plan Bundles** in `tpt/QUEUE.md` (12 monthly bundles, then the Year-Long Bundle). Spec and rules:
   `tpt/SUB-PLAN-BUNDLES.md`. Until that section is done, the words "classroom products" in the shift prompt mean the next bundles from it, in queue order:
@@ -234,7 +234,7 @@ take the next one. Exception: the Monthly Sub Plan Bundles are built in queue or
 
 ## Queue refill
 When fewer than 6 classroom items or fewer than 3 "Free music software projects" are unchecked: one Sonnet agent appends 30 classroom or 8 music tech
-ideas in the same one-line format (at most 6 web searches; more of what sells: sub plans, music bingo, color by note in new themes, ports of the Logic units that sell to BandLab and Chrome Music Lab; never holiday Logic kits).
+ideas in the same one-line format (at most 6 web searches; more of what sells: sub plans, music bingo, color by note in new themes, ports of the Logic units that sell to BandLab and Chrome Music Lab, evergreen Logic Pro units; never holiday Logic kits). Refill "Weekly Logic Pro units" with 4 evergreen ideas when fewer than 2 are unchecked.
 
 ## The Mac uploader
 TpT has no API, so `tools/tpt-nightly.sh` on the owner's Mac does the uploading. The owner wants to do nothing (12 Nov 2026),
