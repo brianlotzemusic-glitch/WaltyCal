@@ -1,0 +1,91 @@
+{
+  "at": "2026-12-13T14:26:57.810Z",
+  "tool": "tools/tpt.js reupload",
+  "url": "https://www.teacherspayteachers.com/Product/Valentines-Day-Color-By-Note-Rhythm-Treble-Clef-Bass-Clef-Gr-2-6-18756743",
+  "marker_sha256": "3d421efed615e9ddd06c4e19173087a11c1be5391a1101dc0eff72d899bb29b7",
+  "files": [
+    {
+      "slot": "product",
+      "file": "valentines-day-color-by-note.pdf",
+      "bytes": 1862698,
+      "sha256": "85e137380df7961e832e3cf2671be1391dc0e3ca690b677ffcee8d637ac4ee64"
+    },
+    {
+      "slot": "preview",
+      "file": "valentines-day-color-by-note-PREVIEW.pdf",
+      "bytes": 306428,
+      "sha256": "ee4fce334c8ae534feb09dcf4f51abaec66fab448f412f65f8a95398097c3aa0"
+    },
+    {
+      "slot": "thumb1",
+      "file": "cover.png",
+      "bytes": 523533,
+      "sha256": "8b3a49d35849ae46bbb2d59f3f07a6625237eef0efa66e59a4e4ced48cc344fd"
+    },
+    {
+      "slot": "thumb2",
+      "file": "preview-1.png",
+      "bytes": 456640,
+      "sha256": "625294965b927fe49f8b5648c742e31af36032e16bcee5620925b4469570d945"
+    },
+    {
+      "slot": "thumb3",
+      "file": "preview-2.png",
+      "bytes": 420336,
+      "sha256": "7294fc0301dc143b004a522e42353aa36771678e134b863f8be4453ac85c7f22"
+    },
+    {
+      "slot": "thumb4",
+      "file": "preview-3.png",
+      "bytes": 883961,
+      "sha256": "6afe129018177f909a4dfeaa15cbf693cd7468321bb6775b1568c59298fc62dd"
+    }
+  ],
+  "fix": [],
+  "verified_by": "file cards on the edit page",
+  "verdicts": [
+    {
+      "slot": "product",
+      "file": "valentines-day-color-by-note.pdf",
+      "verdict": "match",
+      "before": "ValentinesDayColorbyNoteRhythmTrebleClefBassClefGr26.pdf Last updated: Dec 13, 2026 at 7:55 AM EST See Revision History 1.04 MB",
+      "after": "valentinesdaycolorbynote.pdf Last updated: Dec 13, 2026 at 7:55 AM EST See Revision History 1.78 MB"
+    },
+    {
+      "slot": "preview",
+      "file": "valentines-day-color-by-note-PREVIEW.pdf",
+      "verdict": "match",
+      "before": "Preview demoValentinesDayColorbyNoteRhythmTrebleClefBassClefGr2618756743.pdf (109.26 kB) Last updated: Dec 13, 2026 at 7:54 AM EST See Revision History",
+      "after": "Preview valentinesdaycolorbynotePREVIEW.pdf (299.25 kB) Last updated: Dec 13, 2026 at 9:26 AM EST See Revision History"
+    },
+    {
+      "slot": "thumb1",
+      "file": "cover.png",
+      "verdict": "match",
+      "before": "Main Cover cover.png (42.34 kB) Last updated: Dec 13, 2026 at 8:54 AM EST",
+      "after": "Cancel Main Cover cover.png (48 kB) Last updated: Dec 13, 2026 at 10:26 AM EST"
+    },
+    {
+      "slot": "thumb2",
+      "file": "preview-1.png",
+      "verdict": "match",
+      "before": "Thumbnail (Optional) preview1.png (31.8 kB) Last updated: Dec 13, 2026 at 8:54 AM EST",
+      "after": "Cancel Thumbnail (Optional) preview1.png (33.91 kB) Last updated: Dec 13, 2026 at 10:26 AM EST"
+    },
+    {
+      "slot": "thumb3",
+      "file": "preview-2.png",
+      "verdict": "match",
+      "before": "Thumbnail (Optional) preview2.png (30.67 kB) Last updated: Dec 13, 2026 at 8:54 AM EST",
+      "after": "Cancel Thumbnail (Optional) preview2.png (35.28 kB) Last updated: Dec 13, 2026 at 10:26 AM EST"
+    },
+    {
+      "slot": "thumb4",
+      "file": "preview-3.png",
+      "verdict": "match",
+      "before": "Thumbnail (Optional) preview3.png (53.66 kB) Last updated: Dec 13, 2026 at 8:54 AM EST",
+      "after": "Cancel Thumbnail (Optional) preview3.png (77.71 kB) Last updated: Dec 13, 2026 at 10:26 AM EST"
+    }
+  ],
+  "save": "TpT answered the save (POST 302 https://www.teacherspayteachers.com/itemsDigital/editNext/18756743)"
+}
