@@ -113,7 +113,7 @@ Why (no numbers here, the repo is public): sub plans and the core Logic Pro unit
 - [ ] Rhythm I Have, Who Has: Animal Edition: two 24-card loop games, quarter, eighth and rest rhythms, animal art (grades K–3; $3.50; evergreen)
 
 ## Holiday Logic kits (1 a day; high school; original Hudson Beat projects; see "Holiday Logic kits" in TPT-FACTORY.md)
-PAUSED (owner, 12 Dec 2026): build NO more holiday Logic kits; they have not sold. The daily Logic slot now goes to "Free music software projects" (next section). Leave the unchecked lines below unbuilt.
+PAUSED (owner, 12 Dec 2026): build NO more holiday Logic kits; they have not sold. Art routine: make no art for these lines. The daily Logic slot now goes to "Free music software projects" (next section). Leave the unchecked lines below unbuilt.
 - [x] Carol Flip: remix a public-domain carol in any genre; melodies given as piano-roll note charts (Jingle Bells, Deck the Halls, Silent Night). First kit: add the ORIGINAL mode to dmp2.py ($9; winter)
 - [x] Lo-Fi Holiday Beat: lo-fi hip-hop version of a public-domain carol; swing, tape and bitcrush effects, vinyl noise ($8; winter)
 - [x] Trap Nutcracker: flip two Tchaikovsky themes (Sugar Plum Fairy, Trepak; 1892) with 808s and hi-hat rolls; note charts given ($9; December)
@@ -143,7 +143,13 @@ PAUSED (owner, 12 Dec 2026): build NO more holiday Logic kits; they have not sol
 - [ ] Second Line Groove: Mardi Gras parade rhythms, syncopated snare and bass drum programming ($8; February)
 - [ ] Jig in 6/8: a St. Patrick's Day study in compound metre programming ($8; March, list in February)
 
-## Free music software projects (owner, 12 Dec 2026: 1 a day, in the slot the holiday Logic kit used; in queue order)
+## Weekly Logic Pro units (owner, 13 Dec 2026: one music tech product a week, alternating with "Free music software projects"; evergreen, not holiday; same rules as the core units that sell (008, 010, 015, 017, 025): real Logic Pro features only, sources in QA.md, grades 9–12, $8)
+- [ ] Video Game Music in Logic Pro: compose a looping level theme and a short victory cue; loop points, tempo, layering, Session Players (grades 9–12; $8; evergreen)
+- [ ] Mixing Basics in Logic Pro: balance, panning, Channel EQ, Compressor, ChromaVerb on a song the student made earlier; listening checklist, before/after bounce (grades 9–12; $8; evergreen)
+- [ ] Podcast Intro and Sound Design in Logic Pro: record voice, build a 20-second intro with loops and effects, Quick Sampler hits, loudness check (grades 9–12; $8; evergreen)
+- [ ] Songwriting with Session Players in Logic Pro: chord progression to full arrangement with Session Players (drums, bass, keyboard), verse/chorus contrast (grades 9–12; $8; evergreen)
+
+## Free music software projects (owner, 12 Dec 2026; since 13 Dec one every OTHER week, alternating with "Weekly Logic Pro units"; in queue order)
 Ports of the core units that sell, for software schools can use for free. Name the software only as a compatibility word (no logos, no screenshots of the app, no claim of endorsement); every step must be a real, current feature of that app: check its help pages and write the sources in QA.md, as with Logic kits. Same structure as the DMP units (teacher plan, student steps, rubric, reflection, reference page, intro deck).
 - [x] Beat From Nothing in BandLab: drum programming unit, port of 008 (grades 7–12; $8; evergreen)
 - [ ] Song Structure in BandLab: pop song form unit, port of 010 (grades 7–12; $8; evergreen)
