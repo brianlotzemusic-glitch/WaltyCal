@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Hanukkah Color by Note (TpT 035): build the resource and verify it.
+"""Valentine's Day Color by Note (TpT 140): build the resource and verify it.
 
     python3 gen.py           build everything (PDFs, PNGs) into this folder
     python3 gen.py --check   verify data, answer keys, pages, fonts and files
@@ -37,7 +37,7 @@ FONTS = os.path.join(TPT, "fonts")
 BUILD = os.path.join(HERE, "build")
 RENDER_JS = os.path.join(TPT, "tools", "render.js")
 
-SLUG = "hanukkah-color-by-note"
+SLUG = "valentines-day-color-by-note"
 PDF = os.path.join(HERE, f"{SLUG}.pdf")
 PREVIEW_PDF = os.path.join(HERE, f"{SLUG}-PREVIEW.pdf")
 COVER_PNG = os.path.join(HERE, "cover.png")
@@ -47,13 +47,13 @@ UPLOAD = os.path.join(HERE, "UPLOAD.md")
 STORE = "Brian Lotze"      # copyright holder
 BRAND = "Hudson Beat"      # store line on covers and previews (owner, 4 Oct)
 YEAR = 2026
-ACCENT = "#1F5FAE"  # this product's single accent (Hanukkah blue)
+ACCENT = "#D6336C"  # this product's single accent (raspberry rose, as 139)
 
 COLORS = {  # crayon name -> answer-key fill
     "orange": "#F39234", "black": "#2E2E2E", "green": "#5DB04C", "purple": "#9467C9",
-    "yellow": "#FFD94A", "brown": "#9A6434", "gray": "#A8A8A8", "white": "#FFFFFF", "blue": "#4F88DA", "red": "#D6402F", "accent": ACCENT,
+    "yellow": "#FFD94A", "pink": "#F7A8C4", "brown": "#9A6434", "gray": "#A8A8A8", "white": "#FFFFFF", "blue": "#4F88DA", "red": "#D6402F", "accent": ACCENT,
     # cover-only tints of the accent (the cover stays black + one accent, per STYLE.md)
-    "accent_lt": "#A9C4EA", "accent_xlt": "#DCE8F7", "accent_dk": "#123A70",
+    "accent_lt": "#F0A9C3", "accent_xlt": "#FBE3EC", "accent_dk": "#8A1A44",
 }
 LEVELS = {
     "A": {"name": "Rhythm values", "kind": "rhythm", "grades": "2–3",
@@ -313,7 +313,7 @@ def worksheet_page(sh, watermark=False):
     helper = f'<div class="helper">{HELPER[lv["kind"]]}</div>' if sh.level != "A" else '<div class="helper">Every note and rest is shown without a staff. Look at the notehead, stem and flag.</div>'
     wm = '<div class="wm">PREVIEW</div>' if watermark else ""
     return (f'<section class="page">{wm}'
-            f'<div class="top"><div class="h t">Hanukkah Color by Note<small>{sh.number}. {escape(sh.title)}</small></div>'
+            f'<div class="top"><div class="h t">Valentine’s Day Color by Note<small>{sh.number}. {escape(sh.title)}</small></div>'
             f'<div class="tag"><div class="lv">LEVEL {sh.level}</div><div class="ln">{lv["name"]}</div></div></div>'
             f'<div class="name">Name<span></span>Date<span class="d"></span></div>'
             f'<div class="how"><b>How to play:</b> {lv["how"]}</div>'
@@ -335,17 +335,17 @@ def answer_page(sh, watermark=False):
 
 
 def cover_art(sheet):
-    """The menorah filled in the accent and its tints (one-accent rule); the sky and table
-    stay as line art with their notes, so the cover still shows the activity."""
-    tone = {"yellow": "accent", "orange": "accent_lt"}
-    return {r["id"]: tone[r["color"]] for r in sheet.regions if r["color"] in tone and r["poly"].area < 60000}
+    """The candy box filled in the accent and its tints (one-accent rule); the corner hearts
+    stay as line art, and the chocolates keep their notes so the cover still shows the activity."""
+    tone = {"red": "accent", "pink": "accent_lt"}
+    return {r["id"]: tone[r["color"]] for r in sheet.regions if r["color"] in tone}
 
 
 def cover_page(sheets):
-    pump = next(s for s in sheets if s.level == "A" and s.slug == "menorah")
+    pump = next(s for s in sheets if s.level == "A" and s.slug == "candybox")
     return (f'<section class="page cover"><div class="store">{BRAND}</div>'
             f'<div style="width:6.2in">{picture_svg(pump, fills=cover_art(pump), stroke=2.2)}</div>'
-            f'<div class="ctitle"><div class="a">HANUKKAH</div><div class="b">COLOR BY NOTE</div>'
+            f'<div class="ctitle"><div class="a">VALENTINE’S DAY</div><div class="b">COLOR BY NOTE</div>'
             f'<div class="c">Rhythm values · Treble clef · Bass clef — 3 levels with answer keys</div></div>'
             f'<div class="cband">Grades 2–6 <em>·</em> 27 worksheets <em>·</em> 27 answer keys</div></section>')
 
@@ -354,16 +354,16 @@ def teacher_page(sheets, toc):
     rows = "".join(f'<tr><td style="white-space:nowrap"><b>Level {k}</b></td><td>{v["name"]}</td><td style="white-space:nowrap">Grades {v["grades"]}</td><td>{toc[k]}</td></tr>' for k, v in LEVELS.items())
     pics = ", ".join(f"{i + 1}. {t}" for i, (_, t, _) in enumerate(PICTURES))
     return (f'<section class="page doc"><div class="rule"><h1>Teacher Notes</h1>'
-            f'<div class="l" style="font-size:13pt">Hanukkah Color by Note · 3 levels · grades 2–6</div></div>'
+            f'<div class="l" style="font-size:13pt">Valentine’s Day Color by Note · 3 levels · grades 2–6</div></div>'
             f'<div class="cols"><div>'
             f'<h2>How to use</h2><ul>'
             f'<li>Pick a level for each student or group, print the worksheets single-sided, and hand out crayons or colored pencils.</li>'
             f'<li>Students read the symbol in each space, find it in the color key, and color the space. Every space has a symbol in it.</li>'
             f'<li><b>White</b> in a key means leave the space white. <b>Gray</b> can be a gray crayon or a light pencil shade.</li>'
             f'<li>Check with the answer key that follows each level. Keys are full-color pages you can print or project.</li>'
-            f'<li>All three levels use the same nine Hanukkah pictures, so one class can color the same picture at three different reading levels.</li></ul>'
+            f'<li>All three levels use the same nine Valentine’s Day pictures, so one class can color the same picture at three different reading levels.</li></ul>'
             f'<h2>Great for</h2><ul><li>Early finishers and music centers</li><li>Sub plans (no music background needed with the answer keys)</li>'
-            f'<li>A quick check of note-reading before or after Hanukkah and winter holiday lessons</li></ul>'
+            f'<li>A quick check of note-reading before or after your Valentine’s Day lessons in February</li></ul>'
             f'</div><div>'
             f'<h2>Level guide</h2><table><tr><th>Level</th><th>Skill</th><th>Suggested</th><th>Pages</th></tr>{rows}</table>'
             f'<p class="small">Level A: whole, half, quarter and eighth notes and the quarter rest. Level B: treble-clef notes from middle C (C4) to A5. '
@@ -373,7 +373,7 @@ def teacher_page(sheets, toc):
             f'Supports the National Core Arts Standards for Music, Performing (reading notation, MU:Pr4.2) in grades 2–6.</p>'
             f'<h2>What’s inside</h2><p class="small">Page 3: student reference (note values and note names). {toc["all"]}. '
             f'Last page: terms of use and credits. Pictures: {pics}.</p>'
-            f'<p class="small">No songs, lyrics or copyrighted characters are used. All pictures are original line art.</p>'
+            f'<p class="small">No songs, lyrics or copyrighted characters are used. All pictures are original line art made of simple shapes.</p>'
             f'</div></div>'
             f'{foot(COPY, "Page 2")}</section>')
 
@@ -453,7 +453,7 @@ def full_pages(sheets):
     return pages, terms_no
 
 
-PREVIEW_PICKS = [("A", "dreidel", "ws"), ("B", "menorah", "ws"), ("C", "star", "ws"), ("C", "star", "key")]
+PREVIEW_PICKS = [("A", "envelope", "ws"), ("B", "balloons", "ws"), ("C", "candybox", "ws"), ("C", "candybox", "key")]
 
 
 def preview_pages(sheets):
@@ -477,6 +477,22 @@ SQ_CSS = """
 .shot img { display: block; width: 100%; }
 .lbl { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 22px; text-align: center; margin-top: 16px; }
 .lbl span { font-weight: 300; text-transform: none; display: block; font-size: 18px; }
+.sq .blk { position: absolute; left: 0; right: 0; top: 70px; height: 530px; background: ACCENT; }
+.rib { position: absolute; right: 0; background: #000; color: #fff; font-family: 'Oswald'; font-weight: 700; text-transform: uppercase;
+       letter-spacing: .05em; padding: 8px 26px 10px 34px; line-height: 1; white-space: nowrap; border-radius: 6px 0 0 6px; }
+.mock { position: absolute; background: #fff; border: 2px solid #000; box-shadow: 6px 6px 0 rgba(0,0,0,.55); overflow: hidden; }
+.mock img { display: block; width: 100%; }
+.series { position: absolute; left: 0; right: 0; bottom: 64px; height: 44px; background: #FBE3EC; color: #000; text-align: center;
+          font-family: 'Oswald'; font-weight: 500; font-size: 22px; letter-spacing: .24em; text-transform: uppercase; line-height: 44px; }
+.lvl { border: 2.5px solid #000; border-radius: 10px; padding: 14px 16px; margin-bottom: 18px; background: #fff; }
+.lvl b { display: block; font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 32px; }
+.lvl span { display: block; font-family: 'Oswald'; font-weight: 500; font-size: 24px; margin-top: 2px; }
+.lvl i { display: block; font-style: normal; font-family: 'Oswald'; font-weight: 300; font-size: 22px; }
+.step { width: 290px; text-align: center; position: relative; }
+.step .num { margin: 0 auto 14px; z-index: 3; width: 52px; height: 52px; border-radius: 50%; background: ACCENT; color: #fff;
+             font-family: 'Oswald'; font-weight: 700; font-size: 34px; line-height: 52px; }
+.crop { width: 290px; height: 376px; border: 2px solid #000; box-shadow: 8px 8px 0 #000; overflow: hidden; position: relative; background: #fff; }
+.crop img { position: absolute; display: block; }
 .swm { position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%) rotate(-38deg); font-family: 'Oswald'; font-weight: 700;
        color: rgba(0,0,0,.14); white-space: nowrap; letter-spacing: .06em; }
 """.replace("ACCENT", ACCENT)
@@ -487,39 +503,48 @@ def sq_doc(body):
             f'html,body{{margin:0;background:#fff}}{SQ_CSS}</style></head><body>{body}</body></html>')
 
 
-def cover_square(sheets):
-    pump = next(s for s in sheets if s.level == "A" and s.slug == "menorah")
+def cover_square(sheets, page_img):
+    cb = next(s for s in sheets if s.level == "A" and s.slug == "candybox")
     return sq_doc(
         f'<div class="sq"><div class="store">{BRAND}</div>'
-        f'<div style="width:610px;margin-top:22px">{picture_svg(pump, fills=cover_art(pump), stroke=2.4)}</div>'
-        f'<div class="hd" style="font-size:66px;margin-top:20px">Hanukkah</div>'
-        f'<div class="hd" style="font-size:112px">Color by Note</div>'
-        f'<div class="sub" style="font-size:29px;margin-top:12px">Rhythm values · Treble clef · Bass clef — with answer keys</div>'
+        f'<div class="blk"></div>'
+        f'<div style="position:absolute;left:40px;top:90px;width:490px;background:#fff;border-radius:22px;box-shadow:0 0 0 2px #000">{picture_svg(cb, fills=cover_art(cb), stroke=2.4)}</div>'
+        f'<div class="rib" style="top:110px;font-size:46px">3 levels</div>'
+        f'<div class="rib" style="top:184px;font-size:33px">Answer keys included</div>'
+        f'<div class="mock" style="left:640px;top:276px;width:260px;transform:rotate(5deg)"><img src="{page_img}"></div>'
+        f'<div class="hd" style="font-size:60px;position:absolute;top:632px">Valentine’s Day</div>'
+        f'<div class="hd" style="font-size:126px;position:absolute;top:688px">Color by Note</div>'
+        f'<div class="sub" style="font-size:29px;position:absolute;top:812px">Rhythm values · Treble clef · Bass clef</div>'
+        f'<div class="series">{BRAND} · Color by Note series</div>'
         f'<div class="band">Grades 2–6 <em>·</em> 3 levels <em>·</em> 27 worksheets</div></div>')
 
 
 def preview_square_1(img):
-    shots = "".join(
-        f'<div style="width:296px"><div class="shot"><img src="{img[k]}"></div>'
-        f'<div class="lbl">Level {k}<span>{LEVELS[k]["name"]} · gr. {LEVELS[k]["grades"]}</span></div></div>' for k in "ABC")
+    levels = "".join(
+        f'<div class="lvl"><b>Level {k}</b><span>{LEVELS[k]["name"]}</span><i>Grades {LEVELS[k]["grades"]}</i></div>' for k in "ABC")
     return sq_doc(
         f'<div class="sq"><div class="store">{BRAND}</div>'
-        f'<div class="hd" style="font-size:78px;margin-top:20px">3 levels, same pictures</div>'
-        f'<div class="sub" style="font-size:27px;margin-top:8px">Differentiate in one lesson: everyone colors the same picture at their own level</div>'
-        f'<div style="display:flex;gap:26px;margin-top:60px">{shots}</div>'
-        f'<div class="band">9 Hanukkah pictures <em>·</em> 27 worksheets</div></div>')
+        f'<div class="hd" style="font-size:78px;margin-top:20px">27 worksheets + 27 keys</div>'
+        f'<div class="sub" style="font-size:27px;margin-top:8px">Real pages: color by rhythm, treble clef or bass clef</div>'
+        f'<div style="display:flex;gap:36px;margin-top:34px;align-items:flex-start">'
+        f'<div class="shot" style="width:500px"><img src="{img}"></div>'
+        f'<div style="width:360px;margin-top:20px">{levels}</div></div>'
+        f'<div class="band">3 levels <em>·</em> 9 pictures <em>·</em> 58 pages</div></div>')
 
 
-def preview_square_2(ws, key):
-    pair = "".join(
-        f'<div style="width:420px"><div class="shot"><img src="{src}"></div>'
-        f'<div class="lbl">{lab}</div></div>' for src, lab in ((ws, "Worksheet"), (key, "Answer key")))
+def preview_square_2(crops):
+    steps = [("Read the symbol", "Find the note or rest in each space."), ("Match the key", "Find it in the color key at the top."),
+             ("Color the space", "Fill the space with that color.")]
+    cells = "".join(
+        f'<div class="step"><div class="num">{i + 1}</div>'
+        f'<div class="crop" style="height:{ch}px"><img src="{src}" style="{css}"></div>'
+        f'<div class="lbl">{t}<span>{d}</span></div></div>' for i, ((t, d), (src, css, ch)) in enumerate(zip(steps, crops)))
     return sq_doc(
         f'<div class="sq"><div class="store">{BRAND}</div>'
-        f'<div class="hd" style="font-size:70px;margin-top:20px">An answer key for every page</div>'
-        f'<div class="sub" style="font-size:27px;margin-top:8px">Every key is built from the same data as its worksheet, then verified</div>'
-        f'<div style="display:flex;gap:40px;margin-top:30px">{pair}</div>'
-        f'<div class="band">27 full-color answer keys</div></div>')
+        f'<div class="hd" style="font-size:78px;margin-top:20px">How it works</div>'
+        f'<div class="sub" style="font-size:27px;margin-top:8px">Three steps, no prep: print and color</div>'
+        f'<div style="display:flex;gap:26px;margin-top:70px">{cells}</div>'
+        f'<div class="band">Every key is built from the worksheet data</div></div>')
 
 
 def preview_square_3(sheets):
@@ -529,10 +554,10 @@ def preview_square_3(sheets):
         for s in sheets if s.level == "B")
     return sq_doc(
         f'<div class="sq"><div class="store">{BRAND}</div>'
-        f'<div class="hd" style="font-size:60px;margin-top:12px">9 original pictures</div>'
+        f'<div class="hd" style="font-size:60px;margin-top:12px">What\u2019s inside: 9 pictures</div>'
         f'<div style="position:relative;display:flex;flex-wrap:wrap;gap:8px 22px;width:800px;margin-top:12px;justify-content:center">{cells}'
         f'<div class="swm" style="font-size:150px">PREVIEW</div></div>'
-        f'<div class="band">Original Hanukkah art <em>·</em> kid-friendly <em>·</em> grades 2–6</div></div>')
+        f'<div class="band">Teacher notes <em>·</em> reference page <em>·</em> 54 pages of worksheets and keys</div></div>')
 
 
 # ---------------------------------------------------------------- render
@@ -565,16 +590,23 @@ def build():
         print("\n".join(problems))
         sys.exit("data check failed; not rendering")
     pages, _ = full_pages(sheets)
-    full = write("resource.html", html_doc(pages, "Hanukkah Color by Note"))
+    full = write("resource.html", html_doc(pages, "Valentine’s Day Color by Note"))
     prev = write("preview.html", html_doc(preview_pages(sheets), "Preview"))
     render([{"html": full, "pdf": PDF}, {"html": prev, "pdf": PREVIEW_PDF}])
-    # page images for the square previews (from the watermarked preview PDF)
+    # page images for the square previews (from the watermarked preview PDF, plus unmarked worksheet pages for crops)
     for i in range(1, 5):
         subprocess.run(["pdftoppm", "-png", "-r", "110", "-f", str(i), "-l", str(i), "-singlefile", PREVIEW_PDF,
                         os.path.join(BUILD, f"pv{i}")], check=True)
-    img = {"A": "pv1.png", "B": "pv2.png", "C": "pv3.png"}
-    sq = [write("cover.html", cover_square(sheets)), write("p1.html", preview_square_1(img)),
-          write("p2.html", preview_square_2("pv3.png", "pv4.png")), write("p3.html", preview_square_3(sheets))]
+    plain = write("plain.html", html_doc([worksheet_page(next(x for x in sheets if x.level == "B" and x.slug == "balloons")),
+                                          answer_page(next(x for x in sheets if x.level == "B" and x.slug == "balloons"))], "plain"))
+    render([{"html": plain, "pdf": os.path.join(BUILD, "plain.pdf")}])
+    subprocess.run(["pdftoppm", "-png", "-r", "220", "-f", "1", "-l", "1", "-singlefile", os.path.join(BUILD, "plain.pdf"), os.path.join(BUILD, "ws")], check=True)
+    subprocess.run(["pdftoppm", "-png", "-r", "220", "-f", "2", "-l", "2", "-singlefile", os.path.join(BUILD, "plain.pdf"), os.path.join(BUILD, "ak")], check=True)
+    # crops: image scaled so the page is 640 px wide; offsets pick the part of the page shown
+    crops = [("ws.png", "width:290px;left:0;top:-110px", 270), ("ws.png", "width:290px;left:0;top:0", 376),
+             ("ak.png", "width:290px;left:0;top:-110px", 270)]
+    sq = [write("cover.html", cover_square(sheets, "pv2.png")), write("p1.html", preview_square_1("pv3.png")),
+          write("p2.html", preview_square_2(crops)), write("p3.html", preview_square_3(sheets))]
     outs = [COVER_PNG] + PREVIEW_PNGS
     render([{"html": h, "png": o, "width": 1000, "height": 1000, "scale": 2} for h, o in zip(sq, outs)])
     print(f"built {PDF}, {PREVIEW_PDF}, cover + 3 previews")
@@ -704,7 +736,7 @@ def verify_files():
         for _, title, _ in PICTURES:
             if title.lower() not in pics.group(1).lower():
                 errs.append(f"UPLOAD.md: picture '{title}' missing from the PICTURES line")
-    for need in ("", "$3.50", "Christmas-Chanukah-Kwanzaa", "Hanukkah Color by Note"):
+    for need in ("", "$4.00", "Valentine's Day", "Valentine's Day Color by Note", "live by 15 Jan 2027", "Color by Note Growing Bundle"):
         if need not in up:
             errs.append(f"UPLOAD.md: missing '{need}'")
     return errs

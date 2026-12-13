@@ -1,4 +1,4 @@
-"""Hanukkah pictures for the colour-by-note set, drawn in code.
+"""Valentine pictures for the colour-by-note set, drawn in code (hearts, an envelope, a candy box and similar plain shapes).
 
 Style rules shared by all nine pictures (so they read as one product line):
   * every picture is a hero object on a simple scene, in a rounded frame
@@ -7,8 +7,8 @@ Style rules shared by all nine pictures (so they read as one product line):
   * shapes are soft and rounded
   * never more than five colours per picture (one per note in the key); every region is
     big enough for the largest note label (a staff of about 40 x 43 pt)
-  * Hanukkah symbols only (menorah with nine branches, dreidel, Star of David, oil lamp, olive branch);
-    nothing from other holidays; no characters, brands or songs
+  * hearts and simple geometric objects only (envelope, candy box, balloons, card, gift box);
+    no people, animals or instruments; no characters, brands or songs
 
 Each picture is a list of layers in painter's order (bottom first). A layer is a shapely
 geometry with a colour name; optional `cuts` split its visible part into more regions.
@@ -194,203 +194,137 @@ def scallops(cx, cy, r, n, rb, phase=0.0):
 
 
 
-# ---------- Hanukkah shapes ----------
-def hexagram(cx, cy, R):
-    up = Polygon([polar(cx, cy, R, a) for a in (-90, 30, 150)])
-    dn = Polygon([polar(cx, cy, R, a) for a in (90, 210, 330)])
-    return up.union(dn)
-
-
-def hex_parts(cx, cy, R):
-    """Inner hexagon and the six points of a point-up hexagram."""
-    ri = R / math.sqrt(3)
-    hexa = Polygon([polar(cx, cy, ri, a) for a in range(-60, 300, 60)])
+# ---------- Valentine shapes ----------
+def heart(cx, cy, w):
+    """Heart with bounding-box width w, centred on (cx, cy) by its bounding box."""
     pts = []
-    for k in range(6):
-        a = -90 + 60 * k
-        pts.append(Polygon([polar(cx, cy, R, a), polar(cx, cy, ri, a - 30), polar(cx, cy, ri, a + 30)]))
-    return hexa, pts
+    for k in range(121):
+        t = 2 * math.pi * k / 120
+        x = 16 * math.sin(t) ** 3
+        y = -(13 * math.cos(t) - 5 * math.cos(2 * t) - 2 * math.cos(3 * t) - math.cos(4 * t))
+        pts.append((x, y))
+    g = Polygon(pts).buffer(0)
+    x0, y0, x1, y1 = g.bounds
+    k = w / (x1 - x0)
+    g = affinity.scale(g, k, k, origin=(0, 0))
+    x0, y0, x1, y1 = g.bounds
+    return affinity.translate(g, cx - (x0 + x1) / 2, cy - (y0 + y1) / 2)
 
 
-def flame(cx, base, h=44, w=26):
-    """Solid ink flame (teardrop) standing on y=base."""
-    return P(f"M{cx} {base - h} C {cx + w * .55} {base - h * .55} {cx + w * .6} {base - 2} {cx} {base - 2} "
-             f"C {cx - w * .6} {base - 2} {cx - w * .55} {base - h * .55} {cx} {base - h} Z")
+def hearts_ink(pts, w=18):
+    return [heart(x, y, w) for x, y in pts]
 
 
-def twinkle(pts, r=3.4):
-    return [circle(x, y, r) for x, y in pts]
+def band(cx, cy, length, width, ang):
+    """Rotated strip centred on (cx, cy)."""
+    return rot(box(cx - length / 2, cy - width / 2, cx + length / 2, cy + width / 2), ang, (cx, cy))
 
 
-def candle_row(candles, ytop, ybar, shamash_top, cw=46, step=56, cx=270):
-    """Nine candles on a bar: returns (list of (x, top, bottom)), shamash is the middle, raised one."""
-    out = []
-    for k in range(-4, 5):
-        x = cx + k * step
-        if k == 0:
-            out.append((x, shamash_top, ybar - 58))
-        else:
-            out.append((x, ytop, ybar))
-    return out
+# 1 ----------------------------------------------------------------- big heart
+def big_heart():
+    layers = [L(FRAME, "pink"), L(heart(270, 262, 440), "red"), L(heart(270, 262, 290), "white"), L(heart(270, 262, 150), "yellow")]
+    ink = hearts_ink([(60, 58), (480, 58), (44, 440), (496, 440), (270, 40)], 20)
+    return layers, ink
 
 
-# 1 / 9 --------------------------------------------------------------- menorah
-def menorah_scene(night=False):
-    base_c, can_c, sha_c = ("yellow", "orange", "white") if not night else ("orange", "white", "yellow")
-    layers = [L(FRAME, "blue"), L(hill(456, 8), "gray" if night else "white")]
+# 2 ----------------------------------------------------------------- envelope
+def envelope():
+    x0, x1, y0, y1, ym = 56, 484, 170, 420, 320
+    left = Polygon([(x0, y0), (x0, y1), (270, ym)])
+    right = Polygon([(x1, y0), (x1, y1), (270, ym)])
+    bottom = Polygon([(x0, y1), (x1, y1), (270, ym - 2)])
+    flap = Polygon([(x0, y0), (x1, y0), (270, ym + 10)])
+    layers = [L(FRAME, "pink"), L(box(x0, y0, x1, y1), "white"), L(left, "white"), L(right, "white"), L(bottom, "yellow"),
+              L(flap, "red"), L(heart(270, 286, 140), "purple")]
+    ink = hearts_ink([(110, 74), (270, 54), (430, 74), (60, 460), (480, 460)], 22)
+    return layers, ink
+
+
+# 3 ----------------------------------------------------------------- candy box
+def candy_box():
+    layers = [L(FRAME, "white"), L(heart(270, 262, 480), "red"), L(heart(270, 262, 372), "pink")]
+    for x, y, c in [(212, 206, "brown"), (328, 206, "yellow"), (212, 298, "yellow"), (328, 298, "brown")]:
+        layers.append(L(circle(x, y, 42), c))
+    ink = hearts_ink([(46, 46), (494, 46), (46, 454), (494, 454)], 20)
+    return layers, ink
+
+
+# 4 ----------------------------------------------------------------- heart balloons
+def balloons():
+    layers = [L(FRAME, "blue"), L(hill(462, 8), "green")]
     ink = []
-    bar = rrect(24, 336, 516, 382, 12)
-    holder = rrect(236, 276, 304, 346, 8)
-    stand = P("M246 372 L294 372 L300 424 L240 424 Z")
-    foot = rrect(176, 418, 364, 470, 14)
-    layers.append(L(unary_union([bar, holder, stand, foot]), base_c))
-    for k in range(-4, 5):
-        x = 270 + k * 56
-        if k == 0:
-            layers.append(L(box(x - 23, 150, x + 23, 282), sha_c))
-            ink.append(flame(x, 148, 46, 28))
-        else:
-            layers.append(L(box(x - 23, 206, x + 23, 340), can_c))
-            ink.append(flame(x, 204, 42, 26))
-    if night:
-        layers.append(L(circle(86, 82, 48), "yellow"))
-        ink += twinkle([(180, 50), (250, 90), (400, 50), (470, 100), (504, 140), (36, 140), (150, 120)])
-    else:
-        ink += twinkle([(60, 60), (150, 100), (400, 60), (480, 110), (504, 140), (36, 140), (90, 110), (270, 60)])
+    for x, y, w, c in [(104, 190, 196, "red"), (270, 148, 236, "pink"), (436, 196, 196, "purple")]:
+        layers.append(L(heart(x, y, w), c))
+        hy = y + w * 0.46
+        ink.append(S(f"M{x} {hy:.0f} C {x} {hy + 70:.0f} 270 {hy + 40:.0f} 270 430", 3.2))
+    ink.append(rrect(256, 418, 284, 436, 5))
+    ink += hearts_ink([(40, 40), (500, 40), (150, 60), (400, 40)], 16)
     return layers, ink
 
 
-def menorah():
-    return menorah_scene(False)
-
-
-def menorah_night():
-    return menorah_scene(True)
-
-
-# dreidel (side view): ink handle, shoulders, body, tapering point
-def dreidel_parts(cx, top, w, h_sh, h_body, h_cone, cols, cuts=False, tilt=0.0, handle=60):
-    c1, c2, c3 = cols
-    y1, y2, y3 = top + h_sh, top + h_sh + h_body, top + h_sh + h_body + h_cone
-    shoulder = soft(Polygon([(cx - w * .26, top), (cx + w * .26, top), (cx + w / 2, y1), (cx - w / 2, y1)]), 3)
-    body = box(cx - w / 2, y1, cx + w / 2, y2)
-    cone = soft(Polygon([(cx - w / 2, y2), (cx + w / 2, y2), (cx, y3)]), 3)
-    cs = [LineString([(cx - w * .22, y1 - 5), (cx - w * .22, y2 + 5)]), LineString([(cx + w * .22, y1 - 5), (cx + w * .22, y2 + 5)])] if cuts else []
-    ink = [stem(f"M{cx} {top + 2} L{cx} {top - handle}", 11), circle(cx, top - handle - 4, 11)]
-    parts = [L(shoulder, c1), L(body, c2, cs), L(cone, c3)]
-    o = (cx, y2)
-    if tilt:
-        parts = [{"geom": rot(p["geom"], tilt, o), "color": p["color"], "cuts": [rot(c, tilt, o) for c in p["cuts"]]} for p in parts]
-        ink = [rot(g, tilt, o) for g in ink]
-    return parts, ink
-
-
-# 2 ------------------------------------------------------------------ dreidel
-def dreidel():
-    layers = [L(FRAME, "blue"), L(hill(450, 12), "white")]
-    parts, ink = dreidel_parts(270, 118, 270, 64, 160, 150, ("orange", "yellow", "orange"), cuts=True, handle=68)
-    layers += parts
-    ink += [S("M92 220 C60 270 70 340 100 380", 3.4), S("M448 220 C480 270 470 340 440 380", 3.4)]
-    ink += twinkle([(70, 80), (480, 80), (150, 40), (400, 36), (500, 400), (40, 440)])
+# 5 ----------------------------------------------------------------- heart bunting
+def bunting():
+    layers = [L(FRAME, "pink")]
+    ink = [S("M-20 34 C 140 120 400 120 560 34", 3.4), S("M-20 250 C 140 330 400 330 560 250", 3.4)]
+    row1 = [(100, 178, "red"), (270, 202, "white"), (440, 178, "purple")]
+    row2 = [(180, 372, "yellow"), (360, 372, "red")]
+    for x, y, c in row1 + row2:
+        layers.append(L(heart(x, y, 150), c))
+    for x, y in [(100, 98), (270, 112), (440, 98)]:
+        ink.append(S(f"M{x} {y} L{x} {y + 52}", 3.2))
+    for x, y in [(180, 314), (360, 314)]:
+        ink.append(S(f"M{x} {y - 10} L{x} {y + 6}", 3.2))
+    ink += hearts_ink([(40, 320), (500, 320), (270, 460), (50, 470), (490, 470)], 16)
     return layers, ink
 
 
-# 3 -------------------------------------------------------------- Star of David
-def star_of_david():
-    cx, cy, R = 270, 250, 208
-    hexa, pts = hex_parts(cx, cy, R)
-    layers = [L(FRAME, "blue")]
-    for k, p in enumerate(pts):
-        layers.append(L(p, "yellow" if k % 2 == 0 else "orange"))
-    layers.append(L(hexa, "white"))
-    ink = twinkle([(50, 50), (490, 50), (40, 250), (500, 250), (50, 450), (490, 450), (270, 22), (270, 478)])
+# 6 ----------------------------------------------------------------- nested hearts
+def nested_hearts():
+    layers = [L(FRAME, "white"), L(heart(270, 256, 480), "red"), L(heart(270, 256, 350), "pink"), L(heart(270, 256, 220), "purple")]
+    ink = hearts_ink([(46, 46), (494, 46), (46, 454), (494, 454)], 20)
     return layers, ink
 
 
-# 4 -------------------------------------------------------- oil jar + olive branch
-def oil_jar():
-    layers = [L(FRAME, "blue"), L(hill(458, 8), "white")]
-    body = ellipse(270, 340, 118, 112)
-    neck = rrect(226, 190, 314, 280, 10)
-    jar = soft(unary_union([body, neck]), 10)
-    layers.append(L(jar, "yellow"))
-    layers.append(L(jar.intersection(box(0, 330, 540, 384)), "orange"))
-    layers.append(L(rrect(206, 168, 334, 214, 14), "orange"))
-    layers.append(L(leaf_at(152, 370, 130, 100, 190), "green"))
-    layers.append(L(leaf_at(388, 370, 130, 100, -10), "green"))
-    ink = [flame(270, 164, 74, 38), stem("M270 168 L270 150", 4)]
-    ink.append(S("M386 270 C434 262 446 330 400 372", 9))
-    ink += twinkle([(60, 60), (150, 100), (400, 60), (480, 110), (500, 200), (40, 200)])
+# 7 ----------------------------------------------------------------- striped heart
+def striped_heart():
+    h = heart(270, 258, 450)
+    cols = ["red", "pink", "yellow", "purple"]
+    layers = [L(FRAME, "white")]
+    for k in range(-2, 3):
+        strip = band(270 + k * 100, 258, 100, 700, 12)
+        layers.append(L(h.intersection(strip), cols[(k + 2) % len(cols)]))
+    ink = hearts_ink([(46, 46), (494, 46), (46, 454), (494, 454)], 20)
     return layers, ink
 
 
-# 5 -------------------------------------------------------------- three dreidels
-def three_dreidels():
-    layers = [L(FRAME, "blue"), L(hill(452, 12), "gray")]
-    ink = []
-    sets = [(100, 150, -9, ("orange", "yellow", "white")), (270, 110, 0, ("yellow", "white", "orange")), (440, 150, 9, ("white", "orange", "yellow"))]
-    for cx, top, tilt, cols in sets:
-        p, i = dreidel_parts(cx, top, 152, 60, 84, 112, cols, tilt=tilt, handle=40)
-        layers += p
-        ink += i
-    ink += twinkle([(40, 60), (200, 40), (350, 40), (500, 60), (30, 460), (510, 470)])
+# 8 ----------------------------------------------------------------- valentine card
+def valentine_card():
+    layers = [L(FRAME, "yellow"), L(rrect(70, 58, 470, 442, 18), "white"), L(heart(270, 244, 320), "red"), L(heart(270, 244, 170), "pink")]
+    ink = [rrect(150, 410, 390, 416, 3)] + hearts_ink([(116, 106), (424, 106), (116, 394), (424, 394)], 28)
     return layers, ink
 
 
-# 6 ----------------------------------------------------------- menorah in the window
-def window():
-    layers = [L(FRAME, "gray")]
-    arch = unary_union([rrect(56, 150, 484, 480, 8), circle(270, 160, 214).intersection(box(0, 0, 540, 200))])
-    layers.append(L(arch, "white"))
-    pane = unary_union([box(120, 170, 420, 424), circle(270, 160, 150).intersection(box(0, 0, 540, 180))])
-    layers.append(L(pane, "blue"))
-    layers.append(L(circle(270, 338, 120).intersection(pane), "orange"))
-    layers.append(L(rrect(40, 424, 500, 488, 10), "yellow"))
-    ink = [box(124, 392, 416, 424)]
-    for k in range(-4, 5):
-        x = 270 + k * 28
-        top = 262 if k == 0 else 318
-        ink.append(box(x - 6, top, x + 6, 396))
-        ink.append(flame(x, top - 2, 28, 16))
-    ink.append(box(256, 380, 284, 396))
-    ink += twinkle([(40, 40), (500, 40), (40, 330), (500, 330)])
-    return layers, ink
-
-
-# 7 --------------------------------------------------------------- star garland
-def star_garland():
-    layers = [L(FRAME, "blue"), L(hill(462, 8), "gray")]
-    ink = [S("M-20 66 C 140 168 400 168 560 66", 3.6)]
-    spots = [(104, 262, "yellow", 84), (270, 296, "orange", 92), (436, 262, "white", 84)]
-    xs_y = {104: 118, 270: 150, 436: 118}
-    for x, y, c, R in spots:
-        layers.append(L(hexagram(x, y, R), c))
-        ink.append(S(f"M{x} {xs_y[x]} L{x} {y - R + 2}", 3.2))
-        ink.append(circle(x, xs_y[x], 5))
-    ink += twinkle([(40, 200), (500, 200), (190, 380), (350, 410), (40, 400), (500, 400)])
-    return layers, ink
-
-
-# 8 --------------------------------------------------------------- star medallion
-def medallion():
-    cx, cy = 270, 250
-    layers = [L(FRAME, "blue")]
-    for k in range(12):
-        layers.append(L(sector(cx, cy, 150, 236, k * 30, (k + 1) * 30), "yellow" if k % 2 == 0 else "white"))
-    layers.append(L(circle(cx, cy, 150), "gray"))
-    layers.append(L(hexagram(cx, cy, 118), "orange"))
-    ink = twinkle([(36, 40), (504, 40), (36, 460), (504, 460)])
+# 9 ----------------------------------------------------------------- gift box
+def gift_box():
+    layers = [L(FRAME, "pink"), L(box(-10, 436, 550, 510), "white")]
+    bx0, bx1 = 92, 448
+    layers.append(L(rrect(bx0 + 14, 262, bx1 - 14, 428, 6), "red"))
+    layers.append(L(rrect(bx0 - 8, 190, bx1 + 8, 274, 8), "purple"))
+    layers.append(L(box(235, 262, 305, 428), "yellow"))
+    layers.append(L(box(235, 190, 305, 274), "yellow"))
+    layers.append(L(unary_union([ellipse(200, 168, 66, 40, -22), ellipse(340, 168, 66, 40, 22), circle(270, 180, 36)]), "yellow"))
+    ink = hearts_ink([(60, 70), (480, 70), (60, 160), (480, 160), (270, 60)], 18)
     return layers, ink
 
 
 PICTURES = [
-    ("menorah", "Menorah", menorah),
-    ("dreidel", "Dreidel", dreidel),
-    ("star", "Star of David", star_of_david),
-    ("oiljar", "Oil Lamp and Olive Leaves", oil_jar),
-    ("dreidels", "Three Dreidels", three_dreidels),
-    ("window", "Menorah in the Window", window),
-    ("garland", "Star Garland", star_garland),
-    ("medallion", "Star Medallion", medallion),
-    ("nightmenorah", "Menorah Under the Moon", menorah_night),
+    ("heart", "Big Heart", big_heart),
+    ("envelope", "Envelope", envelope),
+    ("candybox", "Candy Box", candy_box),
+    ("balloons", "Heart Balloons", balloons),
+    ("bunting", "Heart Bunting", bunting),
+    ("nested", "Nested Hearts", nested_hearts),
+    ("striped", "Striped Heart", striped_heart),
+    ("card", "Valentine Card", valentine_card),
+    ("giftbox", "Gift Box", gift_box),
 ]
