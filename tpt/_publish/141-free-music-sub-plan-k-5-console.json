@@ -1,0 +1,28 @@
+{
+  "at": "2026-12-13T12:51:06.882Z",
+  "why": "page.goto: Navigation to \"https://www.teacherspayteachers.com/My-Products/New/Digital-Next\" is interrupted by another navigation to \"about:blank\"",
+  "step": "open the listing form",
+  "console": [
+    "+1.1s warning: %cairgap.js%c Privileged API authorization checks disabled font-size:larger;font-weight:bold;border-radius:0.25em;padding:0.08em 0.25em;;color:amber;background-color:#6e3e00 ",
+    "+1.2s error: Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "+1.3s error: Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "+3.9s warning: %cairgap.js%c Privileged API authorization checks disabled font-size:larger;font-weight:bold;border-radius:0.25em;padding:0.08em 0.25em;;color:amber;background-color:#6e3e00 ",
+    "+3.9s error: Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "+4.0s error: Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "+7.7s warning: %cairgap.js%c Privileged API authorization checks disabled font-size:larger;font-weight:bold;border-radius:0.25em;padding:0.08em 0.25em;;color:amber;background-color:#6e3e00 ",
+    "+7.7s error: Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "+7.8s error: Failed to load resource: net::ERR_CONNECTION_REFUSED"
+  ],
+  "failed_requests": [
+    "+1.2s GET https://www.googletagmanager.com/gtm.js net::ERR_CONNECTION_REFUSED",
+    "+1.3s GET https://hexagon-analytics.com/images/322287.gif net::ERR_CONNECTION_REFUSED",
+    "+1.9s POST https://www.google.com/recaptcha/enterprise/clr net::ERR_ABORTED",
+    "+3.9s GET https://www.googletagmanager.com/gtm.js net::ERR_CONNECTION_REFUSED",
+    "+4.0s GET https://hexagon-analytics.com/images/168741.gif net::ERR_CONNECTION_REFUSED",
+    "+4.4s POST https://www.google.com/recaptcha/enterprise/clr net::ERR_ABORTED",
+    "+7.7s GET https://www.googletagmanager.com/gtm.js net::ERR_CONNECTION_REFUSED",
+    "+7.8s GET https://hexagon-analytics.com/images/319404.gif net::ERR_CONNECTION_REFUSED",
+    "+8.1s POST https://www.google.com/recaptcha/enterprise/clr net::ERR_ABORTED",
+    "+520.7s GET https://www.teacherspayteachers.com/My-Products/New/Digital-Next: net::ERR_TIMED_OUT"
+  ]
+}
