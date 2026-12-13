@@ -29,8 +29,8 @@ from shapely.geometry import box as sbox  # noqa: E402
 from shapely.ops import unary_union  # noqa: E402
 
 import notation as N  # noqa: E402
-from pictures import PICTURES, ART, RECOLOR, MIN_SPACE, json_path, W, H  # noqa: E402
-from regions import build_regions, place, n_symbols, fit_label, label_layout, LABEL_MIN  # noqa: E402
+from pictures import PICTURES, ART, RECOLOR, MIN_SPACE, json_path, W, H, trimmed_area, line_gray  # noqa: E402
+from regions import build_regions, place, n_symbols, fit_label, label_layout, LABEL_MIN, InkField, CLEAR_FIT, CLEAR_MIN, CLEAR_STEPS  # noqa: E402
 from shapely.geometry import Polygon  # noqa: E402
 from shapely import affinity  # noqa: E402
 
@@ -59,7 +59,7 @@ COLORS = {  # crayon name -> answer-key fill
 }
 LEVELS = {
     "A": {"name": "Rhythm values", "kind": "rhythm", "grades": "2–3",
-          "how": "Find the note or rest in each space. Match it to the key, then color the space. Small spaces show the name: just color them."},
+          "how": "Find the note or rest in each space. Match it to the key, then color the space. Small spaces show the name (or its first letter): just color them."},
     "B": {"name": "Treble clef notes", "kind": "treble", "grades": "3–5",
           "how": "Name the note in each space. Find that letter in the key, then color the space. Small spaces show the letter: just color them."},
     "C": {"name": "Bass clef notes", "kind": "bass", "grades": "4–6",
@@ -101,19 +101,26 @@ class Sheet:
 
 
 RHYTHM_WORD = {"whole": "whole", "half": "half", "quarter": "quarter", "eighth": "eighth", "qrest": "rest"}
+RHYTHM_INITIAL = {"whole": "W", "half": "H", "quarter": "Q", "eighth": "E", "qrest": "R"}   # last resort in a tiny space
 GLYPH_MIN_S = 3.4     # smallest staff-space size for a rhythm symbol shrunk into a small space
 
 
-def small_glyph(poly, sym):
+def small_glyph(poly, sym, field=None):
     """Level A last resort: the rhythm symbol itself, shrunk (staff space 9 down to GLYPH_MIN_S) until it fits."""
     g = N.RHYTHM[sym][0]
     (x0, y0), (x1, y1) = N.GLYPH[g][1], N.GLYPH[g][2]
     s = N.A_SPACE
     while s >= GLYPH_MIN_S - 1e-9:
         bw, bh = (x1 - x0) * s + 2.0, (y1 - y0) * s + 2.0
-        pts = place(poly, Polygon(), bw, bh, 1, step=1.0)
-        if pts:
-            return pts[0][0], pts[0][1], s
+        if field is not None:
+            for clear in CLEAR_STEPS:
+                c = field.fit(poly, bw, bh, clear)
+                if c:
+                    return c[0], c[1], s
+        else:
+            pts = place(poly, Polygon(), bw, bh, 1, step=1.0)
+            if pts:
+                return pts[0][0], pts[0][1], s
         s -= 0.2
     return None
 
@@ -127,13 +134,16 @@ def box_for(level):
 
 
 _GEOM = {}
+FIELD = {}     # slug -> InkField: distance to the printed ink
 
 
 def picture_regions(slug, fn):
     if slug not in _GEOM:
         layers, ink = fn()
         regions, _ = build_regions(layers, [])      # the spaces are exactly the polygons of the art
-        _GEOM[slug] = (regions, unary_union(ink))
+        ink_u = unary_union(ink)
+        FIELD[slug] = InkField(line_gray(slug, ART[slug]["png"]), ART[slug], ink_u, W, H)
+        _GEOM[slug] = (regions, ink_u)
     return _GEOM[slug]
 
 
@@ -145,14 +155,22 @@ def small_space_entry(slug, r, level, entry):
     k = (slug, r["id"], level, entry)
     if k not in _FIT:
         text = RHYTHM_WORD[entry] if level == "A" else entry
+        fld = FIELD[slug]
         fit = fit_label(r["poly"], text)
         e = None
         if fit:
             e = {"kind": "label", "text": text, "key": entry, "cx": fit[0], "cy": fit[1], "size": fit[2], "rot": fit[3]}
-        elif level == "A":
-            sg = small_glyph(r["poly"], entry)
+            if fld.clearance(label_box(e)) < CLEAR_FIT:      # touches or crowds the printed lines: refit away from them
+                fit = fit_label(r["poly"], text, fld)
+                e = {"kind": "label", "text": text, "key": entry, "cx": fit[0], "cy": fit[1], "size": fit[2], "rot": fit[3]} if fit else None
+        if e is None and level == "A":
+            sg = small_glyph(r["poly"], entry, fld)
             if sg:
                 e = {"kind": "glyph", "key": entry, "cx": sg[0], "cy": sg[1], "s": sg[2]}
+        if e is None and level == "A":      # a tiny space: just the first letter of the name (W, H, Q, E, R)
+            fit = fit_label(r["poly"], RHYTHM_INITIAL[entry], fld)
+            if fit:
+                e = {"kind": "label", "text": RHYTHM_INITIAL[entry], "key": entry, "cx": fit[0], "cy": fit[1], "size": fit[2], "rot": 0}
         _FIT[k] = e
     return _FIT[k]
 
@@ -163,7 +181,13 @@ _BIG = {}
 def big_place(slug, r, level, bw, bh):
     k = (slug, r["id"], level)
     if k not in _BIG:
-        _BIG[k] = place(r["poly"], Polygon(), bw, bh, n_symbols(r["poly"]))
+        pts = place(r["poly"], Polygon(), bw, bh, n_symbols(r["poly"]))
+        fld = FIELD[slug]
+        ok = [p for p in pts if fld.clearance(sbox(p[0] - bw / 2 + MARGIN, p[1] - bh / 2 + MARGIN, p[0] + bw / 2 - MARGIN, p[1] + bh / 2 - MARGIN)) >= CLEAR_FIT]
+        if len(ok) < len(pts):      # a symbol would touch the printed lines: place it by the ink distance instead
+            c = fld.fit(r["poly"].buffer(-MARGIN), bw - 2 * MARGIN, bh - 2 * MARGIN, CLEAR_FIT)
+            ok = [c] if c else []
+        _BIG[k] = ok
     return _BIG[k]
 
 
@@ -251,7 +275,7 @@ def lines_png(slug):
     name = f"lines-{slug}.png"
     path = os.path.join(BUILD, name)
     if not os.path.exists(path) or os.path.getmtime(path) < os.path.getmtime(ART[slug]["png"]):
-        g = np.array(Image.open(ART[slug]["png"]).convert("L"))
+        g = line_gray(slug, ART[slug]["png"])
         rgba = np.zeros(g.shape + (4,), np.uint8)
         rgba[..., 3] = 255 - g          # alpha = darkness; colour stays black
         Image.fromarray(rgba, "RGBA").save(path, optimize=True)
@@ -768,6 +792,9 @@ def verify_data(sheets):
                     errs.append(f"{tag}: region {r['id']} symbol box spills outside its region")
                 if inner.intersects(sh.ink):
                     errs.append(f"{tag}: region {r['id']} symbol overlaps printed detail")
+                cl = FIELD[sh.slug].clearance(inner)
+                if cl < CLEAR_MIN:
+                    errs.append(f"{tag}: region {r['id']} symbol is {cl:.2f}pt from printed ink (min {CLEAR_MIN})")
                 if any(b.intersects(o) for o in boxes):
                     errs.append(f"{tag}: region {r['id']} symbol overlaps another symbol")
                 boxes.append(b)
@@ -793,7 +820,7 @@ def verify_data(sheets):
                 if e["kind"] == "label":
                     want = N.LETTERS if sh.level != "A" else None
                     if sh.level == "A":
-                        if e["text"] != RHYTHM_WORD[e["key"]]:
+                        if e["text"] not in (RHYTHM_WORD[e["key"]], RHYTHM_INITIAL[e["key"]]):
                             errs.append(f"{tag}: region {r['id']} label {e['text']} is not the key's name for {e['key']}")
                     elif e["text"] != e["key"] or e["text"] not in want:
                         errs.append(f"{tag}: region {r['id']} letter {e['text']} is not the key letter {e['key']}")
@@ -808,6 +835,9 @@ def verify_data(sheets):
                     errs.append(f"{tag}: region {r['id']} letter/name does not fit inside its region")
                 if bx.intersects(sh.ink):
                     errs.append(f"{tag}: region {r['id']} letter/name overlaps printed detail")
+                cl = FIELD[sh.slug].clearance(bx)
+                if cl < CLEAR_MIN:
+                    errs.append(f"{tag}: region {r['id']} letter/name '{e.get('text', e['key'])}' is {cl:.2f}pt from printed ink (min {CLEAR_MIN})")
                 if any(bx.intersects(o) for o in boxes):
                     errs.append(f"{tag}: region {r['id']} letter/name overlaps another symbol")
                 boxes.append(bx)
@@ -831,7 +861,8 @@ def verify_data(sheets):
                 want = RECOLOR.get(slug, {}).get(i, kept[i]["color"])
                 if r["color"] != want:
                     errs.append(f"{sh.level}/{slug}: region {i} colour {r['color']}, JSON (with recolour) says {want}")
-                if abs(r["poly"].area - kept[i]["area"]) > 0.02 * kept[i]["area"] + 1:
+                want_area = trimmed_area(slug, i) or kept[i]["area"]
+                if abs(r["poly"].area - want_area) > 0.02 * want_area + 1:
                     errs.append(f"{sh.level}/{slug}: region {i} shape differs from the JSON")
         for i, c in RECOLOR.get(slug, {}).items():     # a recoloured leaf must not share its colour with a neighbour
             me = _wkt.loads(src[i]["wkt"])

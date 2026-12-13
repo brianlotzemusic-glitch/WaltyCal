@@ -62,7 +62,13 @@ def _load(slug, stem):
     s = min(data["W"] / pw, data["H"] / ph)          # same fit as tools/cbn_art.py
     ART[slug] = {"png": png, "json": json_path(stem), "x": (data["W"] - pw * s) / 2, "y": (data["H"] - ph * s) / 2,
                  "w": pw * s, "h": ph * s}
-    layers, ink = [], [wkt.loads(data["ink_wkt"])]
+    ink0 = wkt.loads(data["ink_wkt"])
+    if slug in TIDY_EDGES:     # the frame comes from the tidied PNG; the ink polygon loses its 16 px edge band (the stray ticks)
+        b = 16 * s
+        x0, y0, x1, y1 = ART[slug]["x"], ART[slug]["y"], ART[slug]["x"] + ART[slug]["w"], ART[slug]["y"] + ART[slug]["h"]
+        ink0 = ink0.difference(box(x0 - 5, y0 - 5, x1 + 5, y0 + b)).difference(box(x0 - 5, y1 - b, x1 + 5, y1 + 5)) \
+                   .difference(box(x0 - 5, y0 - 5, x0 + b, y1 + 5)).difference(box(x1 - b, y0 - 5, x1 + 5, y1 + 5))
+    layers, ink = [], [ink0]
     for r in data["regions"]:
         if r["area"] < MIN_SPACE:       # a sliver nobody can colour (two grass blades in the hedgehogs, two ribbon-end slivers on the gift box): printed black
             ink.append(wkt.loads(r["wkt"]).buffer(0.3))
@@ -77,6 +83,50 @@ def _load(slug, stem):
         assert color in PALETTE, (slug, r["id"], color)
         layers.append({"geom": g, "color": color, "cuts": [], "src_id": r["id"], "src_color": r["color"]})
     return layers, ink
+
+
+TIDY_EDGES = ("balloon", "cupcake")     # their frame line has short stray ticks / dashes along its edge
+
+
+def line_gray(slug, png):
+    """The line art as a grey array. For TIDY_EDGES pictures, the 16 px next to each side of the image loses every
+    run of ink shorter than 80 px along that side (stray hairline dashes beside the frame; the frame itself is one long run)."""
+    import numpy as np
+    g = np.array(Image.open(png).convert("L"))
+    if slug not in TIDY_EDGES:
+        return g
+    ink = g < 160
+    out = g.copy()
+    band, minrun = 16, 80
+
+    def clean(view_ink, view_out):          # rows of a strip: clear short horizontal runs
+        for r in range(view_ink.shape[0]):
+            row = view_ink[r]
+            j = 0
+            n = len(row)
+            while j < n:
+                if row[j]:
+                    k = j
+                    while k < n and row[k]:
+                        k += 1
+                    if k - j < minrun:
+                        view_out[r, j:k] = 255
+                    j = k
+                else:
+                    j += 1
+
+    clean(ink[:band], out[:band])
+    clean(ink[-band:], out[-band:])
+    clean(ink[:, :band].T, out[:, :band].T)
+    clean(ink[:, -band:].T, out[:, -band:].T)
+    ink = out < 160                     # nothing beyond the outermost solid line of the frame
+    h, w = out.shape
+    rs, cs = ink.sum(1), ink.sum(0)
+    rows = [i for i in range(h) if rs[i] > 0.6 * w]
+    cols = [j for j in range(w) if cs[j] > 0.6 * h]
+    out[:rows[0]], out[rows[-1] + 1:] = 255, 255
+    out[:, :cols[0]], out[:, cols[-1] + 1:] = 255, 255
+    return out
 
 
 def trimmed_area(slug, rid):

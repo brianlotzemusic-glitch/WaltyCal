@@ -126,14 +126,16 @@ def fit_label(poly, text, field=None):
     size = LABEL_MAX
     if field is not None:       # ink-aware: the largest size / rotation that keeps CLEAR_FIT pt from the printed lines
         rots = (0, -90) if len(text) > 1 else (0,)
-        while size >= LABEL_MIN - 1e-9:
-            _, _, hw, hh = label_layout(text, size)
-            for rot in rots:
-                w, h = (hw, hh) if rot == 0 else (hh, hw)
-                c = field.fit(poly, 2 * w, 2 * h, CLEAR_FIT)
-                if c:
-                    return c[0], c[1], size, rot
-            size -= 0.25
+        for clear in CLEAR_STEPS:
+            size = LABEL_MAX
+            while size >= LABEL_MIN - 1e-9:
+                _, _, hw, hh = label_layout(text, size)
+                for rot in rots:
+                    w, h = (hw, hh) if rot == 0 else (hh, hw)
+                    c = field.fit(poly, 2 * w, 2 * h, clear)
+                    if c:
+                        return c[0], c[1], size, rot
+                size -= 0.25
         return None
     rots = (0, -90) if len(text) > 1 else (0,)
     while size >= LABEL_MIN - 1e-9:
@@ -155,18 +157,19 @@ from PIL import Image
 from scipy import ndimage
 
 RES = 2            # raster pixels per pt for the ink field
-CLEAR_FIT = 1.0    # pt of white kept between ink and a label / symbol when placing
-CLEAR_MIN = 0.8    # pt: --check fails below this
+CLEAR_FIT = 2.0    # pt of white kept between ink and a label / symbol when placing (pixel-sampled, so about 0.4 pt less in print)
+CLEAR_STEPS = (2.0, 1.75, 1.6)   # clearances tried in turn (the first that lets a label of 6 pt or more fit)
+CLEAR_MIN = 1.5    # pt: --check fails below this (same pessimistic measure; about 1.1 pt of real white; the owner floor is 0.8)
 
 
 class InkField:
     """Distance (pt) from every point of the 540 x 500 canvas to the nearest printed ink: the line art PNG as it is
     printed, plus the ink polygons (slivers, trimmed feet). Sampled at RES pixels per pt."""
 
-    def __init__(self, png, art, ink_geom, w, h):
+    def __init__(self, gray, art, ink_geom, w, h):
         self.nx, self.ny = int(w * RES) + 1, int(h * RES) + 1
         ink = np.zeros((self.ny, self.nx), bool)
-        im = Image.open(png).convert("L").resize((round(art["w"] * RES), round(art["h"] * RES)), Image.BOX)
+        im = Image.fromarray(gray).resize((round(art["w"] * RES), round(art["h"] * RES)), Image.BOX)
         g = np.array(im) < 128
         x0, y0 = round(art["x"] * RES), round(art["y"] * RES)
         hh, ww = g.shape
