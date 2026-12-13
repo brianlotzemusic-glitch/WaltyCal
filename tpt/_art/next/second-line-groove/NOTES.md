@@ -1,0 +1,2 @@
+Concept (Logic kit): one snare drum with two sticks on top and one short string of beads in front (Mardi Gras parade, no masks, no people, no text). gpt_image_2_5, simple-prompt brief.
+Credits: 3 images. Picked variant 2 (blue rim reads as the one accent, beads clearly separate from the drum). Rejected: variant 1 (fine, kept as backup), variant 3 (bead end tucked under the drum, sticks fused into the rim). Drum is a real object: shape looks right, builder should glance. None crowded. Trimmed and enlarged to about 80% (no redraw).

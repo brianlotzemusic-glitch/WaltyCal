@@ -1,0 +1,2 @@
+Concept (free sub plan): one blank clipboard with a pencil and one small sun (no text, no people). gpt_image_2_5, simple-prompt brief.
+Credits: 3 images. Picked variant 1 (clean clipboard, blue clip and sun). Rejected: variant 2 (stray line next to the pencil), variant 3 (double outline around the clipboard). The pencil lightly overlaps the clipboard edge in all three. Trimmed and enlarged to about 80% (no redraw).
