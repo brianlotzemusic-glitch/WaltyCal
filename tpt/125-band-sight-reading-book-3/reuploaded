@@ -1,0 +1,91 @@
+{
+  "at": "2026-12-13T13:47:47.511Z",
+  "tool": "tools/tpt.js reupload",
+  "url": "https://www.teacherspayteachers.com/Product/The-Daily-Read-Band-Sight-Reading-Book-3-100-Examples-Full-Concert-Band-18716332",
+  "marker_sha256": "6bcdb0c5fbc3ef76265eca4ea7bb9abf8fd1c0b452ad2c5f433098f2792402c0",
+  "files": [
+    {
+      "slot": "product",
+      "file": "the-daily-read-band-sight-reading-book-3.zip",
+      "bytes": 26730979,
+      "sha256": "303c488dca260c42df4d01cfa368a606663100f26f64fc4741a5f6aa1a8375c5"
+    },
+    {
+      "slot": "preview",
+      "file": "the-daily-read-band-sight-reading-book-3-PREVIEW.pdf",
+      "bytes": 545618,
+      "sha256": "5702afc8b184e617ec87c883b2abeb04570882bd6512726392aa44a773817d85"
+    },
+    {
+      "slot": "thumb1",
+      "file": "cover.png",
+      "bytes": 393400,
+      "sha256": "a7ffab26ab9ee103dde9197ab129d18c243bfc1adff51dbfc0501b4583739f7e"
+    },
+    {
+      "slot": "thumb2",
+      "file": "preview-1.png",
+      "bytes": 344159,
+      "sha256": "4e999208fc8ca3c69d9d06ace7c91b53955157ec68704bb0ae2c6a12af28cb1a"
+    },
+    {
+      "slot": "thumb3",
+      "file": "preview-2.png",
+      "bytes": 340225,
+      "sha256": "df1e6bcacbd8e1daa1e39e66017e44754b6321cbf76cfc06fd6cffe16be98b86"
+    },
+    {
+      "slot": "thumb4",
+      "file": "preview-3.png",
+      "bytes": 457741,
+      "sha256": "9e3169296015f4713bd26c91376e131f5515a37548b241c8e62f5cd506c88229"
+    }
+  ],
+  "fix": [],
+  "verified_by": "file cards on the edit page",
+  "verdicts": [
+    {
+      "slot": "product",
+      "file": "the-daily-read-band-sight-reading-book-3.zip",
+      "verdict": "match",
+      "before": "TheDailyReadBandSightReadingBook3100ExamplesFullConcertBand.zip Last updated: Dec 10, 2026 at 12:17 PM EST See Revision History 25.47 MB",
+      "after": "thedailyreadbandsightreadingbook3.zip Last updated: Dec 13, 2026 at 8:47 AM EST See Revision History 25.49 MB"
+    },
+    {
+      "slot": "preview",
+      "file": "the-daily-read-band-sight-reading-book-3-PREVIEW.pdf",
+      "verdict": "match",
+      "before": "Preview demoTheDailyReadBandSightReadingBook3100ExamplesFullConcertBand18716332.pdf (524.05 kB) Last updated: Dec 10, 2026 at 12:17 PM EST See Revision History",
+      "after": "Preview thedailyreadbandsightreadingbook3PREVIEW.pdf (532.83 kB) Last updated: Dec 13, 2026 at 8:47 AM EST See Revision History"
+    },
+    {
+      "slot": "thumb1",
+      "file": "cover.png",
+      "verdict": "match",
+      "before": "Main Cover cover.png (41.96 kB) Last updated: Dec 10, 2026 at 1:17 PM EST",
+      "after": "Cancel Main Cover cover.png (41.94 kB) Last updated: Dec 13, 2026 at 9:47 AM EST"
+    },
+    {
+      "slot": "thumb2",
+      "file": "preview-1.png",
+      "verdict": "match",
+      "before": "Thumbnail (Optional) preview1.png (30.42 kB) Last updated: Dec 10, 2026 at 1:17 PM EST",
+      "after": "Cancel Thumbnail (Optional) preview1.png (30.68 kB) Last updated: Dec 13, 2026 at 9:47 AM EST"
+    },
+    {
+      "slot": "thumb3",
+      "file": "preview-2.png",
+      "verdict": "match",
+      "before": "Thumbnail (Optional) preview2.png (33.47 kB) Last updated: Dec 10, 2026 at 1:17 PM EST",
+      "after": "Cancel Thumbnail (Optional) preview2.png (33.37 kB) Last updated: Dec 13, 2026 at 9:47 AM EST"
+    },
+    {
+      "slot": "thumb4",
+      "file": "preview-3.png",
+      "verdict": "match",
+      "before": "Thumbnail (Optional) preview3.png (35.92 kB) Last updated: Dec 10, 2026 at 1:17 PM EST",
+      "after": "Cancel Thumbnail (Optional) preview3.png (35.93 kB) Last updated: Dec 13, 2026 at 9:47 AM EST"
+    }
+  ],
+  "save": "TpT answered the save (POST 302 https://www.teacherspayteachers.com/itemsDigital/editNext/18716332)"
+}
