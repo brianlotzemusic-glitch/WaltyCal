@@ -79,7 +79,7 @@ Why (no numbers here, the repo is public): sub plans and the core Logic Pro unit
 - [x] Black History Month Musician Biographies: 8 one-page readings with questions and keys (Joplin, Ellington, Price, Still, Fitzgerald, Armstrong, Anderson, Coltrane); facts sourced in QA.md; typographic layouts, no portraits (grades 4–8; $5; February, list in January)
 - [x] No-Tech Music Sub Plan, How a Song Gets Made: reading plus worksheets on production and audio careers (grades 6–8; $5; evergreen)
 - [x] Instrument Families Posters and Orchestra Lineup Colouring, original line art (grades 2–6; $5; evergreen)
-- [ ] Lunar New Year Pentatonic Composing: compose on the black-key pentatonic scale, 3 levels, sharing rubric (grades 3–6; $4; late January)
+- [x] Lunar New Year Pentatonic Composing: compose on the black-key pentatonic scale, 3 levels, sharing rubric (grades 3–6; $4; late January)
 - [ ] St. Patrick's Day Color by Note: rhythm, treble and bass clef, 3 levels, answer keys (grades 2–6; $4; March, list in February)
 - [ ] Music In Our Schools Month Bell-Ringers: 20 daily warm-ups about why music matters, composers and instruments (grades 3–8; $4.50; March, list in February)
 - [ ] Animal Color by Note: rhythm, treble and bass clef, 3 levels, safari and farm animal pictures, answer keys (grades 2–6; $4.50; evergreen)
