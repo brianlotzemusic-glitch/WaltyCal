@@ -1,0 +1,52 @@
+{
+  "at": "2026-12-14T12:34:44.466Z",
+  "outcome": "created",
+  "id": "18770510",
+  "ids": [
+    "18770510"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Pentatonic-Composing-Worksheets-Black-Key-Melody-Writing-Music-Gr-3-6-18770510",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+7.8s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next",
+    "+13.7s POST https://www.teacherspayteachers.com/cdn-cgi/challenge-platform/h/b/jsd/oneshot/9bc446e81c12/0.5070268905798647:1797248140:qePbND2SRi4j8_9sgxyhtpps69Q_l-LjrW_-69hPn3U/a69d3e8c180ab549",
+    "+13.7s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+13.7s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.7s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+13.7s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+13.7s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.7s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.7s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.7s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+13.7s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+13.8s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.8s POST https://www.teacherspayteachers.com/graph/graphql"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.2s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.0s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.9s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.9s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.8s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+7.8s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+12.8s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Pentatonic-Composing-Worksheets-Black-Key-Melody-Writing-Music-Gr-3-6-18770510",
+    "+13.6s <- GET 302 https://www.teacherspayteachers.com/cdn-cgi/challenge-platform/scripts/jsd/main.js -> /cdn-cgi/challenge-platform/h/b/scripts/jsd/9bc446e81c12/main.js?ray=a69d3e8c180ab549",
+    "+13.7s <- POST 200 https://www.teacherspayteachers.com/cdn-cgi/challenge-platform/h/b/jsd/oneshot/9bc446e81c12/0.5070268905798647:179724814",
+    "+13.8s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.8s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.8s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.9s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+13.9s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.9s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+13.9s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.9s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+13.9s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+14.0s <- POST 200 https://www.teacherspayteachers.com/graph/graphql"
+  ]
+}

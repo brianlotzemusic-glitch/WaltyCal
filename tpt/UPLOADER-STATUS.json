@@ -1,12 +1,24 @@
 {
-  "ran_at": "2026-12-13T22:48:05.723Z",
-  "published": [],
+  "ran_at": "2026-12-14T12:22:03.089Z",
+  "published": [
+    {
+      "item": "144-instrument-families-bingo",
+      "url": "https://www.teacherspayteachers.com/Product/Instrument-Families-Bingo-Game-Strings-Woodwinds-Brass-Percussion-Gr-1-5-18770492"
+    },
+    {
+      "item": "145-lunar-new-year-pentatonic-composing",
+      "url": "https://www.teacherspayteachers.com/Product/Pentatonic-Composing-Worksheets-Black-Key-Melody-Writing-Music-Gr-3-6-18770510"
+    }
+  ],
   "failed": [],
   "needs_login": false,
   "paused": false,
-  "pending_before": [],
+  "pending_before": [
+    "144-instrument-families-bingo",
+    "145-lunar-new-year-pentatonic-composing"
+  ],
   "reupload": {
-    "ran_at": "2026-12-13T22:48:05.883Z",
+    "ran_at": "2026-12-14T12:34:59.286Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -22,6 +34,7 @@
     ],
     "unverified": []
   },
-  "warning": "released items NOT published: 118-12-bar-blues-logic: QA.md last verdict is not APPROVE | SANITY: 0 pending but release files without `uploaded` exist (118-12-bar-blues-logic); check the repo is current and tools/tpt.js is up to date on this machine",
+  "warning": "released items NOT published: 118-12-bar-blues-logic: QA.md last verdict is not APPROVE",
+  "duplicate_check": "200 product links read, 0 duplicate title(s)",
   "ok": true
 }
