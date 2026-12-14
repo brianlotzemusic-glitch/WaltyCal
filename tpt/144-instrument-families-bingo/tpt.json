@@ -1,0 +1,33 @@
+{
+  "price": "5.00",
+  "license_price": "5.00",
+  "tax_code": "Other Digital Goods - No Physical Media",
+  "grades": [
+    "1st-grade",
+    "2nd-grade",
+    "3rd-grade",
+    "4th-grade"
+  ],
+  "subjects": [
+    "Music",
+    "Instrumental Music"
+  ],
+  "tags": [
+    "Games",
+    "Activities",
+    "Centers",
+    "Printables"
+  ],
+  "formats": [
+    "PDF"
+  ],
+  "pages": 45,
+  "files": {
+    "product": "instrument-families-bingo.pdf",
+    "preview": "instrument-families-bingo-PREVIEW.pdf",
+    "thumb1": "cover.png",
+    "thumb2": "preview-1.png",
+    "thumb3": "preview-2.png",
+    "thumb4": "preview-3.png"
+  }
+}
