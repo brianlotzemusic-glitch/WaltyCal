@@ -1,0 +1,92 @@
+{
+  "at": "2026-12-17T20:22:08.672Z",
+  "tool": "tools/tpt.js reupload",
+  "url": "https://www.teacherspayteachers.com/Product/Instrument-Families-Bingo-Game-Strings-Woodwinds-Brass-Percussion-Gr-1-5-18770492",
+  "marker_sha256": "3b831499bbe1671b30bc44fe1f3bb63117c568eac951a98c19cce0c0fa9f0502",
+  "files": [
+    {
+      "slot": "product",
+      "file": "instrument-families-bingo.pdf",
+      "bytes": 503516,
+      "sha256": "2b624baab4c9ab39a970528c55196e89c87d4ea410e02b3a2d0f9de52c9efc93"
+    },
+    {
+      "slot": "preview",
+      "file": "instrument-families-bingo-PREVIEW.pdf",
+      "bytes": 74147,
+      "sha256": "cc3f9a62ce82cc6f57c3f6bf06685ea59ad83fff7da663ae3ba430181ac83dd2",
+      "not_uploaded": "TpT already had a file of exactly this size"
+    },
+    {
+      "slot": "thumb1",
+      "file": "cover.png",
+      "bytes": 331239,
+      "sha256": "be8bed7f1cbf1f71d496ba5de44f3fe55aa3148dfe705a4e8bb22b5a66a9af31"
+    },
+    {
+      "slot": "thumb2",
+      "file": "preview-1.png",
+      "bytes": 403914,
+      "sha256": "77c8bca7c19b0e1d0bf088ed9d6346e723b137d6fda0fab74c94e350d5bb3073"
+    },
+    {
+      "slot": "thumb3",
+      "file": "preview-2.png",
+      "bytes": 314790,
+      "sha256": "5e85a4bf114380e7dd7f4e41a901fd458c12eb2952aa984c56d3f2989ec04a50"
+    },
+    {
+      "slot": "thumb4",
+      "file": "preview-3.png",
+      "bytes": 593104,
+      "sha256": "5a5cbb26003d6fddec9f679e3dc1ce9e033318be44740efc09c23711b22d07e0"
+    }
+  ],
+  "fix": [],
+  "verified_by": "file cards on the edit page",
+  "verdicts": [
+    {
+      "slot": "product",
+      "file": "instrument-families-bingo.pdf",
+      "verdict": "match",
+      "before": "InstrumentFamiliesBingoGameStringsWoodwindsBrassPercussionGr15.pdf Last updated: Dec 14, 2026 at 7:32 AM EST See Revision History 899.92 kB",
+      "after": "instrumentfamiliesbingo.pdf Last updated: Dec 14, 2026 at 7:32 AM EST See Revision History 491.71 kB"
+    },
+    {
+      "slot": "preview",
+      "file": "instrument-families-bingo-PREVIEW.pdf",
+      "verdict": "match",
+      "before": "Preview demoInstrumentFamiliesBingoGameStringsWoodwindsBrassPercussionGr1518770492.pdf (72.41 kB) Last updated: Dec 14, 2026 at 7:32 AM EST See Revision History",
+      "after": "Preview demoInstrumentFamiliesBingoGameStringsWoodwindsBrassPercussionGr1518770492.pdf (72.41 kB) Last updated: Dec 14, 2026 at 7:32 AM EST See Revision History"
+    },
+    {
+      "slot": "thumb1",
+      "file": "cover.png",
+      "verdict": "match",
+      "before": "Main Cover cover.png (37.45 kB) Last updated: Dec 14, 2026 at 8:32 AM EST",
+      "after": "Cancel Main Cover cover.png (40.99 kB) Last updated: Dec 17, 2026 at 4:21 PM EST"
+    },
+    {
+      "slot": "thumb2",
+      "file": "preview-1.png",
+      "verdict": "match",
+      "before": "Thumbnail (Optional) preview1.png (38.04 kB) Last updated: Dec 14, 2026 at 8:32 AM EST",
+      "after": "Cancel Thumbnail (Optional) preview1.png (38.04 kB) Last updated: Dec 17, 2026 at 4:21 PM EST"
+    },
+    {
+      "slot": "thumb3",
+      "file": "preview-2.png",
+      "verdict": "match",
+      "before": "Thumbnail (Optional) preview2.png (28.97 kB) Last updated: Dec 14, 2026 at 8:32 AM EST",
+      "after": "Cancel Thumbnail (Optional) preview2.png (28.97 kB) Last updated: Dec 17, 2026 at 4:21 PM EST"
+    },
+    {
+      "slot": "thumb4",
+      "file": "preview-3.png",
+      "verdict": "match",
+      "before": "Thumbnail (Optional) preview3.png (33.65 kB) Last updated: Dec 14, 2026 at 8:32 AM EST",
+      "after": "Cancel Thumbnail (Optional) preview3.png (33.65 kB) Last updated: Dec 17, 2026 at 4:21 PM EST"
+    }
+  ],
+  "save": "TpT answered the save (POST 302 https://www.teacherspayteachers.com/itemsDigital/editNext/18770492)"
+}
