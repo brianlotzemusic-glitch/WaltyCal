@@ -1,36 +1,13 @@
 {
-  "ran_at": "2026-12-17T20:15:06.483Z",
-  "published": [
-    {
-      "item": "149-treble-clef-note-name-task-cards",
-      "url": "https://www.teacherspayteachers.com/Product/Treble-Clef-Note-Name-Task-Cards-48-Cards-Scoot-Game-Music-Gr-2-5-18823526"
-    }
-  ],
+  "ran_at": "2026-12-17T22:45:41.486Z",
+  "published": [],
   "failed": [],
   "needs_login": false,
   "paused": false,
-  "pending_before": [
-    "149-treble-clef-note-name-task-cards"
-  ],
+  "pending_before": [],
   "reupload": {
-    "ran_at": "2026-12-17T20:17:26.773Z",
-    "replaced": [
-      {
-        "item": "143-middle-school-music-sub-plans-grades-6-8",
-        "url": "https://www.teacherspayteachers.com/Product/Middle-School-Music-Sub-Plans-Grades-6-8-5-Days-No-Prep-No-Tech-18761764",
-        "files": 6
-      },
-      {
-        "item": "144-instrument-families-bingo",
-        "url": "https://www.teacherspayteachers.com/Product/Instrument-Families-Bingo-Game-Strings-Woodwinds-Brass-Percussion-Gr-1-5-18770492",
-        "files": 6
-      },
-      {
-        "item": "145-lunar-new-year-pentatonic-composing",
-        "url": "https://www.teacherspayteachers.com/Product/Pentatonic-Composing-Worksheets-Black-Key-Melody-Writing-Music-Gr-3-6-18770510",
-        "files": 6
-      }
-    ],
+    "ran_at": "2026-12-17T22:45:41.636Z",
+    "replaced": [],
     "failed": [],
     "waiting": [],
     "skipped": [
@@ -46,6 +23,5 @@
     ],
     "unverified": []
   },
-  "duplicate_check": "200 product links read, 0 duplicate title(s)",
   "ok": true
 }
