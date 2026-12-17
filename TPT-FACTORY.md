@@ -156,6 +156,9 @@ Push notifications to the owner: only the three cases under "The Mac uploader", 
 >    you would merely do differently. Reply `OK` if there is no BLOCKING item and every image has an inventory line, listing any
 >    NOTES after it. If there is a BLOCKING item reply `DEFECTS:` with the image or page, where on it (top-left, centre...) and what
 >    is wrong, nothing else. At most 12 lines. Judge each image on its own: do not repeat a NOTE that was already accepted.
+>    ONE EXCEPTION, the cover: also open `cover.png` of the 12 highest-numbered other products (`git show` or the files) and read
+>    `tpt/_art/USAGE.md`. The same main picture as another product's cover, or a generic picture that does not show what this product
+>    is, is BLOCKING (owner, 17 Dec 2026). Not for bundles that show their members' covers, nor for a series' shared layout.
 
 ## Product rules
 - **Brand and look:** `tpt/STYLE.md`. Footer and terms page as written there.
@@ -169,7 +172,11 @@ Push notifications to the owner: only the three cases under "The Mac uploader", 
 - **Public schools buy these.** Winter and secular options alongside Christmas, Hanukkah and Kwanzaa ones; describe religious
   and cultural holidays accurately and respectfully, and keep facts checkable.
 - **AI art (owner, 17 Nov 2026):** the Higgsfield library `tpt/_art/library/` is the hero art for new products (rules: `tpt/_art/README.md`).
-  No AI art for notation, text, grids, answer-key pictures or colour-by-note regions. 
+  No AI art for notation, text, grids, answer-key pictures or colour-by-note regions.
+  **NO REPEATED COVER PICTURES (owner, 17 Dec 2026).** A picture may be the main art on ONE product's cover, ever. Before choosing, read
+  `tpt/_art/USAGE.md`: anything already listed as a cover is taken. The picture must say what THIS product is, not just "music". If no unused
+  picture fits, do not fall back to a generic one: make the hero a large, readable image of the product's own best page (a board, a worksheet,
+  a card). Log every cover picture in `USAGE.md`. Bundles showing their members' covers are exempt, as is a series' shared layout. 
 - **Never copy another seller's product.** Take the format and subject only.
 - **Titles** ≤ 80 characters, plain search words first (holiday, format, clefs or grades). **Headings are not choices.** TpT's Subject and Tag menus mix category headings in with the real entries, and picking a heading wipes the field and stops the upload (13 Nov 2026: subject "Performing Arts", tags "Holiday" and "Student Practice"). Safe subjects: Music, Instrumental Music, Music Composition, Computer Science - Technology. Safe tags that have published: Winter, Autumn, Thanksgiving, Halloween, Christmas-Chanukah-Kwanzaa, Worksheets, Printables, Activities, Unit Plans, Project-based Learning, Projects, Career and Technical Education. `tools/tpt-validate.py` rejects headings. **Tags** 1–6 exact entries from `tpt/TAG-OPTIONS.json` (the uploader rejects anything else; the old guide's "High School" and "Technology" are not tags),
   **Title formula (market research):** the thing and its format first ("Christmas Music Bingo Game"), then the use-case words buyers type

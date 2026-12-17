@@ -41,3 +41,21 @@ It only makes art. It never builds, QAs, releases or touches markers. Never touc
    images to `tpt/_art/library/`; that library was a one-time batch and only shrinks.
 9. Add one line to `tpt/LOG.md` (items made, credits used, balance left, unused discarded). Commit only `tpt/_art/` and `tpt/LOG.md`, push (fetch,
    merge, push on rejection; never force). Reply in 3 lines: items made, credits used, balance.
+
+
+## Original art is made with Higgsfield (owner, 17 Dec 2026)
+Claude is good at organising and assembling existing pieces, not at creating originals. Every original picture
+(heroes, spot art, colour-by-note pictures, banners, logos) comes from Higgsfield. Claude may only lay out, type-set
+and compose pieces Higgsfield already made. Do not draw originals as code/SVG.
+
+## Colour-by-note sets
+When a Color by Note set is in the next 24 hours of builds (QUEUE.md), make its nine pictures to
+`tpt/_art/<slug>-color-by-note/` following `tpt/_art/animal-color-by-note/README.md`:
+1. Line art: `gpt_image_2_5`, 4:3, 2k, medium, 2 variants per picture. Prompt: colouring book page, thick clean black
+   outlines on pure white, no shading/grey/text, ONE cute subject, big simple closed shapes, few large areas, thin black
+   frame border. Pick the cleaner variant (all spaces closed, no tiny spaces, nothing crowded).
+2. Coloured copy: same model, the chosen line image as `image_references`, "fill EVERY enclosed area, no white, ONLY
+   these five colours", name the colour of each part. Sky blue, ground green.
+3. Save lines threshold-to-1-bit, then run `python3 -I tools/cbn_art.py LINES COLOURED OUT.json --palette ... --preview P.png`.
+4. QC the preview sheet; redo any picture with white leftovers, merged regions or a wrong-coloured big space.
+Budget about 25 credits per set.
