@@ -1,24 +1,24 @@
 {
-  "ran_at": "2026-12-17T12:16:39.761Z",
+  "ran_at": "2026-12-17T17:23:46.748Z",
   "published": [
     {
-      "item": "146-music-bingo-bundle",
-      "url": "https://www.teacherspayteachers.com/Product/Music-Bingo-Bundle-5-Games-Notes-Symbols-Rhythm-Instruments-Gr-K-6-18817137"
+      "item": "118-12-bar-blues-logic",
+      "url": "https://www.teacherspayteachers.com/Product/Logic-Pro-12-Bar-Blues-Project-Form-Shuffle-Feel-Call-And-Response-Gr-9-12-18821090"
     },
     {
-      "item": "147-music-sub-plans-non-music-sub-grades-1-2",
-      "url": "https://www.teacherspayteachers.com/Product/Music-Sub-Plans-For-The-Non-Music-Sub-Grades-1-2-5-No-Prep-Days-No-Tech-18817151"
+      "item": "148-video-game-music-logic",
+      "url": "https://www.teacherspayteachers.com/Product/Logic-Pro-Video-Game-Music-Project-Looping-Level-Theme-Victory-Cue-Gr-9-12-18821128"
     }
   ],
   "failed": [],
   "needs_login": false,
   "paused": false,
   "pending_before": [
-    "146-music-bingo-bundle",
-    "147-music-sub-plans-non-music-sub-grades-1-2"
+    "118-12-bar-blues-logic",
+    "148-video-game-music-logic"
   ],
   "reupload": {
-    "ran_at": "2026-12-17T12:21:13.057Z",
+    "ran_at": "2026-12-17T17:28:23.999Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -34,7 +34,6 @@
     ],
     "unverified": []
   },
-  "warning": "released items NOT published: 118-12-bar-blues-logic: QA.md last verdict is not APPROVE",
   "duplicate_check": "200 product links read, 0 duplicate title(s)",
   "ok": true
 }

@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-17T17:28:08.603Z",
+  "outcome": "created",
+  "id": "18821128",
+  "ids": [
+    "18821128"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Logic-Pro-Video-Game-Music-Project-Looping-Level-Theme-Victory-Cue-Gr-9-12-18821128",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+10.1s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.2s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+7.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+8.9s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+10.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+18.4s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Logic-Pro-Video-Game-Music-Project-Looping-Level-Theme-Victory-Cue-Gr-9-12-18821128"
+  ]
+}

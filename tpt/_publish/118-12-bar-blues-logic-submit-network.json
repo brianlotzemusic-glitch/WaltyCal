@@ -1,0 +1,30 @@
+{
+  "at": "2026-12-17T17:25:53.369Z",
+  "outcome": "created",
+  "id": "18821090",
+  "ids": [
+    "18821090"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Logic-Pro-12-Bar-Blues-Project-Form-Shuffle-Feel-Call-And-Response-Gr-9-12-18821090",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+10.1s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.2s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+7.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+8.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+9.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+10.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+15.7s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Logic-Pro-12-Bar-Blues-Project-Form-Shuffle-Feel-Call-and-Response-Gr-9-12-18821090"
+  ]
+}
