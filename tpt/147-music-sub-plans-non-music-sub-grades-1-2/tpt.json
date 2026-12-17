@@ -1,0 +1,33 @@
+{
+  "price": "6.50",
+  "license_price": "6.50",
+  "tax_code": "Other Digital Goods - No Physical Media",
+  "grades": [
+    "1st-grade",
+    "2nd-grade"
+  ],
+  "subjects": [
+    "Music"
+  ],
+  "tags": [
+    "Lessons",
+    "Worksheets",
+    "Printables",
+    "Activities",
+    "Handouts",
+    "Independent Work Packet"
+  ],
+  "formats": [
+    "PDF"
+  ],
+  "pages": 32,
+  "answer_key": "Included",
+  "files": {
+    "product": "music-sub-plans-non-music-sub-grades-1-2.pdf",
+    "preview": "music-sub-plans-non-music-sub-grades-1-2-PREVIEW.pdf",
+    "thumb1": "cover.png",
+    "thumb2": "preview-1.png",
+    "thumb3": "preview-2.png",
+    "thumb4": "preview-3.png"
+  }
+}
