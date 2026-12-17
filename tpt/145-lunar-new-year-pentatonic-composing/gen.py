@@ -568,6 +568,27 @@ table.rub td.cr span { display: block; margin-top: 6pt; font-weight: 600; }
 .line { border-bottom: 1pt solid #000; height: 17pt; }
 """.replace("ACCENT", ACCENT).replace("TINT", TINT)
 
+LANTERN = "../art/lantern.png"
+
+
+def hero_card(cw, ch, kw, kh, lw, gap, unit="px", extra_style=""):
+    """Hero: a large close-up of one octave of piano keys (white C D E F G A B, black C# D# F# G# A# in groups of 2 and 3, filled in the accent colour)
+    with art/lantern.png beside it (gap > 0, never touching), on a white card with a black outline."""
+    n, ww = 7, 100.0
+    vw, vh = n * ww + 6, 560.0
+    o = [f'<svg class="herokb" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {vw:.0f} {vh:.0f}" style="width:{kw}{unit};height:{kh}{unit};display:block">']
+    for i in range(n):
+        o.append(f'<rect class="hwk" data-note="{"CDEFGAB"[i]}" x="{3 + i * ww:.0f}" y="3" width="{ww:.0f}" height="{vh - 6:.0f}" rx="6" fill="#fff" stroke="#000" stroke-width="6" stroke-linejoin="round"/>')
+    for i in range(n):
+        nm = KEYNAMES[i]
+        if not nm:
+            continue
+        cx = 3 + (i + 1) * ww
+        o.append(f'<rect class="hbk" data-note="{nm}" x="{cx - 31:.0f}" y="3" width="62" height="345" rx="6" fill="{ACCENT}" stroke="#000" stroke-width="6" stroke-linejoin="round"/>')
+    o.append("</svg>")
+    return (f'<div style="width:{cw}{unit};height:{ch}{unit};background:#fff;border:3px solid #000;border-radius:14px;display:flex;align-items:center;justify-content:center;'
+            f'gap:{gap}{unit};box-sizing:border-box;{extra_style}">{"".join(o)}<img src="{LANTERN}" style="width:{lw}{unit};height:{lw}{unit};display:block"></div>')
+
 
 COVER_CSS = """
 .panel { background: ACCENT; border: 2.2pt solid #000; border-radius: 8pt; width: 100%; display: flex; align-items: center; justify-content: center; padding: 12pt 0; }
@@ -1003,7 +1024,7 @@ def terms_page():
 
 def cover_page():
     return (f'<section class="page cover"><div class="store">{BRAND}</div>'
-            f'<div class="panel"><div class="disc"><img src="{HERO}"></div></div>'
+            f'<div class="panel">{hero_card(6.5, 3.5, 3.7, 2.94, 2.4, 0.1, "in")}</div>'
             f'<div class="ctitle"><div class="a">LUNAR NEW YEAR</div><div class="b">PENTATONIC</div><div class="b" style="font-size:72pt">COMPOSING</div>'
             f'<div class="c">Compose on the five black keys · fill-in, rhythm and free composing · sharing rubric</div></div>'
             f'<div class="cband">Grades 3–6 <em>·</em> 3 levels <em>·</em> {TOTAL_PAGES} pages</div></section>')
@@ -1064,8 +1085,7 @@ def cover_square():
     return sq_doc(
         f'<div class="sq"><div class="store">{BRAND}</div>'
         f'<div class="panel2" style="margin-top:14px;height:452px">'
-        f'<div style="width:392px;height:392px;border-radius:50%;background:#fff;border:3px solid #000;display:flex;align-items:center;justify-content:center;margin-right:170px">'
-        f'<img src="{HERO}" style="width:310px;height:310px;display:block"></div>'
+        f'{hero_card(570, 330, 320, 254, 215, 10, "px", "margin-right:230px;margin-top:36px")}'
         f'<div style="position:absolute;right:50px;top:92px;width:236px;transform:rotate(5deg);z-index:4"><div class="shot" style="box-shadow:5px 5px 0 #000"><img src="pv2.png"></div></div>'
         f'<div class="rib" style="left:24px;top:18px;transform:rotate(-3deg)">3 levels</div>'
         f'<div class="rib" style="right:24px;top:18px;transform:rotate(3deg)">Answer keys included</div></div>'

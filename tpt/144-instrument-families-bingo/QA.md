@@ -12,3 +12,9 @@
 **Verdict: APPROVED**
 
 Required fixes: none.
+
+## Re-check 2026-12-17 (cover hero replaced)
+Change: the cover hero art was replaced (old art/hero image removed; cover.png, product and PREVIEW PDFs, gen.py and build files regenerated). New hero: a drawn Level 1 bingo board with one covered row, replacing the old instrument-drawing hero.
+Checks run: `git diff --stat -- UPLOAD.md tpt.json` is empty, so listing text is unchanged. Product PDF compared with HEAD page by page (rendered): only page 1 (the cover) differs; every worksheet, key and teacher page is pixel-identical, same page count. PREVIEW PDF text is identical. The earlier content findings therefore still hold.
+
+**Verdict: APPROVED**

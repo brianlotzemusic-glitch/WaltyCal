@@ -29,7 +29,7 @@ TPT = os.path.dirname(HERE)
 FONTS = os.path.join(TPT, "fonts")
 BUILD = os.path.join(HERE, "build")
 RENDER_JS = os.path.join(TPT, "tools", "render.js")
-HERO = os.path.join(HERE, "art", "hero.png")
+HERO = os.path.join(HERE, "art", "hero-folder.png")
 
 SLUG = "middle-school-music-sub-plans-grades-6-8"
 PDF = os.path.join(HERE, f"{SLUG}.pdf")
@@ -1192,14 +1192,31 @@ SQ_CSS = """
 """.replace("ACCENT", ACCENT)
 
 
-# ---------------------------------------------------------------- cover (PDF page 1), art from art/hero.png
+# ---------------------------------------------------------------- cover (PDF page 1), art from art/hero-folder.png
 DAY_CHIPS = [f"{k} · {LESSON_NAMES[k]}".upper() for k in range(1, 6)]
+
+
+TAB_YS = [428, 555, 680, 805, 930]   # tab centres in art/hero-folder.png (1400 px square)
+
+
+def hero_folder(size, num_px):
+    """Folder hero cropped to a 900 px square window (x 250-1150, y 265-1165), 1-5 printed on the five tabs in code."""
+    k = size / 900.0
+    nums = "".join(
+        f'<b style="position:absolute;left:{(940 - 250) * k:.1f}px;top:{(y - 62 - 265) * k:.1f}px;width:{57 * k:.1f}px;height:{124 * k:.1f}px;'
+        f'display:flex;align-items:center;justify-content:center;font:700 {num_px}px Oswald,sans-serif;color:#000;line-height:1">{i}</b>'
+        for i, y in enumerate(TAB_YS, 1))
+    from PIL import Image
+    os.makedirs(BUILD, exist_ok=True)
+    Image.open(HERO).convert("RGBA").crop((250, 265, 1150, 1165)).save(os.path.join(BUILD, "hero-folder-crop.png"))
+    return (f'<div style="position:relative;width:{size}px;height:{size}px">'
+            f'<img src="hero-folder-crop.png" style="position:absolute;left:0;top:0;width:{size}px;height:{size}px">{nums}</div>')
 
 
 def cover_page():
     chips = "".join(f"<div><i>{k}</i>{LESSON_NAMES[k].upper()}</div>" for k in range(1, 6))
     return (f'<section class="page cover"><div class="store">{BRAND}</div>'
-            f'<div class="panel2"><div class="card"><img src="../art/hero.png"></div><div class="chp">{chips}</div></div>'
+            f'<div class="panel2"><div class="card">{hero_folder(370, 22)}</div><div class="chp">{chips}</div></div>'
             f'<div class="ctitle"><div class="a">MIDDLE SCHOOL MUSIC</div><div class="b">SUB PLANS</div>'
             f'<div class="c">No prep, no tech · for the non-music sub · readings, worksheets and keys</div></div>'
             f'<div class="cband">Grades 6–8 <em>·</em> 5 days <em>·</em> {2 * len(READINGS)} worksheets <em>·</em> {TOTAL} pages</div></section>')
@@ -1258,11 +1275,11 @@ def cover_square(mock):
         f'<div class="sq"><div class="store">{BRAND}</div>'
         f'<div style="position:absolute;left:48px;top:66px;width:904px;height:606px;background:{ACCENT};border-radius:16px"></div>'
         f'<div style="position:absolute;left:66px;top:84px;width:568px;height:570px;background:#fff;border-radius:12px;border:3px solid #000"></div>'
-        f'<img src="../art/hero.png" style="position:absolute;left:72px;top:80px;width:556px;height:556px">'
+        f'<div style="position:absolute;left:84px;top:150px">{hero_folder(440, 27)}</div>'
         f'<div style="position:absolute;left:656px;top:96px;width:276px;display:flex;flex-direction:column;gap:11px">{chips}</div>'
         f'<div class="rib" style="left:660px;top:470px;font-size:40px;transform:rotate(-2deg);width:260px">No prep</div>'
         f'<div class="rib" style="left:660px;top:548px;font-size:40px;transform:rotate(-2deg);width:260px">No tech</div>'
-        f'<div class="shot" style="position:absolute;left:478px;top:478px;width:140px;transform:rotate(4deg);box-shadow:5px 5px 0 #000"><img src="{mock}"></div>'
+        f'<div class="shot" style="position:absolute;left:486px;top:452px;width:130px;transform:rotate(4deg);box-shadow:5px 5px 0 #000"><img src="{mock}"></div>'
         f'<div style="position:absolute;left:48px;width:904px;top:696px;text-align:center">'
         f'<div class="hd" style="font-size:42px;letter-spacing:.03em">Middle School Music</div>'
         f'<div class="hd" style="font-size:132px;line-height:.9;margin-top:2px">Sub Plans</div>'
@@ -1815,7 +1832,7 @@ def verify_images():
         if need not in txt:
             errs.append(f"cover lacks '{need}'")
     if not os.path.exists(HERO):
-        errs.append("art/hero.png missing")
+        errs.append("art/hero-folder.png missing")
     return errs
 
 

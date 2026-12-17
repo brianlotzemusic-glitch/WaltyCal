@@ -30,3 +30,9 @@ All 32 pages: no clipping, overlap, blank page or unreadable text. Cover reads a
 - Day 4 reading: "in the 1930s and 1940s" is accurate for the steelpan.
 
 **Verdict: APPROVED**
+
+## Re-check 2026-12-17 (cover hero replaced)
+Change: the cover hero art was replaced (old art/hero image removed; cover.png, product and PREVIEW PDFs, gen.py and build files regenerated). New hero: a folder with five blue tabs numbered 1-5 (matching the five day pills Song Form, Film Music, Music Careers, World Music, Listening Log) and a pencil, replacing the music stand. Cover, preview-1..3, PDF page 1 and the PREVIEW PDF page 1 were viewed: no clipping or overlap, claims (5 days, 10 worksheets, 32 pages) match the product.
+Checks run: `git diff --stat -- UPLOAD.md tpt.json` is empty, so listing text is unchanged. Product PDF compared with HEAD page by page (rendered): only page 1 (the cover) differs; every worksheet, key and teacher page is pixel-identical, same page count. PREVIEW PDF text is identical. The earlier content findings therefore still hold.
+
+**Verdict: APPROVED**

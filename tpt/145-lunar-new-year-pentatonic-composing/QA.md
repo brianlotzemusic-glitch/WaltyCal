@@ -26,3 +26,9 @@ Reviewed independently. Read TPT-FACTORY.md QA checklist and STYLE.md 3b.
 **Verdict: APPROVED**
 
 Required fixes: none.
+
+## Re-check 2026-12-17 (cover hero replaced)
+Change: the cover hero art was replaced (old art/hero image removed; cover.png, product and PREVIEW PDFs, gen.py and build files regenerated). New hero: a drawn piano keyboard (seven white keys C D E F G A B; black keys grouped 2 then 3, all five filled blue) beside a blue-and-white lantern, replacing the old hero. Cover.png viewed at full size: keyboard layout correct, nothing clipped.
+Checks run: `git diff --stat -- UPLOAD.md tpt.json` is empty, so listing text is unchanged. Product PDF compared with HEAD page by page (rendered): only page 1 (the cover) differs; every worksheet, key and teacher page is pixel-identical, same page count. PREVIEW PDF text is identical. The earlier content findings therefore still hold.
+
+**Verdict: APPROVED**

@@ -11,7 +11,7 @@
 Family convention (stated on the teacher page and the family guide): the four orchestra and band families. Keyboard instruments
 (piano, organ) are left off because books classify them differently (strings, percussion or a keyboard family of their own).
 The saxophone is a woodwind (single reed); the flute is a woodwind although metal; the alphorn and bugle are brass (lip-buzzed).
-The only picture is the decorative music-stand hero art from the art library (a blank stand, no instrument).
+The only picture is the cover hero: a real Level 1 board (board 1) drawn from the board data, with one row covered by ring counters (no instrument pictures).
 """
 import json
 import os
@@ -28,7 +28,6 @@ TPT = os.path.dirname(HERE)
 FONTS = os.path.join(TPT, "fonts")
 BUILD = os.path.join(HERE, "build")
 RENDER_JS = os.path.join(TPT, "tools", "render.js")
-HERO = os.path.join(HERE, "art", "hero.png")
 
 SLUG = "instrument-families-bingo"
 PDF = os.path.join(HERE, f"{SLUG}.pdf")
@@ -293,8 +292,7 @@ body { font-family: 'Source Sans 3', sans-serif; -webkit-print-color-adjust: exa
          letter-spacing: .08em; text-transform: uppercase; padding: 8pt 0 9pt; border-radius: 4pt; }
 .cband em { font-style: normal; color: ACCENT; }
 .panel { background: ACCENT; border: 2.2pt solid #000; border-radius: 8pt; width: 100%; display: flex; align-items: center; justify-content: center; padding: 14pt 0; }
-.disc { background: #fff; border: 2.2pt solid #000; border-radius: 50%; width: 3.9in; height: 3.9in; display: flex; align-items: center; justify-content: center; }
-.disc img { width: 3.1in; height: 3.1in; display: block; }
+.hb { width: 5.3in; box-shadow: 5pt 5pt 0 #000; }
 """.replace("ACCENT", ACCENT)
 
 
@@ -441,17 +439,19 @@ def free_square(x, y, w, h, k=1.0):
             + ftext(cx, cy + 3 * k, "FREE", 19 * k, OSW7, 700, "Oswald", "middle", cell=(x, y, w, h), cls="fr", extra=f'letter-spacing="{1.4 * k:.1f}"'))
 
 
-def board_grid(b, ox=0, oy=0, scale=1.0, sw=1.7, covered=()):
+def board_grid(b, ox=0, oy=0, scale=1.0, sw=1.7, covered=(), under=None):
     w = h = CELL * scale
     out = []
     for i, cid in enumerate(b["cells"]):
         r, c = divmod(i, SIZE)
         x, y = ox + c * w, oy + r * h
+        if under and i in covered:
+            out.append(under(x + w / 2, y + h / 2))
         if cid is None:
             out.append(f'<g class="bsq" data-id="free" data-cell="{x:.2f},{y:.2f},{w:.2f},{h:.2f}">{free_square(x, y, w, h, scale)}</g>')
         else:
             out.append(f'<g class="bsq" data-id="{cid}" data-cell="{x:.2f},{y:.2f},{w:.2f},{h:.2f}">{square_contents(BY_ID[cid], x, y, w, h, scale, b["level"])}</g>')
-        if i in covered:
+        if i in covered and not under:
             out.append(f'<circle cx="{x + w / 2:.1f}" cy="{y + h / 2:.1f}" r="{w * 0.42:.1f}" fill="{ACCENT}" fill-opacity=".82" stroke="#000" stroke-width="{2.4 * scale:.1f}"/>')
     H = SIZE * h
     out.append(f'<rect x="{ox + sw / 2}" y="{oy + sw / 2}" width="{SIZE * w - sw}" height="{H - sw}" fill="none" stroke="#000" stroke-width="{sw * 1.5}"/>')
@@ -689,10 +689,28 @@ def terms_page(page_no):
 
 
 # ---------------------------------------------------------------- cover (PDF page 1)
+
+HERO_ROW = 3    # row of board 1 shown covered on the cover (a genuine winning line, no FREE square)
+
+
+def hero_board(css="display:block;width:100%;height:auto"):
+    """Cover hero: the real Level 1 board 1, large, with five squares in one row covered by ring counters."""
+    b = BOARDS[0]
+    cov = [HERO_ROW * SIZE + c for c in range(SIZE)]
+    assert b["level"] == 1 and all(b["cells"][i] is not None for i in cov) and any(set(cov) == {i for i in ln} for ln in
+        [[r * SIZE + c for c in range(SIZE)] for r in range(SIZE)])
+    def ring(cx, cy):
+        rr = CELL * 0.45
+        return (f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{rr:.1f}" fill="{ACCENT}" fill-opacity=".38" stroke="{ACCENT}" stroke-opacity=".8" stroke-width="3"/>'
+                f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{rr + 1.5:.1f}" fill="none" stroke="#000" stroke-width="1.3"/>')
+    g, w, h = board_grid(b, covered=cov, under=ring)
+    rings = ""
+    return svg(w + 4, h + 4, f'<g transform="translate(2 2)"><rect width="{w}" height="{h}" fill="#fff"/>{g}{rings}</g>', css)
+
 def cover_page():
     rg = ranges()
     return (f'<section class="page cover"><div class="store">{BRAND}</div>'
-            f'<div class="panel"><div class="disc"><img src="../art/hero.png"></div></div>'
+            f'<div class="panel"><div class="hb">{hero_board()}</div></div>'
             f'<div class="ctitle"><div class="a">INSTRUMENT FAMILIES</div><div class="b">BINGO</div>'
             f'<div class="c">Strings · woodwinds · brass · percussion · names and family labels, no pictures needed</div></div>'
             f'<div class="cband">Grades 1–5 <em>·</em> {N_BOARDS} boards <em>·</em> 2 levels <em>·</em> {N_ITEMS} calling cards <em>·</em> {rg["total"]} pages</div></section>')
@@ -766,14 +784,12 @@ def sq_doc(body):
             f'<span style="font-family:Oswald;font-weight:300">e</span><span style="font-family:Oswald;font-weight:500">f</span></div>{body}</body></html>')
 
 
-def cover_square(board_img):
+def cover_square():
     rg = ranges()
     return sq_doc(
         f'<div class="sq"><div class="store">{BRAND}</div>'
         f'<div class="panel2" style="margin-top:12px;height:520px">'
-        f'<div style="width:440px;height:440px;border-radius:50%;background:#fff;border:3px solid #000;display:flex;align-items:center;justify-content:center;margin-right:150px">'
-        f'<img src="../art/hero.png" style="width:350px;height:350px;display:block"></div>'
-        f'<div style="position:absolute;right:60px;top:196px;width:206px;transform:rotate(5deg);z-index:4"><div class="shot" style="box-shadow:5px 5px 0 #000"><img src="{board_img}"></div></div>'
+        f'<div style="width:480px;box-shadow:7px 7px 0 #000;margin-top:2px">{hero_board()}</div>'
         f'<div class="rib" style="left:20px;top:18px;font-size:30px;padding:7px 14px 8px;transform:rotate(-4deg)">{N_BOARDS} boards</div>'
         f'<div class="rib" style="right:20px;top:18px;font-size:30px;padding:7px 14px 8px;transform:rotate(4deg)">No prep</div></div>'
         f'<div class="hd" style="font-size:80px;margin-top:22px">Instrument Families</div>'
@@ -986,7 +1002,7 @@ def build():
     for key, name in ((("calls", 0), "t_calls"), (("list", 0), "t_list"), (("guide",), "t_guide"), (("howto",), "t_how"),
                       (("teacher",), "t_teacher"), (("blank",), "t_blank")):
         pdf_png(PDF, ix[key if len(key) > 1 else key[0]], name, 90)
-    sq = [write("cover.html", cover_square("board1.png")), write("p1.html", preview_square_1("board1.png", "board2.png")), write("p2.html", preview_square_2()),
+    sq = [write("cover.html", cover_square()), write("p1.html", preview_square_1("board1.png", "board2.png")), write("p2.html", preview_square_2()),
           write("p3.html", preview_square_3(["t_calls.png", "t_list.png", "t_guide.png", "t_how.png", "t_teacher.png", "t_blank.png"]))]
     render([{"html": h, "png": o, "width": 1000, "height": 1000, "scale": 2} for h, o in zip(sq, [COVER_PNG] + PREVIEW_PNGS)])
     with open(UPLOAD, "w") as f:
@@ -1203,7 +1219,7 @@ def verify_files():
     errs = []
     from pypdf import PdfReader
     from PIL import Image
-    for p in [PDF, PREVIEW_PDF, COVER_PNG, *PREVIEW_PNGS, UPLOAD, TPT_JSON, HERO]:
+    for p in [PDF, PREVIEW_PDF, COVER_PNG, *PREVIEW_PNGS, UPLOAD, TPT_JSON]:
         if not os.path.exists(p):
             errs.append(f"missing {os.path.basename(p)}")
     if errs:
