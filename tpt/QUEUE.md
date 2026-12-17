@@ -133,7 +133,7 @@ Why (no numbers here, the repo is public): sub plans and the core Logic Pro unit
 - [ ] Bass Clef I Have, Who Has: two 24-card loop games, note names on the staff, key (grades 4–8; $3.50; evergreen)
 - [ ] Music Symbols I Have, Who Has: 24-card loop games on dynamics, tempo terms and symbols, key (grades 3–6; $3.50; evergreen)
 - [ ] Time Signature Task Cards: 40 cards, count the beats, add the bar line, pick the time signature, record sheet, key (grades 4–8; $4.50; evergreen)
-- [ ] Treble Clef Note Name Task Cards: 48 cards, record sheet, answer key, scoot game directions (grades 2–5; $4.50; evergreen)
+- [x] Treble Clef Note Name Task Cards: 48 cards, record sheet, answer key, scoot game directions (grades 2–5; $4.50; evergreen)
 - [ ] Dynamics and Tempo Task Cards: 40 cards, matching terms to meanings and Italian terms, record sheet, key (grades 3–7; $4.25; evergreen)
 - [ ] Sixteenth Note Rhythm Practice Pack: count, clap and write, 20 pages, 3 levels, keys (grades 3–6; $4.50; evergreen)
 - [ ] Rest Reading Worksheets: whole, half, quarter and eighth rests, count-and-write pages, 20 pages, keys (grades 2–5; $4.25; evergreen)

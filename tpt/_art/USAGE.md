@@ -59,3 +59,4 @@
 2026-12-17 | 145 | keyboard-drawn-in-code + lantern.png
 2026-12-17 | 144 | level-1-board-hero (drawn in code)
 2026-12-17 | 143 | hero-folder.png
+2026-12-17 | 149 | hero.png (task-card fan drawn in code; no library picture)
