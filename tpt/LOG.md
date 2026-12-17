@@ -280,3 +280,4 @@
 - 2026-12-17 planning session: owner noticed 143, 144 and 145 share the library music stand on their covers and approved ("Yes, queue both") three cover fixes, queued as [fix] lines in QUEUE.md "Cover fixes", and a no-repeated-cover-pictures rule (TPT-FACTORY.md art rules and Visual inspector brief, _art/README.md). New art made on Higgsfield (gpt_image_2_5, 4 images): 143 art/hero-folder.png, 145 art/lantern.png.
 - 2026-12-17 art: Animal Color by Note set made (9 pictures, 30 images, ~22.5 credits, balance 974.5), tpt/_art/animal-color-by-note/. ART-BRIEF: Higgsfield-only originals + colour-by-note section.
 - 2026-12-17 art: banner + avatar redone with Higgsfield art (river scene, waveform mark); Claude-drawn vector sources removed. 6 images ~4.5 credits.
+- 2026-12-17 art: banner switched to topographic river with waveform (Higgsfield art).
