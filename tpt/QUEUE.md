@@ -174,7 +174,7 @@ PAUSED (owner, 12 Dec 2026): build NO more holiday Logic kits; they have not sol
 - [ ] Jig in 6/8: a St. Patrick's Day study in compound metre programming ($8; March, list in February)
 
 ## Weekly Logic Pro units (owner, 13 Dec 2026: one music tech product a week, alternating with "Free music software projects"; evergreen, not holiday; same rules as the core units that sell (008, 010, 015, 017, 025): real Logic Pro features only, sources in QA.md, grades 9–12, $8)
-- [ ] Video Game Music in Logic Pro: compose a looping level theme and a short victory cue; loop points, tempo, layering, Session Players (grades 9–12; $8; evergreen)
+- [x] Video Game Music in Logic Pro: compose a looping level theme and a short victory cue; loop points, tempo, layering, Session Players (grades 9–12; $8; evergreen)
 - [ ] Mixing Basics in Logic Pro: balance, panning, Channel EQ, Compressor, ChromaVerb on a song the student made earlier; listening checklist, before/after bounce (grades 9–12; $8; evergreen)
 - [ ] Podcast Intro and Sound Design in Logic Pro: record voice, build a 20-second intro with loops and effects, Quick Sampler hits, loudness check (grades 9–12; $8; evergreen)
 - [ ] Songwriting with Session Players in Logic Pro: chord progression to full arrangement with Session Players (drums, bass, keyboard), verse/chorus contrast (grades 9–12; $8; evergreen)
