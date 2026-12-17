@@ -282,3 +282,4 @@
 - 2026-12-17 art: banner + avatar redone with Higgsfield art (river scene, waveform mark); Claude-drawn vector sources removed. 6 images ~4.5 credits.
 - 2026-12-17 art: banner switched to topographic river with waveform (Higgsfield art).
 - 2026-12-17 art: banner = Palisades scene combining owner's picks (waveform, boat, cliffs); 7 more images ~5 credits (balance ~964).
+- 2026-12-17 art: banner left edge faded.
