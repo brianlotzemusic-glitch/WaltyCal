@@ -39,7 +39,7 @@ Why (no numbers here, the repo is public): sub plans and the core Logic Pro unit
 - [x] FREE Music Sub Plan K-5: one no-prep, no-tech day taken from the January or February monthly bundle, K-2 and 3-5 sheets; the last page and the description point to the monthly bundles and the Year-Long bundle; title starts "Free Music Sub Plan" (grades K–5; $0 (FREE); evergreen)
 - [x] Middle School Music Sub Plans Grades 6-8: 5 no-prep, no-tech days a non-music sub can run (song form, film music, music careers, world music, listening log), readings, worksheets, keys; same rules as `tpt/SUB-PLAN-BUNDLES.md`; title starts "Middle School Music Sub Plans" (grades 6–8; $8; evergreen)
 - [x] Instrument Families Bingo: 30 boards with instrument NAMES and family labels (no instrument pictures unless each is checked against a looked-at reference, per the 1 Dec quality rule), calling cards, strings, woodwinds, brass, percussion (grades 1–5; $5; evergreen)
-- [ ] Music Bingo Bundle (ZIP bundle, rules in TPT-FACTORY.md "Bundles"): 103 106 107 + Valentine's Music Bingo + Instrument Families Bingo, GROWING (the Summer bingo joins later), 30–35% off the sum. Condition: all five members are live
+- [x] Music Bingo Bundle (ZIP bundle, rules in TPT-FACTORY.md "Bundles"): 103 106 107 + Valentine's Music Bingo + Instrument Families Bingo, GROWING (the Summer bingo joins later), 30–35% off the sum. Condition: all five members are live
 - [ ] Summer and End of Year Music Bingo: 30 boards, calling cards, 2 levels, summer shapes drawn in code; when live, add to the Music Bingo Bundle (grades 2–5; $4.50; May, LIVE BY 15 APR 2027; build after 1 Mar 2027)
 
 ## Classroom (3 a day)
