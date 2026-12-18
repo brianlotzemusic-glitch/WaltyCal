@@ -1,0 +1,24 @@
+{
+  "submitted_at": "2026-12-18T19:30:55.721Z",
+  "title": "Rhythm I Have, Who Has Loop Games | Quarter, Eighth and Rest | Music Gr K-3",
+  "release_sha256": "77976e6e9dcea02a5590c864e8c4842f71a83dcc734a585fb6ad45e73f330ce1",
+  "host": "Brians-MacBook-Pro.local",
+  "pid": 97037,
+  "clone": "/Users/brianlotze/tpt-nightly/waltycal",
+  "state": "no answer",
+  "looks": [],
+  "why": "no answer from TpT within 25 min",
+  "saves": [
+    "+143.4s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.2s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+143.4s <- POST 200 https://www.teacherspayteachers.com/queue/results"
+  ],
+  "messages": []
+}

@@ -1,12 +1,14 @@
 {
-  "ran_at": "2026-12-18T17:15:05.804Z",
+  "ran_at": "2026-12-18T19:23:10.869Z",
   "published": [],
   "failed": [],
   "needs_login": false,
   "paused": false,
-  "pending_before": [],
+  "pending_before": [
+    "152-rhythm-i-have-who-has"
+  ],
   "reupload": {
-    "ran_at": "2026-12-18T17:15:05.947Z",
+    "ran_at": "2026-12-18T20:00:43.739Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -23,5 +25,13 @@
     ],
     "unverified": []
   },
-  "ok": true
+  "publish_unverified": [
+    {
+      "item": "152-rhythm-i-have-who-has",
+      "state": "no answer",
+      "note": "Submit clicked at 2026-12-18T19:30:55.721Z, no answer from TpT within 25 min; NOT submitting again: publish-unverified written, looked for at 70 min and 3 h on My Products and the store page Screenshot: tpt/_publish/152-rhythm-i-have-who-has-submit-unverified.png"
+    }
+  ],
+  "duplicate_check": "200 product links read, 0 duplicate title(s)",
+  "ok": false
 }

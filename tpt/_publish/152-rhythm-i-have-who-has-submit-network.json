@@ -1,0 +1,21 @@
+{
+  "at": "2026-12-18T19:55:59.427Z",
+  "outcome": "unverified",
+  "id": null,
+  "ids": [],
+  "url": null,
+  "how": "no answer from TpT within 25 min",
+  "messages": [],
+  "saves": [
+    "+143.4s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.2s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+143.4s <- POST 200 https://www.teacherspayteachers.com/queue/results"
+  ]
+}
