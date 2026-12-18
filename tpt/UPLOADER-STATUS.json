@@ -1,16 +1,16 @@
 {
-  "ran_at": "2026-12-18T12:17:59.302Z",
-  "published": [],
-  "failed": [
+  "ran_at": "2026-12-18T16:07:11.441Z",
+  "published": [
     {
       "item": "150-animal-color-by-note",
-      "error": "not submitted: duplicate guard could not read My Products (page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.teacherspayteachers.com/My-Products?page=2); nothing is submitted while it is unknown"
+      "url": "https://www.teacherspayteachers.com/Product/Animal-Color-By-Note-Rhythm-Treble-And-Bass-Clef-Music-Gr-2-6-18833747"
     },
     {
       "item": "151-space-color-by-note",
-      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.teacherspayteachers.com/My-Products Call log:   - navigating to \"https://www.teacherspayteachers.com/My-Products\", waiting until \"domcontentloaded\""
+      "url": "https://www.teacherspayteachers.com/Product/Space-Color-By-Note-Rhythm-Treble-And-Bass-Clef-Music-Gr-2-6-18833774"
     }
   ],
+  "failed": [],
   "needs_login": false,
   "paused": false,
   "pending_before": [
@@ -18,7 +18,7 @@
     "151-space-color-by-note"
   ],
   "reupload": {
-    "ran_at": "2026-12-18T12:20:21.119Z",
+    "ran_at": "2026-12-18T16:12:02.322Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -35,5 +35,6 @@
     ],
     "unverified": []
   },
-  "ok": false
+  "duplicate_check": "200 product links read, 0 duplicate title(s)",
+  "ok": true
 }

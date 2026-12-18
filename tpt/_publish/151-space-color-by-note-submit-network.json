@@ -1,0 +1,37 @@
+{
+  "at": "2026-12-18T16:11:47.341Z",
+  "outcome": "created",
+  "id": "18833774",
+  "ids": [
+    "18833774"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Space-Color-By-Note-Rhythm-Treble-And-Bass-Clef-Music-Gr-2-6-18833774",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+8.0s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next",
+    "+14.0s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+14.0s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+14.0s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+14.0s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+14.0s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+14.0s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+14.0s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+14.0s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+14.0s POST https://www.teacherspayteachers.com/graph/graphql"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.2s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.0s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+7.0s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+7.9s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+13.1s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Space-Color-by-Note-Rhythm-Treble-and-Bass-Clef-Music-Gr-2-6-18833774"
+  ]
+}
