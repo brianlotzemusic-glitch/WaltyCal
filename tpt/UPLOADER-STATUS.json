@@ -1,24 +1,12 @@
 {
-  "ran_at": "2026-12-18T16:07:11.441Z",
-  "published": [
-    {
-      "item": "150-animal-color-by-note",
-      "url": "https://www.teacherspayteachers.com/Product/Animal-Color-By-Note-Rhythm-Treble-And-Bass-Clef-Music-Gr-2-6-18833747"
-    },
-    {
-      "item": "151-space-color-by-note",
-      "url": "https://www.teacherspayteachers.com/Product/Space-Color-By-Note-Rhythm-Treble-And-Bass-Clef-Music-Gr-2-6-18833774"
-    }
-  ],
+  "ran_at": "2026-12-18T17:15:05.804Z",
+  "published": [],
   "failed": [],
   "needs_login": false,
   "paused": false,
-  "pending_before": [
-    "150-animal-color-by-note",
-    "151-space-color-by-note"
-  ],
+  "pending_before": [],
   "reupload": {
-    "ran_at": "2026-12-18T16:12:02.322Z",
+    "ran_at": "2026-12-18T17:15:05.947Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -35,6 +23,5 @@
     ],
     "unverified": []
   },
-  "duplicate_check": "200 product links read, 0 duplicate title(s)",
   "ok": true
 }
