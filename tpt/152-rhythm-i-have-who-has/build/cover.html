@@ -1,0 +1,107 @@
+<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:'Oswald';font-weight:300;font-style:normal;src:url('../../fonts/oswald-latin-300-normal.woff2') format('woff2');}@font-face{font-family:'Oswald';font-weight:500;font-style:normal;src:url('../../fonts/oswald-latin-500-normal.woff2') format('woff2');}@font-face{font-family:'Oswald';font-weight:700;font-style:normal;src:url('../../fonts/oswald-latin-700-normal.woff2') format('woff2');}@font-face{font-family:'Source Sans 3';font-weight:400;font-style:normal;src:url('../../fonts/source-sans-3-latin-400-normal.woff2') format('woff2');}@font-face{font-family:'Source Sans 3';font-weight:400;font-style:italic;src:url('../../fonts/source-sans-3-latin-400-italic.woff2') format('woff2');}@font-face{font-family:'Source Sans 3';font-weight:600;font-style:normal;src:url('../../fonts/source-sans-3-latin-600-normal.woff2') format('woff2');}@font-face{font-family:'Source Sans 3';font-weight:700;font-style:normal;src:url('../../fonts/source-sans-3-latin-700-normal.woff2') format('woff2');}@font-face{font-family:'Bravura';font-weight:400;font-style:normal;src:url('../../fonts/bravura.woff2') format('woff2');}html,body{margin:0;background:#fff;font-family:"Source Sans 3",sans-serif}
+@page { size: 8.5in 11in; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #fff; color: #000; }
+body { font-family: 'Source Sans 3', sans-serif; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.page { width: 8.5in; height: 11in; position: relative; overflow: hidden; page-break-after: always; break-after: page;
+        padding: 0.42in 0.5in 0.38in; display: flex; flex-direction: column; }
+.page:last-child { page-break-after: auto; break-after: auto; }
+.h { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; letter-spacing: .01em; line-height: 1; }
+.l { font-family: 'Oswald'; font-weight: 300; }
+.top { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2.2pt solid #000; padding-bottom: 6pt; }
+.top .t { font-size: 22pt; white-space: nowrap; }
+.top .tag { flex: none; white-space: nowrap; }
+.top .t small { display: block; font-family: 'Oswald'; font-weight: 300; text-transform: none; font-size: 12pt; letter-spacing: 0; margin-top: 4pt; }
+.top.slim .t { font-size: 18pt; }
+.top.slim .t small { font-size: 11pt; margin-top: 3pt; }
+.tag { text-align: right; }
+.tag .lv { display: inline-block; background: #000; color: #fff; font-family: 'Oswald'; font-weight: 700; font-size: 15pt; padding: 3pt 9pt 4pt; border-radius: 4pt; letter-spacing: .04em; }
+.tag .lv.ak { background: #17735C; }
+.tag .ln { font-family: 'Oswald'; font-weight: 300; font-size: 11pt; margin-top: 3pt; }
+.foot { display: flex; justify-content: space-between; font-size: 8.5pt; color: #333; border-top: .8pt solid #000; padding-top: 3pt; }
+.wm { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%) rotate(-38deg); font-family: 'Oswald'; font-weight: 700;
+      font-size: 150pt; color: rgba(0,0,0,.13); letter-spacing: .06em; white-space: nowrap; pointer-events: none; z-index: 9; }
+.doc h1 { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 30pt; margin: 0 0 4pt; line-height: 1; }
+.doc h2 { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 14pt; margin: 9pt 0 3pt; letter-spacing: .02em; }
+.doc p, .doc li { font-size: 10.6pt; line-height: 1.34; margin: 0 0 5pt; }
+.doc ul { margin: 0 0 4pt; padding-left: 16pt; }
+.doc .rule { border-bottom: 2.2pt solid #000; margin-bottom: 8pt; padding-bottom: 6pt; }
+.doc table { border-collapse: collapse; width: 100%; table-layout: fixed; font-size: 10pt; margin: 2pt 0 4pt; }
+.doc td, .doc th { border: 1pt solid #000; padding: 3.5pt 6pt; text-align: left; vertical-align: middle; }
+.doc th { font-family: 'Oswald'; font-weight: 500; text-transform: uppercase; font-size: 9.5pt; background: #000; color: #fff; }
+.small { font-size: 9pt !important; color: #333; }
+.box { border: 1.3pt solid #000; border-radius: 7pt; padding: 7pt 10pt 4pt; margin: 6pt 0; }
+.box h3 { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 12.5pt; margin: 0 0 3pt; letter-spacing: .02em; }
+.box p { margin: 0 0 4pt !important; font-size: 10.4pt !important; }
+.cols { display: flex; gap: 12pt; }
+.cols .box { flex: 1; margin: 6pt 0; }
+.steps { display: flex; flex-direction: column; gap: 6pt; margin: 4pt 0 2pt; }
+.step { display: flex; gap: 9pt; align-items: flex-start; border: 1.3pt solid #000; border-radius: 7pt; padding: 6pt 10pt 3pt 8pt; }
+.step .n { flex: none; background: #17735C; color: #fff; font-family: 'Oswald'; font-weight: 700; font-size: 13pt; border-radius: 50%; width: 22pt; height: 22pt; line-height: 22pt; text-align: center; }
+.step p { margin: 0 0 3pt !important; font-size: 10.6pt !important; line-height: 1.3 !important; }
+.pt { white-space: nowrap; }
+.cinstr { font-size: 10pt; margin: 6pt 0 6pt; line-height: 1.3; }
+.cgrid { flex: 1; display: grid; grid-template-columns: 3.68in 3.68in; grid-template-rows: repeat(4, 1fr); gap: 0.15in 0.14in; justify-content: center; padding-bottom: 0.1in; }
+.card { border: 1.1pt dashed #000; border-radius: 8pt; padding: 6pt 9pt 5pt; display: flex; flex-direction: column; overflow: hidden; background: #fff; }
+.card .ch { display: flex; align-items: center; gap: 7pt; }
+.card .cn { background: #000; color: #fff; font-family: 'Oswald'; font-weight: 700; font-size: 15pt; line-height: 1; border-radius: 5pt; padding: 3pt 8pt 3.5pt; min-width: 26pt; text-align: center; }
+.card .lvt { font-family: 'Oswald'; font-weight: 300; font-size: 9.5pt; letter-spacing: .06em; text-transform: uppercase; }
+.card .mk { font-family: 'Oswald'; font-weight: 500; font-size: 7pt; letter-spacing: .1em; padding: 1pt 5pt; border-radius: 8pt; color: #fff; background: #17735C; }
+.card .mk.end { background: #000; }
+.card .ic { margin-left: auto; }
+.card .lab { font-family: 'Oswald'; font-weight: 500; font-size: 9pt; letter-spacing: .12em; text-transform: uppercase; margin: 1pt 0 0; }
+.card svg.ns { margin: auto; }
+.card .wh { font-size: 12.5pt; font-weight: 700; line-height: 1.22; margin-top: auto; padding-bottom: 1pt; }
+.card .wh .w { color: #17735C; }
+.card .wh .tk { white-space: nowrap; }
+.krow td { padding: 2pt 6pt !important; font-size: 10pt; height: 19pt; }
+.krow td.c { text-align: center; }
+.krow .mkc { font-family: 'Oswald'; font-weight: 500; font-size: 8pt; letter-spacing: .08em; color: #17735C; }
+.loop { font-size: 10.6pt; line-height: 1.5; font-weight: 600; margin: 3pt 0 4pt; }
+.syt td.sy { text-align: center; }
+.syt td.sy svg { margin: 1pt auto; }
+.syt td { padding: 1.5pt 6pt !important; }
+.syt td.sd { font-family: 'Oswald'; font-weight: 700; font-size: 15pt; letter-spacing: .02em; text-align: center; }
+.exbox { border: 1.3pt solid #000; border-radius: 7pt; padding: 4pt 8pt 2pt; flex: 1; }
+.exbox svg { margin: 0 auto; }
+.cover { align-items: center; justify-content: space-between; padding: 0.5in 0.6in 0.45in; }
+.store { font-family: 'Oswald'; font-weight: 500; font-size: 13pt; letter-spacing: .32em; text-transform: uppercase; }
+.ctitle { text-align: center; }
+.ctitle .a { font-family: 'Oswald'; font-weight: 700; font-size: 40pt; line-height: 1; letter-spacing: .02em; }
+.ctitle .b { font-family: 'Oswald'; font-weight: 700; white-space: nowrap; font-size: 70pt; line-height: .95; letter-spacing: .01em; }
+.ctitle .c { font-family: 'Oswald'; font-weight: 300; font-size: 17pt; margin-top: 8pt; }
+.cband { width: 100%; background: #000; color: #fff; text-align: center; font-family: 'Oswald'; font-weight: 500; font-size: 14pt;
+         letter-spacing: .08em; text-transform: uppercase; padding: 8pt 0 9pt; border-radius: 4pt; }
+.cband em { font-style: normal; color: #7FD1B7; }
+.cgrid { grid-template-rows: repeat(3, 1fr); gap: 0.16in 0.14in; }
+.card .wh { font-size: 14.5pt; }
+.card .cn { font-size: 17pt; }
+.card .lab { font-size: 10pt; }
+.card .lvt { font-size: 11pt; }
+.card.hc { width: 3.68in; height: 2.25in; border: 1.6pt solid #000; background: #fff; zoom: 1.15; flex: none; }
+.cover .cpanel { background: #17735C; width: 100%; padding: .22in .25in; display: flex; flex-direction: column; gap: .16in; border-radius: 6pt; }
+.cpanel .hcA { align-self: flex-start; }
+.cpanel .hcB { align-self: flex-end; }
+.kt td.ks { font-weight: 600; }
+.kt td.kcl { font-size: 9pt; }
+.tt td { height: 25pt; }
+.tt th { text-align: center; }
+
+.sq { width: 1000px; height: 1000px; position: relative; overflow: hidden; background: #fff; display: flex; flex-direction: column; align-items: center; }
+.sq .store { font-family: 'Oswald'; font-weight: 500; letter-spacing: .32em; text-transform: uppercase; font-size: 22px; margin-top: 34px; }
+.sq .hd { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; text-align: center; line-height: .95; }
+.sq .sub { font-family: 'Oswald'; font-weight: 300; text-align: center; }
+.sq .band { position: absolute; left: 0; right: 0; bottom: 0; background: #000; color: #fff; text-align: center; font-family: 'Oswald';
+            font-weight: 500; text-transform: uppercase; letter-spacing: .1em; font-size: 26px; padding: 16px 0 18px; }
+.sq .band em { font-style: normal; color: #7FD1B7; }
+.shot { background: #fff; border: 2px solid #000; box-shadow: 8px 8px 0 #000; position: relative; overflow: hidden; }
+.shot img { display: block; width: 100%; }
+.lbl { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 22px; text-align: center; margin-top: 16px; }
+.lbl span { font-weight: 300; text-transform: none; display: block; font-size: 18px; }
+.swm { position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%) rotate(-38deg); font-family: 'Oswald'; font-weight: 700;
+       color: rgba(0,0,0,.13); white-space: nowrap; letter-spacing: .06em; pointer-events: none; z-index: 5; }
+.rib { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; color: #fff; background: #17735C; letter-spacing: .05em; white-space: nowrap; text-align: center; }
+.rib.k { background: #000; }
+.panel { position: absolute; left: 0; right: 0; background: #17735C; }
+.sq .card { position: absolute; width: 3.68in; height: 2.25in; background: #fff; border: 2px solid #000; box-shadow: 6px 6px 0 #000; zoom: 1.2; }
+</style></head><body><div class="sq"><div class="store">Hudson Beat</div><div class="panel" style="top:78px;left:44px;right:44px;height:506px"></div><div style="position:absolute;left:56px;top:104px;transform:rotate(-1.5deg);transform-origin:center"><div class="card hc" style="position:relative" data-hero="A" data-game="1" data-hn="12"><div class="ch"><span class="cn">12</span><span class="lvt">Game 1</span></div><div class="lab">I have</div><svg class="ns" data-kind="card" data-id="HA-12" data-s="9.00" data-y0="44.10" data-x0="67.18" data-u="41.88" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 238.00 75.60" width="238.00pt" height="75.60pt" style="display:block"><line class="sl" x1="2" y1="44.10" x2="236.00" y2="44.10" stroke="#000" stroke-width="1.17"/><text class="clef" x="6.00" y="44.10" font-family="Bravura" font-size="36.00" fill="#000">&#xE069;</text><text class="tsd" x="27.85" y="32.85" font-family="Bravura" font-size="36.00" fill="#000">&#xE084;</text><text class="tsd" x="27.85" y="55.35" font-family="Bravura" font-size="36.00" fill="#000">&#xE084;</text><line class="bar" x1="228.88" y1="26.10" x2="228.88" y2="62.10" stroke="#000" stroke-width="1.26"/><rect class="fin" x="231.76" y="26.10" width="3.24" height="36.00" fill="#000"/><g class="ev"><text class="head" x="61.87" y="44.10" font-family="Bravura" font-size="36.00" fill="#000">&#xE0A4;</text><line class="stem" x1="71.91" y1="42.59" x2="71.91" y2="11.09" stroke="#000" stroke-width="1.17"/></g><g class="ev"><text class="head" x="78.62" y="44.10" font-family="Bravura" font-size="36.00" fill="#000">&#xE0A4;</text><line class="stem" x1="88.66" y1="42.59" x2="88.66" y2="11.09" stroke="#000" stroke-width="1.17"/></g><g class="ev"><text class="head" x="103.75" y="44.10" font-family="Bravura" font-size="36.00" fill="#000">&#xE0A4;</text><line class="stem" x1="113.78" y1="42.59" x2="113.78" y2="11.09" stroke="#000" stroke-width="1.17"/></g><g class="ev"><text class="head" x="145.63" y="44.10" font-family="Bravura" font-size="36.00" fill="#000">&#xE0A4;</text><line class="stem" x1="155.66" y1="42.59" x2="155.66" y2="11.09" stroke="#000" stroke-width="1.17"/></g><g class="ev"><text class="head" x="187.50" y="44.10" font-family="Bravura" font-size="36.00" fill="#000">&#xE0A4;</text><line class="stem" x1="197.54" y1="42.59" x2="197.54" y2="11.09" stroke="#000" stroke-width="1.17"/></g><g class="ev"><text class="head" x="204.25" y="44.10" font-family="Bravura" font-size="36.00" fill="#000">&#xE0A4;</text><line class="stem" x1="214.29" y1="42.59" x2="214.29" y2="11.09" stroke="#000" stroke-width="1.17"/></g><rect class="beam" data-lvl="1" x="71.32" y="11.09" width="17.92" height="4.50" fill="#000"/><rect class="beam" data-lvl="1" x="196.95" y="11.09" width="17.92" height="4.50" fill="#000"/></svg><div class="wh"><span class="w">Who has</span> <span class="tk">ta-a</span> <span class="tk">ta</span> <span class="tk">ti-ti</span>?</div></div><!--/hero--></div><div style="position:absolute;left:520px;top:310px;transform:rotate(1.5deg);transform-origin:center"><div class="card hc" style="position:relative" data-hero="B" data-game="1" data-hn="22"><div class="ch"><span class="cn">22</span><span class="lvt">Game 1</span></div><div class="lab">I have</div><svg class="ns" data-kind="card" data-id="HB-22" data-s="9.00" data-y0="44.10" data-x0="67.18" data-u="41.88" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 238.00 75.60" width="238.00pt" height="75.60pt" style="display:block"><line class="sl" x1="2" y1="44.10" x2="236.00" y2="44.10" stroke="#000" stroke-width="1.17"/><text class="clef" x="6.00" y="44.10" font-family="Bravura" font-size="36.00" fill="#000">&#xE069;</text><text class="tsd" x="27.85" y="32.85" font-family="Bravura" font-size="36.00" fill="#000">&#xE084;</text><text class="tsd" x="27.85" y="55.35" font-family="Bravura" font-size="36.00" fill="#000">&#xE084;</text><line class="bar" x1="228.88" y1="26.10" x2="228.88" y2="62.10" stroke="#000" stroke-width="1.26"/><rect class="fin" x="231.76" y="26.10" width="3.24" height="36.00" fill="#000"/><g class="ev"><text class="head" x="61.87" y="44.10" font-family="Bravura" font-size="36.00" fill="#000">&#xE0A3;</text><line class="stem" x1="71.91" y1="42.59" x2="71.91" y2="11.09" stroke="#000" stroke-width="1.17"/></g><g class="ev"><text class="head" x="145.63" y="44.10" font-family="Bravura" font-size="36.00" fill="#000">&#xE0A4;</text><line class="stem" x1="155.66" y1="42.59" x2="155.66" y2="11.09" stroke="#000" stroke-width="1.17"/></g><g class="ev"><text class="head" x="187.50" y="44.10" font-family="Bravura" font-size="36.00" fill="#000">&#xE0A4;</text><line class="stem" x1="197.54" y1="42.59" x2="197.54" y2="11.09" stroke="#000" stroke-width="1.17"/></g><g class="ev"><text class="head" x="204.25" y="44.10" font-family="Bravura" font-size="36.00" fill="#000">&#xE0A4;</text><line class="stem" x1="214.29" y1="42.59" x2="214.29" y2="11.09" stroke="#000" stroke-width="1.17"/></g><rect class="beam" data-lvl="1" x="196.95" y="11.09" width="17.92" height="4.50" fill="#000"/></svg><div class="wh"><span class="w">Who has</span> <span class="tk">ti-ti</span> <span class="tk">ta</span> <span class="tk">ta-a</span>?</div></div><!--/hero--></div><div style="position:absolute;top:608px;left:0;right:0;text-align:center"><div class="hd" style="font-size:50px">Rhythm</div><div class="hd" style="font-size:122px;margin-top:2px">I Have, Who Has</div><div class="sub" style="font-size:27px;margin-top:6px">Quarter, eighth and rest · plain edition</div></div><div style="position:absolute;top:858px;left:0;right:0;display:flex;justify-content:center;gap:26px"><div class="rib" style="font-size:27px;padding:6px 22px 7px">2 loop games · 24 cards each</div><div class="rib k" style="font-size:27px;padding:6px 22px 7px">Clap-and-say key</div></div><div class="band">Grades K–3 <em>·</em> 48 cards <em>·</em> 16 pages</div></div></body></html>

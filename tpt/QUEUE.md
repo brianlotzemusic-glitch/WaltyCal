@@ -128,7 +128,7 @@ Why (no numbers here, the repo is public): sub plans and the core Logic Pro unit
 - [ ] Spring Music Worksheets, No Prep: 20 pages on note names, rhythm, symbols and listening, answer keys (grades 2–5; $5; spring, list in March)
 - [ ] Music Memories End-of-Year Reflection Pack: student reflection pages, goal setting for next year, rubric, certificate-style award pages without art (grades 2–8; $3.50; May)
 - [ ] End-of-Year Music Review Game Show: 5 categories, 30 question cards, team score sheets, answer key (grades 3–6; $5; late May, list in April)
-- [ ] Rhythm I Have, Who Has: Quarter, Eighth and Rest, Plain Edition: two 24-card loop games, clap-and-say key (grades K–3; $3.50; evergreen)
+- [x] Rhythm I Have, Who Has: Quarter, Eighth and Rest, Plain Edition: two 24-card loop games, clap-and-say key (grades K–3; $3.50; evergreen)
 - [ ] Note Names I Have, Who Has, Treble Clef: two 24-card loop games, lines and spaces, key (grades 3–6; $3.50; evergreen)
 - [ ] Bass Clef I Have, Who Has: two 24-card loop games, note names on the staff, key (grades 4–8; $3.50; evergreen)
 - [ ] Music Symbols I Have, Who Has: 24-card loop games on dynamics, tempo terms and symbols, key (grades 3–6; $3.50; evergreen)
