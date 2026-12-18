@@ -87,7 +87,7 @@ Why (no numbers here, the repo is public): sub plans and the core Logic Pro unit
 - [x] Lunar New Year Pentatonic Composing: compose on the black-key pentatonic scale, 3 levels, sharing rubric (grades 3–6; $4; late January)
 - [ ] St. Patrick's Day Color by Note: rhythm, treble and bass clef, 3 levels, answer keys (grades 2–6; $4; March, list in February)
 - [ ] Music In Our Schools Month Bell-Ringers: 20 daily warm-ups about why music matters, composers and instruments (grades 3–8; $4.50; March, list in February)
-- [ ] Animal Color by Note: rhythm, treble and bass clef, 3 levels, safari and farm animal pictures, answer keys (grades 2–6; $4.50; evergreen)
+- [x] Animal Color by Note: rhythm, treble and bass clef, 3 levels, safari and farm animal pictures, answer keys (grades 2–6; $4.50; evergreen)
 - [ ] Space Color by Note: rhythm, treble and bass clef, 3 levels, planets, rocket and astronaut pictures, answer keys (grades 2–6; $4.50; evergreen)
 - [ ] Ocean Color by Note: rhythm, treble and bass clef, 3 levels, fish, whale, turtle and octopus pictures, answer keys (grades 2–6; $4.50; evergreen)
 - [ ] Sports Color by Note: rhythm, treble and bass clef, 3 levels, ball and trophy pictures, answer keys (grades 2–6; $4.50; evergreen)
