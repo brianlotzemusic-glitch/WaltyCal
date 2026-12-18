@@ -1,12 +1,24 @@
 {
-  "ran_at": "2026-12-17T22:45:41.486Z",
+  "ran_at": "2026-12-18T12:17:59.302Z",
   "published": [],
-  "failed": [],
+  "failed": [
+    {
+      "item": "150-animal-color-by-note",
+      "error": "not submitted: duplicate guard could not read My Products (page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.teacherspayteachers.com/My-Products?page=2); nothing is submitted while it is unknown"
+    },
+    {
+      "item": "151-space-color-by-note",
+      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.teacherspayteachers.com/My-Products Call log:   - navigating to \"https://www.teacherspayteachers.com/My-Products\", waiting until \"domcontentloaded\""
+    }
+  ],
   "needs_login": false,
   "paused": false,
-  "pending_before": [],
+  "pending_before": [
+    "150-animal-color-by-note",
+    "151-space-color-by-note"
+  ],
   "reupload": {
-    "ran_at": "2026-12-17T22:45:41.636Z",
+    "ran_at": "2026-12-18T12:20:21.119Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -23,5 +35,5 @@
     ],
     "unverified": []
   },
-  "ok": true
+  "ok": false
 }
