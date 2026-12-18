@@ -1,14 +1,12 @@
 {
-  "ran_at": "2026-12-18T19:23:10.869Z",
+  "ran_at": "2026-12-18T20:25:54.453Z",
   "published": [],
   "failed": [],
   "needs_login": false,
   "paused": false,
-  "pending_before": [
-    "152-rhythm-i-have-who-has"
-  ],
+  "pending_before": [],
   "reupload": {
-    "ran_at": "2026-12-18T20:00:43.739Z",
+    "ran_at": "2026-12-18T20:26:05.879Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -28,10 +26,12 @@
   "publish_unverified": [
     {
       "item": "152-rhythm-i-have-who-has",
-      "state": "no answer",
-      "note": "Submit clicked at 2026-12-18T19:30:55.721Z, no answer from TpT within 25 min; NOT submitting again: publish-unverified written, looked for at 70 min and 3 h on My Products and the store page Screenshot: tpt/_publish/152-rhythm-i-have-who-has-submit-unverified.png"
+      "submitted_at": "2026-12-18T19:30:55.721Z",
+      "state": "not-due",
+      "looks": 0
     }
   ],
+  "warning": "SANITY: 0 pending but release files without `uploaded` exist (152-rhythm-i-have-who-has); check the repo is current and tools/tpt.js is up to date on this machine",
   "duplicate_check": "200 product links read, 0 duplicate title(s)",
   "ok": false
 }
