@@ -1,12 +1,19 @@
 {
-  "ran_at": "2026-12-19T14:45:00.973Z",
+  "ran_at": "2026-12-19T20:16:39.501Z",
   "published": [],
-  "failed": [],
+  "failed": [
+    {
+      "item": "155-music-sub-plans-emergency-folder",
+      "error": "publish stopped at step \"upload thumb1 (cover.png)\" (nothing was submitted): not submitted: upload of cover.png (thumb1) shown by TpT but its key never filled within 6 min (screenshot tpt/_publish/155-music-sub-plans-emergency-folder-thumb1-timeout.png) Screenshot: tpt/_publish/155-music-sub-plans-emergency-folder-failed.png File inputs on the page: #ItemDigitalProduct name=- (hidden), #ItemDigita"
+    }
+  ],
   "needs_login": false,
   "paused": false,
-  "pending_before": [],
+  "pending_before": [
+    "155-music-sub-plans-emergency-folder"
+  ],
   "reupload": {
-    "ran_at": "2026-12-19T14:45:01.136Z",
+    "ran_at": "2026-12-19T20:43:47.069Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -23,5 +30,5 @@
     ],
     "unverified": []
   },
-  "ok": true
+  "ok": false
 }
