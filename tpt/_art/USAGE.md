@@ -64,3 +64,4 @@
 2026-12-18 | 151 | 02-saturn-lines.png (saturn, space-color-by-note cover picture; whole set of nine copied to art/space)
 2026-12-18 | 152 | cover hero = pair of the product's own cards, drawn in code (no library picture)
 2026-12-19 | 153 | 01-clownfish-lines.png (clownfish, ocean-color-by-note cover picture; whole set of nine copied to art/ocean)
+2026-12-19 | 154 | cover hero = three of the product's own task cards (a bar line card, a count card, a pick card), drawn in code (no library picture)
