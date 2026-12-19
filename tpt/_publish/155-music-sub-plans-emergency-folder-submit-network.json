@@ -1,0 +1,45 @@
+{
+  "at": "2026-12-19T23:12:29.774Z",
+  "outcome": "created",
+  "id": "18851027",
+  "ids": [
+    "18851027"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Music-Sub-Plans-K-5-Emergency-Folder-3-Plans-Seating-Chart-Routines-18851027",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+194.8s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next",
+    "+201.6s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+201.6s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+201.6s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+201.6s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+201.6s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+201.6s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+201.6s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+201.7s POST https://www.teacherspayteachers.com/cdn-cgi/challenge-platform/h/g/jsd/oneshot/17ee31ac63b7/0.048915882827957446:1797718293:HjGZBVFhTllSkIeHdsNivKJaQPYuqQg6aVchN1SnBXI/a6ca13f2cf2d0edf",
+    "+201.7s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+201.7s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+201.7s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+201.7s POST https://www.teacherspayteachers.com/graph/graphql"
+  ],
+  "blocked": [],
+  "network": [
+    "+194.5s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+194.7s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+201.0s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Music-Sub-Plans-K-5-Emergency-Folder-3-Plans-Seating-Chart-Routines-18851027",
+    "+201.6s <- GET 302 https://www.teacherspayteachers.com/cdn-cgi/challenge-platform/scripts/jsd/main.js -> /cdn-cgi/challenge-platform/h/g/scripts/jsd/17ee31ac63b7/main.js?ray=a6ca13f2cf2d0edf",
+    "+201.7s <- POST 200 https://www.teacherspayteachers.com/cdn-cgi/challenge-platform/h/g/jsd/oneshot/17ee31ac63b7/0.048915882827957446:1797718",
+    "+201.7s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+201.7s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+201.7s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+201.7s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+201.7s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+201.7s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+201.8s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+201.8s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+201.8s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+201.8s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+201.9s <- POST 200 https://www.teacherspayteachers.com/graph/graphql"
+  ]
+}

@@ -1,19 +1,19 @@
 {
-  "ran_at": "2026-12-19T20:16:39.501Z",
-  "published": [],
-  "failed": [
+  "ran_at": "2026-12-19T22:49:17.810Z",
+  "published": [
     {
       "item": "155-music-sub-plans-emergency-folder",
-      "error": "publish stopped at step \"upload thumb1 (cover.png)\" (nothing was submitted): not submitted: upload of cover.png (thumb1) shown by TpT but its key never filled within 6 min (screenshot tpt/_publish/155-music-sub-plans-emergency-folder-thumb1-timeout.png) Screenshot: tpt/_publish/155-music-sub-plans-emergency-folder-failed.png File inputs on the page: #ItemDigitalProduct name=- (hidden), #ItemDigita"
+      "url": "https://www.teacherspayteachers.com/Product/Music-Sub-Plans-K-5-Emergency-Folder-3-Plans-Seating-Chart-Routines-18851027"
     }
   ],
+  "failed": [],
   "needs_login": false,
   "paused": false,
   "pending_before": [
     "155-music-sub-plans-emergency-folder"
   ],
   "reupload": {
-    "ran_at": "2026-12-19T20:43:47.069Z",
+    "ran_at": "2026-12-19T23:27:56.677Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -30,5 +30,6 @@
     ],
     "unverified": []
   },
-  "ok": false
+  "duplicate_check": "200 product links read, 0 duplicate title(s)",
+  "ok": true
 }
