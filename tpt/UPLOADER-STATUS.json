@@ -1,24 +1,12 @@
 {
-  "ran_at": "2026-12-19T12:19:55.690Z",
-  "published": [
-    {
-      "item": "153-ocean-color-by-note",
-      "url": "https://www.teacherspayteachers.com/Product/Ocean-Color-By-Note-Rhythm-Treble-And-Bass-Clef-Music-Gr-2-6-18844373"
-    },
-    {
-      "item": "154-time-signature-task-cards",
-      "url": "https://www.teacherspayteachers.com/Product/Time-Signature-Task-Cards-40-Cards-Count-Beats-Add-Bar-Lines-Music-Gr-4-8-18844387"
-    }
-  ],
+  "ran_at": "2026-12-19T14:45:00.973Z",
+  "published": [],
   "failed": [],
   "needs_login": false,
   "paused": false,
-  "pending_before": [
-    "153-ocean-color-by-note",
-    "154-time-signature-task-cards"
-  ],
+  "pending_before": [],
   "reupload": {
-    "ran_at": "2026-12-19T12:46:36.002Z",
+    "ran_at": "2026-12-19T14:45:01.136Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -35,6 +23,5 @@
     ],
     "unverified": []
   },
-  "duplicate_check": "200 product links read, 0 duplicate title(s)",
   "ok": true
 }
