@@ -1,18 +1,24 @@
 {
-  "ran_at": "2026-12-19T03:15:27.130Z",
+  "ran_at": "2026-12-19T12:19:55.690Z",
   "published": [
     {
-      "item": "152-rhythm-i-have-who-has",
-      "url": "https://www.teacherspayteachers.com/Product/Rhythm-I-Have-Who-Has-Loop-Games-Quarter-Eighth-and-Rest-Music-Gr-K-3-18836355",
-      "note": "found after an unanswered Submit; not submitted again"
+      "item": "153-ocean-color-by-note",
+      "url": "https://www.teacherspayteachers.com/Product/Ocean-Color-By-Note-Rhythm-Treble-And-Bass-Clef-Music-Gr-2-6-18844373"
+    },
+    {
+      "item": "154-time-signature-task-cards",
+      "url": "https://www.teacherspayteachers.com/Product/Time-Signature-Task-Cards-40-Cards-Count-Beats-Add-Bar-Lines-Music-Gr-4-8-18844387"
     }
   ],
   "failed": [],
   "needs_login": false,
   "paused": false,
-  "pending_before": [],
+  "pending_before": [
+    "153-ocean-color-by-note",
+    "154-time-signature-task-cards"
+  ],
   "reupload": {
-    "ran_at": "2026-12-19T03:27:02.852Z",
+    "ran_at": "2026-12-19T12:46:36.002Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -29,6 +35,6 @@
     ],
     "unverified": []
   },
-  "publish_unverified": [],
+  "duplicate_check": "200 product links read, 0 duplicate title(s)",
   "ok": true
 }

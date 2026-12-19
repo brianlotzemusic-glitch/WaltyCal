@@ -1,0 +1,27 @@
+{
+  "at": "2026-12-19T12:46:20.488Z",
+  "outcome": "created",
+  "id": "18844387",
+  "ids": [
+    "18844387"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Time-Signature-Task-Cards-40-Cards-Count-Beats-Add-Bar-Lines-Music-Gr-4-8-18844387",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+15.5s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.5s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.7s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+15.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+20.9s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Time-Signature-Task-Cards-40-Cards-Count-Beats-Add-Bar-Lines-Music-Gr-4-8-18844387"
+  ]
+}

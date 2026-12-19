@@ -1,0 +1,41 @@
+{
+  "at": "2026-12-19T12:44:41.166Z",
+  "outcome": "created",
+  "id": "18844373",
+  "ids": [
+    "18844373"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Ocean-Color-By-Note-Rhythm-Treble-And-Bass-Clef-Music-Gr-2-6-18844373",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+8.4s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next",
+    "+16.1s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+16.1s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+16.1s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+16.1s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+16.1s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+16.1s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+16.1s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+16.1s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+16.1s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+16.1s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+16.1s POST https://www.teacherspayteachers.com/graph/graphql"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.2s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+7.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+8.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+14.7s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Ocean-Color-by-Note-Rhythm-Treble-and-Bass-Clef-Music-Gr-2-6-18844373",
+    "+16.2s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+16.2s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+16.2s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql"
+  ]
+}
