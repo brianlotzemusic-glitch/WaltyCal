@@ -90,7 +90,7 @@ Why (no numbers here, the repo is public): sub plans and the core Logic Pro unit
 - [x] Animal Color by Note: rhythm, treble and bass clef, 3 levels, safari and farm animal pictures, answer keys (grades 2–6; $4.50; evergreen)
 - [x] Space Color by Note: rhythm, treble and bass clef, 3 levels, planets, rocket and astronaut pictures, answer keys (grades 2–6; $4.50; evergreen)
 - [x] Ocean Color by Note: rhythm, treble and bass clef, 3 levels, fish, whale, turtle and octopus pictures, answer keys (grades 2–6; $4.50; evergreen)
-- [ ] Sports Color by Note: rhythm, treble and bass clef, 3 levels, ball and trophy pictures, answer keys (grades 2–6; $4.50; evergreen)
+- [x] Sports Color by Note: rhythm, treble and bass clef, 3 levels, ball and trophy pictures, answer keys (grades 2–6; $4.50; evergreen)
 - [ ] Food Color by Note: rhythm, treble and bass clef, 3 levels, pizza, ice cream and fruit pictures, answer keys (grades 2–6; $4.50; evergreen)
 - [ ] Transportation Color by Note: rhythm, treble and bass clef, 3 levels, trains, planes, boats and cars, answer keys (grades 2–6; $4.50; evergreen)
 - [ ] Dinosaur Color by Note: rhythm, treble and bass clef, 3 levels, dinosaur pictures, answer keys (grades K–4; $4.50; evergreen)

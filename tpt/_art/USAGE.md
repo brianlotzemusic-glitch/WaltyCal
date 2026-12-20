@@ -66,3 +66,4 @@
 2026-12-19 | 153 | 01-clownfish-lines.png (clownfish, ocean-color-by-note cover picture; whole set of nine copied to art/ocean)
 2026-12-19 | 154 | cover hero = three of the product's own task cards (a bar line card, a count card, a pick card), drawn in code (no library picture)
 2026-12-19 | 155 | cover hero = two of the product's own pages (seating chart + plan script), drawn in code (no library picture)
+2026-12-20 | 156 | 06-trophy-lines.png (trophy, sports-color-by-note cover picture; whole set of nine copied to art/sports)
