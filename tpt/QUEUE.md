@@ -118,7 +118,7 @@ Why (no numbers here, the repo is public): sub plans and the core Logic Pro unit
 - [ ] Rhythm I Have, Who Has: Animal Edition: two 24-card loop games, quarter, eighth and rest rhythms, animal art (grades K–3; $3.50; evergreen)
 - [x] Music Sub Plans for the Non-Music Sub, Grades 1–2: 5 no-prep lessons, listening and rhythm worksheets, keys, no instruments needed (grades 1–2; $6.50; evergreen)
 - [x] Music Sub Plans, Grades K–5, Emergency Folder: 3 flexible plans, seating-chart and routines pages, sub notes, exit tickets, keys (grades K–5; $6; evergreen)
-- [ ] Music Sub Plans for Middle School, Rhythm and Notation Edition: 5 no-tech days of reading and writing rhythms, keys (grades 6–8; $7; evergreen)
+- [x] Music Sub Plans for Middle School, Rhythm and Notation Edition: 5 no-tech days of reading and writing rhythms, keys (grades 6–8; $7; evergreen)
 - [ ] Music Sub Plans, Band Rehearsal Day Packets: 6 written rehearsal-day packets (theory, listening, goal setting, practice reflection), keys (grades 6–12; $6.50; evergreen)
 - [ ] Geometric Mandala Color by Note: rhythm, treble and bass clef, 3 levels, circles, triangles and diamond patterns, answer keys (grades 3–8; $4.50; evergreen)
 - [ ] Patchwork Quilt Color by Note: rhythm and note names, 3 levels, squares and triangles quilt blocks, answer keys (grades 2–6; $4.50; evergreen)
