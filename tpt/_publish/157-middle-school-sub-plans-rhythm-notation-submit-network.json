@@ -1,0 +1,48 @@
+{
+  "at": "2026-12-20T14:47:29.277Z",
+  "outcome": "created",
+  "id": "18871857",
+  "ids": [
+    "18871857"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Middle-School-Music-Sub-Plans-Rhythm-And-Notation-5-No-Tech-Days-Gr-6-8-18871857",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+7.1s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next",
+    "+11.8s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+11.8s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+11.8s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+11.8s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+11.8s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+11.8s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+11.8s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+11.8s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+11.8s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+11.9s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+11.9s POST https://www.teacherspayteachers.com/graph/graphql"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.2s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+7.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+11.3s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Middle-School-Music-Sub-Plans-Rhythm-and-Notation-5-No-Tech-Days-Gr-6-8-18871857",
+    "+11.9s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+12.0s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+12.0s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+12.0s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+12.0s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+12.0s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+12.0s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+12.0s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+12.0s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+12.0s <- POST 200 https://www.teacherspayteachers.com/graph/graphql"
+  ]
+}

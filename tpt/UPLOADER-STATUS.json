@@ -1,16 +1,16 @@
 {
-  "ran_at": "2026-12-20T12:41:31.065Z",
-  "published": [],
-  "failed": [
+  "ran_at": "2026-12-20T14:45:05.364Z",
+  "published": [
     {
       "item": "156-sports-color-by-note",
-      "error": "publish stopped at step \"open the listing form\" (nothing was submitted): page.goto: Timeout 90000ms exceeded. Screenshot: tpt/_publish/156-sports-color-by-note-failed.png File inputs on the page: #ItemDigitalProduct name=- (hidden), #ItemDigitalPreview name=- (hidden), #UploadVideopreview name=- (hidden), #ItemDigitalThumb1 name=- (hidden), #ItemDigitalThumb2 name=- (hidden), #ItemDigitalThumb3 na"
+      "url": "https://www.teacherspayteachers.com/Product/Sports-Color-By-Note-Rhythm-Treble-And-Bass-Clef-Music-Gr-2-6-18871830"
     },
     {
       "item": "157-middle-school-sub-plans-rhythm-notation",
-      "error": "publish stopped at step \"open the listing form\" (nothing was submitted): page.goto: Navigation to \"https://www.teacherspayteachers.com/My-Products/New/Digital-Next\" is interrupted by another navigation to \"about:blank\" Screenshot: tpt/_publish/157-middle-school-sub-plans-rhythm-notation-failed.png File inputs on the page: #ItemDigitalProduct name=- (hidden), #ItemDigitalPreview name=- (hidden), #U"
+      "url": "https://www.teacherspayteachers.com/Product/Middle-School-Music-Sub-Plans-Rhythm-And-Notation-5-No-Tech-Days-Gr-6-8-18871857"
     }
   ],
+  "failed": [],
   "needs_login": false,
   "paused": false,
   "pending_before": [
@@ -18,7 +18,7 @@
     "157-middle-school-sub-plans-rhythm-notation"
   ],
   "reupload": {
-    "ran_at": "2026-12-20T13:21:05.940Z",
+    "ran_at": "2026-12-20T14:47:44.697Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -35,5 +35,6 @@
     ],
     "unverified": []
   },
-  "ok": false
+  "duplicate_check": "200 product links read, 0 duplicate title(s)",
+  "ok": true
 }

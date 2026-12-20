@@ -1,0 +1,27 @@
+{
+  "at": "2026-12-20T14:46:18.945Z",
+  "outcome": "created",
+  "id": "18871830",
+  "ids": [
+    "18871830"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Sports-Color-By-Note-Rhythm-Treble-And-Bass-Clef-Music-Gr-2-6-18871830",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+7.3s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.3s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+7.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+11.5s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Sports-Color-by-Note-Rhythm-Treble-and-Bass-Clef-Music-Gr-2-6-18871830"
+  ]
+}
