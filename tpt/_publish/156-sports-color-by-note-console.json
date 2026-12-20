@@ -1,0 +1,28 @@
+{
+  "at": "2026-12-20T13:06:03.547Z",
+  "why": "page.goto: Timeout 90000ms exceeded.",
+  "step": "open the listing form",
+  "console": [
+    "+0.7s warning: %cairgap.js%c Privileged API authorization checks disabled font-size:larger;font-weight:bold;border-radius:0.25em;padding:0.08em 0.25em;;color:amber;background-color:#6e3e00 ",
+    "+0.8s error: Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "+1.7s error: Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "+3.6s warning: %cairgap.js%c Privileged API authorization checks disabled font-size:larger;font-weight:bold;border-radius:0.25em;padding:0.08em 0.25em;;color:amber;background-color:#6e3e00 ",
+    "+3.7s error: Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "+3.9s error: Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "+7.5s warning: %cairgap.js%c Privileged API authorization checks disabled font-size:larger;font-weight:bold;border-radius:0.25em;padding:0.08em 0.25em;;color:amber;background-color:#6e3e00 ",
+    "+7.5s error: Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "+7.6s error: Failed to load resource: net::ERR_CONNECTION_REFUSED"
+  ],
+  "failed_requests": [
+    "+0.8s GET https://www.googletagmanager.com/gtm.js net::ERR_CONNECTION_REFUSED",
+    "+1.7s GET https://cdn.siftscience.com/s.js: net::ERR_CONNECTION_REFUSED",
+    "+3.3s POST https://www.google.com/recaptcha/enterprise/clr net::ERR_ABORTED",
+    "+3.7s GET https://www.googletagmanager.com/gtm.js net::ERR_CONNECTION_REFUSED",
+    "+3.9s GET https://cdn.siftscience.com/s.js: net::ERR_CONNECTION_REFUSED",
+    "+4.7s POST https://www.google.com/recaptcha/enterprise/clr net::ERR_ABORTED",
+    "+7.5s GET https://www.googletagmanager.com/gtm.js net::ERR_CONNECTION_REFUSED",
+    "+7.6s GET https://cdn.siftscience.com/s.js: net::ERR_CONNECTION_REFUSED",
+    "+165.5s POST https://www.google.com/recaptcha/enterprise/clr net::ERR_ABORTED",
+    "+531.2s GET https://www.teacherspayteachers.com/My-Products/New/Digital-Next: net::ERR_ABORTED"
+  ]
+}

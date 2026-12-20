@@ -1,0 +1,6 @@
+{
+  "at": "2026-12-20T13:17:57.708Z",
+  "release_sha256": "39641c473d1d161a058d3c57ba8ffd2d95213c7de05737a42eedb001f042f954",
+  "count": 1,
+  "error": "publish stopped at step \"open the listing form\" (nothing was submitted): page.goto: Navigation to \"https://www.teacherspayteachers.com/My-Products/New/Digital-Next\" is interrupted by another navigation to \"about:blank\" Screenshot: tpt/_publish/157-middle-school-sub-plans-rhythm-notation-failed.png File inputs on the page: #ItemDigitalProduct name=- (hidden), #ItemDigitalPreview name=- (hidden), #U"
+}

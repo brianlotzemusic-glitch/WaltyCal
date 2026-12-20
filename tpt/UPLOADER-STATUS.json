@@ -1,12 +1,24 @@
 {
-  "ran_at": "2026-12-20T01:30:22.975Z",
+  "ran_at": "2026-12-20T12:41:31.065Z",
   "published": [],
-  "failed": [],
+  "failed": [
+    {
+      "item": "156-sports-color-by-note",
+      "error": "publish stopped at step \"open the listing form\" (nothing was submitted): page.goto: Timeout 90000ms exceeded. Screenshot: tpt/_publish/156-sports-color-by-note-failed.png File inputs on the page: #ItemDigitalProduct name=- (hidden), #ItemDigitalPreview name=- (hidden), #UploadVideopreview name=- (hidden), #ItemDigitalThumb1 name=- (hidden), #ItemDigitalThumb2 name=- (hidden), #ItemDigitalThumb3 na"
+    },
+    {
+      "item": "157-middle-school-sub-plans-rhythm-notation",
+      "error": "publish stopped at step \"open the listing form\" (nothing was submitted): page.goto: Navigation to \"https://www.teacherspayteachers.com/My-Products/New/Digital-Next\" is interrupted by another navigation to \"about:blank\" Screenshot: tpt/_publish/157-middle-school-sub-plans-rhythm-notation-failed.png File inputs on the page: #ItemDigitalProduct name=- (hidden), #ItemDigitalPreview name=- (hidden), #U"
+    }
+  ],
   "needs_login": false,
   "paused": false,
-  "pending_before": [],
+  "pending_before": [
+    "156-sports-color-by-note",
+    "157-middle-school-sub-plans-rhythm-notation"
+  ],
   "reupload": {
-    "ran_at": "2026-12-20T01:30:23.135Z",
+    "ran_at": "2026-12-20T13:21:05.940Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -23,5 +35,5 @@
     ],
     "unverified": []
   },
-  "ok": true
+  "ok": false
 }

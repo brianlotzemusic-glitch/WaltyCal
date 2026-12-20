@@ -1,0 +1,6 @@
+{
+  "at": "2026-12-20T13:06:03.887Z",
+  "release_sha256": "39641c473d1d161a058d3c57ba8ffd2d95213c7de05737a42eedb001f042f954",
+  "count": 1,
+  "error": "publish stopped at step \"open the listing form\" (nothing was submitted): page.goto: Timeout 90000ms exceeded. Screenshot: tpt/_publish/156-sports-color-by-note-failed.png File inputs on the page: #ItemDigitalProduct name=- (hidden), #ItemDigitalPreview name=- (hidden), #UploadVideopreview name=- (hidden), #ItemDigitalThumb1 name=- (hidden), #ItemDigitalThumb2 name=- (hidden), #ItemDigitalThumb3 na"
+}
