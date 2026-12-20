@@ -1,19 +1,12 @@
 {
-  "ran_at": "2026-12-19T22:49:17.810Z",
-  "published": [
-    {
-      "item": "155-music-sub-plans-emergency-folder",
-      "url": "https://www.teacherspayteachers.com/Product/Music-Sub-Plans-K-5-Emergency-Folder-3-Plans-Seating-Chart-Routines-18851027"
-    }
-  ],
+  "ran_at": "2026-12-20T01:30:22.975Z",
+  "published": [],
   "failed": [],
   "needs_login": false,
   "paused": false,
-  "pending_before": [
-    "155-music-sub-plans-emergency-folder"
-  ],
+  "pending_before": [],
   "reupload": {
-    "ran_at": "2026-12-19T23:27:56.677Z",
+    "ran_at": "2026-12-20T01:30:23.135Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -30,6 +23,5 @@
     ],
     "unverified": []
   },
-  "duplicate_check": "200 product links read, 0 duplicate title(s)",
   "ok": true
 }
