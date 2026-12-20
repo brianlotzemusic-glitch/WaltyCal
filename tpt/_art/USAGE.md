@@ -68,3 +68,4 @@
 2026-12-19 | 155 | cover hero = two of the product's own pages (seating chart + plan script), drawn in code (no library picture)
 2026-12-20 | 156 | 06-trophy-lines.png (trophy, sports-color-by-note cover picture; whole set of nine copied to art/sports)
 2026-12-20 | 157 | cover hero = a large excerpt of the product's own Day 1 Sheet A (three rhythm lines with counts and chant words), drawn in code (no library picture)
+2026-12-20 | 158 | cover hero = Petal Flower mandala, drawn in code (no library picture)
