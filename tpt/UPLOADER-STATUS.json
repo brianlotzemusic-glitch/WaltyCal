@@ -1,24 +1,12 @@
 {
-  "ran_at": "2026-12-20T14:45:05.364Z",
-  "published": [
-    {
-      "item": "156-sports-color-by-note",
-      "url": "https://www.teacherspayteachers.com/Product/Sports-Color-By-Note-Rhythm-Treble-And-Bass-Clef-Music-Gr-2-6-18871830"
-    },
-    {
-      "item": "157-middle-school-sub-plans-rhythm-notation",
-      "url": "https://www.teacherspayteachers.com/Product/Middle-School-Music-Sub-Plans-Rhythm-And-Notation-5-No-Tech-Days-Gr-6-8-18871857"
-    }
-  ],
+  "ran_at": "2026-12-20T17:15:05.417Z",
+  "published": [],
   "failed": [],
   "needs_login": false,
   "paused": false,
-  "pending_before": [
-    "156-sports-color-by-note",
-    "157-middle-school-sub-plans-rhythm-notation"
-  ],
+  "pending_before": [],
   "reupload": {
-    "ran_at": "2026-12-20T14:47:44.697Z",
+    "ran_at": "2026-12-20T17:15:05.565Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -35,6 +23,5 @@
     ],
     "unverified": []
   },
-  "duplicate_check": "200 product links read, 0 duplicate title(s)",
   "ok": true
 }
