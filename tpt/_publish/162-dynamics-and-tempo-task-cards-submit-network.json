@@ -1,0 +1,27 @@
+{
+  "at": "2026-12-21T22:55:35.682Z",
+  "outcome": "created",
+  "id": "18908573",
+  "ids": [
+    "18908573"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Dynamics-And-Tempo-Task-Cards-40-Cards-Symbols-Italian-Terms-Music-Gr-3-7-18908573",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+7.7s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.2s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.8s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.8s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.7s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+7.7s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+19.0s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Dynamics-and-Tempo-Task-Cards-40-Cards-Symbols-Italian-Terms-Music-Gr-3-7-18908573"
+  ]
+}
