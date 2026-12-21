@@ -1,3 +1,0 @@
-CONCEPT: a blank film clapperboard (striped clapper bar) beside a pair of headphones, a clear gap between them. For Monday 21 Dec's weekly project, "Film Scoring in BandLab" (QUEUE: Free music software projects).
-Model gpt_image_2_5, 1:1, medium, 2k, transparent. 6 images (3.0 credit x 0.75 = 4.5 credits).
-Round 1 (3 images): all three had the headphones touching or overlapping the clapperboard, rejected (crowded rule). Round 2 (3 images, "clear gap"): all clean; picked variant 2 (blue stripes on the clapper, white headphone cups with blue bands). Variants 0 and 1 were usable too (0 has black stripes).

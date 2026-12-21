@@ -188,7 +188,7 @@ PAUSED (owner, 12 Dec 2026): build NO more holiday Logic kits; they have not sol
 Ports of the core units that sell, for software schools can use for free. Name the software only as a compatibility word (no logos, no screenshots of the app, no claim of endorsement); every step must be a real, current feature of that app: check its help pages and write the sources in QA.md, as with Logic kits. Same structure as the DMP units (teacher plan, student steps, rubric, reflection, reference page, intro deck).
 - [x] Beat From Nothing in BandLab: drum programming unit, port of 008 (grades 7–12; $8; evergreen)
 - [x] Song Structure in BandLab: pop song form unit, port of 010 (grades 7–12; $8; evergreen)
-- [ ] Film Scoring in BandLab: music for visual media project, port of 017 (grades 8–12; $8; evergreen)
+- [x] Film Scoring in BandLab: music for visual media project, port of 017 (grades 8–12; $8; evergreen)
 - [ ] Royalty Free Music in BandLab: compose to a creative brief, port of 025 (grades 8–12; $8; evergreen)
 - [ ] Sample Flipping in BandLab: sampler project, port of 015 (grades 9–12; $8; evergreen)
 - [ ] Chrome Music Lab Song Maker Composing Projects: 6 short composing tasks (pentatonic, rhythm, ostinato, ABA form, chords, film cue), student steps, rubric, reflection; works on Chromebooks (grades 3–8; $5; evergreen)

@@ -71,3 +71,4 @@
 2026-12-20 | 158 | cover hero = Petal Flower mandala, drawn in code (no library picture)
 2026-12-21 | 159 | 02-ice-cream-lines.png (ice cream cone, food-color-by-note cover picture; whole set of nine copied to art/food)
 2026-12-21 | 160 | cover hero = three consecutive cards of the product's own Game 1 loop (olive accent block), drawn in code (no library picture)
+2026-12-21 | 161 | hero.png (film-scoring-in-bandlab)

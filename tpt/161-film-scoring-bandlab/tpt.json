@@ -1,0 +1,41 @@
+{
+  "price": "8.00",
+  "license_price": "8.00",
+  "tax_code": "Other Digital Goods - No Physical Media",
+  "grades": [
+    "9th-grade",
+    "10th-grade",
+    "11th-grade",
+    "12th-grade"
+  ],
+  "subjects": [
+    "Music",
+    "Music Composition",
+    "Computer Science - Technology"
+  ],
+  "tags": [
+    "Project-based Learning",
+    "Projects",
+    "Unit Plans",
+    "Career and Technical Education",
+    "Activities",
+    "Printables"
+  ],
+  "formats": [
+    "PDF"
+  ],
+  "pages": 40,
+  "zip_contents": [
+    "film-scoring-bandlab-project.pdf",
+    "film-scoring-bandlab-project-intro-deck.pptx",
+    "film-scoring-bandlab-project-intro-deck.pdf"
+  ],
+  "files": {
+    "product": "film-scoring-bandlab-project.zip",
+    "preview": "film-scoring-bandlab-project-PREVIEW.pdf",
+    "thumb1": "cover.png",
+    "thumb2": "preview-1.png",
+    "thumb3": "preview-2.png",
+    "thumb4": "preview-3.png"
+  }
+}
