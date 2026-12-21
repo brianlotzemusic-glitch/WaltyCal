@@ -1,24 +1,12 @@
 {
-  "ran_at": "2026-12-21T13:35:51.530Z",
-  "published": [
-    {
-      "item": "159-food-color-by-note",
-      "url": "https://www.teacherspayteachers.com/Product/Food-Color-By-Note-Rhythm-Treble-And-Bass-Clef-Music-Gr-2-6-18901715"
-    },
-    {
-      "item": "160-note-names-i-have-who-has-treble",
-      "url": "https://www.teacherspayteachers.com/Product/Note-Names-I-Have-Who-Has-Treble-Clef-Lines-And-Spaces-Music-Gr-3-6-18901774"
-    }
-  ],
+  "ran_at": "2026-12-21T17:15:56.192Z",
+  "published": [],
   "failed": [],
   "needs_login": false,
   "paused": false,
-  "pending_before": [
-    "159-food-color-by-note",
-    "160-note-names-i-have-who-has-treble"
-  ],
+  "pending_before": [],
   "reupload": {
-    "ran_at": "2026-12-21T13:50:52.936Z",
+    "ran_at": "2026-12-21T17:15:56.355Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -35,6 +23,5 @@
     ],
     "unverified": []
   },
-  "duplicate_check": "200 product links read, 0 duplicate title(s)",
   "ok": true
 }
