@@ -1,12 +1,19 @@
 {
-  "ran_at": "2026-12-20T17:15:05.417Z",
-  "published": [],
+  "ran_at": "2026-12-21T00:02:11.997Z",
+  "published": [
+    {
+      "item": "158-geometric-mandala-color-by-note",
+      "url": "https://www.teacherspayteachers.com/Product/Geometric-Mandala-Color-By-Note-Rhythm-Treble-And-Bass-Clef-Music-Gr-3-8-18887031"
+    }
+  ],
   "failed": [],
   "needs_login": false,
   "paused": false,
-  "pending_before": [],
+  "pending_before": [
+    "158-geometric-mandala-color-by-note"
+  ],
   "reupload": {
-    "ran_at": "2026-12-20T17:15:05.565Z",
+    "ran_at": "2026-12-21T00:03:42.733Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -23,5 +30,6 @@
     ],
     "unverified": []
   },
+  "duplicate_check": "200 product links read, 0 duplicate title(s)",
   "ok": true
 }
