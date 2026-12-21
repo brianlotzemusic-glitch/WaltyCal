@@ -1,0 +1,134 @@
+<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:'Oswald';font-weight:300;font-style:normal;src:url('../../fonts/oswald-latin-300-normal.woff2') format('woff2');}@font-face{font-family:'Oswald';font-weight:500;font-style:normal;src:url('../../fonts/oswald-latin-500-normal.woff2') format('woff2');}@font-face{font-family:'Oswald';font-weight:700;font-style:normal;src:url('../../fonts/oswald-latin-700-normal.woff2') format('woff2');}@font-face{font-family:'Source Sans 3';font-weight:400;font-style:normal;src:url('../../fonts/source-sans-3-latin-400-normal.woff2') format('woff2');}@font-face{font-family:'Source Sans 3';font-weight:400;font-style:italic;src:url('../../fonts/source-sans-3-latin-400-italic.woff2') format('woff2');}@font-face{font-family:'Source Sans 3';font-weight:600;font-style:normal;src:url('../../fonts/source-sans-3-latin-600-normal.woff2') format('woff2');}@font-face{font-family:'Source Sans 3';font-weight:700;font-style:normal;src:url('../../fonts/source-sans-3-latin-700-normal.woff2') format('woff2');}@font-face{font-family:'Bravura';font-weight:400;font-style:normal;src:url('../../fonts/bravura.woff2') format('woff2');}html,body{margin:0;background:#fff;font-family:"Source Sans 3",sans-serif}
+@page { size: 8.5in 11in; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #fff; color: #000; }
+body { font-family: 'Source Sans 3', sans-serif; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.page { width: 8.5in; height: 11in; position: relative; overflow: hidden; page-break-after: always; break-after: page;
+        padding: 0.42in 0.5in 0.38in; display: flex; flex-direction: column; }
+.page:last-child { page-break-after: auto; break-after: auto; }
+.top { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2.2pt solid #000; padding-bottom: 6pt; }
+.h { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; letter-spacing: .01em; line-height: 1; }
+.top .t { font-size: 25pt; }
+.top .t small { display: block; font-family: 'Oswald'; font-weight: 300; text-transform: none; font-size: 12pt; letter-spacing: 0; margin-top: 4pt; }
+.tag { text-align: right; }
+.tag .lv { display: inline-block; background: #000; color: #fff; font-family: 'Oswald'; font-weight: 700; font-size: 15pt; padding: 3pt 9pt 4pt; border-radius: 4pt; letter-spacing: .04em; }
+.tag .lv.ak { background: #A8141F; }
+.tag .ln { font-family: 'Oswald'; font-weight: 300; font-size: 11pt; margin-top: 3pt; }
+.name { display: flex; gap: 18pt; font-size: 12pt; margin: 9pt 0 5pt; align-items: flex-end; }
+.name span { flex: 1; border-bottom: 1pt solid #000; height: 15pt; }
+.name span.d { flex: 0 0 1.6in; }
+.main { flex: 1; display: flex; flex-direction: column; min-height: 0; }
+.foot { display: flex; justify-content: space-between; font-size: 8.5pt; color: #333; border-top: .8pt solid #000; padding-top: 3pt; margin-top: 6pt; }
+.wm { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%) rotate(-38deg); font-family: 'Oswald'; font-weight: 700;
+      font-size: 150pt; color: rgba(0,0,0,.13); letter-spacing: .06em; white-space: nowrap; pointer-events: none; z-index: 9; }
+.doc h1 { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 30pt; margin: 0 0 4pt; line-height: 1; }
+.doc h2 { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 13.5pt; margin: 10pt 0 4pt; letter-spacing: .02em; }
+.doc p, .doc li { font-size: 10.6pt; line-height: 1.32; margin: 0 0 4pt; }
+.doc ul, .doc ol { margin: 0 0 4pt; padding-left: 15pt; }
+.doc .rule { border-bottom: 2.2pt solid #000; margin-bottom: 6pt; padding-bottom: 6pt; }
+.doc table { border-collapse: collapse; width: 100%; font-size: 10pt; margin: 2pt 0 4pt; }
+.doc td, .doc th { border: 1pt solid #000; padding: 2.4pt 5pt; text-align: left; vertical-align: middle; }
+.doc th { font-family: 'Oswald'; font-weight: 500; text-transform: uppercase; font-size: 9.5pt; background: #000; color: #fff; letter-spacing: .04em; }
+.cols { display: flex; gap: 22pt; }
+.cols > div { flex: 1; min-width: 0; }
+.small { font-size: 9pt !important; color: #333; }
+.box { border: 1.4pt solid #000; border-radius: 8pt; padding: 8pt 11pt; margin-bottom: 8pt; }
+.box h2 { margin-top: 0 !important; }
+.steps { display: flex; flex-direction: column; gap: 7pt; margin-top: 4pt; }
+.step { display: flex; gap: 11pt; align-items: flex-start; border: 1.4pt solid #000; border-radius: 8pt; padding: 6pt 11pt; }
+.step .num { flex: 0 0 26pt; height: 26pt; border-radius: 50%; background: #A8141F; color: #fff; font-family: 'Oswald'; font-weight: 700; font-size: 15pt; text-align: center; line-height: 27pt; }
+.step p { margin: 0 !important; font-size: 10.4pt; line-height: 1.3; }
+.step b.t { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; letter-spacing: .02em; font-size: 12pt; display: block; margin-bottom: 1pt; }
+/* cards */
+.cg { flex: 1; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(5, 1fr); margin-top: 8pt; border-top: .9pt dashed #444; border-left: .9pt dashed #444; min-height: 0; }
+.card { border-right: .9pt dashed #444; border-bottom: .9pt dashed #444; padding: 5pt 9pt 6pt; position: relative; display: flex; flex-direction: column; min-height: 0; overflow: hidden; }
+.card .row { display: flex; justify-content: space-between; align-items: center; }
+.cn { display: inline-block; background: #000; color: #fff; font-family: 'Oswald'; font-weight: 700; font-size: 13pt; padding: 1pt 8pt 2pt; border-radius: 4pt; letter-spacing: .03em; }
+.bd { font-family: 'Oswald'; font-weight: 500; font-size: 9pt; letter-spacing: .14em; color: #A8141F; text-transform: uppercase; }
+.stage { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 0; gap: 8pt; }
+.stage .term { font-family: 'Oswald'; font-weight: 700; font-size: 19pt; text-transform: uppercase; letter-spacing: .04em; line-height: 1; }
+.stage .term.sm { font-size: 16pt; }
+.stage .mean { font-size: 14pt; font-style: italic; font-weight: 400; line-height: 1.1; }
+.stage .itm { border: 1.3pt solid #000; border-radius: 7pt; padding: 1pt 6pt 2pt 3pt; display: inline-flex; align-items: center; gap: 4pt; font-weight: 600; font-size: 10pt; line-height: 1.1; white-space: nowrap; }
+.stage .qbig { font-weight: 700; font-size: 13pt; text-align: center; line-height: 1.1; }
+.stage .qbig i { font-family: 'Oswald'; font-style: normal; font-weight: 500; letter-spacing: .08em; color: #A8141F; }
+.ask { text-align: center; font-size: 9.6pt; font-weight: 600; line-height: 1.15; margin: 1pt 0 3pt; }
+.chs { display: flex; gap: 4pt; }
+.chp { flex: 1 1 0; min-width: 0; display: flex; align-items: center; gap: 3pt; border: 1.3pt solid #000; border-radius: 9pt; padding: 1.5pt 4pt 1.5pt 2.5pt; font-size: 8.8pt; font-weight: 600; line-height: 1.08; min-height: 22pt; }
+.chp b, .itm b { flex: 0 0 auto; font-family: 'Oswald'; font-weight: 700; font-size: 10.5pt; color: #A8141F; }
+.chp > span, .chp > svg { margin: 0 auto; text-align: center; }
+.chp.two { flex: 1 1 0; justify-content: flex-start; }
+/* record sheets */
+.rg { flex: 1; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(10, 1fr); column-gap: 18pt; row-gap: 7pt; margin-top: 8pt; min-height: 0; }
+.rg.one { grid-template-columns: 1fr; }
+.rr { border: 1.4pt solid #000; border-radius: 8pt; display: flex; align-items: center; gap: 9pt; padding: 0 10pt; min-height: 0; }
+.rr .cn { flex: 0 0 auto; font-size: 15pt; padding: 1pt 9pt 2pt; }
+.rr .ab { display: flex; gap: 8pt; flex: 0 0 auto; }
+.rr .ab span { width: 34pt; height: 34pt; border: 1.4pt solid #000; border-radius: 6pt; }
+.rr .hint { font-size: 8.5pt; color: #444; margin-left: auto; text-align: right; line-height: 1.2; }
+.rr .work { margin-left: 8pt; flex: 1; font-size: 9pt; color: #444; display: flex; align-items: flex-end; gap: 5pt; height: 22pt; }
+.rr .work i { flex: 1; border-bottom: 1pt solid #888; height: 12pt; }
+.score { display: flex; gap: 22pt; font-family: 'Oswald'; font-weight: 500; font-size: 12pt; margin: 8pt 0 0; letter-spacing: .04em; text-transform: uppercase; align-items: flex-end; }
+.score span.ln { flex: 0 0 .7in; border-bottom: 1pt solid #000; height: 14pt; }
+/* answer key */
+.kgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 12pt 16pt; margin-top: 6pt; }
+.keyt { border-collapse: collapse; width: 100%; table-layout: fixed; }
+.keyt th { font-family: 'Oswald'; font-weight: 700; background: #000; color: #fff; text-transform: uppercase; font-size: 11.5pt; padding: 3pt 6pt; letter-spacing: .05em; text-align: left; }
+.keyt th small { font-weight: 300; text-transform: none; letter-spacing: 0; font-size: 9.5pt; display: block; }
+.keyt td { border-bottom: .8pt solid #bbb; padding: 2.4pt 6pt; font-size: 10pt; line-height: 1.15; }
+.keyt td.c { font-family: 'Oswald'; font-weight: 700; width: 30pt; font-size: 11pt; }
+.keyt td.a { font-weight: 600; font-size: 10pt; }
+.keyt td.a b { font-family: 'Oswald'; font-weight: 700; color: #A8141F; font-size: 12pt; letter-spacing: .08em; }
+/* references */
+.vt td, .vt th { font-size: 10pt; }
+.vt td.sy { text-align: center; padding: 2pt 4pt; width: 78pt; }
+.vt td.n { font-family: 'Oswald'; font-weight: 700; font-size: 11pt; text-transform: uppercase; letter-spacing: .02em; }
+.vt td.ab { font-family: 'Oswald'; font-weight: 500; font-size: 10.5pt; width: 54pt; }
+.vt td svg { margin: 0 auto; }
+.ladder { display: flex; align-items: center; justify-content: space-between; border: 1.4pt solid #000; border-radius: 8pt; padding: 6pt 12pt; margin: 4pt 0 6pt; }
+.ladder .lx { display: flex; flex-direction: column; align-items: center; gap: 2pt; font-size: 8.5pt; font-family: 'Oswald'; font-weight: 500; text-transform: uppercase; letter-spacing: .04em; }
+.ladder .arr { font-family: 'Oswald'; font-weight: 300; font-size: 10pt; color: #A8141F; }
+.ex { border: 1.4pt solid #000; border-radius: 8pt; padding: 5pt 10pt; margin: 4pt 0 6pt; display: flex; align-items: center; gap: 12pt; }
+.ex .sv { flex: 0 0 auto; }
+.ex p { margin: 0 !important; font-size: 10pt !important; }
+/* cover page and terms */
+.cover { align-items: center; justify-content: space-between; padding: 0.5in 0.6in 0.5in; }
+.store { font-family: 'Oswald'; font-weight: 500; font-size: 13pt; letter-spacing: .32em; text-transform: uppercase; }
+.ctitle { text-align: center; }
+.ctitle .a { font-family: 'Oswald'; font-weight: 700; font-size: 34pt; line-height: 1; letter-spacing: .02em; }
+.ctitle .b { white-space: nowrap; font-family: 'Oswald'; font-weight: 700; font-size: 88pt; line-height: .95; letter-spacing: .01em; }
+.ctitle .c { font-family: 'Oswald'; font-weight: 300; font-size: 16pt; margin-top: 8pt; }
+.cband { width: 100%; background: #000; color: #fff; text-align: center; font-family: 'Oswald'; font-weight: 500; font-size: 14pt; letter-spacing: .08em; text-transform: uppercase; padding: 8pt 0 9pt; border-radius: 4pt; }
+.cband em { font-style: normal; color: #F2A6AB; }
+/* cover art (shared by the PDF cover and the square cover) */
+.cwrap { position: relative; width: 1000px; height: 490px; background: #A8141F; overflow: hidden; }
+.ccard { position: absolute; width: 292px; height: 418px; background: #fff; border: 4px solid #000; border-radius: 16px; box-shadow: 7px 7px 0 rgba(0,0,0,.35);
+         padding: 14px 16px 16px; display: flex; flex-direction: column; }
+.ccard .crow { display: flex; justify-content: space-between; align-items: center; }
+.ccard .cn { font-size: 26px; padding: 2px 14px 3px; border-radius: 8px; }
+.ccard .bd { font-size: 17px; }
+.ccard .cstage { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 0; }
+.ccard .cstage .term { font-family: 'Oswald'; font-weight: 700; font-size: 50px; text-transform: uppercase; letter-spacing: .03em; line-height: 1; }
+.ccard .crow, .ccard .cask, .ccard .cchs { flex: none; }
+.ccard .cask { text-align: center; font-weight: 700; font-size: 20px; line-height: 1.2; margin: 4px 0 8px; padding-bottom: 3px; }
+.ccard .cchs { display: flex; flex-direction: column; gap: 7px; }
+.ccard .cc { display: flex; align-items: center; gap: 10px; border: 3px solid #000; border-radius: 22px; padding: 3px 12px 3px 6px; min-height: 42px; font-weight: 700; font-size: 21px; line-height: 1.05; }
+.ccard .cc b { flex: 0 0 auto; font-family: 'Oswald'; font-weight: 700; font-size: 25px; color: #A8141F; width: 24px; text-align: center; }
+.ccard .cc > span, .ccard .cc > svg { margin: 0 auto 0 0; }
+
+.sq { width: 1000px; height: 1000px; position: relative; overflow: hidden; background: #fff; display: flex; flex-direction: column; align-items: center; }
+.sq .store { font-family: 'Oswald'; font-weight: 500; letter-spacing: .32em; text-transform: uppercase; font-size: 22px; margin-top: 26px; }
+.sq .hd { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; text-align: center; line-height: .95; }
+.sq .sub { font-family: 'Oswald'; font-weight: 300; text-align: center; }
+.sq .band { position: absolute; left: 0; right: 0; bottom: 0; background: #000; color: #fff; text-align: center; font-family: 'Oswald';
+            font-weight: 500; text-transform: uppercase; letter-spacing: .1em; font-size: 26px; padding: 16px 0 18px; }
+.sq .band em { font-style: normal; color: #F2A6AB; }
+.frame { background: #fff; border: 2px solid #000; box-shadow: 8px 8px 0 #000; padding: 12px; position: relative; }
+.frame img { display: block; width: 100%; }
+.lbl { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 22px; text-align: center; margin-top: 18px; }
+.lbl span { font-weight: 300; text-transform: none; display: block; font-size: 19px; margin-top: 2px; }
+.rib { background: #000; color: #fff; font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; padding: 8px 20px 9px; font-size: 27px; line-height: 1; white-space: nowrap; }
+.rib.ac { background: #A8141F; }
+.stepc { display: flex; flex-direction: column; align-items: center; width: 300px; }
+.stepc .num { width: 56px; height: 56px; border-radius: 50%; background: #A8141F; color: #fff; font-family: 'Oswald'; font-weight: 700; font-size: 34px; text-align: center; line-height: 58px; margin-bottom: 12px; border: 2px solid #000; }
+</style></head><body><div style="position:absolute;opacity:0"><span style="font-family:Oswald;font-weight:300">x</span><span style="font-family:Oswald;font-weight:500">x</span><span style="font-family:Oswald;font-weight:700">x</span><span style="font-family:'Source Sans 3';font-weight:700">x</span><span style="font-family:'Source Sans 3';font-style:italic">x</span><span style="font-family:'Source Sans 3';font-weight:600">x</span><span style="font-family:'Source Sans 3'">x</span><span style="font-family:Bravura">&#xE0A4;</span></div><div class="sq"><div class="store">Hudson Beat</div><div class="hd" style="font-size:72px;margin-top:24px">How scoot works</div><div class="sub" style="font-size:29px;margin-top:10px">Scoot and station directions are on page 3</div><div class="frow" style="flex:1;display:flex;gap:26px;align-items:center;padding-bottom:62px;justify-content:center"><div class="stepc"><div class="num">1</div><div class="frame" style="width:300px"><img src="pg6.png"></div><div class="lbl">Put a card at each desk<span>Cards are numbered</span></div></div><div class="stepc"><div class="num">2</div><div class="frame" style="width:300px"><img src="pg10.png"></div><div class="lbl">Fill in the record sheet<span>Write the letter in its row</span></div></div><div class="stepc"><div class="num">3</div><div class="frame" style="width:300px"><img src="pg13.png"></div><div class="lbl">Scoot to the next number<span>Check with the key</span></div></div></div><div class="band">Whole class moving <em>·</em> no devices <em>·</em> no instruments</div></div></body></html>
