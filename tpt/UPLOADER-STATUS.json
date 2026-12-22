@@ -1,30 +1,12 @@
 {
-  "ran_at": "2026-12-22T12:31:25.777Z",
-  "published": [
-    {
-      "item": "163-band-rhythm-counting-worksheets-level-2",
-      "url": "https://www.teacherspayteachers.com/Product/Band-Rhythm-Counting-Worksheets-Level-2-Ties-Syncopation-Cut-Time-6-8-18916726"
-    },
-    {
-      "item": "164-note-naming-speed-drills-level-2",
-      "url": "https://www.teacherspayteachers.com/Product/Note-Naming-Speed-Drills-Level-2-Ledger-Lines-Sharps-Flats-Treble-Bass-Alto-18916932"
-    }
-  ],
-  "failed": [
-    {
-      "item": "161-film-scoring-bandlab",
-      "error": "publish stopped at step \"upload preview (film-scoring-bandlab-project-PREVIEW.pdf)\" (nothing was submitted): not submitted: upload of film-scoring-bandlab-project-PREVIEW.pdf (preview) shown by TpT but its key never filled within 10 min (screenshot tpt/_publish/161-film-scoring-bandlab-preview-timeout.png) Screenshot: tpt/_publish/161-film-scoring-bandlab-failed.png File inputs on the page: #ItemD"
-    }
-  ],
+  "ran_at": "2026-12-22T14:46:25.141Z",
+  "published": [],
+  "failed": [],
   "needs_login": false,
   "paused": false,
-  "pending_before": [
-    "161-film-scoring-bandlab",
-    "163-band-rhythm-counting-worksheets-level-2",
-    "164-note-naming-speed-drills-level-2"
-  ],
+  "pending_before": [],
   "reupload": {
-    "ran_at": "2026-12-22T13:19:53.837Z",
+    "ran_at": "2026-12-22T14:46:25.297Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -44,6 +26,8 @@
     ],
     "unverified": []
   },
-  "duplicate_check": "200 product links read, 0 duplicate title(s)",
-  "ok": false
+  "held": [
+    "161-film-scoring-bandlab"
+  ],
+  "ok": true
 }
