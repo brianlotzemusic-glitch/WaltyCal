@@ -35,7 +35,7 @@ Format: `- [ ] title (grades; what's in it; price; season)`. Tick when released.
 - [x] [fix] 144 Instrument Families Bingo (LIVE; owner, 17 Dec 2026, on 143, 144 and 145 sharing the music stand: "Why do these three have the same picture? Does it make sense contextually?", then "Yes, queue both"): new hero = one real Level 1 board from the product, rendered large and readable, with 5 squares in a row covered by accent-colour counters (translucent or ring-shaped so the names still read). No instrument pictures. Do the 'Fixing a live product' steps: change the art in gen.py, rebuild, gen.py --check, QA and Visual inspector on cover.png, every preview image and page 1 of both PDFs, then write `reupload`. Replace the stand EVERYWHERE it appears (cover, PDF cover, previews); change no title, price, description or worksheet. Log the new picture in `tpt/_art/USAGE.md`. 144 is a member of 146 Music Bingo Bundle: in the same fix, if 146 shows 144's old cover or ships 144's old PDF, rebuild 146's images and zip and write `reupload` there too.
 - [x] [fix] 143 Middle School Music Sub Plans (LIVE; owner, 17 Dec 2026, on 143, 144 and 145 sharing the music stand: "Why do these three have the same picture? Does it make sense contextually?", then "Yes, queue both"): new hero = `art/hero-folder.png` (a folder with five blank tabs); print 1 to 5 on the tabs in code only if they read cleanly at thumbnail size. Do the 'Fixing a live product' steps: change the art in gen.py, rebuild, gen.py --check, QA and Visual inspector on cover.png, every preview image and page 1 of both PDFs, then write `reupload`. Replace the stand EVERYWHERE it appears (cover, PDF cover, previews); change no title, price, description or worksheet. Log the new picture in `tpt/_art/USAGE.md`.
 
-## Owner priorities (owner, 12 Dec 2026, after a sales and TpT Keywords review): build these FIRST, in this order, one per classroom slot, before anything in "Classroom". The Season rule does not apply to this section; dates in the lines are listing deadlines.
+## Owner priorities (owner, 12 Dec 2026, after a sales and TpT Keywords review): build these FIRST, in this order, in the Proven slot, once any "build after" date has arrived. The Season rule does not apply to this section; dates in the lines are listing deadlines.
 Why (no numbers here, the repo is public): sub plans and the core Logic Pro units earn the most per sale; music bingo and free sub plans are high-demand, low-competition searches; the holiday Logic kits have not sold. Owner approved this plan in chat: "Yes, queue it".
 - [x] Valentine's Music Bingo: 30 boards with rhythms and music symbols, calling cards, 2 levels, hearts drawn in code (simple shapes only), title must start "Valentine's Day Music Bingo" (grades 2–5; $4.50; February, LIVE BY 15 JAN 2027)
 - [x] REBUILD 140 Valentine's Day Color by Note WITH THE HIGGSFIELD PICTURES, then reupload (owner, 13 Dec 2026, after seeing mock-ups: "Yes, use it"; his reason: "the ones that are coded by claude don't look great"). 140 is LIVE (TpT 18756743). Keep everything else about 140 (levels, keys, title, price, page plan). Replace its code-drawn pictures with the nine in `tpt/_art/valentines-color-by-note/` (README there): print each `NN-name-lines.png` as the picture; read the spaces from `NN-name.json` (made by `tools/cbn_art.py`): load each region's WKT polygon as a layer {geom, color, cuts: []} and `ink_wkt` as ink, so gen.py's region code, answer keys and --check keep working. Palette: red #D6402F, pink #F48FB1, purple #9467C9, yellow #FFD94A, blue #74B9FF. SMALL SPACES (owner, 13 Dec 2026: "For the sections that are too small, maybe just use the letter and not the note on staff"): where place() finds no room for the level's symbol, print the letter name instead (treble and bass levels: the note's letter; rhythm level: skip the letter rule only if every space fits, otherwise print the colour's key symbol name), centred at the region's polylabel, in the sheet's sans font, sized to fit, and make --check confirm every region has one symbol or letter and that the key colour matches the JSON colour. You may use a staff space of 4.6 pt (not 5.4) for these pictures. Say on the worksheet's how-to line: "Small spaces show the letter: just color them." No AI line (owner decision). QA and inspector as usual; the animals here (bear, owls, hedgehogs) are cartoon art the owner asked for, not a breach of the real-objects rule. DO NOT write the `reupload` marker until LOG.md records the owner's OK on the nine pictures (the planning session logs it); then write `reupload` with `fix: pictures` so the Mac replaces the files, cover and previews.
@@ -47,7 +47,49 @@ Why (no numbers here, the repo is public): sub plans and the core Logic Pro unit
 - [x] Music Bingo Bundle (ZIP bundle, rules in TPT-FACTORY.md "Bundles"): 103 106 107 + Valentine's Music Bingo + Instrument Families Bingo, GROWING (the Summer bingo joins later), 30–35% off the sum. Condition: all five members are live
 - [ ] Summer and End of Year Music Bingo: 30 boards, calling cards, 2 levels, summer shapes drawn in code; when live, add to the Music Bingo Bundle (grades 2–5; $4.50; May, LIVE BY 15 APR 2027; build after 1 Mar 2027)
 
-## Classroom (3 a day)
+## Proven (slot 1; owner, 21 Dec 2026: see "What gets built" in TPT-FACTORY.md)
+- [ ] Band Rhythm Counting Worksheets, Level 2: write in the counts, ties, syncopation, cut time and 6/8, 20 pages, answer keys (grades 6–9; $5; evergreen); why: follow-on
+- [ ] Note Naming Speed Drills, Level 2: one-minute drills with ledger lines and accidentals, treble, bass and alto clef, answer keys, progress chart (grades 5–9; $4; evergreen); why: follow-on
+- [ ] Beginning Band Daily Bell-Ringers: 30 warm-up pages on note names, rhythm, symbols and theory, answer keys (grades 5–8; $5; evergreen); why: follow-on (band reading)
+- [ ] Sixteenth Note Rhythm Practice Pack: count, clap and write, 20 pages, 3 levels, keys (grades 3–6; $4.50; evergreen); why: follow-on (rhythm counting)
+- [ ] Ledger Lines Note Reading Worksheets: above and below the staff, treble and bass clef, 20 pages, keys (grades 5–9; $4.50; evergreen); why: follow-on (note naming)
+- [ ] Rest Reading Worksheets: whole, half, quarter and eighth rests, count-and-write pages, 20 pages, keys (grades 2–5; $4.25; evergreen); why: follow-on (rhythm counting)
+
+## Seasonal (slot 2; take the first line whose "build from" date has arrived)
+- [ ] Music In Our Schools Month Bell-Ringers: 20 daily warm-ups about why music matters, composers and instruments (grades 3–8; $4.50; March, list in February); build from 2027-01-04; why: season
+- [ ] Spring Concert Planner and Program Kit: programs, seating charts, rehearsal tracker, parent letter (not grade specific; $4.50; spring, list in February); build from 2027-01-11; why: follow-on
+- [ ] Spring Concert and Festival Reflection Rubric: student self-assessment, listening to other groups, goal sheet (grades 4–12; $3.50; spring, list in February); build from 2027-01-11; why: follow-on
+- [ ] March Music Madness Bracket Review Game: bracket sheets, 32 rhythm and note-name matchups, score sheet, key (grades 4–8; $4.50; March, list in February); build from 2027-01-11; why: season
+- [ ] Spring Xylophone Play-Along Charts: color-coded charts for 5 public-domain spring and folk tunes, tubes, bells and xylophone (grades 1–5; $4.50; spring); build from 2027-01-18; why: follow-on and search term
+- [ ] St. Patrick's Day Color by Note: rhythm, treble and bass clef, 3 levels, answer keys (grades 2–6; $4; March, list in February); build from 2027-01-20; why: season; follow-on (color by note)
+- [ ] Spring Rhythm Bingo: 30 boards, calling cards, quarter, eighth, half and rest levels, no pictures needed, clap-and-say key (grades 1–4; $5; spring, list in March); build from 2027-01-18; why: season
+- [ ] Spring Music Worksheets, No Prep: 20 pages on note names, rhythm, symbols and listening, answer keys (grades 2–5; $5; spring, list in March); build from 2027-01-18; why: season
+- [ ] Spring Color by Note: rhythm, treble and bass clef, 3 levels, flower, rain and butterfly pictures, answer keys (grades 2–6; $4; spring, list in March); build from 2027-01-25; why: follow-on
+- [ ] End-of-Year Music Review Game Show: 5 categories, 30 question cards, team score sheets, answer key (grades 3–6; $5; late May, list in April); build from 2027-03-01; why: season
+- [ ] Music Memories End-of-Year Reflection Pack: student reflection pages, goal setting for next year, rubric, certificate-style award pages without art (grades 2–8; $3.50; May); build from 2027-03-15; why: season
+
+## Test (slot 3; new formats and topics)
+- [ ] Carnival of the Animals Listening Map Unit: listening maps and response pages per movement, quiz with key, public-domain music (Saint-Saëns), no animal or instrument drawings unless checked against a reference (grades 2–5; $6; evergreen); why: search term (listening map) and market research
+- [ ] Music Centers Rotation Kit: 6 no-prep station cards for rhythm, note names, symbols, composing and listening, recording sheets, keys (grades 2–5; $6; evergreen); why: test
+- [ ] Compose a Four-Bar Rhythm: composing templates in 2/4, 3/4 and 4/4, checklist, sharing rubric (grades 3–6; $4; evergreen); why: test
+- [ ] Music Listening Journal, Form and Mood: 12 response pages on form, tempo, dynamics and mood for any recording (grades 4–8; $4; evergreen); why: test
+- [ ] Music Theory Quizzes and Unit Assessments: 12 quizzes on notes, rhythm, scales and key signatures with answer keys (grades 5–8; $5.50; evergreen); why: test
+- [ ] Transportation Color by Note: rhythm, treble and bass clef, 3 levels, trains, planes, boats and cars, answer keys (grades 2–6; $4.50; evergreen); why: test
+- [ ] Music Vocabulary Flashcards and Word Wall: 60 typographic term cards, definitions, matching game, quiz with key (grades 2–6; $4.50; evergreen); why: test
+- [ ] Compose a Pentatonic Melody: staff-paper composing projects on C, G and F pentatonic scales, 3 levels, rubric (grades 3–6; $4; evergreen); why: test
+- [ ] Music Sub Plans, Band Rehearsal Day Packets: 6 written rehearsal-day packets (theory, listening, goal setting, practice reflection), keys (grades 6–12; $6.50; evergreen); why: test
+- [ ] Bass Clef I Have, Who Has: two 24-card loop games, note names on the staff, key (grades 4–8; $3.50; evergreen); why: test
+- [ ] Dinosaur Color by Note: rhythm, treble and bass clef, 3 levels, dinosaur pictures, answer keys (grades K–4; $4.50; evergreen); why: test
+- [ ] Music Symbols I Have, Who Has: 24-card loop games on dynamics, tempo terms and symbols, key (grades 3–6; $3.50; evergreen); why: test
+- [ ] Stained Glass Color by Note: rhythm, treble and bass clef, 3 levels, geometric stained glass panels, answer keys (grades 3–8; $4.50; evergreen); why: test
+- [ ] Rhythm I Have, Who Has: Animal Edition: two 24-card loop games, quarter, eighth and rest rhythms, animal art (grades K–3; $3.50; evergreen); why: test
+- [ ] Patchwork Quilt Color by Note: rhythm and note names, 3 levels, squares and triangles quilt blocks, answer keys (grades 2–6; $4.50; evergreen); why: test
+- [ ] Mosaic Tile Color by Music Symbol: dynamics, tempo and symbol review, tile patterns of squares and hexagons, answer keys (grades 3–8; $4; evergreen); why: test
+
+## Parked (do not build)
+- Instrument Posters: 20 orchestra and band instrument posters in original line art, range and family labels, student reference sheet (grades 2–8; $5.50; evergreen); PARKED: a similar product was removed for poor instrument drawings; do not build without the owner approving the pictures first
+
+## Classroom (already built)
 - [x] [fix] 042 Winter Music Escape Room (LIVE): the cover art's two quarter notes were drawn wrong (stems floating a note-width to the right of the heads, one note on the middle line with its stem up, a snow dot on the clef). Source already fixed in tpt/042-winter-music-escape-room/gen.py (new stem_up() helper, notes moved below the middle line, dot moved). Do the 'Fixing a live product' steps: rebuild with python3 gen.py, gen.py --check, QA at full size on cover.png, the 4-page preview PDF and page 1 of the PDF (all contain the globe), then write the reupload marker. Owner reported it 15 Nov 2026.
 - [x] Christmas Color by Note: rhythm, treble and bass clef, 3 levels, Christmas pictures, answer keys (grades 2–6; same format as 029; $4; Christmas)
 - [x] Thanksgiving Music Sub Plan: 3 no-prep lessons, turkey rhythm reading, gratitude lyric-writing page, listening response sheet (K–5; $4; Thanksgiving)
@@ -85,15 +127,11 @@ Why (no numbers here, the repo is public): sub plans and the core Logic Pro unit
 - [x] No-Tech Music Sub Plan, How a Song Gets Made: reading plus worksheets on production and audio careers (grades 6–8; $5; evergreen)
 - [x] Instrument Families Posters and Orchestra Lineup Colouring, original line art (grades 2–6; $5; evergreen)
 - [x] Lunar New Year Pentatonic Composing: compose on the black-key pentatonic scale, 3 levels, sharing rubric (grades 3–6; $4; late January)
-- [ ] St. Patrick's Day Color by Note: rhythm, treble and bass clef, 3 levels, answer keys (grades 2–6; $4; March, list in February)
-- [ ] Music In Our Schools Month Bell-Ringers: 20 daily warm-ups about why music matters, composers and instruments (grades 3–8; $4.50; March, list in February)
 - [x] Animal Color by Note: rhythm, treble and bass clef, 3 levels, safari and farm animal pictures, answer keys (grades 2–6; $4.50; evergreen)
 - [x] Space Color by Note: rhythm, treble and bass clef, 3 levels, planets, rocket and astronaut pictures, answer keys (grades 2–6; $4.50; evergreen)
 - [x] Ocean Color by Note: rhythm, treble and bass clef, 3 levels, fish, whale, turtle and octopus pictures, answer keys (grades 2–6; $4.50; evergreen)
 - [x] Sports Color by Note: rhythm, treble and bass clef, 3 levels, ball and trophy pictures, answer keys (grades 2–6; $4.50; evergreen)
 - [x] Food Color by Note: rhythm, treble and bass clef, 3 levels, pizza, ice cream and fruit pictures, answer keys (grades 2–6; $4.50; evergreen)
-- [ ] Transportation Color by Note: rhythm, treble and bass clef, 3 levels, trains, planes, boats and cars, answer keys (grades 2–6; $4.50; evergreen)
-- [ ] Dinosaur Color by Note: rhythm, treble and bass clef, 3 levels, dinosaur pictures, answer keys (grades K–4; $4.50; evergreen)
 - [x] Music Note Bingo, Treble and Bass Clef: 30 boards, calling cards, 2 levels, whole-class game (grades 3–6; $5.25; evergreen)
 - [x] Music Symbols and Terms Bingo (106, rescued and released 4 Dec 2026)
 - [x] Rhythm Bingo, Quarter, Eighth and Half Notes: 30 boards, calling cards, clap-and-say key (grades K–3; $4.50; evergreen)
@@ -105,7 +143,6 @@ Why (no numbers here, the repo is public): sub plans and the core Logic Pro unit
 - [x] Missing Beats Worksheets: fill in the missing note or rest to complete each measure, 2/4, 3/4 and 4/4, keys (grades 3–6; $4; evergreen)
 - [x] Music Theory Practice Set: intervals, scales, key signatures and time signatures, 30 pages with keys (grades 5–8; $5.50; evergreen)
 - [x] Composer Posters: 12 classroom posters on public-domain composers, dates, facts sourced in QA.md, typographic layouts, no portraits (grades 3–8; $5; evergreen)
-- [ ] Instrument Posters: 20 orchestra and band instrument posters in original line art, range and family labels, student reference sheet (grades 2–8; $5.50; evergreen)
 - [x] Elements of Music Posters and Anchor Charts: beat, rhythm, melody, harmony, form, timbre, dynamics, tempo, with quiz and key (grades 2–6; $4.50; evergreen)
 - [x] Music Rules and Classroom Management Posters: 12 posters, behaviour expectations, procedures, attention signals (K–6; $3.50; evergreen)
 - [x] No-Tech Music Sub Plans for the Non-Music Sub, Grades 3–5: 5 no-prep lessons, readings, worksheets, keys (grades 3–5; $6.50; evergreen)
@@ -115,37 +152,15 @@ Why (no numbers here, the repo is public): sub plans and the core Logic Pro unit
 - [x] Bass Clef Note Name Task Cards: 48 cards, record sheet, answer key, scoot game directions (grades 4–8; $4.50; evergreen)
 - [x] Music Exit Tickets: 40 quick check pages on rhythm, notes, symbols and listening, keys (grades 2–8; $4; evergreen)
 - [x] Listening Journal, Instrument Spotting: 12 response pages for any recording, instrument checklist, mood words, compare-and-contrast (grades 2–6; $4; evergreen)
-- [ ] Rhythm I Have, Who Has: Animal Edition: two 24-card loop games, quarter, eighth and rest rhythms, animal art (grades K–3; $3.50; evergreen)
 - [x] Music Sub Plans for the Non-Music Sub, Grades 1–2: 5 no-prep lessons, listening and rhythm worksheets, keys, no instruments needed (grades 1–2; $6.50; evergreen)
 - [x] Music Sub Plans, Grades K–5, Emergency Folder: 3 flexible plans, seating-chart and routines pages, sub notes, exit tickets, keys (grades K–5; $6; evergreen)
 - [x] Music Sub Plans for Middle School, Rhythm and Notation Edition: 5 no-tech days of reading and writing rhythms, keys (grades 6–8; $7; evergreen)
-- [ ] Music Sub Plans, Band Rehearsal Day Packets: 6 written rehearsal-day packets (theory, listening, goal setting, practice reflection), keys (grades 6–12; $6.50; evergreen)
 - [x] Geometric Mandala Color by Note: rhythm, treble and bass clef, 3 levels, circles, triangles and diamond patterns, answer keys (grades 3–8; $4.50; evergreen)
-- [ ] Patchwork Quilt Color by Note: rhythm and note names, 3 levels, squares and triangles quilt blocks, answer keys (grades 2–6; $4.50; evergreen)
-- [ ] Stained Glass Color by Note: rhythm, treble and bass clef, 3 levels, geometric stained glass panels, answer keys (grades 3–8; $4.50; evergreen)
-- [ ] Mosaic Tile Color by Music Symbol: dynamics, tempo and symbol review, tile patterns of squares and hexagons, answer keys (grades 3–8; $4; evergreen)
-- [ ] Spring Rhythm Bingo: 30 boards, calling cards, quarter, eighth, half and rest levels, no pictures needed, clap-and-say key (grades 1–4; $5; spring, list in March)
-- [ ] Spring Music Worksheets, No Prep: 20 pages on note names, rhythm, symbols and listening, answer keys (grades 2–5; $5; spring, list in March)
-- [ ] Music Memories End-of-Year Reflection Pack: student reflection pages, goal setting for next year, rubric, certificate-style award pages without art (grades 2–8; $3.50; May)
-- [ ] End-of-Year Music Review Game Show: 5 categories, 30 question cards, team score sheets, answer key (grades 3–6; $5; late May, list in April)
 - [x] Rhythm I Have, Who Has: Quarter, Eighth and Rest, Plain Edition: two 24-card loop games, clap-and-say key (grades K–3; $3.50; evergreen)
 - [x] Note Names I Have, Who Has, Treble Clef: two 24-card loop games, lines and spaces, key (grades 3–6; $3.50; evergreen)
-- [ ] Bass Clef I Have, Who Has: two 24-card loop games, note names on the staff, key (grades 4–8; $3.50; evergreen)
-- [ ] Music Symbols I Have, Who Has: 24-card loop games on dynamics, tempo terms and symbols, key (grades 3–6; $3.50; evergreen)
 - [x] Time Signature Task Cards: 40 cards, count the beats, add the bar line, pick the time signature, record sheet, key (grades 4–8; $4.50; evergreen)
 - [x] Treble Clef Note Name Task Cards: 48 cards, record sheet, answer key, scoot game directions (grades 2–5; $4.50; evergreen)
 - [x] Dynamics and Tempo Task Cards: 40 cards, matching terms to meanings and Italian terms, record sheet, key (grades 3–7; $4.25; evergreen)
-- [ ] Sixteenth Note Rhythm Practice Pack: count, clap and write, 20 pages, 3 levels, keys (grades 3–6; $4.50; evergreen)
-- [ ] Rest Reading Worksheets: whole, half, quarter and eighth rests, count-and-write pages, 20 pages, keys (grades 2–5; $4.25; evergreen)
-- [ ] Ledger Lines Note Reading Worksheets: above and below the staff, treble and bass clef, 20 pages, keys (grades 5–9; $4.50; evergreen)
-- [ ] Compose a Four-Bar Rhythm: composing templates in 2/4, 3/4 and 4/4, checklist, sharing rubric (grades 3–6; $4; evergreen)
-- [ ] Compose a Pentatonic Melody: staff-paper composing projects on C, G and F pentatonic scales, 3 levels, rubric (grades 3–6; $4; evergreen)
-- [ ] Music Listening Journal, Form and Mood: 12 response pages on form, tempo, dynamics and mood for any recording (grades 4–8; $4; evergreen)
-- [ ] Music Theory Quizzes and Unit Assessments: 12 quizzes on notes, rhythm, scales and key signatures with answer keys (grades 5–8; $5.50; evergreen)
-- [ ] Beginning Band Daily Bell-Ringers: 30 warm-up pages on note names, rhythm, symbols and theory, answer keys (grades 5–8; $5; evergreen)
-- [ ] Music Centers Rotation Kit: 6 no-prep station cards for rhythm, note names, symbols, composing and listening, recording sheets, keys (grades 2–5; $6; evergreen)
-- [ ] Music Vocabulary Flashcards and Word Wall: 60 typographic term cards, definitions, matching game, quiz with key (grades 2–6; $4.50; evergreen)
-- [ ] March Music Madness Bracket Review Game: bracket sheets, 32 rhythm and note-name matchups, score sheet, key (grades 4–8; $4.50; March, list in February)
 
 ## Holiday Logic kits (1 a day; high school; original Hudson Beat projects; see "Holiday Logic kits" in TPT-FACTORY.md)
 PAUSED (owner, 12 Dec 2026): build NO more holiday Logic kits; they have not sold. Art routine: make no art for these lines. The daily Logic slot now goes to "Free music software projects" (next section). Leave the unchecked lines below unbuilt.
@@ -189,8 +204,8 @@ Ports of the core units that sell, for software schools can use for free. Name t
 - [x] Beat From Nothing in BandLab: drum programming unit, port of 008 (grades 7–12; $8; evergreen)
 - [x] Song Structure in BandLab: pop song form unit, port of 010 (grades 7–12; $8; evergreen)
 - [x] Film Scoring in BandLab: music for visual media project, port of 017 (grades 8–12; $8; evergreen)
-- [ ] Royalty Free Music in BandLab: compose to a creative brief, port of 025 (grades 8–12; $8; evergreen)
 - [ ] Sample Flipping in BandLab: sampler project, port of 015 (grades 9–12; $8; evergreen)
+- [ ] Royalty Free Music in BandLab: compose to a creative brief, port of 025 (grades 8–12; $8; evergreen)
 - [ ] Chrome Music Lab Song Maker Composing Projects: 6 short composing tasks (pentatonic, rhythm, ostinato, ABA form, chords, film cue), student steps, rubric, reflection; works on Chromebooks (grades 3–8; $5; evergreen)
 - [ ] Chrome Music Lab Rhythm and Melody Activities: 10 station cards, exit tickets, rubric (grades 2–6; $4.50; evergreen)
 - [ ] BandLab Music Production Bundle (ZIP bundle, rules in "Bundles"): the five BandLab units, 30–35% off the sum. Condition: all five are live

@@ -8,17 +8,30 @@ Store: Hudson Beat by Brian Lotze on Teachers Pay Teachers. What sells, per the 
 project kits.
 
 ## Daily output (Eastern day)
-- **3 classroom products** (2 is acceptable if one fails QA), from `tpt/QUEUE.md` "Classroom".
-- **1 music tech project a WEEK** (owner, 13 Dec 2026: "let's make a logic pro product once a week, I don't think they have legs"; he chose to alternate). Build it on Monday's 1:42pm shift (if that shift is missed, the next shift that week; never two in one week). Alternate, checking LOG.md for which kind was last: (a) the next "Weekly Logic Pro units" item in `tpt/QUEUE.md`, (b) the next "Free music software projects" item. Holiday Logic kits stay PAUSED (owner, 12 Dec 2026). Wherever this file or the shift prompt says "the Logic kit" or "Logic kit", it means this weekly project; on the other six days there is none, and that shift builds classroom products only (the day still has 3).
-- **OWNER PRIORITIES FIRST (owner, 12 Dec 2026):** the "Owner priorities" section at the top of `tpt/QUEUE.md` takes the classroom slots, in order, before any "Classroom" item; the Season rule does not apply to it (its lines carry listing deadlines).
-- **CURRENT PRIORITY (owner, 23 Nov 2026): the Monthly Sub Plan Bundles** in `tpt/QUEUE.md` (12 monthly bundles, then the Year-Long Bundle). Spec and rules:
-  `tpt/SUB-PLAN-BUNDLES.md`. Until that section is done, the words "classroom products" in the shift prompt mean the next bundles from it, in queue order:
-  **morning shift 2 of them; afternoon shift 1 of them, then the holiday Logic kit; no classroom single.** Count them as the day's builds.
-  When the section is done, go back to 3 classroom products + 1 Logic kit a day, with the "Bundles" section first (owner, 23 Nov 2026, after the
-  market research in `tpt/_research/MARKET-RESEARCH-2026-11-23.md`: bundles carry about 69% of the revenue guide): one per shift, in queue order. See "Bundles".
+- **3 new products a day** (owner, 21 Dec 2026: quantity matters; 2 is acceptable if one fails QA), one from each slot of `tpt/QUEUE.md`:
+  **Proven** (a follow-on to something buyers bought or searched for), **Seasonal** (6-8 weeks ahead) and **Test** (a new format or topic).
+- **1 music tech project a WEEK** (owner, 13 Dec 2026), on Monday's 1:42pm shift in place of the Test product (if that shift is missed, the next shift
+  that week; never two in one week). Alternate, checking LOG.md for which kind was last: (a) the next "Weekly Logic Pro units" item, (b) the next
+  "Free music software projects" item. Holiday Logic kits stay PAUSED (owner, 12 Dec 2026). Wherever the shift prompt says "the Logic kit" or
+  "holiday Logic kit", it means this weekly project; on other days there is none. Where the shift prompt and this file differ, this file wins.
+- **Order of work:** an "Owner priorities" line whose date has arrived comes first and takes the Proven slot; then the slots.
+- **Shifts:** 5:42am builds Proven then Seasonal. 1:42pm builds Test (Monday: the music tech project), and catches up anything the morning missed
+  (at most 3 builds in one shift). Count today's builds from `tpt/LOG.md`.
+- **Seasonal slot:** the first Seasonal line whose "build from" date has arrived. None has arrived: build a second Proven item instead.
+- **Every LOG line for a build names its slot:** `[proven]`, `[seasonal]`, `[test]` or `[music tech]`.
 
-Two shifts: **5:42am** builds 2 classroom products. **1:42pm** builds the Logic kit first, then classroom products until the
-day has 3 (at most 3 builds in one shift, so a missed morning is partly caught up). Count today's builds from `tpt/LOG.md`.
+## What gets built (owner, 21 Dec 2026: keep improving NEW listings and keep evolving what is made)
+- **Every new queue line says why** it is there (`why:` follow-on to a seller, a search term buyers used, demand seen in TPT Keywords, season, or test).
+  "We have not made one yet" is not a reason outside the Test slot.
+- **No marketing rework of live listings** (owner, 21 Dec 2026): do not retitle, re-cover or reprice them to sell better. Improvements go into new
+  builds. Fixing a real defect is still handled as before.
+- **Titles** lead with words buyers search for, only where true. **Covers** make product type and grade readable at thumbnail size, with one clear
+  benefit ("No Prep, No Tech"). **Previews** show real student pages and never a whole answer key.
+- **Variety:** in one week, no more than 2 items that differ only by theme (e.g. color by note with new pictures).
+- **Review every two weeks**, in the owner's planning chat, when he sends the Sales report, Product Insights and Search Analytics exports. Compare
+  new listings about 30 days after they go up, then reorder the queue. Sold twice or more: queue two follow-ons. Seen but not bought: change the
+  cover, price or preview style of the NEXT ones like it. A type with about 10 listings and hardly any views after 60 days: pause it. These cutoffs
+  are starting guesses. **This repo is public: never write sales, earnings or view numbers or buyer details into it.**
 
 ## A shift, step by step
 The dispatcher (the session that receives the shift prompt) stays small. It reads only this file's sections it needs, the top
@@ -59,12 +72,9 @@ subagents, **all on Sonnet** (`model: "sonnet"`), run in the **foreground, one a
    4. Still BLOCKING after that → leave it HELD, write the remaining BLOCKING items into its queue line, and note "rescue 1"; a second
       failed rescue on a later shift turns the line into `[!] SHELVED` (no more attempts) with one LOG line the owner will see.
 3. For each product this shift owes:
-   1. **First, a monthly sub plan bundle:** take the top unchecked line of `tpt/QUEUE.md` "Monthly Sub Plan Bundles" (in order; the Season rule does not
-      apply). Its builder brief is "Sub plan bundle builder brief" below; its extra QA rules are in `tpt/SUB-PLAN-BUNDLES.md`. Winter and
-      Holiday Mega Bundle (a queue line in that section) is a ZIP bundle: use the "Bundles" section and template `tpt/030-dmp1-units-1-6-bundle`.
-      When that section is done: the top unchecked line of "Bundles" whose condition is met (one per shift); otherwise the top unchecked queue item that
-      is in season (see "Season rule"). Its id is the highest `tpt/NNN-*` number + 1. Member lists and prices for ZIP bundles are in the queue line
-      (compute the sum from each member's `tpt.json`). QA and the Visual inspector run as for any product.
+   1. **Pick the line:** follow "Daily output": an "Owner priorities" line that is due, else the top unchecked line of this build's slot
+      ("Proven", "Seasonal" or "Test"; Monday afternoon, the music tech section). Its id is the highest `tpt/NNN-*` number + 1. Member lists and
+      prices for ZIP bundles are in the queue line (compute the sum from each member's `tpt.json`). QA and the Visual inspector run as for any product.
    2. **Builder agent**, brief below.
    3. **QA agent** (a different agent), brief below.
    3b. **Visual inspector** (a third fresh Sonnet agent that did not build or QA it; brief "Visual inspector" below). It must reply
@@ -237,11 +247,14 @@ set's share each time one is added; say so in the description). Never change or 
 
 ## Season rule
 Build for holidays 2–8 weeks away. Don't build a holiday item fewer than 6 days before its holiday: mark it `[next year]` and
-take the next one. Exception: the Monthly Sub Plan Bundles are built in queue order whatever the month. Evergreen items are always in season; take one after every two holiday items so the catalogue isn't all seasonal.
+take the next one. Exception: the Monthly Sub Plan Bundles are built in queue order whatever the month. Evergreen items are always in season; the Proven and Test slots keep the catalogue from being all seasonal.
 
 ## Queue refill
-When fewer than 6 classroom items or fewer than 3 "Free music software projects" are unchecked: one Sonnet agent appends 30 classroom or 8 music tech
-ideas in the same one-line format (at most 6 web searches; more of what sells: sub plans, music bingo, color by note in new themes, ports of the Logic units that sell to BandLab and Chrome Music Lab, evergreen Logic Pro units; never holiday Logic kits). Refill "Weekly Logic Pro units" with 4 evergreen ideas when fewer than 2 are unchecked.
+When "Proven" or "Test" has fewer than 6 unchecked lines, or "Seasonal" has nothing due in the next 3 weeks: one Sonnet agent appends about 10
+lines to that section in the same one-line format, each ending with `why:` (at most 6 web searches). Proven: follow-ons to what the planning chat
+and LOG.md record as sold or searched. Seasonal: with a "build from" date 6-8 weeks before the season. Test: formats or topics the store lacks.
+Refill "Weekly Logic Pro units" with 4 evergreen ideas when fewer than 2 are unchecked, and "Free music software projects" likewise. Never
+holiday Logic kits.
 
 ## The Mac uploader
 TpT has no API, so `tools/tpt-nightly.sh` on the owner's Mac does the uploading. The owner wants to do nothing (12 Nov 2026),
