@@ -48,7 +48,7 @@ Why (no numbers here, the repo is public): sub plans and the core Logic Pro unit
 - [ ] Summer and End of Year Music Bingo: 30 boards, calling cards, 2 levels, summer shapes drawn in code; when live, add to the Music Bingo Bundle (grades 2–5; $4.50; May, LIVE BY 15 APR 2027; build after 1 Mar 2027)
 
 ## Proven (slot 1; owner, 21 Dec 2026: see "What gets built" in TPT-FACTORY.md)
-- [ ] Band Rhythm Counting Worksheets, Level 2: write in the counts, ties, syncopation, cut time and 6/8, 20 pages, answer keys (grades 6–9; $5; evergreen); why: follow-on
+- [x] Band Rhythm Counting Worksheets, Level 2: write in the counts, ties, syncopation, cut time and 6/8, 20 pages, answer keys (grades 6–9; $5; evergreen); why: follow-on
 - [ ] Note Naming Speed Drills, Level 2: one-minute drills with ledger lines and accidentals, treble, bass and alto clef, answer keys, progress chart (grades 5–9; $4; evergreen); why: follow-on
 - [ ] Beginning Band Daily Bell-Ringers: 30 warm-up pages on note names, rhythm, symbols and theory, answer keys (grades 5–8; $5; evergreen); why: follow-on (band reading)
 - [ ] Sixteenth Note Rhythm Practice Pack: count, clap and write, 20 pages, 3 levels, keys (grades 3–6; $4.50; evergreen); why: follow-on (rhythm counting)
