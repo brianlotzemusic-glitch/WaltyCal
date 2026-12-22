@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-22T21:22:40.455Z",
+  "outcome": "created",
+  "id": "18923719",
+  "ids": [
+    "18923719"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Bandlab-Film-Scoring-Project-Music-For-Video-Hit-Points-Mix-Gr-8-12-18923719",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+24.2s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.1s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.0s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+24.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+30.4s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/BandLab-Film-Scoring-Project-Music-for-Video-Hit-Points-Mix-Gr-8-12-18923719"
+  ]
+}
