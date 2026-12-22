@@ -1,0 +1,43 @@
+{
+  "at": "2026-12-22T12:55:25.624Z",
+  "outcome": "created",
+  "id": "18916726",
+  "ids": [
+    "18916726"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Band-Rhythm-Counting-Worksheets-Level-2-Ties-Syncopation-Cut-Time-6-8-18916726",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+18.6s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next",
+    "+174.9s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+174.9s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+174.9s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+174.9s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+174.9s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+174.9s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+174.9s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+174.9s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+174.9s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+174.9s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+174.9s POST https://www.teacherspayteachers.com/graph/graphql"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.2s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+18.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+174.3s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Band-Rhythm-Counting-Worksheets-Level-2-Ties-Syncopation-Cut-Time-68-18916726",
+    "+174.9s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+175.0s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+175.0s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+175.0s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+175.0s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+175.0s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+175.0s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+175.0s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+175.0s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+175.1s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+175.1s <- POST 200 https://www.teacherspayteachers.com/graph/graphql"
+  ]
+}

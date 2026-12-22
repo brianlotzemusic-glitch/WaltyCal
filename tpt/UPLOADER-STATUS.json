@@ -1,51 +1,49 @@
 {
-  "ran_at": "2026-12-22T01:30:56.282Z",
-  "published": [],
+  "ran_at": "2026-12-22T12:31:25.777Z",
+  "published": [
+    {
+      "item": "163-band-rhythm-counting-worksheets-level-2",
+      "url": "https://www.teacherspayteachers.com/Product/Band-Rhythm-Counting-Worksheets-Level-2-Ties-Syncopation-Cut-Time-6-8-18916726"
+    },
+    {
+      "item": "164-note-naming-speed-drills-level-2",
+      "url": "https://www.teacherspayteachers.com/Product/Note-Naming-Speed-Drills-Level-2-Ledger-Lines-Sharps-Flats-Treble-Bass-Alto-18916932"
+    }
+  ],
   "failed": [
     {
       "item": "161-film-scoring-bandlab",
-      "error": "publish stopped at step \"open the listing form\" (nothing was submitted): page.goto: net::ERR_NETWORK_IO_SUSPENDED at https://www.teacherspayteachers.com/My-Products/New/Digital-Next Screenshot: tpt/_publish/161-film-scoring-bandlab-failed.png File inputs on the page: (none)"
+      "error": "publish stopped at step \"upload preview (film-scoring-bandlab-project-PREVIEW.pdf)\" (nothing was submitted): not submitted: upload of film-scoring-bandlab-project-PREVIEW.pdf (preview) shown by TpT but its key never filled within 10 min (screenshot tpt/_publish/161-film-scoring-bandlab-preview-timeout.png) Screenshot: tpt/_publish/161-film-scoring-bandlab-failed.png File inputs on the page: #ItemD"
     }
   ],
   "needs_login": false,
   "paused": false,
   "pending_before": [
-    "161-film-scoring-bandlab"
+    "161-film-scoring-bandlab",
+    "163-band-rhythm-counting-worksheets-level-2",
+    "164-note-naming-speed-drills-level-2"
   ],
   "reupload": {
-    "ran_at": "2026-12-22T02:14:38.277Z",
+    "ran_at": "2026-12-22T13:19:53.837Z",
     "replaced": [],
-    "failed": [
-      {
-        "item": "147-music-sub-plans-non-music-sub-grades-1-2",
-        "error": "reupload stopped at \"save\": after Submit: no answer from TpT within 240 s; TpT says: (nothing) (Submit WAS clicked: check the product on TpT) Screenshot: tpt/_publish/147-music-sub-plans-non-music-sub-grades-1-2-reupload-failed.png. Not retrying this marker."
-      },
-      {
-        "item": "149-treble-clef-note-name-task-cards",
-        "error": "reupload stopped at \"replace thumb4 (preview-3.png)\": TpT did not accept preview-3.png after 3 tries (#1 setInputFiles: no result in 2 min (box: Cancel Thumbnail (Optional) preview-3.png (481.7 kB) 90%; key empty) | #2 setInputFiles: no result in 2 min (box: Cancel Thumbnail (Optional) preview-3.png (481.7 kB); key empty) | #3 TpT's Select-file button + file chooser: could not set the file: page.w"
-      },
-      {
-        "item": "157-middle-school-sub-plans-rhythm-notation",
-        "error": "reupload stopped at \"replace thumb1 (cover.png)\": page.goto: Timeout 30000ms exceeded. (nothing was saved) Screenshot: tpt/_publish/157-middle-school-sub-plans-rhythm-notation-reupload-failed.png. Not retrying this marker."
-      }
-    ],
-    "waiting": [
-      "147-music-sub-plans-non-music-sub-grades-1-2",
-      "149-treble-clef-note-name-task-cards",
-      "157-middle-school-sub-plans-rhythm-notation"
-    ],
+    "failed": [],
+    "waiting": [],
     "skipped": [
       "030-dmp1-units-1-6-bundle: tpt-bundle",
-      "146-music-bingo-bundle: tpt-bundle"
+      "146-music-bingo-bundle: tpt-bundle",
+      "147-music-sub-plans-non-music-sub-grades-1-2: failed-hold",
+      "149-treble-clef-note-name-task-cards: failed-hold",
+      "157-middle-school-sub-plans-rhythm-notation: failed-hold"
     ],
     "needs_login": false,
     "needs_edit_fields": false,
     "discovered_edit": false,
-    "ok": false,
+    "ok": true,
     "canary": [
       "043"
     ],
     "unverified": []
   },
+  "duplicate_check": "200 product links read, 0 duplicate title(s)",
   "ok": false
 }

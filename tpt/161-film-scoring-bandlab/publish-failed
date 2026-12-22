@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-22T02:14:13.591Z",
+  "at": "2026-12-22T12:47:01.704Z",
   "release_sha256": "b2259473c2276e7c4c2d322024ef7c06cc7694ba2de75369b982ffc989c30049",
-  "count": 1,
-  "error": "publish stopped at step \"open the listing form\" (nothing was submitted): page.goto: net::ERR_NETWORK_IO_SUSPENDED at https://www.teacherspayteachers.com/My-Products/New/Digital-Next Screenshot: tpt/_publish/161-film-scoring-bandlab-failed.png File inputs on the page: (none)"
+  "count": 2,
+  "error": "publish stopped at step \"upload preview (film-scoring-bandlab-project-PREVIEW.pdf)\" (nothing was submitted): not submitted: upload of film-scoring-bandlab-project-PREVIEW.pdf (preview) shown by TpT but its key never filled within 10 min (screenshot tpt/_publish/161-film-scoring-bandlab-preview-timeout.png) Screenshot: tpt/_publish/161-film-scoring-bandlab-failed.png File inputs on the page: #ItemD"
 }
