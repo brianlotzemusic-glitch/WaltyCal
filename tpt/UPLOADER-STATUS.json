@@ -1,19 +1,12 @@
 {
-  "ran_at": "2026-12-22T21:13:38.817Z",
-  "published": [
-    {
-      "item": "161-film-scoring-bandlab",
-      "url": "https://www.teacherspayteachers.com/Product/Bandlab-Film-Scoring-Project-Music-For-Video-Hit-Points-Mix-Gr-8-12-18923719"
-    }
-  ],
+  "ran_at": "2026-12-22T22:47:42.958Z",
+  "published": [],
   "failed": [],
   "needs_login": false,
   "paused": false,
-  "pending_before": [
-    "161-film-scoring-bandlab"
-  ],
+  "pending_before": [],
   "reupload": {
-    "ran_at": "2026-12-22T21:23:00.874Z",
+    "ran_at": "2026-12-22T22:47:43.128Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -33,6 +26,5 @@
     ],
     "unverified": []
   },
-  "duplicate_check": "200 product links read, 0 duplicate title(s)",
   "ok": true
 }
