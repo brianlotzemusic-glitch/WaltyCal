@@ -1,0 +1,98 @@
+{
+  "at": "2026-12-22T02:43:36.600Z",
+  "marker_sha256": "a91e522c63365cdacd25a888bc52c0b61507de21a7b0c7bfb4fced2f912677fc",
+  "step": "save",
+  "error": "after Submit: no answer from TpT within 240 s; TpT says: (nothing) (Submit WAS clicked: check the product on TpT)",
+  "files": [
+    {
+      "slot": "product",
+      "file": "music-sub-plans-non-music-sub-grades-1-2.pdf",
+      "sha256": "bdde97c3dc9dac8f620dd5a2d2d36f28d647e2b7e6e1b4caa75321d8e746a51d"
+    },
+    {
+      "slot": "preview",
+      "file": "music-sub-plans-non-music-sub-grades-1-2-PREVIEW.pdf",
+      "sha256": "d445e7adb4b3969678c58e92a782e6b6b0ca36214742ab6303ccf65db0fda4aa"
+    },
+    {
+      "slot": "thumb1",
+      "file": "cover.png",
+      "sha256": "4d96ac0254d7469941b85c5a9a9f5d40ef1b66ed18bee62964c9459fbe9d25b5"
+    },
+    {
+      "slot": "thumb2",
+      "file": "preview-1.png",
+      "sha256": "1362be9c2fac64366d61b58fec7628896b4a2a66941ac22376c81506cbf163b9"
+    },
+    {
+      "slot": "thumb3",
+      "file": "preview-2.png",
+      "sha256": "a8d4ee08254f0bf0d371e3a7222900160d4b2e676db9d1f2b20110522af573af"
+    },
+    {
+      "slot": "thumb4",
+      "file": "preview-3.png",
+      "sha256": "334ab68b54cc1d971d54f26a649f2c4f258dcbdf25fb0907bb930551602172f8"
+    }
+  ],
+  "screenshot": "tpt/_publish/147-music-sub-plans-non-music-sub-grades-1-2-reupload-failed.png",
+  "diagnostics": {
+    "save": {
+      "how": "no answer from TpT within 240 s",
+      "status": null,
+      "messages": [],
+      "loop_errors": [],
+      "requests": [
+        "+7.9s -> POST https://www.teacherspayteachers.com/itemsDigital/editNext/18817151",
+        "+1456.1s <- POST 302 https://www.teacherspayteachers.com/itemsDigital/editNext/18817151",
+        "+1456.7s -> POST https://www.teacherspayteachers.com/graph/graphql?…",
+        "+1456.7s -> POST https://www.teacherspayteachers.com/gateway/graphql?…",
+        "+1456.7s -> POST https://www.teacherspayteachers.com/graph/graphql?…",
+        "+1456.7s -> POST https://www.teacherspayteachers.com/graph/graphql?…",
+        "+1456.7s -> POST https://www.teacherspayteachers.com/gateway/graphql?…",
+        "+1456.7s -> POST https://www.teacherspayteachers.com/gateway/graphql?…",
+        "+1456.7s -> POST https://www.teacherspayteachers.com/gateway/graphql?…",
+        "+1456.7s -> POST https://www.teacherspayteachers.com/graph/graphql?…",
+        "+1456.7s -> POST https://www.teacherspayteachers.com/graph/graphql?…",
+        "+1456.7s -> POST https://www.teacherspayteachers.com/gateway/graphql?…",
+        "+1456.7s -> POST https://www.teacherspayteachers.com/graph/graphql?…",
+        "+1456.8s -> POST https://www.teacherspayteachers.com/cdn-cgi/challenge-platform/h/g/jsd/oneshot/17ee31ac63b7/0.9610158112663414:1797905414:ExOotaiXtV4XnDpxTo",
+        "+1456.8s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql?…",
+        "+1456.8s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql?…",
+        "+1456.8s <- POST 200 https://www.teacherspayteachers.com/graph/graphql?…",
+        "+1456.8s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql?…",
+        "+1456.8s <- POST 200 https://www.teacherspayteachers.com/graph/graphql?…",
+        "+1456.8s <- POST 200 https://www.teacherspayteachers.com/cdn-cgi/challenge-platform/h/g/jsd/oneshot/17ee31ac63b7/0.9610158112663414:1797905414:ExOotaiXtV4XnDpxTo",
+        "+1456.8s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql?…",
+        "+1456.8s <- POST 200 https://www.teacherspayteachers.com/graph/graphql?…",
+        "+1456.8s <- POST 200 https://www.teacherspayteachers.com/graph/graphql?…",
+        "+1456.8s <- POST 200 https://www.teacherspayteachers.com/graph/graphql?…",
+        "+1456.9s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql?…",
+        "+1457.0s <- POST 200 https://www.teacherspayteachers.com/graph/graphql?…",
+        "+1457.8s -> POST https://www.google.com/recaptcha/enterprise/reload?…",
+        "+1457.9s <- POST 200 https://www.google.com/recaptcha/enterprise/reload?…",
+        "+1457.9s -> POST https://www.google.com/recaptcha/enterprise/clr?…",
+        "+1457.9s <- POST 200 https://www.google.com/recaptcha/enterprise/clr?…"
+      ],
+      "bodies": [
+        "+3.1s POST 200 https://www.teacherspayteachers.com/queue/results?… => {\"status\":0,\"data\":[]}",
+        "+4.0s POST 200 https://www.teacherspayteachers.com/queue/results?… => {\"status\":0,\"data\":[]}",
+        "+5.1s POST 200 https://www.teacherspayteachers.com/queue/results?… => {\"status\":0,\"data\":[]}",
+        "+6.1s POST 200 https://www.teacherspayteachers.com/queue/results?… => {\"status\":0,\"data\":[]}",
+        "+7.0s POST 200 https://www.teacherspayteachers.com/queue/results?… => {\"status\":0,\"data\":[]}",
+        "+7.9s POST 200 https://www.teacherspayteachers.com/queue/results?… => {\"status\":2,\"data\":{\"thumbs\":\"0,1,2,3\",\"collection_key\":\"v3.0yEKin3Hj0hmfAYgCtBgh+zLalHZkHsAK7ZN3M1dC+GCvYXRO+1A4LOD9ake3xYX1CnqOACkDdGvGoMuxJ+IOUEfoq2yRBs=\"}}"
+      ],
+      "failed": [
+        "+1456.6s GET https://www.googletagmanager.com/gtm.js?…: net::ERR_CONNECTION_REFUSED",
+        "+1456.7s GET https://retail.googleapis.com/v2/projects/tpt-data-warehouse-prod/locations/global/catalogs/default_catalog/userEvents:collect?…: net::ERR_CONNECTION_REFUSED",
+        "+1457.9s POST https://www.google.com/recaptcha/enterprise/clr?…: net::ERR_ABORTED"
+      ],
+      "console": [
+        "+1456.6s warning: %cairgap.js%c Privileged API authorization checks disabled font-size:larger;font-weight:bold;border-radius:0.25em;padding:0.08em 0.25em;;color:amber;background-color:#6e3e00 ",
+        "+1456.6s error: Failed to load resource: net::ERR_CONNECTION_REFUSED",
+        "+1456.7s error: Failed to load resource: net::ERR_CONNECTION_REFUSED",
+        "+1456.7s error: GCR Event Error {severity: error, metaData: Object}"
+      ]
+    }
+  }
+}

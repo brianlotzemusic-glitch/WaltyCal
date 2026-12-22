@@ -1,0 +1,145 @@
+{
+  "slot": "thumb2",
+  "file": "preview-1.png",
+  "attempts": [
+    {
+      "attempt": 1,
+      "how": "setInputFiles",
+      "started": "2026-12-22T03:32:03.679Z",
+      "result": "no result in 2 min (box: Cancel Thumbnail (Optional) preview-1.png (357.18 kB); key empty)",
+      "reset": "clicked div \"Cancel\""
+    },
+    {
+      "attempt": 2,
+      "how": "setInputFiles",
+      "started": "2026-12-22T03:35:31.431Z",
+      "result": "no result in 2 min (box: Thumbnail (Optional) preview-1.png (357.18 kB) Last updated: Dec 21, 2026 at 11:35 PM EST; key set)",
+      "reset": "clicked div \"\""
+    },
+    {
+      "attempt": 3,
+      "how": "TpT's Select-file button + file chooser",
+      "started": "2026-12-22T03:42:00.199Z",
+      "result": "could not set the file: page.waitForEvent: Timeout 15000ms exceeded while waiting for event \"filechooser\""
+    }
+  ],
+  "widget": [
+    {
+      "when": "after remove",
+      "inputFound": true,
+      "inputVisible": false,
+      "boxFound": true,
+      "text": "Thumbnail (Optional) Select file or drag and drop Up to 4 MB",
+      "html": "<div id=\"upload-thumb2\" class=\"upload-fls-el flex-i-1\"> <label class=\"filling-wrap\" title=\"\" for=\"ItemDigitalThumb2\"> <div class=\"border\"></div> <div class=\"cancel-btn\">Cancel</div> <div class=\"delete-btn\"></div> <div class=\"filling\"> <div class=\"label\"> <div class=\"title\"> Thumbnail (Optional) </div> <div class=\"fileinfo\">Select file or drag and drop</div> <div class=\"filesize\">Up to 4 MB</div> <div class=\"progress-bar-wrap-percent-and-bar-preview\"> <div class=\"progress-bar-wrap-percent-and-bar-preview-wrap\"> <div class=\"progress-bar-wrap progress-bar-wrap-v3\"> <div class=\"progress-bar\" style=\"width: 0%;\"></div> </div> <div class=\"progress-bar-label\"></div> </div> </div> </div> <div class=\"last-updated\"> <div class=\"title\">Last updated:</div> <div class=\"datetime\">Dec 17, 2026 at 4:17 PM EST</div> </div> </div> </label> <div class=\"upload-error-message\"></div> <input type=\"file\" name=\"\" id=\"ItemDigitalThumb2\"> <input type=\"hidden\" name=\"data[ItemDigital][thumb2]\" class=\"upload-key\" id=\"ItemDigitalThumb2\" value=\"\" data-status=\"\"> <input type=\"hidden\" name=\"data[ItemsProperty][thumb2_uploaded]\" value=\"0\" class=\"file-uploaded\" id=\"ItemsPropertyThumb2Uploaded\"></div>",
+      "error": false,
+      "processing": false,
+      "percent": null
+    },
+    {
+      "when": "attempt 1 end",
+      "inputFound": true,
+      "inputVisible": false,
+      "boxFound": true,
+      "text": "Cancel Thumbnail (Optional) preview-1.png (357.18 kB)",
+      "html": "<div id=\"upload-thumb2\" class=\"upload-fls-el flex-i-1 uploading\"> <label class=\"filling-wrap\" title=\"\"> <div class=\"border\"></div> <div class=\"cancel-btn\">Cancel</div> <div class=\"delete-btn\"></div> <div class=\"filling\"> <div class=\"label\"> <div class=\"title\"> Thumbnail (Optional) </div> <div class=\"fileinfo\">preview-1.png</div> <div class=\"filesize\">(357.18 kB)</div> <div class=\"progress-bar-wrap-percent-and-bar-preview\"> <div class=\"progress-bar-wrap-percent-and-bar-preview-wrap\"> <div class=\"progress-bar-wrap progress-bar-wrap-v3\"> <div class=\"progress-bar\" style=\"width: 0%;\"></div> </div> <div class=\"progress-bar-label\"></div> </div> </div> </div> <div class=\"last-updated\"> <div class=\"title\">Last updated:</div> <div class=\"datetime\">Dec 17, 2026 at 4:17 PM EST</div> </div> </div> </label> <div class=\"upload-error-message\"></div> <input type=\"file\" name=\"\" id=\"ItemDigitalThumb2\"> <input type=\"hidden\" name=\"data[ItemDigital][thumb2]\" class=\"upload-key\" id=\"ItemDigitalThumb2\" value=\"\" data-status=\"uploading\"> <input type=\"hidden\" name=\"data[ItemsProperty][thumb2_uploaded]\" value=\"0\" class=\"file-uploaded\" id=\"ItemsPropertyThumb2Uploaded\"></div>",
+      "error": false,
+      "processing": false,
+      "percent": null,
+      "key": "data[ItemDigital][thumb2]=empty"
+    },
+    {
+      "when": "after reset 1",
+      "inputFound": true,
+      "inputVisible": false,
+      "boxFound": true,
+      "text": "Thumbnail (Optional) Select file or drag and drop Up to 4 MB",
+      "html": "<div id=\"upload-thumb2\" class=\"upload-fls-el flex-i-1\"> <label class=\"filling-wrap\" title=\"\" for=\"ItemDigitalThumb2\"> <div class=\"border\"></div> <div class=\"cancel-btn\">Cancel</div> <div class=\"delete-btn\"></div> <div class=\"filling\"> <div class=\"label\"> <div class=\"title\"> Thumbnail (Optional) </div> <div class=\"fileinfo\">Select file or drag and drop</div> <div class=\"filesize\">Up to 4 MB</div> <div class=\"progress-bar-wrap-percent-and-bar-preview\"> <div class=\"progress-bar-wrap-percent-and-bar-preview-wrap\"> <div class=\"progress-bar-wrap progress-bar-wrap-v3\"> <div class=\"progress-bar\" style=\"width: 0%;\"></div> </div> <div class=\"progress-bar-label\"></div> </div> </div> </div> <div class=\"last-updated\"> <div class=\"title\">Last updated:</div> <div class=\"datetime\">Dec 17, 2026 at 4:17 PM EST</div> </div> </div> </label> <div class=\"upload-error-message\"></div> <input type=\"file\" name=\"\" id=\"ItemDigitalThumb2\"> <input type=\"hidden\" name=\"data[ItemDigital][thumb2]\" class=\"upload-key\" id=\"ItemDigitalThumb2\" value=\"\" data-status=\"\"> <input type=\"hidden\" name=\"data[ItemsProperty][thumb2_uploaded]\" value=\"0\" class=\"file-uploaded\" id=\"ItemsPropertyThumb2Uploaded\"></div>",
+      "error": false,
+      "processing": false,
+      "percent": null
+    },
+    {
+      "when": "attempt 2 end",
+      "inputFound": true,
+      "inputVisible": false,
+      "boxFound": true,
+      "text": "Thumbnail (Optional) preview-1.png (357.18 kB) Last updated: Dec 21, 2026 at 11:35 PM EST",
+      "html": "<div id=\"upload-thumb2\" class=\"upload-fls-el flex-i-1 upload-finished\"> <label class=\"filling-wrap\" title=\"\"> <div class=\"border\"></div> <div class=\"cancel-btn\">Cancel</div> <div class=\"delete-btn\"></div> <div class=\"filling\"> <div class=\"label\"> <div class=\"title\"> Thumbnail (Optional) </div> <div class=\"fileinfo\">preview-1.png</div> <div class=\"filesize\">(357.18 kB)</div> <div class=\"progress-bar-wrap-percent-and-bar-preview\"> <div class=\"progress-bar-wrap-percent-and-bar-preview-wrap\"> <div class=\"progress-bar-wrap progress-bar-wrap-v3\"> <div class=\"progress-bar\" style=\"width: 100%;\"></div> </div> <div class=\"progress-bar-label\"></div> </div> </div> </div> <div class=\"last-updated\"> <div class=\"title\">Last updated:</div> <div class=\"datetime\">Dec 21, 2026 at 11:35 PM EST</div> </div> </div> </label> <div class=\"upload-error-message\"></div> <input type=\"file\" name=\"\" id=\"ItemDigitalThumb2\"> <input type=\"hidden\" name=\"data[ItemDigital][thumb2]\" class=\"upload-key\" id=\"ItemDigitalThumb2\" value=\"v3.vVfBKKWiiUbyHlfa4d6mc6NiZ/C/RwF7gK+etxNzT/J7m488yAA+xhq1pjXKKM5j9y428ucrhjNpcbCVhn32qYHiPnphR/Hu2CbrkB8C6sOIAJ5LdnWL3Rp9CcSMH/2q2ovyxtUsy6VD1SU3fL7DVxmWKs6NQJ+/gZ7VFkCA88B5ZMZuTDFSA8k2azV8MdA9kySrxyX4qJuE+XELmA/p+KLro0NZYuB2Zx91gc2KYhUTb9cLL15lrVjvbJx7Yt0eWcR55bJhhKego7rpdUacYwgMBLkUjGd6G/uI/kWEbQZ48dhfsQSfjaKU91InVc6oYqHEtL5OjIxVeJ1vS8ldLdo4dTobDk+mu9XrhQxPWRE6ButPnrttbiEyzXnVUQL1GvgHmfomKuNc87tY5Zhi7MRSllERtj3OfH/Hpu2RWYBTFDmoNWoS77aScb8B9b1S0rJzFqo4NTKP4Y+E6qR9MdjfehH8KhlONVfpnfW3q7O+beBNOZPOPe5B4E3mI9pV63a0RbOSSWq1lI0b+5enyFF1tU6BA5ixJz4ct/ff5a/TOsIxsNprnP7EsioCS1guK/X28emdXT3m\" data-status=\"uploaded\"> <input type=\"hidden\" name=\"data[ItemsProperty][thumb2_uploaded]\" value=\"1\" class=\"file-uploaded\" id=\"ItemsPropertyThumb2Uploaded\"></div>",
+      "error": false,
+      "processing": false,
+      "percent": null,
+      "key": "data[ItemDigital][thumb2]=set"
+    },
+    {
+      "when": "after reset 2",
+      "inputFound": true,
+      "inputVisible": false,
+      "boxFound": true,
+      "text": "Thumbnail (Optional) Select file or drag and drop Up to 4 MB",
+      "html": "<div id=\"upload-thumb2\" class=\"upload-fls-el flex-i-1\"> <label class=\"filling-wrap\" title=\"\" for=\"ItemDigitalThumb2\"> <div class=\"border\"></div> <div class=\"cancel-btn\">Cancel</div> <div class=\"delete-btn\"></div> <div class=\"filling\"> <div class=\"label\"> <div class=\"title\"> Thumbnail (Optional) </div> <div class=\"fileinfo\">Select file or drag and drop</div> <div class=\"filesize\">Up to 4 MB</div> <div class=\"progress-bar-wrap-percent-and-bar-preview\"> <div class=\"progress-bar-wrap-percent-and-bar-preview-wrap\"> <div class=\"progress-bar-wrap progress-bar-wrap-v3\"> <div class=\"progress-bar\" style=\"width: 0%;\"></div> </div> <div class=\"progress-bar-label\"></div> </div> </div> </div> <div class=\"last-updated\"> <div class=\"title\">Last updated:</div> <div class=\"datetime\">Dec 21, 2026 at 11:35 PM EST</div> </div> </div> </label> <div class=\"upload-error-message\"></div> <input type=\"file\" name=\"\" id=\"ItemDigitalThumb2\"> <input type=\"hidden\" name=\"data[ItemDigital][thumb2]\" class=\"upload-key\" id=\"ItemDigitalThumb2\" value=\"\" data-status=\"\"> <input type=\"hidden\" name=\"data[ItemsProperty][thumb2_uploaded]\" value=\"0\" class=\"file-uploaded\" id=\"ItemsPropertyThumb2Uploaded\"></div>",
+      "error": false,
+      "processing": false,
+      "percent": null
+    },
+    {
+      "when": "attempt 3 set failed",
+      "inputFound": true,
+      "inputVisible": false,
+      "boxFound": true,
+      "text": "Thumbnail (Optional) Select file or drag and drop Up to 4 MB",
+      "html": "<div id=\"upload-thumb2\" class=\"upload-fls-el flex-i-1\"> <label class=\"filling-wrap\" title=\"\" for=\"ItemDigitalThumb2\"> <div class=\"border\"></div> <div class=\"cancel-btn\">Cancel</div> <div class=\"delete-btn\"></div> <div class=\"filling\"> <div class=\"label\"> <div class=\"title\"> Thumbnail (Optional) </div> <div class=\"fileinfo\">Select file or drag and drop</div> <div class=\"filesize\">Up to 4 MB</div> <div class=\"progress-bar-wrap-percent-and-bar-preview\"> <div class=\"progress-bar-wrap-percent-and-bar-preview-wrap\"> <div class=\"progress-bar-wrap progress-bar-wrap-v3\"> <div class=\"progress-bar\" style=\"width: 0%;\"></div> </div> <div class=\"progress-bar-label\"></div> </div> </div> </div> <div class=\"last-updated\"> <div class=\"title\">Last updated:</div> <div class=\"datetime\">Dec 21, 2026 at 11:35 PM EST</div> </div> </div> </label> <div class=\"upload-error-message\"></div> <input type=\"file\" name=\"\" id=\"ItemDigitalThumb2\"> <input type=\"hidden\" name=\"data[ItemDigital][thumb2]\" class=\"upload-key\" id=\"ItemDigitalThumb2\" value=\"\" data-status=\"\"> <input type=\"hidden\" name=\"data[ItemsProperty][thumb2_uploaded]\" value=\"0\" class=\"file-uploaded\" id=\"ItemsPropertyThumb2Uploaded\"></div>",
+      "error": false,
+      "processing": false,
+      "percent": null
+    }
+  ],
+  "remove": {
+    "ok": "#upload-thumb2 .delete-btn -> thumb2_uploaded is now \"0\""
+  },
+  "network": {
+    "requests": [
+      "+1.8s -> POST https://www.teacherspayteachers.com/gateway/graphql?…",
+      "+1.9s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql?…",
+      "+2.1s -> POST https://www.teacherspayteachers.com/uploads/upload_file body file_type=thumb2&file_name=preview-1.png&size=365752&lastModified=1797538506142&item_id=18823526&path=",
+      "+2.4s <- POST 200 https://www.teacherspayteachers.com/uploads/upload_file",
+      "+2.6s -> POST https://s3.amazonaws.com/live.digital.upload/b993-22795631-2026-12-21/thumbnail/6c1085500c293b7eaee4b16dd58605fd_1040477275.png?…",
+      "+2.7s <- POST 200 https://s3.amazonaws.com/live.digital.upload/b993-22795631-2026-12-21/thumbnail/6c1085500c293b7eaee4b16dd58605fd_1040477275.png?…",
+      "+164.7s -> PUT https://s3.amazonaws.com/live.digital.upload/b993-22795631-2026-12-21/thumbnail/6c1085500c293b7eaee4b16dd58605fd_1040477275.png?… body �PNG\r\n\u001a\n\u0000\u0000\u0000\rIHDR\u0000\u0000\u0007�\u0000\u0000\u0007�\b\u0002\u0000\u0000\u0000\u0015ZS.\u0000\u0000\u0010\u0000IDATx\u0001��\u0007�\u0013U׀q��{\u0015�ޕ�H�\"\u0002*ҋ\u0014A�\u001dPA\u0005l`\u0017\u0005\u0001� \b�t\u0010�I\u0013�BS�H�R�/\u001d��kL6��̽����/����s���n293;Ir�\b �\u0000\u0002\b �\u0000\u0002\b �\u0000\u0002\b �u\u0001�\u0000\u0002\b �\u0000\u00026\b$��\b �\u0000\u0002\b �@D\u0005\u0018\u001c\u0001\u0004\u0010@\u0000\u0001\u0004\u0010@\u0000\u0001\u0004\u0010@\u0000\u0001o\bPp\u000f�\u001dy\u000e\u0001\u0004\u0010@\u0000\u0001\u0004\u0010@\u0000\u0001\u0004\u0010@\u0000\u0001\u0004�/�\f\u0011@\u0000\u0001\u0004\u0010P$@�]\u0011$a\u0010@\u0000\u0001\u0004\u0010@\u0000\u0001\u001d\u0002�D\u0000\u0001\u0004\u0010@\u0000\u0001\u0004\u0010@\u0000\u0001\u0004\u0010p�\u0000\u0005w�l+�eJ>\b �\u0000\u0002\b �\u0000\u0002\b �\u0000\u0002\b �}\u0001f�\u0000\u0002\b \u0010�\u0000\u0005�0�h�\u0000\u0002\b �\u0000\u0002\b �$\u0001rA\u0000\u0001\u0004\u0010@\u0000\u0001\u0004\u0010@\u0000\u0001\u0004�%@��Yۃl�\"�<\u0010@\u0000\u0001\u0004\u0010@\u0000\u0001\u0004\u0010@\u0000\u0001\u0004\u0010@��\u0002�\u0010\u0001\u0004\u0010�\u0013���\u0007�C\u0004\u0010@\u0000\u0001\u0004\u0010@\u0000\u0001\u0004� �\u001c\u0010@\u0000\u0001\u0004\u0010@",
+      "+165.6s -> DELETE https://s3.amazonaws.com/live.digital.upload/b993-22795631-2026-12-21/thumbnail/6c1085500c293b7eaee4b16dd58605fd_1040477275.png?…",
+      "+165.7s <- DELETE 204 https://s3.amazonaws.com/live.digital.upload/b993-22795631-2026-12-21/thumbnail/6c1085500c293b7eaee4b16dd58605fd_1040477275.png?…",
+      "+209.8s -> POST https://www.teacherspayteachers.com/uploads/upload_file body file_type=thumb2&file_name=preview-1.png&size=365752&lastModified=1797538506142&item_id=18823526&path=",
+      "+210.1s <- POST 200 https://www.teacherspayteachers.com/uploads/upload_file",
+      "+210.3s -> POST https://s3.amazonaws.com/live.digital.upload/b993-22795631-2026-12-21/thumbnail/cda7db5a62c7b4b7736edd17e14e7fa3_1166261272.png?…",
+      "+210.4s <- POST 200 https://s3.amazonaws.com/live.digital.upload/b993-22795631-2026-12-21/thumbnail/cda7db5a62c7b4b7736edd17e14e7fa3_1166261272.png?…",
+      "+210.6s -> PUT https://s3.amazonaws.com/live.digital.upload/b993-22795631-2026-12-21/thumbnail/cda7db5a62c7b4b7736edd17e14e7fa3_1166261272.png?… body �PNG\r\n\u001a\n\u0000\u0000\u0000\rIHDR\u0000\u0000\u0007�\u0000\u0000\u0007�\b\u0002\u0000\u0000\u0000\u0015ZS.\u0000\u0000\u0010\u0000IDATx\u0001��\u0007�\u0013U׀q��{\u0015�ޕ�H�\"\u0002*ҋ\u0014A�\u001dPA\u0005l`\u0017\u0005\u0001� \b�t\u0010�I\u0013�BS�H�R�/\u001d��kL6��̽����/����s���n293;Ir�\b �\u0000\u0002\b �\u0000\u0002\b �\u0000\u0002\b �u\u0001�\u0000\u0002\b �\u0000\u00026\b$��\b �\u0000\u0002\b �@D\u0005\u0018\u001c\u0001\u0004\u0010@\u0000\u0001\u0004\u0010@\u0000\u0001\u0004\u0010@\u0000\u0001o\bPp\u000f�\u001dy\u000e\u0001\u0004\u0010@\u0000\u0001\u0004\u0010@\u0000\u0001\u0004\u0010@\u0000\u0001\u0004�/�\f\u0011@\u0000\u0001\u0004\u0010P$@�]\u0011$a\u0010@\u0000\u0001\u0004\u0010@\u0000\u0001\u001d\u0002�D\u0000\u0001\u0004\u0010@\u0000\u0001\u0004\u0010@\u0000\u0001\u0004\u0010p�\u0000\u0005w�l+�eJ>\b �\u0000\u0002\b �\u0000\u0002\b �\u0000\u0002\b �}\u0001f�\u0000\u0002\b \u0010�\u0000\u0005�0�h�\u0000\u0002\b �\u0000\u0002\b �$\u0001rA\u0000\u0001\u0004\u0010@\u0000\u0001\u0004\u0010@\u0000\u0001\u0004�%@��Yۃl�\"�<\u0010@\u0000\u0001\u0004\u0010@\u0000\u0001\u0004\u0010@\u0000\u0001\u0004\u0010@��\u0002�\u0010\u0001\u0004\u0010�\u0013���\u0007�C\u0004\u0010@\u0000\u0001\u0004\u0010@\u0000\u0001\u0004� �\u001c\u0010@\u0000\u0001\u0004\u0010@",
+      "+210.8s <- PUT 200 https://s3.amazonaws.com/live.digital.upload/b993-22795631-2026-12-21/thumbnail/cda7db5a62c7b4b7736edd17e14e7fa3_1166261272.png?…",
+      "+210.9s -> POST https://s3.amazonaws.com/live.digital.upload/b993-22795631-2026-12-21/thumbnail/cda7db5a62c7b4b7736edd17e14e7fa3_1166261272.png?… body <CompleteMultipartUpload><Part><PartNumber>1</PartNumber><ETag>\"cb97c0ad3f3b72bdd38ddb8f0e68b423\"</ETag></Part></CompleteMultipartUpload>",
+      "+211.0s <- POST 200 https://s3.amazonaws.com/live.digital.upload/b993-22795631-2026-12-21/thumbnail/cda7db5a62c7b4b7736edd17e14e7fa3_1166261272.png?…",
+      "+211.1s -> POST https://www.teacherspayteachers.com/uploads/process_file?… body key=v3.%2F3LeeMKhZ9JZP%2BbrYuZB3dQ%2BWo%2FJfzD4%2BoZcKEGdAk0I332r8WKBxeyJkIxFD9c0GucEsRRlTSM5QDCIt3%2FFchTCZ%2FeLWTX13azxfryKCr14vqV7AmKLSkzzBvU5QJsmVJp0ZuPUw97w4AJ4PuEveCQjs5qkBbDwyuf9RIJySOqp55amPoDzJtG4DnavXQ7kVsjDvg3uSV3pyIWkKHde6xVwfNMSa415yuqUKpPQiIkR2vgaZN7pOBFaNAwLywE%2FSHgJog7ltuJuKSMgzNpXq%2FdwYYQknImfWNdYs2BcQo4EPvq91EqmyrGB2UxZGrx%2F%2Fl0OcA7vvYoPfG1ZxgCkqSOftkRWpwH94dlBm2ot8FKhVBrErnN",
+      "+211.2s <- POST 200 https://www.teacherspayteachers.com/uploads/process_file?…",
+      "+211.2s -> POST https://www.teacherspayteachers.com/queue/results?… body job=6bae4bafb26cf0c377f4ded46af9e77e",
+      "+211.3s <- POST 200 https://www.teacherspayteachers.com/queue/results?…",
+      "+212.3s -> POST https://www.teacherspayteachers.com/queue/results?… body job=6bae4bafb26cf0c377f4ded46af9e77e",
+      "+212.5s <- POST 200 https://www.teacherspayteachers.com/queue/results?…",
+      "+213.3s -> POST https://www.teacherspayteachers.com/queue/results?… body job=6bae4bafb26cf0c377f4ded46af9e77e",
+      "+213.5s <- POST 200 https://www.teacherspayteachers.com/queue/results?…",
+      "+528.6s -> POST https://www.teacherspayteachers.com/uploads/delete_file body key=v3.%2F3LeeMKhZ9JZP%2BbrYuZB3dQ%2BWo%2FJfzD4%2BoZcKEGdAk0I332r8WKBxeyJkIxFD9c0GucEsRRlTSM5QDCIt3%2FFchTCZ%2FeLWTX13azxfryKCr14vqV7AmKLSkzzBvU5QJsmVJp0ZuPUw97w4AJ4PuEveCQjs5qkBbDwyuf9RIJySOqp55amPoDzJtG4DnavXQ7kVsjDvg3uSV3pyIWkKHde6xVwfNMSa415yuqUKpPQiIkR2vgaZN7pOBFaNAwLywE%2FSHgJog7ltuJuKSMgzNpXq%2FdwYYQknImfWNdYs2BcQo4EPvq91EqmyrGB2UxZGrx%2F%2Fl0OcA7vvYoPfG1ZxgCkqSOftkRWpwH94dlBm2ot8FKhVBrErnN",
+      "+528.9s <- POST 200 https://www.teacherspayteachers.com/uploads/delete_file"
+    ],
+    "failed": [
+      "+165.4s PUT https://s3.amazonaws.com/live.digital.upload/b993-22795631-2026-12-21/thumbnail/6c1085500c293b7eaee4b16dd58605fd_1040477275.png?…: net::ERR_ABORTED"
+    ],
+    "bodies": [
+      "+2.4s POST 200 https://www.teacherspayteachers.com/uploads/upload_file => {\"key\":\"v3.bkKnBQl2gnpwP8pJrk3e\\/WvS\\/IgL5g76vT2n9erYT3aCTYAflmw8kskVzeRpWse0GUWqnNpUSZ+6UPZn2vrjg5wgY+Ik0ndrx9G5oM3s3rV6Ej8cbYc0G3Po5nFc22IF7B5xVXWlOegTrECAYkuuibD2Z8BAB6pMFkkCDTVHr0we0hdX2Fjz14jq8pq3eNGE4G2jEzd1DWK94tiqIi6GLusHdO0iHcb1A512kHH3QzC8B976fZCDRaw\\/UYfcYh2cpBfsMDHZWFaIaFb\\/1Sf4OWmh\\/CkE64JmSKvWLQX61ZqwvGBzjSFghqs3V+9G9upGaN4KCpXkHhRl3fVCvjtA3T+nVsqVMAafbsTvL369oygfo3mBrtSrGY0IY1zp6ceT2wdTNtAtf2\\/PPmEZYtUBny5CWGklWG7c\\/kWTLzF6KQd3BrmtrWllvA==\",\"bucket\":\"live.digital.upload\",\"path\":\"b993-22795631-2026-12-21\\/thumbnail\\/6c1085500c293b7eaee4b16dd58605fd_1040477275.png\"}",
+      "+210.1s POST 200 https://www.teacherspayteachers.com/uploads/upload_file => {\"key\":\"v3.\\/3LeeMKhZ9JZP+brYuZB3dQ+Wo\\/JfzD4+oZcKEGdAk0I332r8WKBxeyJkIxFD9c0GucEsRRlTSM5QDCIt3\\/FchTCZ\\/eLWTX13azxfryKCr14vqV7AmKLSkzzBvU5QJsmVJp0ZuPUw97w4AJ4PuEveCQjs5qkBbDwyuf9RIJySOqp55amPoDzJtG4DnavXQ7kVsjDvg3uSV3pyIWkKHde6xVwfNMSa415yuqUKpPQiIkR2vgaZN7pOBFaNAwLywE\\/SHgJog7ltuJuKSMgzNpXq\\/dwYYQknImfWNdYs2BcQo4EPvq91EqmyrGB2UxZGrx\\/\\/l0OcA7vvYoPfG1ZxgCkqSOftkRWpwH94dlBm2ot8FKhVBrErnNIWC71HIg5axdg\\/THU8T4vSBYQiP5Jf5KI79K4SG36GvPG3+Gv8MD3BjsFHX9ng8Jr\\/w==\",\"bucket\":\"live.digital.upload\",\"path\":\"b993-22795631-2026-12-21\\/thumbnail\\/cda7db5a62c7b4b7736edd17e14e7fa3_1166261272.png\"}",
+      "+211.2s POST 200 https://www.teacherspayteachers.com/uploads/process_file?… => {\"success\":true,\"error\":\"\"}",
+      "+211.3s POST 200 https://www.teacherspayteachers.com/queue/results?… => {\"status\":0,\"data\":[]}",
+      "+212.5s POST 200 https://www.teacherspayteachers.com/queue/results?… => {\"status\":1,\"data\":{\"value\":0.87,\"message\":\"\"}}",
+      "+213.5s POST 200 https://www.teacherspayteachers.com/queue/results?… => {\"status\":2,\"data\":{\"error\":null,\"key\":\"v3.vVfBKKWiiUbyHlfa4d6mc6NiZ\\/C\\/RwF7gK+etxNzT\\/J7m488yAA+xhq1pjXKKM5j9y428ucrhjNpcbCVhn32qYHiPnphR\\/Hu2CbrkB8C6sOIAJ5LdnWL3Rp9CcSMH\\/2q2ovyxtUsy6VD1SU3fL7DVxmWKs6NQJ+\\/gZ7VFkCA88B5ZMZuTDFSA8k2azV8MdA9kySrxyX4qJuE+XELmA\\/p+KLro0NZYuB2Zx91gc2KYhUTb9cLL15lrVjvbJx7Yt0eWcR55bJhhKego7rpdUacYwgMBLkUjGd6G\\/uI\\/kWEbQZ48dhfsQSfjaKU91InVc6oYqHEtL5OjIxVeJ1vS8ldLdo4dTobDk+mu9XrhQxPWRE6ButPnrttbiEyzXnVUQL1GvgHmfomKuNc87tY5Zhi7MRSllERtj3OfH\\/Hpu2RWYBTFDmoNWoS77aScb8B9b1S0rJzFqo4NTKP4Y+E6qR9MdjfehH8KhlONVfpnfW3q7O+beBNOZPOPe5B4E3mI9pV63a0RbOSSWq1lI0b+5enyFF1tU6BA5ixJz4ct\\/ff5a\\/TOsIxsNprnP7EsioCS1guK\\/X28emdXT3m\"}}",
+      "+528.9s POST 200 https://www.teacherspayteachers.com/uploads/delete_file => []"
+    ],
+    "console": [
+      "+165.7s pageerror: User aborted the upload"
+    ]
+  }
+}

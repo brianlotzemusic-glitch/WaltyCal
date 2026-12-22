@@ -1,0 +1,49 @@
+{
+  "at": "2026-12-22T08:48:52.176Z",
+  "marker_sha256": "ffdd4f7b31245a9c2bac092d3aa0ce09cd2e19ccfbe020683ef2a923806abc55",
+  "step": "replace thumb1 (cover.png)",
+  "error": "page.goto: Timeout 30000ms exceeded. (nothing was saved)",
+  "files": [
+    {
+      "slot": "product",
+      "file": "middle-school-music-sub-plans-rhythm-notation.pdf",
+      "sha256": "bbba2aa8ec1029d94c91f780b8f2b30a58a3b9a49311902b6aed3c38003e00af"
+    },
+    {
+      "slot": "preview",
+      "file": "middle-school-music-sub-plans-rhythm-notation-PREVIEW.pdf",
+      "sha256": "234753ad1323604d8b94c8f9bde6543573c6ef954bb55ac02fe90456d40f1e39"
+    },
+    {
+      "slot": "thumb1",
+      "file": "cover.png",
+      "sha256": "79828bad07f7c11d2f196bde3c4f0de0abcf943fec1dd19f1149d3be3e482c78"
+    },
+    {
+      "slot": "thumb2",
+      "file": "preview-1.png",
+      "sha256": "ffaac5b37c9ecbe5c0c0904f35d3542c4eaf713a706fb7687bc50f6e16f3b851"
+    },
+    {
+      "slot": "thumb3",
+      "file": "preview-2.png",
+      "sha256": "26a5751796bf00c4384786deb82e6bee03291b5ac7e825efac1e236f71463eaa"
+    },
+    {
+      "slot": "thumb4",
+      "file": "preview-3.png",
+      "sha256": "cd09a6f41e7f5d64826e045d362d9daf04330fd8674c42bc8735f2d75b4aad54"
+    }
+  ],
+  "screenshot": "tpt/_publish/157-middle-school-sub-plans-rhythm-notation-reupload-failed.png",
+  "diagnostics": {
+    "stack": [
+      "page.goto: Timeout 30000ms exceeded.",
+      "Call log:",
+      "  - navigating to \"https://www.teacherspayteachers.com/itemsDigital/editNext/18871857\", waiting until \"domcontentloaded\"",
+      "",
+      "    at reupload (/Users/brianlotze/tpt-nightly/waltycal/tools/tpt.js:1938:18)",
+      "    at async reuploadPending (/Users/brianlotze/tpt-nightly/waltycal/tools/tpt.js:2244:17)"
+    ]
+  }
+}

@@ -1,28 +1,39 @@
 {
-  "ran_at": "2026-12-21T22:45:04.758Z",
-  "published": [
-    {
-      "item": "162-dynamics-and-tempo-task-cards",
-      "url": "https://www.teacherspayteachers.com/Product/Dynamics-And-Tempo-Task-Cards-40-Cards-Symbols-Italian-Terms-Music-Gr-3-7-18908573"
-    }
-  ],
+  "ran_at": "2026-12-22T01:30:56.282Z",
+  "published": [],
   "failed": [
     {
       "item": "161-film-scoring-bandlab",
-      "error": "not submitted: duplicate guard could not read My Products (page.goto: Timeout 90000ms exceeded.); nothing is submitted while it is unknown"
+      "error": "publish stopped at step \"open the listing form\" (nothing was submitted): page.goto: net::ERR_NETWORK_IO_SUSPENDED at https://www.teacherspayteachers.com/My-Products/New/Digital-Next Screenshot: tpt/_publish/161-film-scoring-bandlab-failed.png File inputs on the page: (none)"
     }
   ],
   "needs_login": false,
   "paused": false,
   "pending_before": [
-    "161-film-scoring-bandlab",
-    "162-dynamics-and-tempo-task-cards"
+    "161-film-scoring-bandlab"
   ],
   "reupload": {
-    "ran_at": "2026-12-21T22:55:55.815Z",
+    "ran_at": "2026-12-22T02:14:38.277Z",
     "replaced": [],
-    "failed": [],
-    "waiting": [],
+    "failed": [
+      {
+        "item": "147-music-sub-plans-non-music-sub-grades-1-2",
+        "error": "reupload stopped at \"save\": after Submit: no answer from TpT within 240 s; TpT says: (nothing) (Submit WAS clicked: check the product on TpT) Screenshot: tpt/_publish/147-music-sub-plans-non-music-sub-grades-1-2-reupload-failed.png. Not retrying this marker."
+      },
+      {
+        "item": "149-treble-clef-note-name-task-cards",
+        "error": "reupload stopped at \"replace thumb4 (preview-3.png)\": TpT did not accept preview-3.png after 3 tries (#1 setInputFiles: no result in 2 min (box: Cancel Thumbnail (Optional) preview-3.png (481.7 kB) 90%; key empty) | #2 setInputFiles: no result in 2 min (box: Cancel Thumbnail (Optional) preview-3.png (481.7 kB); key empty) | #3 TpT's Select-file button + file chooser: could not set the file: page.w"
+      },
+      {
+        "item": "157-middle-school-sub-plans-rhythm-notation",
+        "error": "reupload stopped at \"replace thumb1 (cover.png)\": page.goto: Timeout 30000ms exceeded. (nothing was saved) Screenshot: tpt/_publish/157-middle-school-sub-plans-rhythm-notation-reupload-failed.png. Not retrying this marker."
+      }
+    ],
+    "waiting": [
+      "147-music-sub-plans-non-music-sub-grades-1-2",
+      "149-treble-clef-note-name-task-cards",
+      "157-middle-school-sub-plans-rhythm-notation"
+    ],
     "skipped": [
       "030-dmp1-units-1-6-bundle: tpt-bundle",
       "146-music-bingo-bundle: tpt-bundle"
@@ -30,12 +41,11 @@
     "needs_login": false,
     "needs_edit_fields": false,
     "discovered_edit": false,
-    "ok": true,
+    "ok": false,
     "canary": [
       "043"
     ],
     "unverified": []
   },
-  "duplicate_check": "200 product links read, 0 duplicate title(s)",
   "ok": false
 }
