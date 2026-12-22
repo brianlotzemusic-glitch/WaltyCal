@@ -69,6 +69,8 @@ Why (no numbers here, the repo is public): sub plans and the core Logic Pro unit
 - [ ] Music Memories End-of-Year Reflection Pack: student reflection pages, goal setting for next year, rubric, certificate-style award pages without art (grades 2–8; $3.50; May); build from 2027-03-15; why: season
 
 ## Test (slot 3; new formats and topics)
+- [ ] Science of Sound with Music, Grade 1: 5 short lessons on vibration and sound (NGSS 1-PS4-1) for a classroom teacher with no music training, hands-on tests with classroom items, listening activities with public-domain music, student pages, keys, no instruments needed (grade 1; $7; evergreen); why: test; demand seen for sound units on TpT, owner wants music lessons for classroom teachers
+- [ ] Science of Sound with Music, Grade 4: 5 lessons on wave patterns (NGSS 4-PS4-1), amplitude and loudness, wavelength and pitch, simple models, listening activities with public-domain music, student pages, quiz and keys, for a classroom teacher with no music training (grade 4; $8; evergreen); why: test; demand seen for sound units on TpT, owner wants music lessons for classroom teachers
 - [ ] Carnival of the Animals Listening Map Unit: listening maps and response pages per movement, quiz with key, public-domain music (Saint-Saëns), no animal or instrument drawings unless checked against a reference (grades 2–5; $6; evergreen); why: search term (listening map) and market research
 - [ ] Music Centers Rotation Kit: 6 no-prep station cards for rhythm, note names, symbols, composing and listening, recording sheets, keys (grades 2–5; $6; evergreen); why: test
 - [ ] Compose a Four-Bar Rhythm: composing templates in 2/4, 3/4 and 4/4, checklist, sharing rubric (grades 3–6; $4; evergreen); why: test
