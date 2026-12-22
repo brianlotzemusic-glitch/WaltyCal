@@ -1465,7 +1465,8 @@ def key_d2():
     cells = []
     for i, (bars, ts, samp) in enumerate(D2A_GAP, 1):
         full = [fill_bar(b, samp) if any(isinstance(t, tuple) for t in b) else b for b in bars]
-        cells.append(kline(f"A{i}: gap = {fmt(gap_beats(next(b for b in bars if any(isinstance(t, tuple) for t in b))))} beats",
+        g = gap_beats(next(b for b in bars if any(isinstance(t, tuple) for t in b)))
+        cells.append(kline(f"A{i}: gap = {fmt(g)} {beats_name(g)}",
                            mk(f"k2-A{i}", full, ts, w=255.0, S=4.2)))
     h.append(f'<div class="kcol">{"".join(cells)}</div>')
     h.append('<div class="kcol">' + "".join(kt(k, f"A{i} beats in gap", fmt(gap_beats(next(b for b in bars if any(isinstance(t, tuple) for t in b))))) for i, (bars, ts, _) in enumerate(D2A_GAP, 1)) + "</div>")
@@ -1513,7 +1514,7 @@ def key_d4():
     items = []
     for i, (ts, bar) in enumerate(D4A_ADD, 1):
         v, d = verdict(ts, bar)
-        items.append(kt(k, f"A{i} {tsname(ts)}", f"{v}, {fmt(d)} beats counted"))
+        items.append(kt(k, f"A{i} {tsname(ts)}", f"{v}, {fmt(d)} {beats_name(d)} counted"))
     h.append('<div class="kcol">' + "".join(items) + "</div>")
     h.append(kpart("Sheet A · Part B: 3/4 or 6/8"))
     h.append('<div class="kcol">' + "".join(kt(k, f"B{i}", tsname(meter_of([b]))) for i, b in enumerate(D4A_PICK, 1)) + "</div>")

@@ -22,3 +22,6 @@
 - The visual inspector still needs to check the cover and previews at full size.
 
 **Verdict: APPROVED**
+
+## Fix, 21 Dec 2026 (owner request)
+worksheet 1B said "1 beats"; now "1 beat". Rebuilt from gen.py; changed pages and images checked by the fixing session (no separate inspector agent).

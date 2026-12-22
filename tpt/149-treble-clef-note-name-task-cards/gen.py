@@ -78,7 +78,7 @@ PAGE_KEYS = {
     P_CARDS[4]: "Cards 33–40", P_CARDS[5]: "Cards 41–48",
     P_REC[0]: "Record Sheet 1", P_REC[1]: "Record Sheet 2", P_REC[2]: "Record Sheet 3", P_KEY: "Answer Key", P_TERMS: "Terms of Use",
 }
-PREVIEW_PICKS = [P_SCOOT, P_CARDS[0], P_CARDS[5], P_KEY]
+PREVIEW_PICKS = [P_SCOOT, P_CARDS[0], P_CARDS[5], P_REC[0]]
 BANDS = [("LINES", "Level 1", "Lines only", 1, 16), ("SPACES", "Level 2", "Spaces only", 17, 32), ("MIXED", "Level 3", "Lines, spaces and beyond", 33, 48)]
 
 # ---------------------------------------------------------------- the content
@@ -715,7 +715,7 @@ def cover_square():
 
 def shots_row(imgs, caps, width=290, gap=26):
     cols = "".join(
-        f'<div style="width:{width}px;display:flex;flex-direction:column;align-items:center"><div class="shot"><img src="{imgs[i]}"></div>'
+        f'<div style="width:{width}px;display:flex;flex-direction:column;align-items:center"><div class="shot" style="overflow:hidden"><img src="{imgs[i]}"{' style="filter:blur(5px)"' if caps[i][0] == "Answer key" else ""}></div>'
         f'<div class="lbl">{caps[i][0]}<span>{caps[i][1]}</span></div></div>' for i in range(len(imgs)))
     return f'<div style="display:flex;gap:{gap}px;align-items:flex-start;justify-content:center">{cols}</div>'
 
@@ -855,7 +855,7 @@ None cited by code. The teacher notes name the Performing strand of the National
 
 ## 8. Preview
 
-Paid. Preview PDF: scoot directions, a Level 1 card page, a Level 3 card page and the answer key, all watermarked.
+Paid. Preview PDF: scoot directions, a Level 1 card page, a Level 3 card page and a blank record sheet, all watermarked.
 
 ## 9. Before you click publish
 

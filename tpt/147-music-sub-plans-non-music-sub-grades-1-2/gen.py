@@ -974,7 +974,7 @@ def b1_page(n, watermark=False):
     for i, (cnt, k) in enumerate(MARKS):
         pa += (f'<div style="margin:0 0 8pt"><div class="how" style="margin:0 0 2pt"><b>{i + 1}.</b> Put an X on every {["", "second", "third", "fourth"][k - 1] if k <= 4 else str(k) + "th"} dot.</div>'
                f'{dots_svg([(j + .5) / cnt for j in range(cnt)], w=470, nums=True)}</div>')
-    pb = "".join(f'<div class="eq"><span>{a} beats + {b} beats =</span>{wb()}<span>beats</span></div>' for a, b in BEAT_SUMS)
+    pb = "".join(f'<div class="eq"><span>{a} beat{"s" if a != 1 else ""} + {b} beat{"s" if b != 1 else ""} =</span>{wb()}<span>beats</span></div>' for a, b in BEAT_SUMS)
     inner = (f'<div class="part2">Part A. Mark the beat</div>{pa}'
              f'<div class="part2">Part B. Add the beats</div><div style="margin-top:5pt">{pb}</div>'
              f'<div class="part2">Part C. My steady beat</div>'

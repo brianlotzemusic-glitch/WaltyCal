@@ -72,7 +72,7 @@ None cited by code. The teacher notes name the Performing strand of the National
 
 ## 8. Preview
 
-Paid. Preview PDF: scoot directions, a Level 1 card page, a Level 3 card page and the answer key, all watermarked.
+Paid. Preview PDF: scoot directions, a Level 1 card page, a Level 3 card page and a blank record sheet, all watermarked.
 
 ## 9. Before you click publish
 

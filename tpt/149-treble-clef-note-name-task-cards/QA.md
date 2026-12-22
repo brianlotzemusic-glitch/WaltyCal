@@ -11,3 +11,6 @@
 - Notes only (not blocking): the second staff line from the top looks slightly heavier at some zoom levels; the cover's mock card 7 has one note while the real card 7 has two.
 
 **Verdict: APPROVED**
+
+## Fix, 21 Dec 2026 (owner request)
+free preview showed the whole answer key; now a blank record sheet, and the key in the third thumbnail is blurred. Rebuilt from gen.py; changed pages and images checked by the fixing session (no separate inspector agent).

@@ -42,3 +42,6 @@ All match the printed keys.
 **Verdict: APPROVED**
 
 Required fixes: none.
+
+## Fix, 21 Dec 2026 (owner request)
+answer keys said "1 beats"; now "1 beat". Rebuilt from gen.py; changed pages and images checked by the fixing session (no separate inspector agent).
