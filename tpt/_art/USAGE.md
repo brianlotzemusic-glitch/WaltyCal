@@ -76,3 +76,4 @@
 2026-12-22 | 163 | cover hero = an excerpt of the product's own Worksheet 10 (three counting lines: 4/4 with a tie, cut time, 6/8; cobalt accent block) drawn in code (no library picture)
 2026-12-22 | 164 | cover hero = two rows of the product's own alto-clef drill 4 page (sharps and flats on ledger lines; violet accent block) drawn in code (no library picture)
 2026-12-23 | 165 | cover hero = an excerpt of the product's own Week 3 Monday bell-ringer page (notes row + two counting lines; cerulean accent block) drawn in code (no library picture)
+2026-12-23 | 166 | cover hero = an excerpt of the product's own Worksheet 7 (mixed sixteenth-note patterns: three counting lines in 4/4, 2/4, 3/4; forest-green accent block) drawn in code (no library picture)
