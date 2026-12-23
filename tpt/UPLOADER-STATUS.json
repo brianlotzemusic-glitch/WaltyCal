@@ -1,12 +1,19 @@
 {
-  "ran_at": "2026-12-23T14:45:03.648Z",
-  "published": [],
+  "ran_at": "2026-12-23T20:15:06.478Z",
+  "published": [
+    {
+      "item": "167-science-of-sound-with-music-grade-1",
+      "url": "https://www.teacherspayteachers.com/Product/Science-Of-Sound-With-Music-Grade-1-Sound-And-Vibration-Ngss-1-Ps4-1-18938912"
+    }
+  ],
   "failed": [],
   "needs_login": false,
   "paused": false,
-  "pending_before": [],
+  "pending_before": [
+    "167-science-of-sound-with-music-grade-1"
+  ],
   "reupload": {
-    "ran_at": "2026-12-23T14:45:03.809Z",
+    "ran_at": "2026-12-23T20:16:31.785Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -26,5 +33,6 @@
     ],
     "unverified": []
   },
+  "duplicate_check": "200 product links read, 0 duplicate title(s)",
   "ok": true
 }

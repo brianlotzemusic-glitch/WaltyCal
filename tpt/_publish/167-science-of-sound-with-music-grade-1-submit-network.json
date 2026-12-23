@@ -1,0 +1,45 @@
+{
+  "at": "2026-12-23T20:16:17.008Z",
+  "outcome": "created",
+  "id": "18938912",
+  "ids": [
+    "18938912"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Science-Of-Sound-With-Music-Grade-1-Sound-And-Vibration-Ngss-1-Ps4-1-18938912",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+6.9s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next",
+    "+13.9s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+13.9s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.9s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+13.9s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+13.9s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.9s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.9s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.9s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+13.9s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+14.0s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+14.0s POST https://www.teacherspayteachers.com/graph/graphql"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.2s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.0s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.0s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.9s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+13.3s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Science-of-Sound-with-Music-Grade-1-Sound-and-Vibration-NGSS-1-PS4-1-18938912",
+    "+14.0s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+14.0s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+14.0s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+14.0s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+14.0s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+14.0s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+14.0s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql"
+  ]
+}
