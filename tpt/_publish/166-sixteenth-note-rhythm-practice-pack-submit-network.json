@@ -1,0 +1,50 @@
+{
+  "at": "2026-12-23T12:46:08.080Z",
+  "outcome": "created",
+  "id": "18932661",
+  "ids": [
+    "18932661"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Sixteenth-Note-Rhythm-Practice-Pack-Count-Clap-Write-Grades-3-6-No-Prep-18932661",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+8.4s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next",
+    "+37.4s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+37.4s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+37.4s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+37.4s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+37.4s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+37.4s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+37.4s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+37.4s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+37.4s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+37.4s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+37.4s POST https://www.teacherspayteachers.com/graph/graphql"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.1s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+7.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+8.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+36.7s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Sixteenth-Note-Rhythm-Practice-Pack-Count-Clap-Write-Grades-3-6-No-Prep-18932661",
+    "+37.5s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+37.5s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+37.5s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+37.5s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+37.5s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+37.5s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+37.5s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+37.5s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+37.6s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+37.6s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+37.7s <- POST 200 https://www.teacherspayteachers.com/graph/graphql"
+  ]
+}

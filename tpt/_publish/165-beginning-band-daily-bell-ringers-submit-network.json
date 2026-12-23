@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-23T12:40:35.318Z",
+  "outcome": "created",
+  "id": "18932615",
+  "ids": [
+    "18932615"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Beginning-Band-Bell-Ringers-30-Daily-Warm-Ups-Notes-Rhythm-Theory-Gr-5-8-18932615",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+16.1s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next",
+    "+21.2s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+21.2s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+21.2s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+21.2s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+21.2s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+21.2s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+21.2s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+21.2s POST https://www.teacherspayteachers.com/cdn-cgi/challenge-platform/h/g/jsd/oneshot/17ee31ac63b7/0.7298287040123983:1798027841:WHKsnamTwBB7v-MCkbMC4k-4_-DxvD7NeoHg8dsYRCM/a6e76f7d1aa21ce8",
+    "+21.2s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+21.2s POST https://www.teacherspayteachers.com/graph/graphql"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.2s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+16.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+20.6s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Beginning-Band-Bell-Ringers-30-Daily-Warm-Ups-Notes-Rhythm-Theory-Gr-5-8-18932615",
+    "+21.1s <- GET 302 https://www.teacherspayteachers.com/cdn-cgi/challenge-platform/scripts/jsd/main.js -> /cdn-cgi/challenge-platform/h/g/scripts/jsd/17ee31ac63b7/main.js?ray=a6e76f7d1aa21ce8",
+    "+21.3s <- POST 200 https://www.teacherspayteachers.com/cdn-cgi/challenge-platform/h/g/jsd/oneshot/17ee31ac63b7/0.7298287040123983:179802784",
+    "+21.3s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+21.3s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+21.3s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+21.3s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+21.3s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+21.3s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+21.3s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+21.4s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+21.5s <- POST 200 https://www.teacherspayteachers.com/graph/graphql"
+  ]
+}

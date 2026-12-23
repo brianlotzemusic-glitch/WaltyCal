@@ -1,12 +1,24 @@
 {
-  "ran_at": "2026-12-22T22:47:42.958Z",
-  "published": [],
+  "ran_at": "2026-12-23T12:27:15.713Z",
+  "published": [
+    {
+      "item": "165-beginning-band-daily-bell-ringers",
+      "url": "https://www.teacherspayteachers.com/Product/Beginning-Band-Bell-Ringers-30-Daily-Warm-Ups-Notes-Rhythm-Theory-Gr-5-8-18932615"
+    },
+    {
+      "item": "166-sixteenth-note-rhythm-practice-pack",
+      "url": "https://www.teacherspayteachers.com/Product/Sixteenth-Note-Rhythm-Practice-Pack-Count-Clap-Write-Grades-3-6-No-Prep-18932661"
+    }
+  ],
   "failed": [],
   "needs_login": false,
   "paused": false,
-  "pending_before": [],
+  "pending_before": [
+    "165-beginning-band-daily-bell-ringers",
+    "166-sixteenth-note-rhythm-practice-pack"
+  ],
   "reupload": {
-    "ran_at": "2026-12-22T22:47:43.128Z",
+    "ran_at": "2026-12-23T12:46:32.394Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -26,5 +38,6 @@
     ],
     "unverified": []
   },
+  "duplicate_check": "200 product links read, 0 duplicate title(s)",
   "ok": true
 }
