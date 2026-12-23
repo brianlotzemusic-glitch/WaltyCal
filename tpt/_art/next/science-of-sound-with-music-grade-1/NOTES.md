@@ -1,3 +1,0 @@
-CONCEPT: a single tuning fork (accurate: two straight parallel prongs, U base, short handle) with three curved sound-wave arcs on each side. For "Science of Sound with Music, Grade 1" (QUEUE Test slot, top line; builds in the next 24 hours). Vibration and sound, no instruments needed, so one accurate science object rather than an instrument.
-Model gpt_image_2_5, 1:1, medium, 2k, transparent. 3 variants, 2.25 credits. All three were clean tuning forks, nothing overlapping, no text; picked variant 1 (3 arcs per side, neck on the handle). Variant 0 had 4 arcs on the left, variant 2 only 2 each side.
-Note for the Grade 4 unit (next in Test): do NOT reuse this picture (no repeated cover pictures rule); it needs a different subject.
