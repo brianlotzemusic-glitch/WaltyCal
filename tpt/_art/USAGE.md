@@ -78,3 +78,4 @@
 2026-12-23 | 165 | cover hero = an excerpt of the product's own Week 3 Monday bell-ringer page (notes row + two counting lines; cerulean accent block) drawn in code (no library picture)
 2026-12-23 | 166 | cover hero = an excerpt of the product's own Worksheet 7 (mixed sixteenth-note patterns: three counting lines in 4/4, 2/4, 3/4; forest-green accent block) drawn in code (no library picture)
 2026-12-23 | 167 | hero.png (science-of-sound-with-music-grade-1)
+2026-12-24 | 168 | cover hero = large treble and bass staves of ledger-line notes with letter names (fuchsia block), drawn in code

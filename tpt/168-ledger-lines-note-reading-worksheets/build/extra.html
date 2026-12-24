@@ -1,0 +1,96 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Extra</title><style>@font-face{font-family:'Oswald';font-weight:300;font-style:normal;src:url('../../fonts/oswald-latin-300-normal.woff2') format('woff2');}@font-face{font-family:'Oswald';font-weight:500;font-style:normal;src:url('../../fonts/oswald-latin-500-normal.woff2') format('woff2');}@font-face{font-family:'Oswald';font-weight:700;font-style:normal;src:url('../../fonts/oswald-latin-700-normal.woff2') format('woff2');}@font-face{font-family:'Source Sans 3';font-weight:400;font-style:normal;src:url('../../fonts/source-sans-3-latin-400-normal.woff2') format('woff2');}@font-face{font-family:'Source Sans 3';font-weight:400;font-style:italic;src:url('../../fonts/source-sans-3-latin-400-italic.woff2') format('woff2');}@font-face{font-family:'Source Sans 3';font-weight:600;font-style:normal;src:url('../../fonts/source-sans-3-latin-600-normal.woff2') format('woff2');}@font-face{font-family:'Source Sans 3';font-weight:700;font-style:normal;src:url('../../fonts/source-sans-3-latin-700-normal.woff2') format('woff2');}@font-face{font-family:'Bravura';font-weight:400;font-style:normal;src:url('../../fonts/bravura.woff2') format('woff2');}
+@page { size: 8.5in 11in; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #fff; color: #000; }
+body { font-family: 'Source Sans 3', sans-serif; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.page { width: 8.5in; height: 11in; position: relative; overflow: hidden; page-break-after: always; break-after: page;
+        padding: 0.42in 0.5in 0.38in; display: flex; flex-direction: column; }
+.page:last-child { page-break-after: auto; break-after: auto; }
+svg.ns { position: relative; z-index: 2; margin-bottom: 8pt; }
+.top { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2.2pt solid #000; padding-bottom: 6pt; }
+.h { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; letter-spacing: .01em; line-height: 1; }
+.top .t { font-size: 20pt; }
+.top .t small { display: block; font-family: 'Oswald'; font-weight: 300; text-transform: none; font-size: 12pt; letter-spacing: 0; margin-top: 4pt; }
+.tag { text-align: right; }
+.tag .lv { display: inline-block; background: #000; color: #fff; font-family: 'Oswald'; font-weight: 700; font-size: 15pt; padding: 3pt 9pt 4pt; border-radius: 4pt; letter-spacing: .04em; }
+.tag .lv.ak { background: #B01E9B; }
+.tag .ln { font-family: 'Oswald'; font-weight: 300; font-size: 10.5pt; margin-top: 3pt; }
+.name { display: flex; gap: 14pt; align-items: flex-end; font-size: 12pt; margin: 8pt 0 4pt; }
+.name span { flex: 1; border-bottom: 1pt solid #000; height: 15pt; }
+.name span.d { flex: 0 0 1.3in; }
+.name span.sc { flex: 0 0 .5in; }
+.part { font-size: 10.5pt; line-height: 1.28; margin: 7pt 0 3pt; }
+.part b { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 11.5pt; color: #B01E9B; margin-right: 4pt; }
+.how { font-size: 10.5pt; margin: 2pt 0 2pt; line-height: 1.28; }
+.grid { display: block; }
+.foot { display: flex; justify-content: space-between; font-size: 8.5pt; color: #333; border-top: .8pt solid #000; padding-top: 3pt; }
+.wm { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%) rotate(-38deg); font-family: 'Oswald'; font-weight: 700;
+      font-size: 150pt; color: rgba(0,0,0,.13); letter-spacing: .06em; white-space: nowrap; pointer-events: none; z-index: 1; }
+.kb { margin-top: 7pt; }
+.kb svg.ns { margin-bottom: 1pt; }
+.kb .kt { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 11pt; border-bottom: 1pt solid #000; padding-bottom: 2pt; margin-bottom: 2pt; display: flex; justify-content: space-between; }
+.kb .kt span { font-weight: 300; text-transform: none; font-size: 9.5pt; }
+.kb .pt { font-family: 'Oswald'; font-weight: 500; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .06em; margin: 3pt 0 0; color: #333; }
+.kg { display: grid; grid-template-columns: repeat(12, 1fr); }
+.kg.w3 { grid-template-columns: repeat(3, 1fr); }
+.kc { height: 19pt; line-height: 1; overflow: hidden; display: flex; align-items: baseline; gap: 3pt; padding: 4pt 3pt; border-bottom: .5pt solid #bbb; }
+.kc i { font-style: normal; font-family: 'Oswald'; font-weight: 300; font-size: 8pt; width: 11pt; text-align: right; }
+.kc b { font-family: 'Oswald'; font-weight: 700; font-size: 13pt; color: #B01E9B; }
+.doc h1 { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 30pt; margin: 0 0 4pt; line-height: 1; }
+.doc h2 { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 14pt; margin: 11pt 0 4pt; letter-spacing: .02em; }
+.doc p, .doc li { font-size: 11pt; line-height: 1.36; margin: 0 0 5pt; }
+.doc ul, .doc ol { margin: 0 0 4pt; padding-left: 18pt; }
+.doc .rule { border-bottom: 2.2pt solid #000; margin-bottom: 8pt; padding-bottom: 6pt; }
+.doc table { border-collapse: collapse; width: 100%; font-size: 10pt; margin: 2pt 0 4pt; }
+.doc td, .doc th { border: 1pt solid #000; padding: 3.5pt 6pt; text-align: left; vertical-align: top; }
+.doc th { font-family: 'Oswald'; font-weight: 500; text-transform: uppercase; font-size: 9.5pt; background: #000; color: #fff; }
+.small { font-size: 9pt !important; color: #333; }
+.steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8pt; margin: 6pt 0 8pt; }
+.steps div { border: 1.3pt solid #000; border-radius: 6pt; padding: 6pt 7pt; font-size: 10.5pt; line-height: 1.3; }
+.steps b { display: block; font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 12pt; }
+.steps b em { font-style: normal; color: #B01E9B; }
+.refrow { margin: 3pt 0 8pt; }
+.refrow .rt { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 12.5pt; margin: 8pt 0 0; }
+.refrow .rt span { font-weight: 300; text-transform: none; font-size: 10.5pt; margin-left: 6pt; }
+.refrow svg { display: block; width: 100%; height: auto; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 14pt; }
+.two .ex { border: 1.3pt solid #000; border-radius: 6pt; padding: 6pt 8pt; }
+.two .ex .rt { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 11.5pt; }
+.two .ex p { font-size: 10pt; line-height: 1.3; margin: 3pt 0 0; }
+.pcover { padding: 0; }
+.pcover .sqwrap { width: 8.5in; height: 8.5in; overflow: hidden; position: relative; }
+.pcover .sqwrap .sq { position: absolute; left: 0; top: 0; transform: scale(.816); transform-origin: 0 0; }
+.pcover .inside { padding: .32in .6in 0; font-size: 11.5pt; line-height: 1.4; }
+.pcover .inside h3 { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 14pt; margin: 0 0 4pt; }
+.pcover .inside ul { margin: 0; padding-left: 18pt; columns: 2; column-gap: 24pt; }
+.pcover .inside li { margin: 0 0 3pt; break-inside: avoid; }
+
+.sq { width: 1000px; height: 1000px; position: relative; overflow: hidden; background: #fff; display: flex; flex-direction: column; align-items: center; }
+.sq .store { font-family: 'Oswald'; font-weight: 500; letter-spacing: .32em; text-transform: uppercase; font-size: 24px; margin-top: 30px; padding-left: .32em; }
+.sq .hd { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; text-align: center; line-height: 1; white-space: nowrap; }
+.sq .sub { font-family: 'Oswald'; font-weight: 300; text-align: center; white-space: nowrap; }
+.sq .band { position: absolute; left: 0; right: 0; bottom: 0; height: 84px; background: #000; color: #fff; text-align: center; font-family: 'Oswald';
+            font-weight: 500; text-transform: uppercase; letter-spacing: .08em; font-size: 38px; line-height: 84px; white-space: nowrap; }
+.sq .band em { font-style: normal; color: #F0A6E4; }
+.shot { background: #fff; border: 2px solid #000; box-shadow: 8px 8px 0 #000; padding: 9px; }
+.shot img { display: block; width: 100%; }
+.lbl { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 25px; text-align: center; margin-top: 18px; }
+.lcard { border: 3px solid #000; border-radius: 12px; padding: 10px 14px 8px; background: #fff; width: 430px; }
+.lcard .ct { font-family: 'Oswald'; font-weight: 700; font-size: 24px; text-transform: uppercase; line-height: 1.05; margin-bottom: 4px; white-space: nowrap; }
+.lcard .ct b { color: #B01E9B; }
+.lcard svg { display: block; width: 100%; height: auto; }
+.cover .blk { position: absolute; left: 40px; top: 66px; width: 920px; height: 540px; background: #B01E9B; border-radius: 22px; }
+.cover .hero2 { position: absolute; left: 24px; top: 24px; width: 600px; background: #fff; border: 3px solid #000; border-radius: 14px; padding: 12px 16px 10px; }
+.cover .hero2 .ch { display: flex; align-items: center; gap: 12px; border-bottom: 3px solid #000; padding-bottom: 7px; margin: 0 0 4px; }
+.cover .hero2 svg { display: block; width: 100%; height: auto; }
+.cover .hero2 .pill { background: #000; color: #fff; font-family: 'Oswald'; font-weight: 700; font-size: 25px; padding: 3px 12px 4px; border-radius: 6px; white-space: nowrap; }
+.cover .hero2 .cht { font-family: 'Oswald'; font-weight: 300; font-size: 27px; white-space: nowrap; }
+.cover .rbn { position: absolute; left: 664px; width: 232px; font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; text-align: center; border-radius: 9px; line-height: 1; white-space: nowrap; }
+.cover .mock { position: absolute; left: 616px; top: 252px; width: 196px; transform: rotate(3deg); border: 2px solid #000; box-shadow: 5px 5px 0 #000; background: #fff; }
+.cover .mock img { display: block; width: 100%; }
+.cover .t1 { position: absolute; top: 622px; left: 0; right: 0; margin: 0 auto; width: max-content; font-family: 'Oswald'; font-weight: 700; font-size: 118px; line-height: 1; letter-spacing: .01em; white-space: nowrap; }
+.cover .t2 { position: absolute; top: 752px; left: 0; right: 0; margin: 0 auto; width: max-content; font-family: 'Oswald'; font-weight: 700; font-size: 60px; line-height: 1; letter-spacing: .01em; white-space: nowrap; }
+.cover .row { position: absolute; top: 830px; left: 0; right: 0; margin: 0 auto; width: max-content; display: flex; align-items: center; gap: 22px; }
+.cover .lvl { background: #B01E9B; color: #fff; font-family: 'Oswald'; font-weight: 700; font-size: 42px; padding: 6px 22px 8px; border-radius: 8px; line-height: 1; white-space: nowrap; letter-spacing: .03em; }
+.cover .rt { font-family: 'Oswald'; font-weight: 300; font-size: 33px; white-space: nowrap; }
+</style></head><body><section class="page doc"><div class="wm">PREVIEW</div><div class="rule"><h1>How to Read Ledger Lines</h1><div style="font-family:Oswald;font-weight:300;font-size:13pt">A student guide: count from the staff, one letter at a time</div></div><div class="steps"><div><b><em>1</em> Clef</b>Treble or bass? The clef tells you the letter of each line and space.</div><div><b><em>2</em> Side</b>Is the note above or below the staff?</div><div><b><em>3</em> Count</b>Start at the nearest staff line. Say one letter for each line or space.</div><div><b><em>4</em> Check</b>Landmark: is middle C where you expect it?</div></div><p>A <b>ledger line</b> is a short extra line drawn above or below the staff so that a note can sit higher or lower. The letters keep going: A B C D E F G, then start again. Going up the staff the letters go forward; going down they go backward. A ledger line is a <b>line</b>, so the notes on it are line notes, and the notes between ledger lines are space notes.</p><h2>Two worked examples</h2><div class="two"><div class="ex"><div class="rt">Treble clef · second ledger line above</div><svg class="ns" data-ctx="ex:treble" data-s="7.0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250.00 102.50" width="250.00pt" height="102.50pt" style="display:block"><line class="sl" x1="2.00" y1="27.30" x2="248.00" y2="27.30" stroke="#000" stroke-width="0.91"/><line class="sl" x1="2.00" y1="34.30" x2="248.00" y2="34.30" stroke="#000" stroke-width="0.91"/><line class="sl" x1="2.00" y1="41.30" x2="248.00" y2="41.30" stroke="#000" stroke-width="0.91"/><line class="sl" x1="2.00" y1="48.30" x2="248.00" y2="48.30" stroke="#000" stroke-width="0.91"/><line class="sl" x1="2.00" y1="55.30" x2="248.00" y2="55.30" stroke="#000" stroke-width="0.91"/><text class="clef" x="3.00" y="48.30" font-family="Bravura" font-size="28.00" fill="#000">&#xE050;</text><g class="nt"><text class="head" x="50.87" y="27.30" font-family="Bravura" font-size="28.00" fill="#000">&#xE0A4;</text><line class="stem" data-dir="down" x1="51.32" y1="28.48" x2="51.32" y2="52.98" stroke="#000" stroke-width="0.91"/></g><text class="rl" x="55.00" y="96.50" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="13" fill="#000">F</text><g class="nt"><text class="head" x="92.87" y="23.80" font-family="Bravura" font-size="28.00" fill="#000">&#xE0A4;</text><line class="stem" data-dir="down" x1="93.33" y1="24.98" x2="93.33" y2="49.48" stroke="#000" stroke-width="0.91"/></g><text class="rl" x="97.00" y="96.50" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="13" fill="#B01E9B">G</text><g class="nt"><line class="led" x1="132.07" y1="20.30" x2="145.93" y2="20.30" stroke="#000" stroke-width="1.12"/><text class="head" x="134.87" y="20.30" font-family="Bravura" font-size="28.00" fill="#000">&#xE0A4;</text><line class="stem" data-dir="down" x1="135.33" y1="21.48" x2="135.33" y2="45.98" stroke="#000" stroke-width="0.91"/></g><text class="rl" x="139.00" y="96.50" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="13" fill="#B01E9B">A</text><g class="nt"><line class="led" x1="174.07" y1="20.30" x2="187.93" y2="20.30" stroke="#000" stroke-width="1.12"/><text class="head" x="176.87" y="16.80" font-family="Bravura" font-size="28.00" fill="#000">&#xE0A4;</text><line class="stem" data-dir="down" x1="177.33" y1="17.98" x2="177.33" y2="42.48" stroke="#000" stroke-width="0.91"/></g><text class="rl" x="181.00" y="96.50" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="13" fill="#B01E9B">B</text><g class="nt"><line class="led" x1="216.07" y1="20.30" x2="229.93" y2="20.30" stroke="#000" stroke-width="1.12"/><line class="led" x1="216.07" y1="13.30" x2="229.93" y2="13.30" stroke="#000" stroke-width="1.12"/><text class="head" x="218.87" y="13.30" font-family="Bravura" font-size="28.00" fill="#000">&#xE0A4;</text><line class="stem" data-dir="down" x1="219.33" y1="14.48" x2="219.33" y2="42.48" stroke="#000" stroke-width="0.91"/></g><text class="rl" x="223.00" y="96.50" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="13" fill="#B01E9B">C</text></svg><p>Count up from the top line: <b>F</b> (line), <b>G</b> (space), <b>A</b> (ledger line), <b>B</b> (space), <b>C</b> (ledger line). The note is <b>C</b>.</p></div><div class="ex"><div class="rt">Bass clef · second ledger line below</div><svg class="ns" data-ctx="ex:bass" data-s="7.0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250.00 102.50" width="250.00pt" height="102.50pt" style="display:block"><line class="sl" x1="2.00" y1="27.30" x2="248.00" y2="27.30" stroke="#000" stroke-width="0.91"/><line class="sl" x1="2.00" y1="34.30" x2="248.00" y2="34.30" stroke="#000" stroke-width="0.91"/><line class="sl" x1="2.00" y1="41.30" x2="248.00" y2="41.30" stroke="#000" stroke-width="0.91"/><line class="sl" x1="2.00" y1="48.30" x2="248.00" y2="48.30" stroke="#000" stroke-width="0.91"/><line class="sl" x1="2.00" y1="55.30" x2="248.00" y2="55.30" stroke="#000" stroke-width="0.91"/><text class="clef" x="3.00" y="34.30" font-family="Bravura" font-size="28.00" fill="#000">&#xE062;</text><g class="nt"><text class="head" x="50.87" y="55.30" font-family="Bravura" font-size="28.00" fill="#000">&#xE0A4;</text><line class="stem" data-dir="up" x1="58.67" y1="54.12" x2="58.67" y2="29.62" stroke="#000" stroke-width="0.91"/></g><text class="rl" x="55.00" y="96.50" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="13" fill="#000">G</text><g class="nt"><text class="head" x="92.87" y="58.80" font-family="Bravura" font-size="28.00" fill="#000">&#xE0A4;</text><line class="stem" data-dir="up" x1="100.68" y1="57.62" x2="100.68" y2="33.12" stroke="#000" stroke-width="0.91"/></g><text class="rl" x="97.00" y="96.50" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="13" fill="#B01E9B">F</text><g class="nt"><line class="led" x1="132.07" y1="62.30" x2="145.93" y2="62.30" stroke="#000" stroke-width="1.12"/><text class="head" x="134.87" y="62.30" font-family="Bravura" font-size="28.00" fill="#000">&#xE0A4;</text><line class="stem" data-dir="up" x1="142.67" y1="61.12" x2="142.67" y2="36.62" stroke="#000" stroke-width="0.91"/></g><text class="rl" x="139.00" y="96.50" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="13" fill="#B01E9B">E</text><g class="nt"><line class="led" x1="174.07" y1="62.30" x2="187.93" y2="62.30" stroke="#000" stroke-width="1.12"/><text class="head" x="176.87" y="65.80" font-family="Bravura" font-size="28.00" fill="#000">&#xE0A4;</text><line class="stem" data-dir="up" x1="184.67" y1="64.62" x2="184.67" y2="40.12" stroke="#000" stroke-width="0.91"/></g><text class="rl" x="181.00" y="96.50" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="13" fill="#B01E9B">D</text><g class="nt"><line class="led" x1="216.07" y1="62.30" x2="229.93" y2="62.30" stroke="#000" stroke-width="1.12"/><line class="led" x1="216.07" y1="69.30" x2="229.93" y2="69.30" stroke="#000" stroke-width="1.12"/><text class="head" x="218.87" y="69.30" font-family="Bravura" font-size="28.00" fill="#000">&#xE0A4;</text><line class="stem" data-dir="up" x1="226.67" y1="68.12" x2="226.67" y2="40.12" stroke="#000" stroke-width="0.91"/></g><text class="rl" x="223.00" y="96.50" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="13" fill="#B01E9B">C</text></svg><p>Count down from the bottom line: <b>G</b> (line), <b>F</b> (space), <b>E</b> (ledger line), <b>D</b> (space), <b>C</b> (ledger line). The note is <b>C</b>.</p></div></div><h2>Landmarks</h2><ul><li><b>Treble.</b> Above the staff the ledger lines are A C E; below they are C A F. Middle C is on the first ledger line below the staff.</li><li><b>Bass.</b> Above the staff the ledger lines are C E G; below they are E C A. Middle C is on the first ledger line above the staff.</li><li>Middle C is the same pitch in both clefs, so it joins the two staves: one ledger line below the treble staff, one above the bass staff.</li></ul><h2>Watch out</h2><ul><li>Do not start at the clef sign: count from the staff line nearest the note.</li><li>Count every ledger line and every space between them. A note just above the top line is in a space and needs no ledger line.</li><li>Stems: a note on or above the middle line has its stem down on the left; below the middle line the stem goes up on the right.</li></ul><div style="flex:1"></div><div class="foot"><span>© 2026 Brian Lotze · Hudson Beat · For single-classroom use</span><span>Page 3</span></div></section></body></html>

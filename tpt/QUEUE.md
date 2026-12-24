@@ -52,7 +52,7 @@ Why (no numbers here, the repo is public): sub plans and the core Logic Pro unit
 - [x] Note Naming Speed Drills, Level 2: one-minute drills with ledger lines and accidentals, treble, bass and alto clef, answer keys, progress chart (grades 5–9; $4; evergreen); why: follow-on
 - [x] Beginning Band Daily Bell-Ringers: 30 warm-up pages on note names, rhythm, symbols and theory, answer keys (grades 5–8; $5; evergreen); why: follow-on (band reading)
 - [x] Sixteenth Note Rhythm Practice Pack: count, clap and write, 20 pages, 3 levels, keys (grades 3–6; $4.50; evergreen); why: follow-on (rhythm counting)
-- [ ] Ledger Lines Note Reading Worksheets: above and below the staff, treble and bass clef, 20 pages, keys (grades 5–9; $4.50; evergreen); why: follow-on (note naming)
+- [x] Ledger Lines Note Reading Worksheets: above and below the staff, treble and bass clef, 20 pages, keys (grades 5–9; $4.50; evergreen); why: follow-on (note naming)
 - [ ] Rest Reading Worksheets: whole, half, quarter and eighth rests, count-and-write pages, 20 pages, keys (grades 2–5; $4.25; evergreen); why: follow-on (rhythm counting)
 
 ## Seasonal (slot 2; take the first line whose "build from" date has arrived)
