@@ -1,0 +1,27 @@
+{
+  "at": "2026-12-24T12:32:57.235Z",
+  "outcome": "created",
+  "id": "18949312",
+  "ids": [
+    "18949312"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Ledger-Lines-Note-Reading-Worksheets-Treble-Bass-Clef-Grades-5-9-Keys-18949312",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+7.6s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.1s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+7.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+11.9s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Ledger-Lines-Note-Reading-Worksheets-Treble-Bass-Clef-Grades-5-9-Keys-18949312"
+  ]
+}
