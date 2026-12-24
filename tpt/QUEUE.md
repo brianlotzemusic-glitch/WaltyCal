@@ -53,7 +53,7 @@ Why (no numbers here, the repo is public): sub plans and the core Logic Pro unit
 - [x] Beginning Band Daily Bell-Ringers: 30 warm-up pages on note names, rhythm, symbols and theory, answer keys (grades 5–8; $5; evergreen); why: follow-on (band reading)
 - [x] Sixteenth Note Rhythm Practice Pack: count, clap and write, 20 pages, 3 levels, keys (grades 3–6; $4.50; evergreen); why: follow-on (rhythm counting)
 - [x] Ledger Lines Note Reading Worksheets: above and below the staff, treble and bass clef, 20 pages, keys (grades 5–9; $4.50; evergreen); why: follow-on (note naming)
-- [ ] Rest Reading Worksheets: whole, half, quarter and eighth rests, count-and-write pages, 20 pages, keys (grades 2–5; $4.25; evergreen); why: follow-on (rhythm counting)
+- [x] Rest Reading Worksheets: whole, half, quarter and eighth rests, count-and-write pages, 20 pages, keys (grades 2–5; $4.25; evergreen); why: follow-on (rhythm counting)
 
 ## Seasonal (slot 2; take the first line whose "build from" date has arrived)
 - [ ] Music In Our Schools Month Bell-Ringers: 20 daily warm-ups about why music matters, composers and instruments (grades 3–8; $4.50; March, list in February); build from 2027-01-04; why: season
