@@ -1,0 +1,35 @@
+notes:128pt@50,51
+overview:128pt@50,51
+say:128pt@50,51
+mats:128pt@50,51
+kit:86pt@68,51
+listen:128pt@50,51
+wall:128pt@50,51
+l1t:128pt@50,51
+l1a:86pt@32,24
+l1b:112pt@53,27
+l1x:128pt@38,27
+l2t:128pt@50,51
+l2a:112pt@32,24
+l2b:112pt@65,27
+l2x:128pt@41,27
+l3t:128pt@50,51
+l3a:112pt@32,24
+l3b:76pt@47,24
+l3c:66pt@68,54 OVERLAPS 1
+l3x:128pt@41,27
+l4t:128pt@50,51
+l4a:128pt@32,24
+l4b:128pt@50,51
+l4x:128pt@44,27
+l5t:128pt@50,51
+l5a:98pt@68,54
+l5b:128pt@44,45
+l5x:128pt@41,27
+as1:128pt@65,39
+as2:128pt@50,51
+jour:128pt@62,48 OVERLAPS 1
+key1:128pt@50,51
+key2:128pt@50,51
+key3:128pt@50,51
+terms:128pt@50,51

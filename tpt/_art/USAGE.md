@@ -80,3 +80,4 @@
 2026-12-23 | 167 | hero.png (science-of-sound-with-music-grade-1)
 2026-12-24 | 168 | cover hero = large treble and bass staves of ledger-line notes with letter names (fuchsia block), drawn in code
 2026-12-24 | 169 | cover hero = the four rests (whole, half, quarter, eighth) large on a staff with names and beat values, plus a 4/4 bar with counts and bracketed rest counts, from the product's own pages (teal block), drawn in code
+2026-12-24 | 170 | hero.png (science-of-sound-with-music-grade-4)
