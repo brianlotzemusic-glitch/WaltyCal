@@ -1,19 +1,12 @@
 {
-  "ran_at": "2026-12-24T20:15:06.177Z",
-  "published": [
-    {
-      "item": "170-science-of-sound-with-music-grade-4",
-      "url": "https://www.teacherspayteachers.com/Product/Science-Of-Sound-With-Music-Grade-4-Sound-Waves-And-Pitch-Ngss-4-Ps4-1-18955163"
-    }
-  ],
+  "ran_at": "2026-12-24T22:50:24.007Z",
+  "published": [],
   "failed": [],
   "needs_login": false,
   "paused": false,
-  "pending_before": [
-    "170-science-of-sound-with-music-grade-4"
-  ],
+  "pending_before": [],
   "reupload": {
-    "ran_at": "2026-12-24T20:17:03.206Z",
+    "ran_at": "2026-12-24T22:50:24.151Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -33,6 +26,5 @@
     ],
     "unverified": []
   },
-  "duplicate_check": "200 product links read, 0 duplicate title(s)",
   "ok": true
 }
