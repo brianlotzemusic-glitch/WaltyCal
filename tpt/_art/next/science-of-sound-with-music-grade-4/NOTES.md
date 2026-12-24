@@ -1,0 +1,3 @@
+CONCEPT: two smooth horizontal wave ribbons stacked with a clear gap, same spacing between crests, the top one tall (icy blue) and the bottom one short (white): amplitude (loudness) at a glance, wavelength (pitch) equal. For "Science of Sound with Music, Grade 4" (QUEUE Test slot; builds in the next 24 hours). Deliberately not the tuning fork used for Grade 1 (no repeated cover pictures).
+Model gpt_image_2_5, 1:1, medium, 2k, transparent. 3 variants, 2.25 credits. All clean (two shapes, no text, no axes, nothing touching). Picked variant 2 (biggest height contrast).
+Note: the picture is wide and sits in the middle band of the square; place it large, no extra objects needed.
