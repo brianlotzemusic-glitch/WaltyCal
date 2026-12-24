@@ -54,7 +54,7 @@ Please leave a rating: you earn TpT credits for feedback, and it helps other tea
 
 - Worksheets
 - Printables
-- Student Practice
+- Independent Work Packet
 - Homework
 
 ## 6. Price

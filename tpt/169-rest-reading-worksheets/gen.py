@@ -1046,7 +1046,7 @@ Please leave a rating: you earn TpT credits for feedback, and it helps other tea
 
 - Worksheets
 - Printables
-- Student Practice
+- Independent Work Packet
 - Homework
 
 ## 6. Price
@@ -1064,7 +1064,7 @@ def tpt_json():
         "price": PRICE, "license_price": PRICE, "tax_code": "Other Digital Goods - No Physical Media",
         "grades": ["2nd-grade", "3rd-grade", "4th-grade", "5th-grade"],
         "subjects": ["Music", "Instrumental Music"],
-        "tags": ["Worksheets", "Printables", "Student Practice", "Homework"],
+        "tags": ["Worksheets", "Printables", "Independent Work Packet", "Homework"],
         "formats": ["PDF"], "pages": TOTAL_PAGES, "answer_key": "Included",
         "files": {"product": f"{SLUG}.pdf", "preview": f"{SLUG}-PREVIEW.pdf", "thumb1": "cover.png",
                   "thumb2": "preview-1.png", "thumb3": "preview-2.png", "thumb4": "preview-3.png"},
