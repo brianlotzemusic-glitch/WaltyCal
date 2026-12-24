@@ -1,24 +1,12 @@
 {
-  "ran_at": "2026-12-24T12:24:25.564Z",
-  "published": [
-    {
-      "item": "168-ledger-lines-note-reading-worksheets",
-      "url": "https://www.teacherspayteachers.com/Product/Ledger-Lines-Note-Reading-Worksheets-Treble-Bass-Clef-Grades-5-9-Keys-18949312"
-    },
-    {
-      "item": "169-rest-reading-worksheets",
-      "url": "https://www.teacherspayteachers.com/Product/Rest-Reading-Worksheets-Whole-Half-Quarter-Eighth-Rests-Grades-2-5-Keys-18949323"
-    }
-  ],
+  "ran_at": "2026-12-24T14:45:05.968Z",
+  "published": [],
   "failed": [],
   "needs_login": false,
   "paused": false,
-  "pending_before": [
-    "168-ledger-lines-note-reading-worksheets",
-    "169-rest-reading-worksheets"
-  ],
+  "pending_before": [],
   "reupload": {
-    "ran_at": "2026-12-24T12:34:34.678Z",
+    "ran_at": "2026-12-24T14:45:06.115Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -38,6 +26,5 @@
     ],
     "unverified": []
   },
-  "duplicate_check": "200 product links read, 0 duplicate title(s)",
   "ok": true
 }
