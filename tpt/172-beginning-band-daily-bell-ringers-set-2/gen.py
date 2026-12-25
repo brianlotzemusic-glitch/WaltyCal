@@ -593,7 +593,6 @@ def _two4():
 SYMS = {
     "tenuto": ("artic", "hold the note for its full value", "What does the line above this note mean?", _note_mark(0xE4A4)),
     "marcato": ("artic", "play with a strong, sharp accent", "What does the mark above this note mean?", _note_mark(0xE4AC)),
-    "accent": ("artic", "play with more emphasis", "What does the mark above this note mean?", _note_mark(0xE4A0)),
     "staccato": ("artic", "short and detached", "What does the dot above this note mean?", _note_mark(0xE4A2)),
     "segno": ("nav", "a sign to jump back to (D.S.)", "What does this sign mark in the music?", _mid(0xE047, 33)),
     "coda": ("nav", "a sign to jump to the ending (coda)", "What does this sign mark in the music?", _mid(0xE048, 35)),
@@ -710,7 +709,7 @@ def make_mc(spec, day, idx):
     elif kind == "term":
         name = spec[1]
         grp, meaning = TERMS[name]
-        pool = [n for n, v in TERMS.items() if v[0] in TERM_POOL[grp] and n != name and v[1] != meaning and not (TCL.get(n, set()) & TCL.get(name, set()))]
+        pool = [n for n, v in TERMS.items() if v[0] in TERM_POOL[grp] and n != name and v[1] != meaning and not (grp == "dynw" and n in ("Subito", "Molto")) and not (TCL.get(n, set()) & TCL.get(name, set()))]
         dis = [TERMS[n][1] for n in rng.sample(pool, 2)]
         correct = meaning
         text = f'What does <b>{escape(name)}</b> mean?'
@@ -1658,7 +1657,7 @@ def cover_square():
 
 def cover_page():
     inside = ["30 one-page bell-ringers: 6 weeks, Monday to Friday", "Interval numbers from a 2nd to an octave, on the staff and by letter",
-              "Major scales and the key signatures of C, G, F, B-flat, E-flat and A-flat", "Sharps, flats, naturals and enharmonic names",
+              "Major scales and the key signatures of C, G, F, <span style='white-space:nowrap'>B-flat</span>, E-flat and A-flat", "Sharps, flats, naturals and enharmonic names",
               "Tempo, dynamics, articulation and road-map terms", "A short rhythm review and an exit question on every page",
               "Teacher notes, weekly overview, score log", "Quick-reference page and answer keys for every day"]
     return (f'<section class="page pcover"><div class="sqwrap">{cover_body()}</div>'
@@ -1772,7 +1771,7 @@ GOOD TO KNOW
 • Instrument-neutral: no fingering charts and no pictures of instruments, so every part in the band can use the same page. Key signatures are written in concert pitch.
 • Intervals are named by number (2nd to octave). Scales are major scales. Key signatures are C, G, F, B-flat, E-flat and A-flat major.
 • Pages alternate treble and bass clef, with at most one ledger line above or below the staff.
-• Rhythm reviews use quarter, half and eighth notes, quarter, half and whole rests, the dotted half note and the dotted quarter with an eighth, in 4/4, 3/4 and 2/4.
+• Rhythm reviews use quarter, half and eighth notes, quarter, eighth and half rests, the dotted half note and the dotted quarter with an eighth, in 4/4, 3/4 and 2/4.
 • Symbols and terms include tempo words, dynamics words, tenuto, marcato, segno, coda, cut time and the sharp, flat and natural signs.
 • New content: Set 2 does not repeat the exercises of Set 1, so you can use either set first. No songs, lyrics or copyrighted characters. Print in black and white.
 
@@ -2340,7 +2339,7 @@ def verify_ex(block, tag, allowed_tokens):
 
 
 # independent literals for the symbol, key and exit checks
-INDEP_SYM = {"E0A4+E4A4": "hold the note for its full value", "E0A4+E4AC": "play with a strong, sharp accent", "E0A4+E4A0": "play with more emphasis",
+INDEP_SYM = {"E0A4+E4A4": "hold the note for its full value", "E0A4+E4AC": "play with a strong, sharp accent",
              "E0A4+E4A2": "short and detached", "E047": "a sign to jump back to (D.S.)", "E048": "a sign to jump to the ending (coda)",
              "E031": "the end of a section", "E032": "the end of the piece",
              "E08B": "two beats in a measure, the half note gets the beat", "E08A": "four beats in a measure, the quarter note gets the beat",

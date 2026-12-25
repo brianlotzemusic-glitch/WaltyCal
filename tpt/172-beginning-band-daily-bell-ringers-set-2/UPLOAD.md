@@ -43,7 +43,7 @@ GOOD TO KNOW
 • Instrument-neutral: no fingering charts and no pictures of instruments, so every part in the band can use the same page. Key signatures are written in concert pitch.
 • Intervals are named by number (2nd to octave). Scales are major scales. Key signatures are C, G, F, B-flat, E-flat and A-flat major.
 • Pages alternate treble and bass clef, with at most one ledger line above or below the staff.
-• Rhythm reviews use quarter, half and eighth notes, quarter, half and whole rests, the dotted half note and the dotted quarter with an eighth, in 4/4, 3/4 and 2/4.
+• Rhythm reviews use quarter, half and eighth notes, quarter, eighth and half rests, the dotted half note and the dotted quarter with an eighth, in 4/4, 3/4 and 2/4.
 • Symbols and terms include tempo words, dynamics words, tenuto, marcato, segno, coda, cut time and the sharp, flat and natural signs.
 • New content: Set 2 does not repeat the exercises of Set 1, so you can use either set first. No songs, lyrics or copyrighted characters. Print in black and white.
 
