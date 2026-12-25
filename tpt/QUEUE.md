@@ -54,6 +54,16 @@ Why (no numbers here, the repo is public): sub plans and the core Logic Pro unit
 - [x] Sixteenth Note Rhythm Practice Pack: count, clap and write, 20 pages, 3 levels, keys (grades 3–6; $4.50; evergreen); why: follow-on (rhythm counting)
 - [x] Ledger Lines Note Reading Worksheets: above and below the staff, treble and bass clef, 20 pages, keys (grades 5–9; $4.50; evergreen); why: follow-on (note naming)
 - [x] Rest Reading Worksheets: whole, half, quarter and eighth rests, count-and-write pages, 20 pages, keys (grades 2–5; $4.25; evergreen); why: follow-on (rhythm counting)
+- [ ] Rhythm Reading Worksheets, Level 3: 6/8 and compound meter, mixed meter, sixteenth-note rests and ties, count-and-write pages, 20 pages, keys (grades 5–9; $5; evergreen); why: follow-on (rhythm counting)
+- [ ] Beginning Band Daily Bell-Ringers, Set 2: 30 more warm-up pages on intervals, scales, key signatures, accidentals and terms, keys (grades 6–9; $5; evergreen); why: follow-on (band reading)
+- [ ] Time Signature Worksheets: count the beats, add the bar lines, write the time signature in 2/4, 3/4, 4/4 and 6/8, 20 pages, keys (grades 4–7; $4.25; evergreen); why: follow-on (rhythm counting)
+- [ ] Orchestra Emergency Sub Plans, Strings: 5 no-instrument lessons a non-music sub can run, string family readings, clef and rhythm worksheets, keys (grades 6–12; $7; evergreen); why: follow-on (sub-friendly practice)
+- [ ] Alto Clef Note Reading Worksheets for Viola: alto, treble and bass clef side by side, ledger lines, secret words, 20 pages, keys (grades 5–9; $4.50; evergreen); why: follow-on (note naming)
+- [ ] Sharps, Flats and Naturals Note Naming Worksheets: accidentals and enharmonics on the treble and bass staff, 20 pages, keys (grades 4–8; $4.50; evergreen); why: follow-on (note naming)
+- [ ] Rhythm Reading Task Cards, Level 2: 40 cards with sixteenths, syncopation and rests in 3 levels, scoot directions, record sheets, key (grades 3–6; $4.50; evergreen); why: follow-on (rhythm counting)
+- [ ] Music Intervals Worksheets: count the steps, write the interval above and below, 2nds to octaves, 20 pages, keys (grades 6–9; $4.75; evergreen); why: follow-on (theory worksheets)
+- [ ] Major Scales and Key Signatures, Level 2: circle of fifths, relative minors, build the scale, fill-in pages, keys (grades 6–10; $5; evergreen); why: follow-on (theory worksheets)
+- [ ] Middle School Music Sub Plans Grades 6-8, Set 2: 5 no-prep, no-tech days a non-music sub can run (instrument families, tempo and dynamics, form, music careers, listening log), readings, worksheets, keys (grades 6–8; $8; evergreen); why: follow-on (sub-friendly practice)
 
 ## Seasonal (slot 2; take the first line whose "build from" date has arrived)
 - [ ] Music In Our Schools Month Bell-Ringers: 20 daily warm-ups about why music matters, composers and instruments (grades 3–8; $4.50; March, list in February); build from 2027-01-04; why: season
@@ -87,6 +97,12 @@ Why (no numbers here, the repo is public): sub plans and the core Logic Pro unit
 - [ ] Rhythm I Have, Who Has: Animal Edition: two 24-card loop games, quarter, eighth and rest rhythms, animal art (grades K–3; $3.50; evergreen); why: test
 - [ ] Patchwork Quilt Color by Note: rhythm and note names, 3 levels, squares and triangles quilt blocks, answer keys (grades 2–6; $4.50; evergreen); why: test
 - [ ] Mosaic Tile Color by Music Symbol: dynamics, tempo and symbol review, tile patterns of squares and hexagons, answer keys (grades 3–8; $4; evergreen); why: test
+- [ ] Ukulele Chord Charts and Strumming Pattern Cards: C, F, G7 and Am chord diagrams, 12 strum cards, 3 public-domain song sheets, practice checklist (grades 3–8; $5; evergreen); why: test (new topic)
+- [ ] Music History Timeline Posters and Reading Pages: Medieval to modern in 8 eras, public-domain composers, typographic layouts, no portraits, quiz with key (grades 5–8; $5.50; evergreen); why: test (new topic)
+- [ ] Music Choice Boards and Menus: 6 choice boards for early finishers and sub days on listening, composing, theory and research, rubric (grades 3–8; $4; evergreen); why: test (new format)
+- [ ] Music Interactive Notebook Foldables: 12 cut-and-fold pages on note values, clefs, dynamics and tempo, templates and keys (grades 3–6; $5; evergreen); why: test (new format)
+- [ ] Beginning Conducting Patterns Lesson Pack: 2, 3 and 4 beat patterns, diagrams drawn in code, practice sheets, student conductor rubric (grades 5–9; $4.50; evergreen); why: test (new topic)
+- [ ] World Music Listening Maps: 6 listening pages on drums, scales and rhythm in music from around the world, sourced facts in QA.md, quiz with key (grades 3–6; $5; evergreen); why: test (new topic)
 
 ## Parked (do not build)
 - Instrument Posters: 20 orchestra and band instrument posters in original line art, range and family labels, student reference sheet (grades 2–8; $5.50; evergreen); PARKED: a similar product was removed for poor instrument drawings; do not build without the owner approving the pictures first
