@@ -239,9 +239,9 @@ def random_measure(rng, meter, allowed, featured, budget=99):
     raise RuntimeError(f"cannot fill {meter} from {allowed} with {budget} tokens")
 
 
-def add_bar_ties(rng, measures, p, force):
-    """Tie the last note of a measure to the first note of the next one (also across a change of time signature). Returns the number of ties."""
-    cands = [i for i in range(len(measures) - 1) if not measures[i][-1].rest and not measures[i + 1][0].rest]
+def add_bar_ties(rng, measures, p, force, meters):
+    """Tie the last note of a measure to the first note of the next one (never across a change of time signature: those ties touched the new numerals). Returns the number of ties."""
+    cands = [i for i in range(len(measures) - 1) if not measures[i][-1].rest and not measures[i + 1][0].rest and meters[i] == meters[i + 1]]
     chosen = set()
     if force and cands:
         chosen.add(rng.choice(cands))
@@ -279,12 +279,12 @@ PAGES = [
          lines=[["3/4", "6/8"], ["6/8", "3/4"], ["3/4", "6/8", "3/4"], ["6/8", "3/4", "6/8"], ["6/8", "6/8", "3/4"], ["3/4", "3/4", "6/8"]],
          allowed=SIMPLE_BASIC + SIMPLE_DOT + COMP_BASIC + ["q.~ q."], featured=["q", "e e", "q. e", "e q e", "e e e", "q.", "q e", "e q"], need=6,
          skill="The time signature changes at the barline. Count each measure in its own meter: 3/4 as 1 & 2 & 3 &, 6/8 as 1 la li 2 la li. The eighth note stays the same length.",
-         bar_p=0.35, force=False, min_bar=2, example=[("3/4", ["q", "e e", "q"]), ("6/8", ["e e e", "q."])], ex_bars=[]),
+         bar_p=0.35, force=False, min_bar=1, example=[("3/4", ["q", "e e", "q"]), ("6/8", ["e e e", "q."])], ex_bars=[]),
     dict(title="Mixed meter: more changes", unit="Unit 4",
          lines=[["4/4", "6/8"], ["2/4", "3/4", "6/8"], ["6/8", "2/4", "9/8"], ["3/4", "12/8"], ["6/8", "4/4"], ["9/8", "3/4", "2/4"]],
          allowed=SIMPLE_BASIC + SIMPLE_DOT + COMP_BASIC + ["q.~ q.", "q~ q", "e e~ e e", "e e~ e", "q~ e"], featured=["q", "e e", "q. e", "q.", "e e e", "q e", "e q e", "e q"], need=6,
          skill="Read the time signature of every measure before you count. Compound measures are counted in pulses (1 la li), simple measures in beats (1 & 2 &).",
-         bar_p=0.35, force=False, min_bar=3, example=[("2/4", ["q", "q"]), ("9/8", ["q.", "e e e", "q e"])], ex_bars=[]),
+         bar_p=0.35, force=False, min_bar=0, example=[("2/4", ["q", "q"]), ("9/8", ["q.", "e e e", "q e"])], ex_bars=[]),
     dict(title="Sixteenth rests in 2/4, 3/4 and 4/4", unit="Unit 5",
          lines=[["2/4", "2/4"], ["3/4", "3/4"], ["4/4"], ["2/4", "2/4"], ["3/4", "3/4"], ["4/4"]],
          allowed=SIMPLE_BASIC[:5] + SIMPLE_16 + SIMPLE_16R, featured=SIMPLE_16R[:16], need=7,
@@ -305,7 +305,7 @@ PAGES = [
          allowed=SIMPLE_BASIC[:5] + SIMPLE_DOT + SIMPLE_16 + SIMPLE_16R[:10] + SIMPLE_TIE[:12] + COMP_BASIC + COMP_16[:6] + COMP_16R[:6] + COMP_TIE,
          featured=SIMPLE_16R[:6] + SIMPLE_TIE[3:10] + COMP_16R[:3] + COMP_TIE[:6], need=8,
          skill="Everything in this book at once: compound and simple meters, sixteenth rests, ties and changes of time signature. Read each time signature, then count.",
-         bar_p=0.3, force=False, min_bar=3, example=None, ex_bars=[]),
+         bar_p=0.3, force=False, min_bar=0, example=None, ex_bars=[]),
 ]
 NPAGES = len(PAGES)
 assert NPAGES == 10
@@ -340,7 +340,7 @@ def build_page(pi):
         for n, meters in enumerate(spec["lines"]):
             names, measures = build_line(rng, meters, spec["allowed"], spec["featured"], seen)
             if spec["bar_p"]:
-                nbar += add_bar_ties(rng, measures, spec["bar_p"], spec["force"])
+                nbar += add_bar_ties(rng, measures, spec["bar_p"], spec["force"], meters)
             exs.append(Ex(pi + 1, n + 1, list(meters), measures, names))
         used = {nm for e in exs for names in e.cells for nm in names}
         if len([f_ for f_ in spec["featured"] if f_ in used]) >= spec["need"] and nbar >= spec["min_bar"]:
