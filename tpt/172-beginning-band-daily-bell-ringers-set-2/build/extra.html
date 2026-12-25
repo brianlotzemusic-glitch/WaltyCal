@@ -1,0 +1,126 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Extra</title><style>@font-face{font-family:'Oswald';font-weight:300;font-style:normal;src:url('../../fonts/oswald-latin-300-normal.woff2') format('woff2');}@font-face{font-family:'Oswald';font-weight:500;font-style:normal;src:url('../../fonts/oswald-latin-500-normal.woff2') format('woff2');}@font-face{font-family:'Oswald';font-weight:700;font-style:normal;src:url('../../fonts/oswald-latin-700-normal.woff2') format('woff2');}@font-face{font-family:'Source Sans 3';font-weight:400;font-style:normal;src:url('../../fonts/source-sans-3-latin-400-normal.woff2') format('woff2');}@font-face{font-family:'Source Sans 3';font-weight:400;font-style:italic;src:url('../../fonts/source-sans-3-latin-400-italic.woff2') format('woff2');}@font-face{font-family:'Source Sans 3';font-weight:600;font-style:normal;src:url('../../fonts/source-sans-3-latin-600-normal.woff2') format('woff2');}@font-face{font-family:'Source Sans 3';font-weight:700;font-style:normal;src:url('../../fonts/source-sans-3-latin-700-normal.woff2') format('woff2');}@font-face{font-family:'Bravura';font-weight:400;font-style:normal;src:url('../../fonts/bravura.woff2') format('woff2');}
+@page { size: 8.5in 11in; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #fff; color: #000; }
+body { font-family: 'Source Sans 3', sans-serif; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.page { width: 8.5in; height: 11in; position: relative; overflow: hidden; page-break-after: always; break-after: page;
+        padding: 0.42in 0.5in 0.38in; display: flex; flex-direction: column; }
+.page:last-child { page-break-after: auto; break-after: auto; }
+.page > *:not(.wm) { position: relative; z-index: 2; }
+.bv { font-family: 'Bravura'; font-weight: 400; line-height: 0; position: relative; top: -.3em; }
+.top { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2.2pt solid #000; padding-bottom: 6pt; }
+.h { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; letter-spacing: .01em; line-height: 1; }
+.top .t { font-size: 22pt; }
+.top .t small { display: block; font-family: 'Oswald'; font-weight: 300; text-transform: none; font-size: 12pt; letter-spacing: 0; margin-top: 4pt; }
+.tag { text-align: right; }
+.tag .lv { display: inline-block; background: #000; color: #fff; font-family: 'Oswald'; font-weight: 700; font-size: 15pt; padding: 3pt 9pt 4pt; border-radius: 4pt; letter-spacing: .04em; }
+.tag .lv.ak { background: #7A4A28; }
+.tag .ln { font-family: 'Oswald'; font-weight: 300; font-size: 10.5pt; margin-top: 3pt; }
+.name { display: flex; gap: 12pt; align-items: flex-end; font-size: 11.5pt; margin: 7pt 0 2pt; }
+.name span { flex: 1; border-bottom: 1pt solid #000; height: 14pt; background: #fff; }
+.name span.d { flex: 0 0 1.2in; }
+.name span.sc { flex: 0 0 .45in; }
+.foot { display: flex; justify-content: space-between; font-size: 8.5pt; color: #333; border-top: .8pt solid #000; padding-top: 3pt; }
+.wm { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%) rotate(-38deg); font-family: 'Oswald'; font-weight: 700;
+      font-size: 150pt; color: rgba(0,0,0,.13); letter-spacing: .06em; white-space: nowrap; pointer-events: none; z-index: 1; }
+.task { margin-top: 10pt; }
+.tt { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 11.5pt; letter-spacing: .02em; display: flex; align-items: center; gap: 6pt; }
+.tt b { background: #000; color: #fff; border-radius: 50%; width: 15pt; height: 15pt; text-align: center; line-height: 15.5pt; font-size: 10pt; flex: none; }
+.tt span { font-weight: 300; text-transform: none; font-size: 10.5pt; letter-spacing: 0; }
+.ti { font-size: 9.8pt; line-height: 1.25; margin: 1.5pt 0 2pt; }
+.ti .bv { font-size: 10.5pt; }
+.pair { display: flex; gap: 16pt; }
+.pair > div { width: 262pt; }
+.ans { margin: 2pt 0 0; font-size: 10.5pt; display: flex; gap: 18pt; align-items: flex-end; }
+.blank { display: inline-block; width: 36pt; border-bottom: 1pt solid #000; height: 13pt; margin: 0 2pt; background: #fff; vertical-align: bottom; }
+.mq { display: flex; align-items: center; gap: 7pt; padding: 3pt 0 3.5pt; border-bottom: .5pt dotted #888; }
+.mq .qn { font-family: 'Oswald'; font-weight: 700; font-size: 11pt; width: 15pt; flex: none; align-self: flex-start; padding-top: 3pt; }
+.mq .gl { flex: none; border: 1pt solid #000; border-radius: 5pt; padding: 2pt 3pt; background: #fff; }
+.mq .gl.ksg { padding: 3pt 5pt; }
+.mq .qb { flex: 1; min-width: 0; }
+.mq .qt { font-size: 10.4pt; line-height: 1.22; margin-bottom: 2.5pt; }
+.mch { display: flex; gap: 7pt; }
+.ch { flex: 1 1 0; border: 1pt solid #000; border-radius: 5pt; padding: 2pt 5pt; font-size: 9.8pt; line-height: 1.12; display: flex; gap: 5pt; align-items: center; min-height: 19pt; background: #fff; }
+.ch b { font-family: 'Oswald'; font-weight: 700; background: #000; color: #fff; width: 13.5pt; height: 13.5pt; border-radius: 50%; text-align: center; line-height: 14pt; font-size: 8.8pt; flex: none; }
+.exit { border: 1.6pt solid #000; border-radius: 7pt; padding: 4pt 8pt 3pt; margin-top: 13pt; background: #fff; }
+.exit .xt { font-family: 'Oswald'; font-weight: 700; font-size: 10.5pt; background: #7A4A28; color: #fff; padding: 1pt 7pt 2pt; border-radius: 4pt; letter-spacing: .06em; display: inline-block; margin: 0 0 2pt; }
+.exit .mq { border-bottom: 0; padding: 1pt 0 2pt; }
+.doc h1 { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 30pt; margin: 0 0 4pt; line-height: 1; }
+.doc h2 { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 13pt; margin: 9pt 0 3pt; letter-spacing: .02em; }
+.doc p, .doc li { font-size: 10.6pt; line-height: 1.33; margin: 0 0 4pt; }
+.doc ul, .doc ol { margin: 0 0 3pt; padding-left: 18pt; }
+.doc .rule { border-bottom: 2.2pt solid #000; margin-bottom: 7pt; padding-bottom: 6pt; }
+.doc .rule .l { font-family: 'Oswald'; font-weight: 300; font-size: 13pt; }
+.doc table { border-collapse: collapse; width: 100%; font-size: 9.6pt; margin: 2pt 0 4pt; }
+.doc td, .doc th { border: 1pt solid #000; padding: 3pt 5pt; text-align: left; vertical-align: top; }
+.doc th { font-family: 'Oswald'; font-weight: 500; text-transform: uppercase; font-size: 9.5pt; background: #000; color: #fff; }
+.doc td .bv { font-size: 10.5pt; }
+.small { font-size: 9pt !important; color: #333; }
+.pace td { height: 40pt; }
+.pace td b { font-family: 'Oswald'; font-weight: 700; color: #7A4A28; font-size: 10.5pt; margin-right: 2pt; }
+.pace th.w, .pace td.w { width: 92pt; }
+.pace td.w { background: #f1f1f1; font-weight: 600; }
+.pace td.w b { color: #000; display: block; }
+.log td { height: 34pt; width: 14%; }
+.log td small { font-size: 8pt; color: #555; display: block; }
+.refgrid { display: grid; gap: 4pt 8pt; margin: 3pt 0 5pt; }
+.refgrid .rc { display: flex; align-items: center; gap: 5pt; font-size: 9.4pt; line-height: 1.15; }
+.refgrid .rc b { font-weight: 700; }
+.refgrid.v { grid-template-columns: repeat(3, 1fr); }
+.refgrid.s { grid-template-columns: repeat(5, 1fr); }
+.refgrid.s .rc { flex-direction: column; align-items: center; text-align: center; gap: 1pt; }
+.refgrid.k { grid-template-columns: repeat(3, 1fr); }
+.refgrid.k .rc { flex-direction: column; align-items: center; text-align: center; }
+.rv { flex: none; }
+.ke { border-bottom: .6pt solid #999; padding: 4pt 0 4pt; }
+.ke .kh { font-family: 'Oswald'; font-weight: 700; font-size: 11pt; display: flex; justify-content: space-between; text-transform: uppercase; }
+.ke .kh i { font-style: normal; font-weight: 300; text-transform: none; font-size: 9.5pt; }
+.ke .kl { font-size: 9.6pt; line-height: 1.3; }
+.ke .kl em { font-style: normal; font-family: 'Oswald'; font-weight: 500; text-transform: uppercase; font-size: 8.6pt; margin-right: 3pt; }
+.ke .kl b { font-family: 'Oswald'; font-weight: 700; color: #7A4A28; font-size: 10.6pt; }
+.ke .kl .bv { font-size: 10.6pt; color: #7A4A28; }
+.itg { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5pt 14pt; margin: 3pt 0 2pt; }
+.it { display: flex; align-items: flex-end; gap: 5pt; font-size: 11pt; line-height: 1.1; }
+.it .itn { font-family: 'Oswald'; font-weight: 700; font-size: 10.5pt; width: 12pt; flex: none; }
+.it .itx { white-space: nowrap; }
+.it .blank { width: 34pt; margin: 0; }
+.kn { display: flex; gap: 12pt; margin: 3pt 0 0; }
+.kn > div { width: 124pt; }
+.kn .kl2 { font-size: 10.5pt; margin-top: 3pt; display: flex; align-items: flex-end; gap: 4pt; }
+.kn .kl2 .blank { width: 76pt; }
+.pcover { padding: 0; }
+.pcover .sqwrap { width: 8.5in; height: 8.5in; overflow: hidden; position: relative; }
+.pcover .sqwrap .sq { position: absolute; left: 0; top: 0; transform: scale(.816); transform-origin: 0 0; }
+.pcover .inside { padding: .32in .6in 0; font-size: 11.5pt; line-height: 1.4; }
+.pcover .inside h3 { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 14pt; margin: 0 0 4pt; }
+.pcover .inside ul { margin: 0; padding-left: 18pt; columns: 2; column-gap: 24pt; }
+.pcover .inside li { margin: 0 0 3pt; break-inside: avoid; }
+
+.bv { font-family: 'Bravura'; font-weight: 400; line-height: 0; position: relative; top: -.3em; }
+.sq { width: 1000px; height: 1000px; position: relative; overflow: hidden; background: #fff; display: flex; flex-direction: column; align-items: center; }
+.sq .store { font-family: 'Oswald'; font-weight: 500; letter-spacing: .32em; text-transform: uppercase; font-size: 24px; margin-top: 30px; padding-left: .32em; }
+.sq .hd { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; text-align: center; line-height: .95; }
+.sq .sub { font-family: 'Oswald'; font-weight: 300; text-align: center; }
+.sq .band { position: absolute; left: 0; right: 0; bottom: 0; height: 74px; background: #000; color: #fff; text-align: center; font-family: 'Oswald';
+            font-weight: 500; text-transform: uppercase; letter-spacing: .1em; font-size: 31px; padding: 17px 0 0; white-space: nowrap; }
+.sq .band em { font-style: normal; color: #E6BE98; }
+.sq .block { background: #7A4A28; border-radius: 26px; width: 920px; padding: 30px; display: flex; gap: 28px; align-items: center; margin-top: 20px; }
+.sq .card2 { background: #fff; border: 3px solid #000; border-radius: 16px; width: 580px; padding: 16px 20px 14px; flex: none; }
+.sq .card2 .ch { display: flex; align-items: center; gap: 14px; padding-bottom: 10px; border-bottom: 3px solid #000; margin-bottom: 8px; }
+.sq .card2 .tg { background: #000; color: #fff; font-family: 'Oswald'; font-weight: 700; font-size: 25px; padding: 3px 12px 5px; border-radius: 6px; white-space: nowrap; letter-spacing: .03em; }
+.sq .card2 .ctt { font-family: 'Oswald'; font-weight: 700; font-size: 25px; text-transform: uppercase; line-height: 1.05; }
+.sq .card2 svg { display: block; width: 100%; height: auto; }
+.sq .card2 .cp { font-family: 'Oswald'; font-weight: 500; font-size: 22px; text-transform: uppercase; margin: 6px 0 0; letter-spacing: .04em; }
+.sq .rib { display: flex; flex-direction: column; gap: 14px; width: 252px; flex: none; }
+.sq .rib div { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; text-align: center; border-radius: 10px; background: #fff; color: #000; font-size: 33px; line-height: 1.05; padding: 12px 6px 13px; }
+.sq .rib div.k { background: #000; color: #fff; font-size: 50px; padding: 14px 6px 16px; }
+.sq .pill { display: inline-block; background: #7A4A28; color: #fff; font-family: 'Oswald'; font-weight: 700; font-size: 50px; line-height: 1; padding: 8px 22px 11px; border-radius: 9px; letter-spacing: .03em; }
+.shot { background: #fff; border: 2px solid #000; box-shadow: 8px 8px 0 #000; padding: 9px; }
+.shot img { display: block; width: 100%; }
+.lbl { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 25px; text-align: center; margin-top: 18px; }
+.gcell { border: 3px solid #000; border-radius: 10px; background: #fff; padding: 6px 8px 8px; font-family: 'Oswald'; font-weight: 500; font-size: 22px; line-height: 1.12; height: 88px; width: 162px; overflow: hidden; }
+.gcell b { display: inline; font-weight: 700; color: #7A4A28; margin-right: 6px; }
+.gcell .bv { font-size: 24px; }
+.gwk { font-family: 'Oswald'; font-weight: 700; font-size: 24px; text-transform: uppercase; width: 62px; text-align: center; }
+.gday { font-family: 'Oswald'; font-weight: 700; font-size: 22px; text-transform: uppercase; width: 162px; text-align: center; }
+</style></head><body><section class="page doc"><div class="wm">PREVIEW</div><div class="rule"><h1>Weekly Overview</h1><div class="l">Six weeks, five days a week · day numbers are page numbers minus 5</div></div><table class="pace"><tr><th class="w">Week</th><th>Monday</th><th>Tuesday</th><th>Wednesday</th><th>Thursday</th><th>Friday</th></tr><tr><td class="w"><b>Week 1</b>Intervals on the staff</td><td><b>1</b>Seconds and thirds</td><td><b>2</b>Thirds and fourths</td><td><b>3</b>Fourths and fifths</td><td><b>4</b>Sixths and sevenths</td><td><b>5</b>Octaves and review</td></tr><tr><td class="w"><b>Week 2</b>Letter-name intervals</td><td><b>6</b>A third above</td><td><b>7</b>Above and below</td><td><b>8</b>Fourths and fifths</td><td><b>9</b>Sixths and sevenths</td><td><b>10</b>Name the interval</td></tr><tr><td class="w"><b>Week 3</b>The major scale</td><td><b>11</b>The step pattern</td><td><b>12</b>Steps in G major</td><td><b>13</b>Steps in F major</td><td><b>14</b>C major scale</td><td><b>15</b>G major scale</td></tr><tr><td class="w"><b>Week 4</b>Concert key signatures</td><td><b>16</b>F major scale</td><td><b>17</b>B<span class="bv">&#xE260;</span> major scale</td><td><b>18</b>E<span class="bv">&#xE260;</span> major scale</td><td><b>19</b>A<span class="bv">&#xE260;</span> major scale</td><td><b>20</b>Name the key</td></tr><tr><td class="w"><b>Week 5</b>Accidentals</td><td><b>21</b>Sharps</td><td><b>22</b>Flats</td><td><b>23</b>Naturals</td><td><b>24</b>Enharmonics</td><td><b>25</b>Accidentals review</td></tr><tr><td class="w"><b>Week 6</b>Review</td><td><b>26</b>Scale degrees</td><td><b>27</b>E<span class="bv">&#xE260;</span> scale, treble</td><td><b>28</b>A<span class="bv">&#xE260;</span> scale, bass</td><td><b>29</b>Mixed intervals</td><td><b>30</b>Final review</td></tr></table><h2>Skills by week</h2><ul><li><b>Week 1.</b> Interval numbers from a 2nd to an octave, counted on the staff; melodic and harmonic intervals; tempo words from Vivace to Grave; tenuto, marcato, segno and coda.</li><li><b>Week 2.</b> A 2nd to a 7th above and below a letter name; naming the interval between two letters; slowing-down and speeding-up terms; cut time and the double barline.</li><li><b>Week 3.</b> The step pattern W W H W W W H; whole and half steps in C, G and F major; the notes of the C and G major scales (F<span class="bv">&#xE262;</span>); dynamics words; sharp, flat and natural signs.</li><li><b>Week 4.</b> The notes of the F, B<span class="bv">&#xE260;</span>, E<span class="bv">&#xE260;</span> and A<span class="bv">&#xE260;</span> major scales; the order of flats; how many sharps or flats each key has; naming a key from its signature; style and road-map terms.</li><li><b>Week 5.</b> Sharps, flats and naturals on single notes; a natural inside a key signature; enharmonic names such as C<span class="bv">&#xE262;</span> and D<span class="bv">&#xE260;</span>; a mixed accidentals page.</li><li><b>Week 6.</b> Scale degrees in four keys; the E<span class="bv">&#xE260;</span> and A<span class="bv">&#xE260;</span> major scales again in the other clef; mixed intervals up to an octave; a final key-signature review.</li></ul><p class="small">Every day has the same five parts: a notation task, a rhythm review, symbols or terms, a theory or vocabulary question and an exit question. The day’s title above is the notation task of that day.</p><div style="flex:1"></div><div class="foot"><span>© 2026 Brian Lotze · Hudson Beat · For single-classroom use</span><span>Page 3</span></div></section></body></html>
