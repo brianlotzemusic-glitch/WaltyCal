@@ -1,0 +1,26 @@
+{
+  "at": "2026-12-25T20:44:51.800Z",
+  "outcome": "created",
+  "id": "18967737",
+  "ids": [
+    "18967737"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Carnival-Of-The-Animals-Listening-Map-Unit-Saint-Saens-Grades-2-5-18967737",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+7.5s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.2s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.8s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+7.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+14.1s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Carnival-of-the-Animals-Listening-Map-Unit-Saint-Saens-Grades-2-5-18967737"
+  ]
+}
