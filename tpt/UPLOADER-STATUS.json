@@ -1,29 +1,12 @@
 {
-  "ran_at": "2026-12-25T20:15:06.544Z",
-  "published": [
-    {
-      "item": "171-rhythm-reading-worksheets-level-3",
-      "url": "https://www.teacherspayteachers.com/Product/Rhythm-Reading-Worksheets-Level-3-6-8-Mixed-Meter-16th-Rests-Ties-Gr-5-9-18967660"
-    },
-    {
-      "item": "172-beginning-band-daily-bell-ringers-set-2",
-      "url": "https://www.teacherspayteachers.com/Product/Beginning-Band-Bell-Ringers-Set-2-Intervals-Scales-Key-Signatures-Gr-6-9-18967718"
-    },
-    {
-      "item": "173-carnival-of-the-animals-listening-map-unit",
-      "url": "https://www.teacherspayteachers.com/Product/Carnival-Of-The-Animals-Listening-Map-Unit-Saint-Saens-Grades-2-5-18967737"
-    }
-  ],
+  "ran_at": "2026-12-25T22:45:04.954Z",
+  "published": [],
   "failed": [],
   "needs_login": false,
   "paused": false,
-  "pending_before": [
-    "171-rhythm-reading-worksheets-level-3",
-    "172-beginning-band-daily-bell-ringers-set-2",
-    "173-carnival-of-the-animals-listening-map-unit"
-  ],
+  "pending_before": [],
   "reupload": {
-    "ran_at": "2026-12-25T20:47:00.835Z",
+    "ran_at": "2026-12-25T22:45:05.112Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -43,6 +26,5 @@
     ],
     "unverified": []
   },
-  "duplicate_check": "200 product links read, 0 duplicate title(s)",
   "ok": true
 }
