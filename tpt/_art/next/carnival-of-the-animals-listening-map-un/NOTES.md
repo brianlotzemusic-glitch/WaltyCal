@@ -1,3 +1,0 @@
-CONCEPT: a pair of headphones on the left and, with a clear gap, a winding S-shaped path (icy blue) with a circle at the start, a triangle in the middle and a square at the end: a "listening map" idea. For "Carnival of the Animals Listening Map Unit" (QUEUE Test slot, top unchecked line, builds in the next 24 hours). No animal or instrument drawings, as the queue line says.
-Model gpt_image_2_5, 1:1, medium, 2k, transparent. 3 variants, 2.25 credits. All three clean (two groups, nothing touching, no text, no notation). Picked variant 0.
-Note for the builder: headphones were also on the cover of 161 (Film Scoring in BandLab). Different composition, but if you want a stricter no-repeat cover, crop to the winding path with its three shapes and drop the headphones.

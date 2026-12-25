@@ -83,3 +83,4 @@
 2026-12-24 | 170 | hero.png (science-of-sound-with-music-grade-4)
 2026-12-25 | 171 | cover hero = a large 6/8 bar (six beamed eighths, counts 1 la li 2 la li) and a 3/4-to-6/8 mixed-meter bar from the product's own worksheets, with a worksheet-7 page mock-up (indigo block), drawn in code
 2026-12-25 | 172 | cover hero = Ab-major key-signature staff with the scale's eight note names written in, plus a row of six interval pairs with their numbers (2nd to octave), from the product's own Week 4 and Week 1 pages (coffee-brown block), drawn in code
+2026-12-25 | 173 | hero.png (carnival-of-the-animals-listening-map-unit)
