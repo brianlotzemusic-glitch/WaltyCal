@@ -85,3 +85,4 @@
 2026-12-25 | 172 | cover hero = Ab-major key-signature staff with the scale's eight note names written in, plus a row of six interval pairs with their numbers (2nd to octave), from the product's own Week 4 and Week 1 pages (coffee-brown block), drawn in code
 2026-12-25 | 173 | hero.png (carnival-of-the-animals-listening-map-unit)
 2026-12-26 | 174 | cover hero = a barred 3/4 line with its time signature highlighted and counts under the notes, plus a choose-the-time-signature line (6/8 bar, four options, correct one marked), from the product's own worksheets 1 and 9 (vermilion block), drawn in code
+2026-12-26 | 175 | cover hero = the four open-string tunings on staves (violin treble G D A E, viola alto C G D A, cello bass C G D A, double bass bass E A D G) with clefs and note names, from the product's own tuning reference page (sunflower-yellow block), drawn in code
