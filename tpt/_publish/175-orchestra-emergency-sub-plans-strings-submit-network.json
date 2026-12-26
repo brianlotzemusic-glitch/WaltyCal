@@ -1,0 +1,50 @@
+{
+  "at": "2026-12-26T17:06:09.672Z",
+  "outcome": "created",
+  "id": "18978633",
+  "ids": [
+    "18978633"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Orchestra-Emergency-Sub-Plans-Strings-5-Days-No-Tech-No-Instruments-Gr-6-12-18978633",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+8.2s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next",
+    "+13.2s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+13.2s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.2s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+13.2s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+13.2s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.2s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.2s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.2s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+13.2s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+13.3s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.3s POST https://www.teacherspayteachers.com/graph/graphql"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.2s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+7.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+8.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+12.5s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Orchestra-Emergency-Sub-Plans-Strings-5-Days-No-Tech-No-Instruments-Gr-6-12-18978633",
+    "+13.3s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.3s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+13.3s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+13.3s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.3s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+13.3s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.3s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.3s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+13.4s <- POST 200 https://www.teacherspayteachers.com/gateway/graphql",
+    "+13.4s <- POST 200 https://www.teacherspayteachers.com/graph/graphql",
+    "+13.5s <- POST 200 https://www.teacherspayteachers.com/graph/graphql"
+  ]
+}

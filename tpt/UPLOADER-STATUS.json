@@ -1,12 +1,19 @@
 {
-  "ran_at": "2026-12-25T22:45:04.954Z",
-  "published": [],
+  "ran_at": "2026-12-26T17:04:05.606Z",
+  "published": [
+    {
+      "item": "175-orchestra-emergency-sub-plans-strings",
+      "url": "https://www.teacherspayteachers.com/Product/Orchestra-Emergency-Sub-Plans-Strings-5-Days-No-Tech-No-Instruments-Gr-6-12-18978633"
+    }
+  ],
   "failed": [],
   "needs_login": false,
   "paused": false,
-  "pending_before": [],
+  "pending_before": [
+    "175-orchestra-emergency-sub-plans-strings"
+  ],
   "reupload": {
-    "ran_at": "2026-12-25T22:45:05.112Z",
+    "ran_at": "2026-12-26T17:06:24.520Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -26,5 +33,6 @@
     ],
     "unverified": []
   },
+  "duplicate_check": "200 product links read, 0 duplicate title(s)",
   "ok": true
 }
