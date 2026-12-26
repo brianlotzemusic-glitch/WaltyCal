@@ -1,0 +1,35 @@
+{
+  "price": "6.00",
+  "license_price": "6.00",
+  "tax_code": "Other Digital Goods - No Physical Media",
+  "grades": [
+    "2nd-grade",
+    "3rd-grade",
+    "4th-grade",
+    "5th-grade"
+  ],
+  "subjects": [
+    "Music"
+  ],
+  "tags": [
+    "Centers",
+    "Task Cards",
+    "Activities",
+    "Printables",
+    "Worksheets",
+    "Games"
+  ],
+  "formats": [
+    "PDF"
+  ],
+  "pages": 20,
+  "answer_key": "Included",
+  "files": {
+    "product": "music-centers-rotation-kit.pdf",
+    "preview": "music-centers-rotation-kit-PREVIEW.pdf",
+    "thumb1": "cover.png",
+    "thumb2": "preview-1.png",
+    "thumb3": "preview-2.png",
+    "thumb4": "preview-3.png"
+  }
+}

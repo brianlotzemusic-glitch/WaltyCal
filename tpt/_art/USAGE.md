@@ -86,3 +86,4 @@
 2026-12-25 | 173 | hero.png (carnival-of-the-animals-listening-map-unit)
 2026-12-26 | 174 | cover hero = a barred 3/4 line with its time signature highlighted and counts under the notes, plus a choose-the-time-signature line (6/8 bar, four options, correct one marked), from the product's own worksheets 1 and 9 (jade-green block), drawn in code
 2026-12-26 | 175 | cover hero = the four open-string tunings on staves (violin treble G D A E, viola alto C G D A, cello bass C G D A, double bass bass E A D G) with clefs and note names, from the product's own tuning reference page (sunflower-yellow block), drawn in code
+2026-12-26 | 176 | cover hero = ring of the six station discs (rhythm bar, treble staff, forte, rising melody, sound waves, check mark) around a large 6, slate block, left-aligned title, drawn in code
