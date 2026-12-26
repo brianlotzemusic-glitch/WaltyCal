@@ -40,8 +40,8 @@ TPT_JSON = os.path.join(HERE, "tpt.json")
 STORE = "Brian Lotze"
 BRAND = "Hudson Beat"
 YEAR = 2026
-ACCENT = "#D2381C"   # vermilion red: not used by the covers 164-173 (violet, cerulean, forest, grass green, fuchsia, teal, wave blue, indigo, coffee brown, marigold)
-LIGHT = "#F4A08F"    # light tint of the accent for dots on the black band
+ACCENT = "#0B8A5F"   # jade green: no jade among 160-175 (olive 160, slate 161, crimson, cobalt, violet, cerulean, forest 166, grass 167, fuchsia, teal 169, wave blue, indigo, coffee, marigold, yellow); not 155 red-orange
+LIGHT = "#8EE0BC"    # light tint of the accent for dots on the black band
 TITLE = "Time Signature Worksheets"
 UPLOAD_TITLE = "Time Signature Worksheets | 2/4 3/4 4/4 6/8 | Count, Bar Lines | Gr 4-7 | Keys"
 PRICE = "4.25"
@@ -173,10 +173,41 @@ def ambiguous6(cells):
     return simple_valid(toks) and c68_valid(toks)
 
 
+def strict68(toks):
+    """6/8 under the stated convention: two groups of three eighths (starts 0 and 3), each one dotted quarter or three eighths joined in a beam of three.
+    A bar of two dotted quarters is left out of the identify questions (it can be felt as 3/4 hemiola), so a 6/8 bar there has at least one group of three eighths."""
+    ngroup = 0
+    for lo in (0, 3):
+        g = [t for t in toks if lo <= t["start"] < lo + 3]
+        if len(g) == 1 and g[0]["dur"] == 3 and g[0]["start"] == lo:
+            continue
+        if len(g) == 3 and all(t["dur"] == 1 for t in g):
+            ngroup += 1
+            continue
+        return False
+    return ngroup >= 1
+
+
+def fit_bar(meter, toks):
+    """Does one bar (notes with starts relative to the bar) fit `meter` under the convention?
+    2/4 3/4 4/4: the right number of beats, every note of a beat or more starts on a beat, eighths come in beamed beat pairs.
+    6/8: exactly two groups of three (see strict68)."""
+    if sum(t["dur"] for t in toks) != METERS[meter]:
+        return False
+    return strict68(toks) if meter == "6/8" else simple_valid(toks)
+
+
+def fit_meters(bars_toks):
+    """The time signatures (of the four taught) that every bar of a line fits."""
+    return [m for m in METER_ORDER if all(fit_bar(m, b) for b in bars_toks)]
+
+
 def id_ok(meter, cells):
-    if meter in ("3/4", "6/8"):
-        return not ambiguous6(cells)
-    return True
+    """A bar may be used where a student writes or chooses the time signature only if exactly its own time signature fits it
+    (and, for 3/4, it is not six eighths in a row: the old rule)."""
+    if meter == "3/4" and ambiguous6(cells):
+        return False
+    return fit_meters([bar_tokens(cells)]) == [meter]
 
 
 def pick_bar(rng, meter, exclude=(), need=None):
@@ -244,13 +275,19 @@ WS_HOW = {
     7: "Add up the beats in each bar. The top number of the time signature is the number of beats in a bar and the bottom 4 means a quarter note is one beat. "
        "Write the time signature in the box.",
     8: "Write the time signature in the box. Add up the bar first. 6/8 and 3/4 both have six eighth notes, so look at how the notes are grouped: "
-       "6/8 is felt in two groups of three, 3/4 in three beats.",
-    9: "Add up the bar. Circle the letter of the one time signature that the bar fits.",
+       "6/8 is two groups of three (eighth notes joined in threes, or a dotted quarter note), 3/4 is three quarter-note beats.",
+    9: "Add up the bar. Circle the letter of the one time signature that the bar fits. 3/4 is three quarter-note beats; 6/8 is two groups of three eighths. "
+       "Some questions have three choices.",
     10: "Each line has a time signature and three bars. Two bars add up; one does not. Write the number of the wrong bar, then circle TOO MANY if it holds more than the "
         "time signature allows or TOO FEW if it holds less.",
 }
 NITEMS = {1: 12, 2: 12, 3: 10, 4: 8, 5: 8, 6: 8, 7: 8, 8: 8, 9: 8, 10: 6}
 MODE = {1: "count", 2: "count", 3: "count", 4: "bars", 5: "bars", 6: "bars", 7: "ts", 8: "ts", 9: "mc", 10: "fix"}
+
+
+def option_set(meter):
+    """Options offered for a choose-it question: all four, except that a 6/8 question never offers 3/4 (so it has three options)."""
+    return [m for m in METER_ORDER if not (meter == "6/8" and m == "3/4")]
 
 
 def mixed(rng, lst):
@@ -307,7 +344,7 @@ def build_ws(n):
         items = mixed_lines(rng, items)
         if n == 9:
             for it in items:
-                opts = METER_ORDER[:]
+                opts = option_set(it["meter"])
                 rng.shuffle(opts)
                 it["opts"] = opts
                 it["ans"] = "ABCD"[opts.index(it["meter"])]
@@ -574,7 +611,7 @@ def line_svg(ws, item, mode, line, w=520.0, S=S_LINE, key=False, numbers=True, c
             ox = 2 + k * cw
             hit = key and m == meter
             out.append(f'<g class="opt" data-letter="{"ABCD"[k]}">')
-            out.append(f'<rect class="optr" x="{fx(ox)}" y="{fx(oy)}" width="{fx(cw - 6)}" height="{fx(OPT_H)}" rx="5" fill="{"#fde8e3" if hit else "#fff"}" stroke="{ACCENT if hit else "#000"}" stroke-width="{"2" if hit else "1"}"/>')
+            out.append(f'<rect class="optr" x="{fx(ox)}" y="{fx(oy)}" width="{fx(cw - 6)}" height="{fx(OPT_H)}" rx="5" fill="{"#dff3ea" if hit else "#fff"}" stroke="{ACCENT if hit else "#000"}" stroke-width="{"2" if hit else "1"}"/>')
             out.append(label("ABCD"[k], ox + 8, oy + OPT_H / 2 + 4.5, 13, "ol2", 700, ls="0"))
             cx = ox + 8 + 10 + (cw - 6 - 18) / 2
             n, d = ts_parts(m)
@@ -819,7 +856,7 @@ def key_page(i, all_ws):
 # ------------------------------------------------------------------ worked examples, guide, quick reference
 EX_COUNT = dict(meter="4/4", bars=[("Q", "E2", "H")])
 EX_BARS = dict(meter="3/4", bars=[("E2", "Q", "Q"), ("H", "Q"), ("Q", "Q", "Q")])
-EX_TS = dict(meter="6/8", bars=[("QD", "QD"), ("EEE", "QD")])
+EX_TS = dict(meter="6/8", bars=[("EEE", "QD"), ("QD", "EEE")])
 EX_FIX = dict(meter="4/4", bars=[("Q", "Q", "H"), ("Q", "E2", "Q", "Q"), ("Q", "H")], bad=3, dirn="few")
 
 
@@ -845,8 +882,8 @@ def worked_page(watermark=False):
             f'<p>The time signature is 3/4, so every bar holds 3 beats. Eighth notes + quarter + quarter = 1 + 1 + 1 = 3, so the first bar line goes there. '
             f'Half note + quarter note = 2 + 1 = 3: the second bar line. The last bar has 3 quarter notes.</p></div>'
             f'<div class="ex"><div class="et"><em>3</em> Write the time signature</div>{ex3}'
-            f'<p>Each bar holds six eighth-note beats. The notes are dotted quarter notes and a group of three eighth notes, so the bar is felt in two groups of three: <b>6/8</b>. '
-            f'(A 3/4 bar would be counted 1 2 3, with the eighth notes joined in pairs.)</p></div>'
+            f'<p>Each bar holds six eighth-note beats. Each bar is a group of three eighth notes joined together plus a dotted quarter note, so it is felt in two groups of three: <b>6/8</b>. '
+            f'(A 3/4 bar is three quarter-note beats, counted 1 2 3, with the eighth notes joined in pairs.)</p></div>'
             f'<div class="ex"><div class="et"><em>4</em> Which bar is wrong?</div>{ex4}'
             f'<p>The time signature is 4/4, so each bar needs 4 beats. Bar 1: 1 + 1 + 2 = 4. Bar 2: 1 + 1 + 1 + 1 = 4. Bar 3: 1 + 2 = 3 beats. '
             f'Bar <b>3</b> is wrong: it has <b>too few</b> beats.</p></div>'
@@ -878,8 +915,9 @@ def guide_page(watermark=False):
             f'<li><b>Bar:</b> draw a bar line each time the total reaches the top number. Every bar holds the same number of beats.</li>'
             f'<li><b>Write:</b> the top number is the beats in one bar, the bottom number is the note that gets the beat.</li></ol>'
             f'<h2>3/4 or 6/8?</h2>'
-            f'<p>Both bars hold six eighth notes. 3/4 is counted <b>1 2 3</b> (three beats) and eighth notes are joined in pairs. '
-            f'6/8 is counted <b>1 la li 2 la li</b> (two groups of three) and eighth notes are joined in threes. A dotted quarter note is a whole group of three.</p>'
+            f'<p>Both bars hold six eighth notes. The rule in this book: a <b>3/4 bar is three quarter-note beats</b>. Notes start on the beats, counted <b>1 2 3</b>, and eighth notes are joined in pairs. '
+            f'A <b>6/8 bar is two groups of three eighths</b>, counted <b>1 la li 2 la li</b>. Each group is three eighth notes joined in a beam of three, or one dotted quarter note. '
+            f'(On the counting and bar-line sheets a group can also be a quarter note and an eighth note.) Where you choose or write the time signature, 6/8 bars use only beams of three and dotted quarter notes.</p>'
             f'<div style="flex:1"></div>{foot(COPY, f"Page {P_GUIDE}")}</section>')
 
 
@@ -887,7 +925,7 @@ REF_ROWS = [
     ("2/4", dict(meter="2/4", bars=[("Q", "E2")]), "2 beats in every bar", "Quarter note = 1 beat. Count 1 &amp; 2 &amp;.", True),
     ("3/4", dict(meter="3/4", bars=[("Q", "H")]), "3 beats in every bar", "Quarter note = 1 beat. Count 1 &amp; 2 &amp; 3 &amp;. Eighth notes are joined in pairs.", True),
     ("4/4", dict(meter="4/4", bars=[("Q", "E2", "H")]), "4 beats in every bar", "Quarter note = 1 beat. Count 1 &amp; 2 &amp; 3 &amp; 4 &amp;.", True),
-    ("6/8", dict(meter="6/8", bars=[("QE", "QD")]), "6 eighth-note beats in every bar", "Eighth note = 1 beat. Two groups of three: count 1 la li 2 la li. Eighth notes are joined in threes.", False),
+    ("6/8", dict(meter="6/8", bars=[("EEE", "QD")]), "6 eighth-note beats in every bar", "Eighth note = 1 beat. Two groups of three: count 1 la li 2 la li. Eighth notes are joined in threes.", False),
 ]
 
 
@@ -916,7 +954,7 @@ def teacher_page():
     return (f'<section class="page doc tn"><div class="rule"><h1>Teacher Notes</h1><div style="font-family:Oswald;font-weight:300;font-size:13pt">'
             f'{TITLE} · 2/4, 3/4, 4/4 and 6/8 · grades 4–7</div></div>'
             f'<h2>What this is</h2><p>Ten worksheets on one skill: reading the bar and the time signature. Students count the beats in a bar, add the missing bar lines to unbarred rhythms, '
-            f'write the time signature for a given rhythm, choose it from four options, and find the bar that does not add up. '
+            f'write the time signature for a given rhythm, choose it from the options (three or four), and find the bar that does not add up. '
             f'The time signatures are 2/4, 3/4, 4/4 and 6/8, with 6/8 taught as two groups of three. It follows on from counting rhythms and leads on to reading and counting longer rhythm lines. '
             f'Every bar adds up to its time signature.</p>'
             f'<h2>The ten worksheets</h2>'
@@ -925,11 +963,12 @@ def teacher_page():
             f'<li><b>Teach it first.</b> Page {P_GUIDE} is a student guide, page {P_WORKED} has one worked example of each kind of worksheet, and page {P_REF} is a one-page quick reference to keep on the desk.</li>'
             f'<li><b>Order.</b> Worksheets 1 to 3 count the beats, 4 to 6 add bar lines, 7 and 8 write the time signature, 9 chooses it and 10 finds the wrong bar. Each sheet fits one class period, a bell ringer or homework.</li>'
             f'<li><b>Check.</b> The answer keys are pages {P_KEY0}–{P_TERMS - 1}. The bar-line keys show the lines drawn in colour.</li>'
-            f'<li><b>Say it too.</b> Have students clap and say the counts: 1 &amp; 2 &amp; in 2/4, 3/4 and 4/4, and 1 la li 2 la li in 6/8.</li></ul>'
+            f'<li><b>Say it too.</b> Clap and say the counts: 1 &amp; 2 &amp; (2/4, 3/4, 4/4) and 1 la li 2 la li (6/8).</li></ul>'
             f'<h2>Good to know</h2><ul>'
             f'<li>Note values used: {VALUES_TXT}. There are no rests, ties, sixteenth notes or changes of time signature.</li>'
             f'<li>Every note sits on the middle line of a five-line staff, with no clef, so students focus on rhythm. Eighth notes are joined in pairs in 2/4, 3/4 and 4/4 and in groups of three in 6/8; a single eighth note has a flag.</li>'
-            f'<li>Bars of six eighth notes that could be read as 3/4 or 6/8 are not used on worksheets 7, 8 and 9, so each rhythm there has one correct time signature.</li>'
+            f'<li><b>3/4 or 6/8.</b> 3/4 is three quarter-note beats (eighths joined in pairs); 6/8 is two groups of three eighths (a beam of three or a dotted quarter note). '
+            f'Where students write or choose (worksheets 7, 8, 9, cover) every bar fits one time signature under this rule: no eighth + quarter + dotted quarter, no two dotted quarters, and worksheet 9 leaves 3/4 out of its 6/8 questions.</li>'
             f'<li>Counts are written where a note starts. An eighth note on the half-way point of a beat is counted &amp;. In 6/8 the counts are 1 la li 2 la li.</li></ul>'
             f'<p class="small">Supports National Core Arts Standards, Music, Anchor Standard 4 (reading rhythm notation) as a fluency skill. '
             f'No songs, lyrics or copyrighted characters are used.</p>'
@@ -962,7 +1001,7 @@ def terms_page():
 INSIDE = ["10 worksheets: count, bar, write, choose, fix", "2/4, 3/4, 4/4 and 6/8 (6/8 as two groups of three)", "Student guide and quick-reference page",
           "Worked examples for every kind of worksheet", "Teacher notes", "4 answer key pages", "Terms of use and rating page", "US Letter, print and go"]
 COVER_L1 = dict(meter="3/4", bars=[("E2", "Q", "Q"), ("H", "Q")])
-COVER_L2 = dict(meter="6/8", bars=[("EEE", "QD")], opts=["2/4", "3/4", "4/4", "6/8"])
+COVER_L2 = dict(meter="6/8", bars=[("QD", "EEE")], opts=["2/4", "4/4", "6/8"])
 
 
 def cover_svgs(pxscale):
@@ -977,7 +1016,7 @@ def cover_body(mock_src):
     return (f'<div class="sq cover"><div class="store chk" style="position:absolute;top:26px;left:0;right:0;margin:0 auto;width:max-content">{BRAND}</div>'
             f'<div class="blk chk" data-edge="1"><div class="hero2 chk">'
             f'<div class="ch"><span class="pill">3/4</span><span class="cht">count the beats in each bar</span></div>{s1}'
-            f'<div class="ch" style="margin-top:6px"><span class="pill">6/8?</span><span class="cht">choose the time signature</span></div>{s2}</div>'
+            f'<div class="ch" style="margin-top:6px"><span class="pill">?</span><span class="cht">choose the time signature</span></div>{s2}</div>'
             f'<div class="rbn" style="top:34px;background:#000;color:#fff;font-size:50px;padding:11px 0 13px">NO PREP</div>'
             f'<div class="rbn" style="top:112px;background:#fff;color:#000;font-size:31px;padding:11px 0 12px">ANSWER KEYS</div>'
             f'<div class="mock"><img src="{mock_src}"></div></div>'
@@ -1818,10 +1857,8 @@ def analyze(block):
                 errs.append(f"{tag}: option label mismatch")
             elif lb["box"][2] > min(d["box"][0] for d in tsd) - 3 or lb["box"][0] < rc[0] + 3:
                 errs.append(f"{tag}: option label touches the numerals or the box")
-        if len(info["options"]) != 4 or sorted(info["options"].values()) != sorted(METERS):
-            errs.append(f"{tag}: options {info['options']} are not the four time signatures")
-        if sorted(info["options"]) != list("ABCD"):
-            errs.append(f"{tag}: option letters")
+        if len(info["options"]) not in (3, 4) or not set(info["options"].values()) <= set(METERS):
+            errs.append(f"{tag}: options {info['options']} are not three or four of the four time signatures")
     # ---- chips and text inside boxes
     for ch in chips:
         inside = [t for t in texts if t["cls"] == "chipt" and ch[0] < t["x"] < ch[2]]
@@ -1854,8 +1891,38 @@ def analyze(block):
                 if box_gap(tx["box"], t["ubox"]) < 0:
                     errs.append(f"{tag}: label '{tx['txt']}' overlaps a note")
                     break
-    # ---- answer line / chip geometry fine; return
+    # ---- answer line / chip geometry fine; the write-it / choose-it questions must have exactly one answer under the convention
+    if mode in ("ts", "kts", "mc", "kmc") and "cuts" in info:
+        errs += identify_errs(info)
     return info, errs
+
+
+def drawn_bars_toks(info):
+    """Notes of each DRAWN bar (between the drawn bar lines), with starts relative to the bar."""
+    edges = [0] + info["cuts"] + [info["L"]]
+    return [[dict(t, start=t["start"] - edges[i]) for t in info["toks"] if edges[i] <= t["start"] < edges[i + 1]] for i in range(len(edges) - 1)]
+
+
+def identify_errs(info):
+    """Every drawn write-it / choose-it question: under the stated 3/4 and 6/8 convention exactly ONE time signature fits the drawn bars;
+    in a choose-it question exactly ONE offered option fits, and 3/4 is not offered when the answer is 6/8."""
+    errs = []
+    tag = info["tag"]
+    fits = fit_meters(drawn_bars_toks(info))
+    if len(fits) != 1:
+        errs.append(f"{tag}: {len(fits)} time signatures fit the drawn bars under the 3/4 / 6/8 convention {fits} (need exactly one)")
+        return errs
+    info["fits"] = fits
+    if info.get("options"):
+        offered = list(info["options"].values())
+        n_fit = sum(1 for m in offered if m in fits)
+        if n_fit != 1:
+            errs.append(f"{tag}: {n_fit} offered options fit the drawn bars (need exactly one)")
+        if fits[0] == "6/8" and "3/4" in offered:
+            errs.append(f"{tag}: the answer is 6/8 but 3/4 is offered as a competing option")
+        if len(offered) != len(set(offered)) or sorted(info["options"]) != list("ABCD")[:len(offered)]:
+            errs.append(f"{tag}: option letters / duplicates")
+    return errs
 
 
 def key_cells(html):
@@ -1950,30 +2017,13 @@ def verify_html():
 
 
 def expected_ts(info):
-    """Time signature of a drawn write-it / choose line, recomputed from its drawn bars (one bar total; 6 eighths split 3/4 vs 6/8 by position)."""
+    """Time signature of a drawn write-it / choose line, recomputed from its drawn bars under the convention
+    (3/4: quarter-beat units; 6/8: two groups of three). None unless exactly one of the four fits."""
     sums = set(info["bar_sums"])
     if len(sums) != 1:
         return None
-    s = sums.pop()
-    toks = info["toks"]
-    if s == 4:
-        return "2/4"
-    if s == 8:
-        return "4/4"
-    if s == 6:
-        edges = [0] + info["cuts"] + [info["L"]]
-        sv, cv = True, True
-        for i in range(len(edges) - 1):
-            loc = [dict(t, start=t["start"] - edges[i]) for t in toks if edges[i] <= t["start"] < edges[i + 1]]
-            sv &= simple_valid(loc)
-            cv &= c68_valid(loc)
-        if sv and cv:
-            return None     # ambiguous
-        if sv:
-            return "3/4"
-        if cv:
-            return "6/8"
-    return None
+    fits = fit_meters(drawn_bars_toks(info))
+    return fits[0] if len(fits) == 1 else None
 
 
 def expected_answer(info, ws, it):
@@ -2148,18 +2198,10 @@ def verify_claims(ctx):
                 continue
             if r != all_ws[n]["items"][i]["meter"]:
                 errs.append(f"W{n}.{i + 1}: drawn bars give {r} but the data says {all_ws[n]['items'][i]['meter']}")
-            for om in METER_ORDER:
-                if om == r:
-                    continue
-                edges = [0] + inf["cuts"] + [inf["L"]]
-                fits = all(s_ == METERS[om] for s_ in inf["bar_sums"])
-                if fits:
-                    for j in range(len(edges) - 1):
-                        loc = [dict(t, start=t["start"] - edges[j]) for t in inf["toks"] if edges[j] <= t["start"] < edges[j + 1]]
-                        fits &= (simple_valid(loc) if om in SIMPLE else c68_valid(loc))
-                if fits:
-                    errs.append(f"W{n}.{i + 1}: {om} also fits the drawn bars, so '{r}' is not the only answer")
-    # choose worksheet: four options, exactly one fits, letters vary
+            fits = fit_meters(drawn_bars_toks(inf))
+            if fits != [r]:
+                errs.append(f"W{n}.{i + 1}: under the 3/4 / 6/8 convention {fits} fit the drawn bars, so '{r}' is not the only answer")
+    # choose worksheet: three or four options (no 3/4 beside a 6/8 answer), exactly one fits, letters vary
     for i in range(NITEMS[9]):
         inf = infos[("W9", i + 1, "mc")]
         fit_letters = [l for l, m in inf["options"].items() if m == expected_ts(inf)]
@@ -2321,6 +2363,13 @@ def verify_model():
                 errs.append(f"model: {cells} does not add up to {meter}")
     if len(ALL_BARS["2/4"]) != 5 or len(ALL_BARS["6/8"]) != 16:
         errs.append("model: bar counts")
+    for m in METER_ORDER:
+        for cells in ALL_BARS[m]:
+            if id_ok(m, cells) and fit_meters([bar_tokens(cells)]) != [m]:
+                errs.append(f"model: {cells} passes id_ok but fits {fit_meters([bar_tokens(cells)])}")
+    for cells in (("EQ", "QD"), ("QD", "EQ"), ("QD", "QD"), ("QD", "QE")):
+        if id_ok("6/8", cells):
+            errs.append(f"model: 6/8 bar {cells} must not be used in identify questions")
     # the non-ambiguous pool is non-empty for every meter
     for m in METER_ORDER:
         if not [c for c in ALL_BARS[m] if id_ok(m, c)]:
