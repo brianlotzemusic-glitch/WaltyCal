@@ -1,12 +1,29 @@
 {
-  "ran_at": "2026-12-26T17:15:05.395Z",
-  "published": [],
+  "ran_at": "2026-12-27T12:15:07.271Z",
+  "published": [
+    {
+      "item": "176-music-centers-rotation-kit",
+      "url": "https://www.teacherspayteachers.com/Product/Music-Centers-Rotation-Kit-6-Stations-48-Task-Cards-Record-Sheets-Gr-2-5-18990472"
+    },
+    {
+      "item": "177-alto-clef-note-reading-worksheets-viola",
+      "url": "https://www.teacherspayteachers.com/Product/Alto-Clef-Note-Reading-Worksheets-For-Viola-Ledger-Lines-Words-Gr-5-9-18990488"
+    },
+    {
+      "item": "178-sharps-flats-naturals-note-naming-worksheets",
+      "url": "https://www.teacherspayteachers.com/Product/Sharps-Flats-Naturals-Note-Naming-Worksheets-Accidentals-Gr-4-8-18990503"
+    }
+  ],
   "failed": [],
   "needs_login": false,
   "paused": false,
-  "pending_before": [],
+  "pending_before": [
+    "176-music-centers-rotation-kit",
+    "177-alto-clef-note-reading-worksheets-viola",
+    "178-sharps-flats-naturals-note-naming-worksheets"
+  ],
   "reupload": {
-    "ran_at": "2026-12-26T17:15:05.559Z",
+    "ran_at": "2026-12-27T12:20:07.710Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -26,5 +43,6 @@
     ],
     "unverified": []
   },
+  "duplicate_check": "200 product links read, 0 duplicate title(s)",
   "ok": true
 }
