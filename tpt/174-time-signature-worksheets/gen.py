@@ -40,8 +40,8 @@ TPT_JSON = os.path.join(HERE, "tpt.json")
 STORE = "Brian Lotze"
 BRAND = "Hudson Beat"
 YEAR = 2026
-ACCENT = "#0B8A5F"   # jade green: no jade among 160-175 (olive 160, slate 161, crimson, cobalt, violet, cerulean, forest 166, grass 167, fuchsia, teal 169, wave blue, indigo, coffee, marigold, yellow); not 155 red-orange
-LIGHT = "#8EE0BC"    # light tint of the accent for dots on the black band
+ACCENT = "#B8446C"   # dusty rose: clearly between crimson 162 and fuchsia 168 in hue/lightness, not green/teal/violet/orange (rescue 2: replaces jade)
+LIGHT = "#F4B6C9"    # light tint of the accent for dots on the black band
 TITLE = "Time Signature Worksheets"
 UPLOAD_TITLE = "Time Signature Worksheets | 2/4 3/4 4/4 6/8 | Count, Bar Lines | Gr 4-7 | Keys"
 PRICE = "4.25"
@@ -611,7 +611,7 @@ def line_svg(ws, item, mode, line, w=520.0, S=S_LINE, key=False, numbers=True, c
             ox = 2 + k * cw
             hit = key and m == meter
             out.append(f'<g class="opt" data-letter="{"ABCD"[k]}">')
-            out.append(f'<rect class="optr" x="{fx(ox)}" y="{fx(oy)}" width="{fx(cw - 6)}" height="{fx(OPT_H)}" rx="5" fill="{"#dff3ea" if hit else "#fff"}" stroke="{ACCENT if hit else "#000"}" stroke-width="{"2" if hit else "1"}"/>')
+            out.append(f'<rect class="optr" x="{fx(ox)}" y="{fx(oy)}" width="{fx(cw - 6)}" height="{fx(OPT_H)}" rx="5" fill="{"#f8e1e9" if hit else "#fff"}" stroke="{ACCENT if hit else "#000"}" stroke-width="{"2" if hit else "1"}"/>')
             out.append(label("ABCD"[k], ox + 8, oy + OPT_H / 2 + 4.5, 13, "ol2", 700, ls="0"))
             cx = ox + 8 + 10 + (cw - 6 - 18) / 2
             n, d = ts_parts(m)
@@ -1218,10 +1218,16 @@ def build():
     all_ws = make_all()
     full = write("resource.html", html_doc(full_pages(all_ws), TITLE))
     prev = write("preview.html", html_doc(preview_pages(all_ws), "Preview"))
+    # the cover embeds build/mock.png (a raster of worksheet page 5), so never reuse a stale one:
+    # drop it, render the PDF once, re-raster the mock with the current accent, then render the final PDF.
+    for stale in ("mock.png", "refpage.png", "pv1.png", "pv2.png", "pv3.png", "pv4.png"):
+        if os.path.exists(os.path.join(BUILD, stale)):
+            os.remove(os.path.join(BUILD, stale))
     render([{"html": full, "pdf": PDF}, {"html": prev, "pdf": PREVIEW_PDF}])
+    subprocess.run(["pdftoppm", "-png", "-r", "220", "-f", str(ws_page_no(5)), "-l", str(ws_page_no(5)), "-singlefile", PDF, os.path.join(BUILD, "mock")], check=True)
+    render([{"html": full, "pdf": PDF}])
     for i in range(1, 5):
         subprocess.run(["pdftoppm", "-png", "-r", "150", "-f", str(i), "-l", str(i), "-singlefile", PREVIEW_PDF, os.path.join(BUILD, f"pv{i}")], check=True)
-    subprocess.run(["pdftoppm", "-png", "-r", "110", "-f", str(ws_page_no(5)), "-l", str(ws_page_no(5)), "-singlefile", PDF, os.path.join(BUILD, "mock")], check=True)
     subprocess.run(["pdftoppm", "-png", "-r", "150", "-f", str(P_REF), "-l", str(P_REF), "-singlefile", PDF, os.path.join(BUILD, "refpage")], check=True)
     sq = [write("cover.html", sq_doc(cover_body("mock.png"))), write("p1.html", preview_square_1(["pv2.png", "pv3.png", "pv4.png"])),
           write("p2.html", preview_square_2(["pv1.png", "refpage.png"])), write("p3.html", preview_square_3(all_ws))]
