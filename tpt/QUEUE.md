@@ -83,7 +83,7 @@ Why (no numbers here, the repo is public): sub plans and the core Logic Pro unit
 - [x] Science of Sound with Music, Grade 4: 5 lessons on wave patterns (NGSS 4-PS4-1), amplitude and loudness, wavelength and pitch, simple models, listening activities with public-domain music, student pages, quiz and keys, for a classroom teacher with no music training (grade 4; $8; evergreen); why: test; demand seen for sound units on TpT, owner wants music lessons for classroom teachers
 - [x] Carnival of the Animals Listening Map Unit: listening maps and response pages per movement, quiz with key, public-domain music (Saint-Saëns), no animal or instrument drawings unless checked against a reference (grades 2–5; $6; evergreen); why: search term (listening map) and market research
 - [x] Music Centers Rotation Kit: 6 no-prep station cards for rhythm, note names, symbols, composing and listening, recording sheets, keys (grades 2–5; $6; evergreen); why: test
-- [ ] Compose a Four-Bar Rhythm: composing templates in 2/4, 3/4 and 4/4, checklist, sharing rubric (grades 3–6; $4; evergreen); why: test
+- [x] Compose a Four-Bar Rhythm: composing templates in 2/4, 3/4 and 4/4, checklist, sharing rubric (grades 3–6; $4; evergreen); why: test
 - [ ] Music Listening Journal, Form and Mood: 12 response pages on form, tempo, dynamics and mood for any recording (grades 4–8; $4; evergreen); why: test
 - [ ] Music Theory Quizzes and Unit Assessments: 12 quizzes on notes, rhythm, scales and key signatures with answer keys (grades 5–8; $5.50; evergreen); why: test
 - [ ] Transportation Color by Note: rhythm, treble and bass clef, 3 levels, trains, planes, boats and cars, answer keys (grades 2–6; $4.50; evergreen); why: test
