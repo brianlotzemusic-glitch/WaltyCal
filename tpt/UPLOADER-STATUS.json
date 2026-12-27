@@ -1,19 +1,12 @@
 {
-  "ran_at": "2026-12-27T20:15:06.698Z",
-  "published": [
-    {
-      "item": "179-compose-a-four-bar-rhythm",
-      "url": "https://www.teacherspayteachers.com/Product/Rhythm-Composition-Templates-Compose-A-Four-Bar-Rhythm-Rubric-Gr-3-6-18997715"
-    }
-  ],
+  "ran_at": "2026-12-27T22:49:24.362Z",
+  "published": [],
   "failed": [],
   "needs_login": false,
   "paused": false,
-  "pending_before": [
-    "179-compose-a-four-bar-rhythm"
-  ],
+  "pending_before": [],
   "reupload": {
-    "ran_at": "2026-12-27T20:16:26.550Z",
+    "ran_at": "2026-12-27T22:49:24.515Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -33,6 +26,5 @@
     ],
     "unverified": []
   },
-  "duplicate_check": "200 product links read, 0 duplicate title(s)",
   "ok": true
 }
