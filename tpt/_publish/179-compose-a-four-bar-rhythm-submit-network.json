@@ -1,0 +1,33 @@
+{
+  "at": "2026-12-27T20:16:11.611Z",
+  "outcome": "created",
+  "id": "18997715",
+  "ids": [
+    "18997715"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Rhythm-Composition-Templates-Compose-A-Four-Bar-Rhythm-Rubric-Gr-3-6-18997715",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+6.8s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next",
+    "+12.0s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+12.0s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+12.0s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+12.0s POST https://www.teacherspayteachers.com/graph/graphql",
+    "+12.0s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+12.0s POST https://www.teacherspayteachers.com/gateway/graphql",
+    "+12.0s POST https://www.teacherspayteachers.com/gateway/graphql"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.2s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.7s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.7s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.8s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+11.3s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Rhythm-Composition-Templates-Compose-a-Four-Bar-Rhythm-Rubric-Gr-3-6-18997715"
+  ]
+}
