@@ -228,8 +228,8 @@ def make_cards():
                           answer=("ABC"[ai] + " " + opts[ai]) if opts else "Answers vary"))
     # station 6: two note cards, two full-bar cards, two symbol cards, two syllable cards (different items from stations 1-5)
     (p1, o1), (p2, o2) = S6_SINGLE
-    cards.append(dict(st=6, n=1, kind="note3", pitches=[p1], opts=o1, ai=o1.index(p1[0]), answer="ABC"[o1.index(p1[0])] + " " + p1[0]))
-    cards.append(dict(st=6, n=2, kind="note3", pitches=[p2], opts=o2, ai=o2.index(p2[0]), answer="ABC"[o2.index(p2[0])] + " " + p2[0]))
+    cards.append(dict(st=6, n=1, kind="note3", pitches=[p1], opts=o1, ai=o1.index(p1[0]), answer=p1[0]))
+    cards.append(dict(st=6, n=2, kind="note3", pitches=[p2], opts=o2, ai=o2.index(p2[0]), answer=p2[0]))
     for i, (a, b, ans) in enumerate(S6_FULL, 3):
         cards.append(dict(st=6, n=i, kind="full", bars=[a, b], answer=ans))
     for i, (sid, opts, ai) in enumerate(S6_SYM, 5):
@@ -927,9 +927,12 @@ def record_rows(st):
             m = len(c["pitches"])
             mid = '<span class="ab">' + '<span class="bx"></span>' * m + '</span>'
             hint = "write the<br>letter" if m == 1 else f"write {m}<br>letters"
-        elif k in ("sym", "note3"):
+        elif k == "sym":
             mid = '<span class="circ"><span>A</span><span>B</span><span>C</span></span>'
             hint = "circle the<br>answer"
+        elif k == "note3":  # same circled note letters as on the card
+            mid = '<span class="circ">' + "".join(f"<span>{o}</span>" for o in c["opts"]) + '</span>'
+            hint = "circle the<br>note name"
         elif k == "rhy":
             nb = len(c["bars"])
             mid = f'<span class="blank">{blank_rhythm(nb)}</span>'
@@ -1021,7 +1024,7 @@ def teacher_page(wm=False):
             'a recording sheet for every station, a rotation chart for six groups, station signs, and answer keys. '
             'Students rotate in groups of 3–5, so a class of up to about 30 can work at once.</p>'
             '<table><tr><th>Station</th><th>What students do</th><th>Skills</th></tr>'
-            '<tr><td><b>1 Rhythm</b></td><td>Write rhythm syllables for a 4/4 bar; pick the bar with exactly 4 beats</td><td>Quarter, eighth, half, whole notes and quarter rests</td></tr>'
+            '<tr><td><b>1 Rhythm</b></td><td>Write rhythm syllables for a 4/4 bar; pick the bar with exactly 4 beats</td><td>Quarter, eighth and half notes and quarter rests (whole note on the reference page)</td></tr>'
             '<tr><td><b>2 Note Names</b></td><td>Name one, three or four notes on the treble staff</td><td>Lines and spaces, E4 to F5</td></tr>'
             '<tr><td><b>3 Symbols and Terms</b></td><td>Pick the meaning of a symbol or term</td><td>Dynamics, repeat, fermata, staccato, Allegro, ritardando</td></tr>'
             '<tr><td><b>4 Composing</b></td><td>Write a rhythm or melody that follows a rule</td><td>Beats in a bar, steps, note names</td></tr>'
@@ -1112,7 +1115,7 @@ def key_table(st):
         return (f'<table class="keyt"><colgroup><col style="width:26pt"><col></colgroup>'
                 f'<tr><th colspan="2">Station 5 · Listening<small>{escape(PIECE)}</small></th></tr>{rows}</table>')
     rows = "".join(f'<tr><td class="c">{c["n"]}</td><td class="a">{escape(c["answer"])}</td></tr>' for c in key_rows(st))
-    sub = {1: "cards 1–4 syllables, 5–8 which bar", 2: "letters, left to right", 3: "letter and meaning", 6: "letter and answer"}[st]
+    sub = {1: "cards 1–4 syllables, 5–8 which bar", 2: "letters, left to right", 3: "letter and meaning", 6: "circled answer"}[st]
     return f'<table class="keyt"><colgroup><col style="width:26pt"><col></colgroup><tr><th colspan="2">Station {st} · {escape(name[1])}<small>{sub}</small></th></tr>{rows}</table>'
 
 
@@ -1213,27 +1216,109 @@ def disc_art(k, cx, cy):
     return "".join(out)
 
 
+ARROW_HL, ARROW_HW, ARROW_SW = 17.0, 15.0, 9.0
+BADGE_OFF, BADGE_R = 59.0, 26.0        # badge centre offset from the disc centre; radius incl. its white ring
+ARROW_MARGIN = 6.0                      # design clearance in svg units (1 unit = 2 px on the 2000 px cover)
+ARROW_MIN_CLEAR = 4.0                   # --check: >= 8 px at 2000 px
+
+
+def _pol(r, ang_deg):
+    return (RING_C[0] + r * math.cos(math.radians(ang_deg)), RING_C[1] + r * math.sin(math.radians(ang_deg)))
+
+
+def keepouts():
+    """(name, cx, cy, radius) of everything an arrow must stay clear of: discs, their badges (with ring) and the hub."""
+    out = [("hub", RING_C[0], RING_C[1], 104 + 2.5)]
+    for k in range(6):
+        cx, cy = disc_pos(k)
+        out.append((f"disc {k + 1}", cx, cy, DISC_R + 2.5))
+        out.append((f"badge {k + 1}", cx - BADGE_OFF, cy - BADGE_OFF, BADGE_R))
+    return out
+
+
+def _clear(pts, ko):
+    return min(math.hypot(x - cx, y - cy) - rad for x, y in pts for _, cx, cy, rad in ko)
+
+
+def arrow_geom(k):
+    """Radius and start/end angle of arrow k (station k+1 -> k+2): the longest arc, over a few radii, whose drawn
+    outline (shaft and head) keeps ARROW_MARGIN from every disc, badge and the hub. Computed, not hand-placed."""
+    ko = keepouts()
+    lo, hi = -120 + 60 * k, -120 + 60 * (k + 1)
+    step = 0.25
+    n = int((hi - lo) / step)
+    best = None
+    for r in [RING_R + d for d in range(-8, 41, 2)]:
+        d = ARROW_HL / r * 180 / math.pi
+        shaft = []
+        for i in range(n + 1):
+            ang = lo + i * step
+            pts = [_pol(r + o, ang) for o in (-ARROW_SW / 2, 0, ARROW_SW / 2)]
+            shaft.append(_clear(pts, ko) >= ARROW_MARGIN)
+        for j in range(n + 1):
+            a1 = lo + j * step
+            if a1 - d < lo:
+                continue
+            tip, bl, br = _pol(r, a1), _pol(r - ARROW_HW, a1 - d), _pol(r + ARROW_HW, a1 - d)
+            hp = [(p[0] + (q[0] - p[0]) * t / 10, p[1] + (q[1] - p[1]) * t / 10) for p, q in ((tip, bl), (tip, br), (bl, br)) for t in range(11)]
+            if _clear(hp, ko) < ARROW_MARGIN:
+                continue
+            i = j - int(math.ceil(d / step))
+            if i < 0 or not shaft[i]:
+                continue
+            while i > 0 and shaft[i - 1]:
+                i -= 1
+            if not all(shaft[i:j - int(math.ceil(d / step)) + 1]):
+                continue
+            ln = math.radians(a1 - (lo + i * step)) * r
+            cand = (round(ln - abs(r - RING_R) * 0.5, 2), r, lo + i * step, a1)
+            if best is None or cand > best:
+                best = cand
+    _, r, a0, a1 = best
+    return r, a0, a1
+
+
+def arrow_outline(k):
+    """Sample points on the drawn outline of arrow k (shaft edges, tail, head triangle), for clearance tests."""
+    r, a0, a1 = arrow_geom(k)
+    return arrow_outline_from(r, a0, a1)
+
+
+def arrow_outline_from(r, a0, a1):
+    d = ARROW_HL / r * 180 / math.pi
+    pts = []
+    n = 60
+    for i in range(n + 1):
+        ang = a0 + (a1 - d - a0) * i / n
+        for rr in (r - ARROW_SW / 2, r + ARROW_SW / 2):
+            pts.append(_pol(rr, ang))
+    for rr in [r - ARROW_SW / 2 + ARROW_SW * j / 8 for j in range(9)]:
+        pts.append(_pol(rr, a0))
+    tip = _pol(r, a1)
+    bl, br = _pol(r - ARROW_HW, a1 - d), _pol(r + ARROW_HW, a1 - d)
+    for p, q in ((tip, bl), (tip, br), (bl, br)):
+        for j in range(21):
+            pts.append((p[0] + (q[0] - p[0]) * j / 20, p[1] + (q[1] - p[1]) * j / 20))
+    return pts
+
+
 def ring_svg(w=RING_W, h=RING_H, store=True, ribbons=True):
     o = [f'<rect x="0" y="0" width="{RING_W}" height="{RING_H}" fill="{ACCENT}"/>']
     if store:
         o.append(f'<text class="store" x="44" y="52" font-family="Oswald" font-weight="500" font-size="23" letter-spacing="7" fill="#fff">HUDSON BEAT</text>')
     cx0, cy0 = RING_C
-    # arrows: clockwise arcs between neighbouring discs
-    phi = 2 * math.degrees(math.asin(DISC_R / (2 * RING_R)))
+    # arrows: clockwise arcs between neighbouring discs, computed from the disc and badge positions
     for k in range(6):
-        a0 = -120 + 60 * k + phi + 5.5
-        a1 = -120 + 60 * (k + 1) - phi - 5.5
-        p0 = (cx0 + RING_R * math.cos(math.radians(a0)), cy0 + RING_R * math.sin(math.radians(a0)))
-        p1 = (cx0 + RING_R * math.cos(math.radians(a1)), cy0 + RING_R * math.sin(math.radians(a1)))
-        a1s = a1 - 4.5       # shaft ends where the head begins
-        ps = (cx0 + RING_R * math.cos(math.radians(a1s)), cy0 + RING_R * math.sin(math.radians(a1s)))
-        o.append(f'<path class="arc" d="M {fx(p0[0])} {fx(p0[1])} A {RING_R} {RING_R} 0 0 1 {fx(ps[0])} {fx(ps[1])}" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="butt"/>')
+        r, a0, a1 = arrow_geom(k)
+        p0 = _pol(r, a0)
+        p1 = _pol(r, a1)
+        ps = _pol(r, a1 - ARROW_HL / r * 180 / math.pi)       # shaft ends where the head begins
+        o.append(f'<path class="arc" d="M {fx(p0[0])} {fx(p0[1])} A {fx(r)} {fx(r)} 0 0 1 {fx(ps[0])} {fx(ps[1])}" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="butt"/>')
         t = math.radians(a1 + 90)      # tangent direction
         nx, ny = math.cos(math.radians(a1)), math.sin(math.radians(a1))
         tx, ty = math.cos(t), math.sin(t)
-        hl, hw = 17, 15
-        bx, by = p1[0] - tx * hl, p1[1] - ty * hl
-        o.append(f'<polygon class="arc" points="{fx(p1[0])},{fx(p1[1])} {fx(bx + nx * hw)},{fx(by + ny * hw)} {fx(bx - nx * hw)},{fx(by - ny * hw)}" fill="#fff"/>')
+        bx, by = p1[0] - tx * ARROW_HL, p1[1] - ty * ARROW_HL
+        o.append(f'<polygon class="arc" points="{fx(p1[0])},{fx(p1[1])} {fx(bx + nx * ARROW_HW)},{fx(by + ny * ARROW_HW)} {fx(bx - nx * ARROW_HW)},{fx(by - ny * ARROW_HW)}" fill="#fff"/>')
     for k in range(6):
         cx, cy = disc_pos(k)
         o.append(f'<g class="disc" data-k="{k + 1}"><circle class="dc" cx="{fx(cx)}" cy="{fx(cy)}" r="{DISC_R}" fill="#fff" stroke="#000" stroke-width="5"/>')
@@ -1387,7 +1472,7 @@ WHAT'S INCLUDED ({TOTAL_PAGES} pages, PDF, US Letter)
 • Terms of use and credits (1 page)
 
 THE SIX STATIONS
-1. Rhythm: write rhythm syllables for 4/4 bars (quarter, eighth, half, whole notes and quarter rests) and pick the bar with exactly 4 beats.
+1. Rhythm: write rhythm syllables for 4/4 bars (quarter, eighth and half notes and quarter rests on the cards; the whole note is on the reference page) and pick the bar with exactly 4 beats.
 2. Note names: name notes on the treble staff, E4 to F5, including words spelled with notes.
 3. Symbols and terms: forte, piano, crescendo, repeat sign, fermata, staccato, Allegro and ritardando.
 4. Composing: write a rhythm or short melody that follows a rule; the key shows a model for each.
@@ -1817,7 +1902,7 @@ def verify_html():
                 ch = re.findall(r'<span class="ch">([A-G])</span>', blk)
                 if ch != c["opts"] or ch.count(letters) != 1:
                     errs.append(f"{tag}: printed choices {ch} do not hold the drawn note {letters} once")
-                found[(st, n)] = "ABC"[ch.index(letters)] + " " + letters if letters in ch else None
+                found[(st, n)] = letters if letters in ch else None
             if k != "note3" and re.findall(r'<span class="ch">', blk):
                 errs.append(f"{tag}: shows choices")
         elif k == "sym":
@@ -1861,14 +1946,26 @@ def verify_html():
     rows = re.findall(r'<div class="rr" data-st="(\d+)" data-n="(\d+)" data-k="(\w+)">(.*?)</div>', html, re.S)
     if len(rows) != TOTAL_CARDS:
         errs.append(f"{len(rows)} recording rows, expected {TOTAL_CARDS}")
+    cardblk = {(int(a), int(b)): blk for a, b, blk in CARD_RE.findall(html)}
     for st, n, k, inner in rows:
         c = card_of(int(st), int(n))
+        # generic: whatever the student circles on the card (option letters, A/B bar letters, note letters) is exactly what the sheet row offers
+        blk = cardblk.get((int(st), int(n)), "")
+        card_labels = re.findall(r'<div class="op"><b>([ABC])</b>', blk) or re.findall(r'<span class="ch">([A-G])</span>', blk)
+        sheet_labels = re.findall(r'<span>([A-G])</span>', inner) if 'class="circ"' in inner else []
+        if card_labels != sheet_labels:
+            errs.append(f"recording row {st}.{n}: card offers {card_labels or 'nothing to circle'} but the sheet row offers {sheet_labels or 'nothing to circle'}")
         if c["kind"] != k:
             errs.append(f"recording row {st}.{n}: kind {k} vs card {c['kind']}")
         if k in ("notes", "word"):
             if inner.count('class="bx"') != len(c["pitches"]):
                 errs.append(f"recording row {st}.{n}: boxes do not match the notes")
-        if k in ("sym", "note3") or (k == "listen" and c["opts"]):
+        if k == "note3":
+            # the bubbles on the sheet must be the very note letters circled on the card
+            letters = re.findall(r'<span>([A-G])</span>', inner)
+            if letters != c["opts"]:
+                errs.append(f"recording row {st}.{n}: sheet bubbles {letters} differ from the card's circled note letters {c['opts']}")
+        elif k in ("sym",) or (k == "listen" and c["opts"]):
             letters = re.findall(r'<span>([ABC])</span>', inner)
             if letters != list("ABC"[:len(c["opts"])]):
                 errs.append(f"recording row {st}.{n}: answer circles {letters}")
@@ -1952,8 +2049,46 @@ def verify_html():
     got_sym = [read_symbol(f'<svg class="x">{b}</svg>') for b in rs]
     if got_sym != want_sym:
         errs.append(f"reference symbols drawn {got_sym}, expected {want_sym}")
-    # ring on the cover
+    # rhythm claim: the note values drawn on station 1 and 6 rhythm cards (teacher page, UPLOAD.md)
+    used = set()
+    for st, n, blk in CARD_RE.findall(html):
+        if card_of(int(st), int(n))["kind"] in ("syl", "full"):
+            for sv in SVG_ANY.findall(blk):
+                bars, e, _ = read_rhythm(sv, SPACE, True)
+                for b in bars or []:
+                    used.update(b)
+    if used != {"Q", "E2", "H", "QR"}:
+        errs.append(f"rhythm cards draw {sorted(used)}; the teacher page and UPLOAD.md say quarter, eighth, half notes and quarter rests only (whole note on the reference page)")
+    for name, txt in (("teacher page", teacher_page()), ("UPLOAD.md", upload_md())):
+        if "whole" in re.sub(r"<[^>]+>", " ", txt).lower().replace("a whole school", "") and "reference page" not in txt:
+            errs.append(f"{name} mentions a whole note without saying it is on the reference page")
+    # cover arrows: re-read from the drawn svg; tip and tail >= ARROW_MIN_CLEAR (8 px at 2000) from every badge ring, disc and the hub
     ring = ring_svg()
+    arcs = re.findall(r'<path class="arc" d="M ([\d.\-]+) ([\d.\-]+) A ([\d.]+) [\d.]+ 0 0 1 ([\d.\-]+) ([\d.\-]+)"', ring)
+    polys = re.findall(r'<polygon class="arc" points="([^"]+)"', ring)
+    bdg = [(float(x), float(y), float(r) + 2.0) for x, y, r in re.findall(r'class="bdg" cx="([\d.\-]+)" cy="([\d.\-]+)" r="([\d.]+)"', ring)]
+    dcs = [(float(x), float(y), float(r) + 2.5) for x, y, r in re.findall(r'class="dc" cx="([\d.\-]+)" cy="([\d.\-]+)" r="([\d.]+)"', ring)]
+    hub = [(RING_C[0], RING_C[1], 104 + 2.5)]
+    if len(arcs) != 6 or len(polys) != 6 or len(bdg) != 6 or len(dcs) != 6:
+        errs.append(f"cover ring: {len(arcs)} arrow shafts, {len(polys)} heads, {len(bdg)} badges, {len(dcs)} discs")
+    else:
+        for k in range(6):
+            x0, y0, rr, x1, y1 = map(float, arcs[k])
+            tri = [tuple(map(float, p.split(","))) for p in polys[k].split()]
+            a_s = math.atan2(y0 - RING_C[1], x0 - RING_C[0]); a_e = math.atan2(y1 - RING_C[1], x1 - RING_C[0])
+            da = (a_e - a_s) % (2 * math.pi)
+            pts = [(RING_C[0] + rr * math.cos(a_s + da * i / 80) + o * math.cos(a_s + da * i / 80), RING_C[1] + rr * math.sin(a_s + da * i / 80) + o * math.sin(a_s + da * i / 80))
+                   for i in range(81) for o in (-4.5, 0, 4.5)]
+            for j in range(3):
+                p, q = tri[j], tri[(j + 1) % 3]
+                pts += [(p[0] + (q[0] - p[0]) * t / 40, p[1] + (q[1] - p[1]) * t / 40) for t in range(41)]
+            pts += [(x0 + o * math.cos(a_s), y0 + o * math.sin(a_s)) for o in (-4.5, 4.5)]
+            for nm, grp in (("badge", bdg), ("disc", dcs), ("hub", hub)):
+                m = min(math.hypot(x - cx, y - cy) - rad for x, y in pts for cx, cy, rad in grp)
+                if m < ARROW_MIN_CLEAR:
+                    errs.append(f"cover arrow {k + 1}->{k % 6 + 2 if k < 5 else 1}: {m * 2:.1f} px from a {nm} ring at 2000 px (need >= {ARROW_MIN_CLEAR * 2:.0f})")
+            if math.hypot(tri[0][0] - x0, tri[0][1] - y0) < 30:
+                errs.append(f"cover arrow {k + 1}: shorter than 30 units")
     nums = re.findall(r'<g class="disc" data-k="(\d)">', ring)
     labs = re.findall(r'class="dl"[^>]*>([A-Z]+)</text>', ring)
     if nums != list("123456") or labs != [s[2] for s in STATIONS]:

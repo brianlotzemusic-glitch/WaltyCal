@@ -1,34 +1,33 @@
-# QA: 176 Music Centers Rotation Kit (re-review)
+# QA: 176 Music Centers Rotation Kit (third review)
 
 ## Checks run
-- `gen.py --check`: CHECK OK (run with QA.md moved aside, then replaced by this file). `tools/tpt-validate.py`: OK.
-- Cover, preview-1/2/3 viewed at full size. 20 product pages rendered at 70 dpi (pp 1-4, 6-8, 10, 11, 14-20 viewed; p 6 also at 150 dpi). Preview PDF has 4 pages.
+- `gen.py --check` (QA.md moved aside first): CHECK OK. `tools/tpt-validate.py`: OK.
+- All 20 pages viewed at 70 dpi. Pages 6, 7, 11, 19 were also viewed at 130-250 dpi. Cover and preview-1/2/3 viewed at full size. The preview PDF has 4 pages.
 
-## Previous rejection: fixed
-- Station 5 card 7 now reads "Which part did you like best? Say why in a short sentence." Card page, preview-1 and recording sheet 5 (row 7 is a plain "write answer" line) agree. The key says "Answers vary".
-- Other instructions that refer to something not there: I found none for circle, underline, tick, colour or cut. Circle instructions: stations 1 and 3 have lettered options or A/B bubbles on the cards and matching bubbles on the sheets. Station 5 cards 1-5 have options and matching bubbles on sheet 5. Cut instructions are about the cards and signs, and they are dashed. "Cross out the 3 you skip" has numbered rows on sheet 6. "Match" appears only as a station-3 subtitle and in "Bar 2 must match bar 1", both fine.
+## Previous rejections: fixed
+- Station 5 card 7 is now an open question ("Which part did you like best? Say why..."). Its sheet row is a write line and the key says "Answers vary".
+- Station 6 cards 1-2 (p11), sheet 6 rows 1-2 (p17) and the key (p18) now agree. The card offers circled F D E / D E C. The sheet shows the same circled letters in the same order, labelled "circle the note name". The key says F and C.
+- I solved both myself. Card 1 is a notehead on the top line of the treble staff, which is F5. Card 2 is a notehead on a ledger line below the staff, which is middle C. Both answers appear among the options, each exactly once. A 2nd-5th grader can follow it, and the reference page explains the ledger-line C.
 
-## Independent solve: 24 closed cards (stations 1-3), all match the key
-- Station 1: cards 1-4 are Ta Ta Ta-a / Ti-ti Ta Ti-ti Ta / Ta-a Ta rest / Ta Ti-ti rest Ta. Cards 5-8 are A, B, A, B (beat sums 4 vs 3, 5 vs 4, 4 vs 5, 3 vs 4).
-- Station 2: G, D, A, E; C-E-A; D-G-F; FACE; BEAD.
-- Station 3: loud, soft, gradually louder, play the part again, hold it longer, short and detached, fast, gradually slower.
+## Full pass, 48 cards (solved from the drawn content, then compared with the key)
+- Station 1: Ta Ta Ta-a; Ti-ti Ta Ti-ti Ta; Ta-a Ta rest; Ta Ti-ti rest Ta; then 5=A (4 vs 3 beats), 6=B (5 vs 4), 7=A (4 vs 5), 8=B (3 vs 4). All match the key, and the sheet rows match the card mechanisms (write lines for 1-4, A/B bubbles for 5-8).
+- Station 2: G, D, A, E; C E A; D G F; FACE; BEAD. Staff positions were measured. All match. Sheet 2 has the right number of boxes per row.
+- Station 3: loud, soft, gradually louder, repeat (play it again), fermata (hold it longer), staccato (short and detached), Allegro (fast), ritardando (gradually slower). All match, and the A/B/C bubbles match.
+- Station 4: the 8 open rules each have a sheet line or staff with the right bars. Each key model satisfies its rule: beats add up, and the notes are as the rule says (E/F/G only, stepwise up, C A B then rest, 4 quarters + whole).
+- Station 5: card 1-5 options match the sheet bubbles. The key says quiet, loud, gets faster, again and again, true. Cards 6-8 are open ("Answers vary"). The facts are true: Grieg, Peer Gynt Suite No. 1 (1875), pp start, ff end, accelerando, repeated theme, growing orchestration; he died in 1907, so it is public domain.
+- Station 6: 1=F, 2=C, 3=B (3 vs 4 beats), 4=A (4 vs 5), 5=B medium loud (mf), 6=C gradually softer (decrescendo wedge), 7=Ta-a Ti-ti rest, 8=Ti-ti Ta Ti-ti Ti-ti. All match. Each closed card has exactly one defensible answer.
+- I found no notation defects (stems, beams, bar sums) and no clipping or overlap.
 
-## Claims: all consistent
-- 20 pages, 6 stations, 48 cards, 6 recording sheets, grades 2-5 in UPLOAD.md, tpt.json, the cover and the previews.
-- Teacher notes say "PREP IS NEEDED". There is no "no prep" claim anywhere.
-- No audio: the notes, UPLOAD.md and the sign all say so.
-- Title is 78 characters. The tags and subjects were validated.
+## Claims
+- The counts agree everywhere: 20 pages, 6 stations, 48 cards, 6 recording sheets, grades 2-5. This holds in UPLOAD.md, tpt.json (pages 20, four grades, tags and subjects valid), the cover, previews 1-3 and the page 20 contents list.
+- The teacher notes say "PREP IS NEEDED", and there is no "no prep" claim. The product has no audio, and station 5 says so.
+- Page references agree: sheets on pp 12-17, keys on pp 18-19.
+- The rotation chart is a Latin square. The timing totals (47, 35, 32 min) are correct.
 
-## Findings
-1. **Station 6 cards 1-2 (page 11) vs recording sheet 6 (page 17).** The cards offer circled note letters (F D E / D E C). Sheet 6 rows 1-2 show "A B C, circle the answer", and the key says "A F" and "C C". Neither the card nor the sheet says that A/B/C means first, second and third. A student or substitute will not know what to circle.
+## Notes (not blocking)
+- Sign 6 says "write the answers on your sheet", but rows 1-6 are circles. Cards 7-8 are written, so it is not wrong.
+- The lower part of the cover is mostly white. Preview-2 crops pages on purpose.
 
-Notes only (not blocking):
-- The lower part of the cover is largely white space.
-- preview-2 crops the pages on purpose.
-- Sheet 5 rows 6-8 say "write answer", which is fine.
-- I found no notation, clipping or overlap defects.
+**Verdict: APPROVED**
 
-**Verdict: REJECTED**
-
-Required fixes:
-1. Make station 6 cards 1-2 and recording sheet 6 rows 1-2 agree. For example, label the card options A, B, C with the note letters beside them, or give sheet rows 1-2 a "write the letter" line. Update the key to match, then re-run `--check`.
+Required fixes: none.

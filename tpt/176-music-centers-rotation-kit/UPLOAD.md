@@ -35,7 +35,7 @@ WHAT'S INCLUDED (20 pages, PDF, US Letter)
 • Terms of use and credits (1 page)
 
 THE SIX STATIONS
-1. Rhythm: write rhythm syllables for 4/4 bars (quarter, eighth, half, whole notes and quarter rests) and pick the bar with exactly 4 beats.
+1. Rhythm: write rhythm syllables for 4/4 bars (quarter, eighth and half notes and quarter rests on the cards; the whole note is on the reference page) and pick the bar with exactly 4 beats.
 2. Note names: name notes on the treble staff, E4 to F5, including words spelled with notes.
 3. Symbols and terms: forte, piano, crescendo, repeat sign, fermata, staccato, Allegro and ritardando.
 4. Composing: write a rhythm or short melody that follows a rule; the key shows a model for each.
