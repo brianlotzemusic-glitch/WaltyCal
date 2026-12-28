@@ -90,3 +90,4 @@
 2026-12-27 | 177 | cover hero = middle C in alto, treble and bass clef (three cards: middle line, 1 ledger line below, 1 ledger line above) plus the secret word BADGE on an alto staff with ledger-line notes, sand-khaki block, drawn in code
 2026-12-27 | 178 | cover hero = the F with a sharp, a flat and a natural sign on treble staves plus the same-sound pair F sharp = G flat, signal-red block, title on top, drawn in code
 2026-12-27 | 179 | cover hero = a four-bar 4/4 rhythm on two systems with bar numbers and 1 & 2 & counts plus 'every bar adds up to 4 beats', and a page mock-up of a 4/4 composing template (tangerine block, title below), drawn in code
+2026-12-28 | 180 | cover hero = four of the product's own cards (clap and count, find the syncopation, name the rest, write the counts; Levels 1-3) with a card-page mock-up, royal-purple left panel, title in white, drawn in code (no library picture)
