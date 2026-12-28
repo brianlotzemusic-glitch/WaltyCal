@@ -1327,6 +1327,8 @@ def verify_files():
     for i, nt in enumerate(notes):
         if len(nt.strip()) < 120:
             errs.append(f"deck slide {i + 1}: speaker notes missing or too short")
+        if getattr(K, "TITLE_SLIDE_NO_CLASS", False) and K.SLIDES[i][1] == "title":
+            continue        # opt-in (a kit whose title slide covers every class carries no single-class text)
         if not re.search(rf"\bClass {slide_class(i + 1)}\b", stext[i], re.I):
             errs.append(f"deck slide {i + 1}: no 'Class {slide_class(i + 1)}' slot shown on the slide")
     errs += deck_overflow(prs)

@@ -1,3 +1,0 @@
-CONCEPT: one mixer channel section: four vertical fader slots with rounded blue fader caps at different heights and a round knob above each. For Monday 28 Dec's weekly music tech item, "Mixing Basics in Logic Pro" (QUEUE Weekly Logic Pro units, top unchecked line; builds in the 1:42pm ET shift). One piece of gear, no headphones (headphones were on 161 and 173).
-Model gpt_image_2_5, 1:1, medium, 2k, transparent. 3 variants, 2.25 credits. All three were clean and accurate (four slots, four caps, four knobs, no text). Picked variant 0.
-The saved hero.png is trimmed to the drawing and re-centred on a 1400x1400 transparent canvas (the drawing is about 1100 wide there), so it can be placed large.

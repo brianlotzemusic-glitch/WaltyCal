@@ -92,3 +92,4 @@
 2026-12-27 | 179 | cover hero = a four-bar 4/4 rhythm on two systems with bar numbers and 1 & 2 & counts plus 'every bar adds up to 4 beats', and a page mock-up of a 4/4 composing template (tangerine block, title below), drawn in code
 2026-12-28 | 180 | cover hero = four of the product's own cards (clap and count, find the syncopation, name the rest, write the counts; Levels 1-3) with a card-page mock-up, royal-purple left panel, title in white, drawn in code (no library picture)
 2026-12-28 | 181 | cover hero = a harmonic 5th (E and B whole notes on a treble staff) joined by an interval bracket with the size label '5th' plus the count E F G A B, full-bleed wine field, title in white, page mock-up, drawn in code (no library picture)
+2026-12-28 | 182 | hero.png (four-fader mixer, blue caps) on cover, PDF cover, deck title and closer

@@ -343,3 +343,4 @@
 - 2026-12-28: 180-rhythm-reading-task-cards-level-2 [proven] HELD (21 pp, $4.50; QA approved first pass; inspector DEFECTS card 40 'both bars' wording on a one-bar card (fixed), re-check found 'answer key on page N' headers wrong on PDF p7 and p12; no release; rescue next shift)
 - 2026-12-28: 181-music-intervals-worksheets [proven] (Music Intervals Worksheets, $4.75, 20 pp, wine accent; QA and inspector approved first pass)
 - 2026-12-28: 180-rhythm-reading-task-cards-level-2 [proven] RESCUED and released (rescue 1: card-page key references now derived from the key pages holding each card and machine-checked; card 34 example fixed; inspector OK, QA approved)
+- 2026-12-28: 182-mixing-basics-in-logic-pro [music tech] (weekly Logic Pro unit, $8, 24 pp + 22-slide intro deck, grades 9-12, 3 class periods, leaf-green accent; QA fix round on plot label, deck strap and diagram label size, then QA and inspector approved)
