@@ -162,6 +162,7 @@ def rest_names(ex):
 LEVELS = {1: ("Level 1", "Sixteenth notes", "Cards 1\u201316"), 2: ("Level 2", "Syncopation and sixteenth rests", "Cards 17\u201332"),
           3: ("Level 3", "Mixed challenge", "Cards 33\u201340")}
 TYPE_NAME = {"count": "Write the counts", "claps": "Clap and count", "match": "Match the counts", "rest": "Name the rest", "sync": "Find the syncopation", "nrest": "Count the rests"}
+TYPE_SHORT_2BAR = "write a bar and count, like bar 1, & of 2"
 TYPE_SHORT = {"count": "write a count line", "claps": "write a number", "match": "write A, B or C", "rest": "write a rest name", "sync": "write a count, like & of 2", "nrest": "write a number"}
 SPEC = ([(1, "claps", None), (1, "count", None), (1, "match", None), (1, "claps", None), (1, "rest", "quarter"), (1, "count", None), (1, "claps", None), (1, "match", None),
          (1, "count", None), (1, "rest", "eighth"), (1, "claps", None), (1, "count", None), (1, "match", None), (1, "rest", "quarter"), (1, "claps", None), (1, "count", None)]
@@ -429,7 +430,7 @@ def instr_text(c):
     if typ == "nrest":
         return "How many rests are in this rhythm? Count every rest in " + ("both bars." if two else "this bar.")
     return ("Find the syncopated note: a long note that starts off the beat, or an eighth that starts on the e. Write its count, like \u201c& of 2\u201d."
-            if not two else "Find the syncopated note. Write its bar and count, like \u201cbar 2, & of 3\u201d.")
+            if not two else "Find the syncopated note. Write its bar and count, like \u201cbar 1, & of 2\u201d.")
 
 
 # ------------------------------------------------------------------ glyph metrics (for exact ink boxes)
@@ -737,6 +738,16 @@ def key_page_no(n):
             return P_KEY0 + i
 
 
+def key_pages_for(a, b):
+    """sorted key page numbers holding cards a..b"""
+    return sorted({key_page_no(n) for n in range(a, b + 1)})
+
+
+def key_ref_text(a, b):
+    ps = key_pages_for(a, b)
+    return f"page {ps[0]}" if len(ps) == 1 else f"pages {ps[0]}{EN}{ps[-1]}"
+
+
 def rec_page_no(n):
     return P_REC0 + (n - 1) // REC_PER
 
@@ -765,7 +776,7 @@ def card_page(k, watermark=False):
     a, b = cards[0]["n"], cards[-1]["n"]
     return (f'<section class="page" data-kind="cards" data-page="{k + 1}">{wm}'
             f'{top("Rhythm Task Cards · Level 2", f"Cards {a}{EN}{b} · {LEVELS[lv][1]}", f"CARDS {a}{EN}{b}", f"{LEVELS[lv][0]} · cut on the dashed lines")}'
-            f'<div class="cutnote">Cut along the dashed lines. Record answers on the record sheet (pages {P_REC0}{EN}{P_REC0 + N_REC - 1}); answer key on page {key_page_no(a)}.</div>'
+            f'<div class="cutnote">Cut along the dashed lines. Record answers on the record sheet (pages {P_REC0}{EN}{P_REC0 + N_REC - 1}); answer key on {key_ref_text(a, b)}.</div>'
             f'<div class="grid">{"".join(card_html(c) for c in cards)}</div>'
             f'{foot(COPY, f"Page {P_CARD0 + k}")}</section>')
 
@@ -774,7 +785,7 @@ def record_page(rp, watermark=False):
     a, b = rp * REC_PER + 1, (rp + 1) * REC_PER
     rows = []
     for c in CARDS[a - 1:b]:
-        rows.append(f'<div class="rr" data-n="{c["n"]}" data-type="{c["typ"]}"><span class="n">{c["n"]}</span><span class="tp">{TYPE_NAME[c["typ"]]}<i>{escape(TYPE_SHORT[c["typ"]])}</i></span>'
+        rows.append(f'<div class="rr" data-n="{c["n"]}" data-type="{c["typ"]}"><span class="n">{c["n"]}</span><span class="tp">{TYPE_NAME[c["typ"]]}<i>{escape(TYPE_SHORT_2BAR if (c["typ"] == "sync" and len(c["ex"].bars) == 2) else TYPE_SHORT[c["typ"]])}</i></span>'
                     f'<span class="ln"></span><span class="lb">{LEVELS[c["level"]][0]}</span></div>')
     wm = '<div class="wm">PREVIEW</div>' if watermark else ""
     last = ('<div style="margin-top:8pt;font-family:Oswald;font-weight:500;font-size:12pt">Total correct: ______ / 40</div>' if rp == N_REC - 1 else "")
@@ -1841,6 +1852,19 @@ def verify_files(d):
             a, b = (n - P_CARD0) * PER_PAGE + 1, (n - P_CARD0 + 1) * PER_PAGE
             if f"CARDS {a}{EN}{b}" not in tu or "CUT ALONG THE DASHED LINES" not in tu:
                 errs.append(f"PDF page {n}: heading 'CARDS {a}{EN}{b}' or cutting guide missing")
+            m_ = re.search(r"ANSWER KEY ON PAGES? (\d+)(?:\s*[\u2013-]\s*(\d+))?", tu)
+            want_ = set(key_pages_for(a, b))
+            if not m_:
+                errs.append(f"PDF page {n}: 'answer key on page(s) N' header missing")
+            else:
+                lo_, hi_ = int(m_.group(1)), int(m_.group(2) or m_.group(1))
+                got_ = set(range(lo_, hi_ + 1))
+                if got_ != want_:
+                    errs.append(f"PDF page {n}: header says key pages {sorted(got_)} but cards {a}{EN}{b} are on key pages {sorted(want_)}")
+                for kp_ in want_:
+                    kt_ = (rd.pages[kp_ - 1].extract_text() or "")
+                    if "ANSWER KEY" not in kt_.upper():
+                        errs.append(f"PDF page {n}: referenced key page {kp_} is not an answer key page")
         if P_KEY0 <= n < P_TERMS and "ANSWER KEY" not in tu:
             errs.append(f"PDF page {n}: ANSWER KEY heading missing")
         if n == P_COVER:

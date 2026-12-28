@@ -1,14 +1,28 @@
-# QA: 180 Rhythm Reading Task Cards, Level 2 (re-check after wording fix)
+# QA re-check: TpT 180 Rhythm Reading Task Cards Level 2
 
-## Findings
-- QA.md moved aside, `python3 gen.py --check` run (no rebuild), QA.md restored. Result: CHECK OK (21 pages, 40 cards 16/16/8, 40 key entries, counts/claps/rests/syncopation/A-B-C recomputed from drawn notes, UPLOAD.md/tpt.json claims match).
-- Read all 40 card instructions in the PDF text: wording matches the card type and bar count. Cards 33/36 "with a / between the bars" (key has /); card 34 "bar and count" (key "bar 1, e of 1"); card 35 "both bars" (3 rests); card 40 "in this bar" (one 4/4 bar, 3 rests); card 38 and the Level 2 Find cards ask for a single count (keys "e of 2", "& of 1", "e of 1"). Level 3 mix (two 2/4 bars vs one 4/4 bar) is stated truthfully in teacher notes and UPLOAD.md.
-- Record sheet: rows 1-40 match card types and hints ("write a number / count line / A, B or C / rest name / count like & of 2"). Row 34 hint omits the bar (card asks for bar and count). Not blocking: the card itself says "bar and count" and the key shows it.
-- Card 34 example "bar 2, & of 3" is a format example on a 2/4 card with no beat 3. Not blocking: it is labelled "like", and a student answers from the drawn rhythm.
-- Key pages: 17 = cards 1-10, 18 = 11-20, 19 = 21-30, 20 = 31-40. Headers "answer key on page N" are true for card pages 5, 6, 8, 9, 10, 11, 13, 14 but FALSE for two pages (see fix 1).
-- UPLOAD.md and tpt.json claims (21 pages, 40 cards, 16/16/8, kinds 11/8/6/7/6/2, sixteenths 39, syncopation 15, rests 35, preview 4 pages) remain true.
+Fresh QA pass after the rescue. `gen.py --check` was run with QA.md moved aside (no rebuild) and QA.md was restored afterwards.
 
-## Required fixes
-1. Card page 7 (cards 9-12) says "answer key on page 17", but cards 11 and 12 are on key page 18. Card page 12 (cards 29-32) says "page 19", but cards 31 and 32 are on key page 20. Make the header a range ("pages 17-18" / "pages 19-20"), or per-card page numbers, or re-split the key so each card page's four cards share one key page.
+- `gen.py --check`: CHECK OK. 21 pages, 40 cards and 40 key entries recomputed from the drawn notes. Counts, rests, syncopation and A/B/C answers match. UPLOAD.md claims, cover and previews match. tpt.json ok.
+- Card page headers (`pdftotext -layout`; key is p17 = cards 1–10, p18 = 11–20, p19 = 21–30, p20 = 31–40):
 
-**Verdict: REJECTED**
+| PDF page | Cards | Header says | Correct |
+|---|---|---|---|
+| p5 | 1–4 | p17 | yes |
+| p6 | 5–8 | p17 | yes |
+| p7 | 9–12 | 17–18 | yes |
+| p8 | 13–16 | p18 | yes |
+| p9 | 17–20 | p18 | yes |
+| p10 | 21–24 | p19 | yes |
+| p11 | 25–28 | p19 | yes |
+| p12 | 29–32 | 19–20 | yes |
+| p13 | 33–36 | p20 | yes |
+| p14 | 37–40 | p20 | yes |
+
+  Every header is correct. The p7 and p12 problem is fixed.
+- Card 34 is a 2/4 card. Its text is "write its bar and count, like 'bar 1, & of 2'". The key says "bar 1, e of 1", and the counts printed under the notes confirm it. The example is a valid 2/4 position and is not the answer. Record-sheet row 34 reads "write a bar and count, like bar 1, & of 2", which matches the card.
+- UPLOAD.md and tpt.json are still true. Pages are 21, the card split is 16/16/8, there are 5 rounds, the record sheet is 2 pages, the key is 4 pages, and the preview PDF has 4 pages with no key. Price, grades and tags agree between the two files.
+- PNG fonts: the cover.png and preview-2.png headings and labels are in the display font. The mini card text on cover.png (card instructions such as "Clap the rhythm…") is a Times-style serif. The PDF uses Source Sans. This is a visible mismatch, but it is not broken. The text is legible, not boxed or garbled, and the thumbnails are only marketing mock-ups. I saw cover.png and preview-2.png only, so the serif check does not cover preview-1.png or preview-3.png. A buyer would not call it a defect. A sans card face would look more consistent, but I'm not requiring it.
+
+**Verdict: APPROVED**
+
+Required fixes: none.
