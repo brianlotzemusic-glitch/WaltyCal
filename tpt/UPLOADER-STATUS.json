@@ -1,19 +1,12 @@
 {
-  "ran_at": "2026-12-28T12:15:12.679Z",
-  "published": [
-    {
-      "item": "181-music-intervals-worksheets",
-      "url": "https://www.teacherspayteachers.com/Product/Music-Intervals-Worksheets-Count-Name-Write-2nds-To-Octaves-Gr-6-9-19008249"
-    }
-  ],
+  "ran_at": "2026-12-28T12:55:29.896Z",
+  "published": [],
   "failed": [],
   "needs_login": false,
   "paused": false,
-  "pending_before": [
-    "181-music-intervals-worksheets"
-  ],
+  "pending_before": [],
   "reupload": {
-    "ran_at": "2026-12-28T12:17:36.650Z",
+    "ran_at": "2026-12-28T12:55:30.318Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -33,6 +26,5 @@
     ],
     "unverified": []
   },
-  "duplicate_check": "200 product links read, 0 duplicate title(s)",
   "ok": true
 }
