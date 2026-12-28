@@ -1,12 +1,24 @@
 {
-  "ran_at": "2026-12-28T12:55:29.896Z",
-  "published": [],
+  "ran_at": "2026-12-28T20:15:06.861Z",
+  "published": [
+    {
+      "item": "180-rhythm-reading-task-cards-level-2",
+      "url": "https://www.teacherspayteachers.com/Product/Rhythm-Reading-Task-Cards-Level-2-Sixteenths-Syncopation-Rests-Gr-3-6-19015086"
+    },
+    {
+      "item": "182-mixing-basics-in-logic-pro",
+      "url": "https://www.teacherspayteachers.com/Product/Logic-Pro-Mixing-Basics-Project-Channel-Eq-Compressor-Chromaverb-Gr-9-12-19015102"
+    }
+  ],
   "failed": [],
   "needs_login": false,
   "paused": false,
-  "pending_before": [],
+  "pending_before": [
+    "180-rhythm-reading-task-cards-level-2",
+    "182-mixing-basics-in-logic-pro"
+  ],
   "reupload": {
-    "ran_at": "2026-12-28T12:55:30.318Z",
+    "ran_at": "2026-12-28T20:17:49.487Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -26,5 +38,6 @@
     ],
     "unverified": []
   },
+  "duplicate_check": "200 product links read, 0 duplicate title(s)",
   "ok": true
 }
