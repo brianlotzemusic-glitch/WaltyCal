@@ -1,0 +1,28 @@
+{
+  "at": "2026-12-29T12:16:30.312Z",
+  "outcome": "created",
+  "id": "19024832",
+  "ids": [
+    "19024832"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Major-Scales-Key-Signatures-Worksheets-Level-2-Circle-Of-Fifths-Gr-6-10-19024832",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+8.6s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.2s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+7.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+8.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+15.9s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Major-Scales-Key-Signatures-Worksheets-Level-2-Circle-of-Fifths-Gr-6-10-19024832"
+  ]
+}

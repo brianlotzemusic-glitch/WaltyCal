@@ -1,12 +1,19 @@
 {
-  "ran_at": "2026-12-28T22:45:04.475Z",
-  "published": [],
+  "ran_at": "2026-12-29T12:15:07.258Z",
+  "published": [
+    {
+      "item": "183-major-scales-and-key-signatures-level-2",
+      "url": "https://www.teacherspayteachers.com/Product/Major-Scales-Key-Signatures-Worksheets-Level-2-Circle-Of-Fifths-Gr-6-10-19024832"
+    }
+  ],
   "failed": [],
   "needs_login": false,
   "paused": false,
-  "pending_before": [],
+  "pending_before": [
+    "183-major-scales-and-key-signatures-level-2"
+  ],
   "reupload": {
-    "ran_at": "2026-12-28T22:45:04.665Z",
+    "ran_at": "2026-12-29T12:16:49.232Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -26,5 +33,6 @@
     ],
     "unverified": []
   },
+  "duplicate_check": "200 product links read, 0 duplicate title(s)",
   "ok": true
 }
