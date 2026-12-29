@@ -1,0 +1,36 @@
+<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:'Oswald';font-weight:300;font-style:normal;src:url('../../fonts/oswald-latin-300-normal.woff2') format('woff2');}@font-face{font-family:'Oswald';font-weight:500;font-style:normal;src:url('../../fonts/oswald-latin-500-normal.woff2') format('woff2');}@font-face{font-family:'Oswald';font-weight:700;font-style:normal;src:url('../../fonts/oswald-latin-700-normal.woff2') format('woff2');}@font-face{font-family:'Source Sans 3';font-weight:400;font-style:normal;src:url('../../fonts/source-sans-3-latin-400-normal.woff2') format('woff2');}@font-face{font-family:'Source Sans 3';font-weight:400;font-style:italic;src:url('../../fonts/source-sans-3-latin-400-italic.woff2') format('woff2');}@font-face{font-family:'Source Sans 3';font-weight:600;font-style:normal;src:url('../../fonts/source-sans-3-latin-600-normal.woff2') format('woff2');}@font-face{font-family:'Source Sans 3';font-weight:700;font-style:normal;src:url('../../fonts/source-sans-3-latin-700-normal.woff2') format('woff2');}@font-face{font-family:'Bravura';font-weight:400;font-style:normal;src:url('../../fonts/bravura.woff2') format('woff2');}*{box-sizing:border-box}html,body{margin:0;background:#fff}
+.sq { width: 1000px; height: 1000px; position: relative; overflow: hidden; background: #fff; display: flex; flex-direction: column; align-items: center; }
+.sq .store { font-family: 'Oswald'; font-weight: 500; letter-spacing: .32em; text-transform: uppercase; font-size: 24px; margin-top: 30px; padding-left: .32em; }
+.sq .hd { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; text-align: center; line-height: 1; white-space: nowrap; }
+.sq .sub { font-family: 'Oswald'; font-weight: 300; text-align: center; white-space: nowrap; }
+.sq .band { position: absolute; left: 0; right: 0; bottom: 0; height: 84px; background: #000; color: #fff; text-align: center; font-family: 'Oswald';
+            font-weight: 500; text-transform: uppercase; letter-spacing: .08em; font-size: 38px; line-height: 84px; white-space: nowrap; }
+.sq .band em { font-style: normal; color: #9FB4F0; }
+.shot { background: #fff; border: 2px solid #000; box-shadow: 8px 8px 0 #000; padding: 9px; }
+.shot img { display: block; width: 100%; }
+.lbl { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 25px; text-align: center; margin-top: 18px; }
+.lcard { border: 3px solid #000; border-radius: 12px; padding: 24px 16px 10px; background: #fff; }
+.lcard .ct { font-family: 'Oswald'; font-weight: 700; font-size: 26px; text-transform: uppercase; line-height: 1.05; margin-bottom: 6px; white-space: nowrap; }
+.lcard .ct b { color: #15296B; }
+.lcard .cp { font-family: 'Oswald'; font-weight: 300; font-size: 24px; line-height: 1.15; margin-top: 4px; white-space: nowrap; }
+.lcard svg { display: block; width: 100%; height: auto; }
+.ac { font-family: 'Bravura'; font-size: 1.16em; font-weight: 400; line-height: 0; position: relative; display: inline-block; vertical-align: baseline; margin: 0 .04em 0 .05em; }
+.ac.s, .ac.n { top: -.35em; }
+.ac.f { top: -.217em; }
+
+.cover .nav { position: absolute; left: 0; right: 0; top: 66px; height: 262px; background: #15296B; }
+.cover .t1 { position: absolute; top: 80px; left: 0; right: 0; margin: 0 auto; width: max-content; font-family: 'Oswald'; font-weight: 700; font-size: 118px; line-height: 1; letter-spacing: .01em; white-space: nowrap; color: #fff; }
+.cover .t2 { position: absolute; top: 208px; left: 0; right: 0; margin: 0 auto; width: max-content; font-family: 'Oswald'; font-weight: 700; font-size: 70px; line-height: 1; letter-spacing: .02em; white-space: nowrap; color: #fff; }
+.cover .t3 { position: absolute; top: 286px; left: 0; right: 0; margin: 0 auto; width: max-content; font-family: 'Oswald'; font-weight: 500; font-size: 30px; line-height: 1; letter-spacing: .1em; white-space: nowrap; color: #9FB4F0; }
+.cover .ccard { position: absolute; background: #fff; border: 3px solid #000; border-radius: 14px; text-align: center; }
+.cover .ccard svg { display: block; width: 100%; height: auto; }
+.cover .rbn { position: absolute; top: 348px; height: 52px; font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 34px;
+              text-align: center; border-radius: 9px; line-height: 52px; white-space: nowrap; padding: 0 18px; }
+.cover .pill { display: inline-block; background: #000; color: #fff; font-family: 'Oswald'; font-weight: 700; font-size: 28px; padding: 2px 12px 3px;
+               border-radius: 6px; white-space: nowrap; line-height: 1.5; letter-spacing: .04em; }
+.cover .cap { font-family: 'Oswald'; font-weight: 500; font-size: 24px; text-align: center; line-height: 1.1; white-space: nowrap; letter-spacing: .03em; }
+.cover .mock { position: absolute; left: 826px; top: 716px; width: 140px; transform: rotate(3deg); border: 2px solid #000; box-shadow: 5px 5px 0 #000; background: #fff; z-index: 3; }
+.cover .mock img { display: block; width: 100%; }
+.cover .big { position: absolute; font-family: 'Oswald'; font-weight: 700; font-size: 40px; line-height: 1.12; text-transform: uppercase; color: #15296B; white-space: nowrap; }
+.cover .ac { font-size: 1.1em; }
+</style></head><body><div class="sq"><div class="store chk">Hudson Beat</div><div class="hd chk" style="font-size:66px;margin-top:24px">Two pages to keep handy</div><div class="sub chk" style="font-size:31px;margin-top:10px">The circle of fifths and a guide with worked examples</div><div style="display:flex;gap:56px;margin-top:30px"><div style="width:430px"><div class="shot chk"><img src="pv1.png"></div><div class="lbl chk">Circle of fifths</div></div><div style="width:430px"><div class="shot chk"><img src="pvx.png"></div><div class="lbl chk">Student guide</div></div></div><div class="band chk" data-edge="1">Student guide <em>·</em> reference pages <em>·</em> answer keys</div></div></body></html>

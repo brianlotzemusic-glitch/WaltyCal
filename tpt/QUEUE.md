@@ -62,7 +62,7 @@ Why (no numbers here, the repo is public): sub plans and the core Logic Pro unit
 - [x] Sharps, Flats and Naturals Note Naming Worksheets: accidentals and enharmonics on the treble and bass staff, 20 pages, keys (grades 4–8; $4.50; evergreen); why: follow-on (note naming)
 - [x] Rhythm Reading Task Cards, Level 2: 40 cards with sixteenths, syncopation and rests in 3 levels, scoot directions, record sheets, key (grades 3–6; $4.50; evergreen); RESCUED and released 28 Dec
 - [x] Music Intervals Worksheets: count the steps, write the interval above and below, 2nds to octaves, 20 pages, keys (grades 6–9; $4.75; evergreen); why: follow-on (theory worksheets)
-- [ ] Major Scales and Key Signatures, Level 2: circle of fifths, relative minors, build the scale, fill-in pages, keys (grades 6–10; $5; evergreen); why: follow-on (theory worksheets)
+- [x] Major Scales and Key Signatures, Level 2: circle of fifths, relative minors, build the scale, fill-in pages, keys (grades 6–10; $5; evergreen); why: follow-on (theory worksheets)
 - [ ] Middle School Music Sub Plans Grades 6-8, Set 2: 5 no-prep, no-tech days a non-music sub can run (instrument families, tempo and dynamics, form, music careers, listening log), readings, worksheets, keys (grades 6–8; $8; evergreen); why: follow-on (sub-friendly practice)
 
 ## Seasonal (slot 2; take the first line whose "build from" date has arrived)

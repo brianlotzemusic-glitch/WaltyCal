@@ -1,0 +1,127 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Extra</title><style>@font-face{font-family:'Oswald';font-weight:300;font-style:normal;src:url('../../fonts/oswald-latin-300-normal.woff2') format('woff2');}@font-face{font-family:'Oswald';font-weight:500;font-style:normal;src:url('../../fonts/oswald-latin-500-normal.woff2') format('woff2');}@font-face{font-family:'Oswald';font-weight:700;font-style:normal;src:url('../../fonts/oswald-latin-700-normal.woff2') format('woff2');}@font-face{font-family:'Source Sans 3';font-weight:400;font-style:normal;src:url('../../fonts/source-sans-3-latin-400-normal.woff2') format('woff2');}@font-face{font-family:'Source Sans 3';font-weight:400;font-style:italic;src:url('../../fonts/source-sans-3-latin-400-italic.woff2') format('woff2');}@font-face{font-family:'Source Sans 3';font-weight:600;font-style:normal;src:url('../../fonts/source-sans-3-latin-600-normal.woff2') format('woff2');}@font-face{font-family:'Source Sans 3';font-weight:700;font-style:normal;src:url('../../fonts/source-sans-3-latin-700-normal.woff2') format('woff2');}@font-face{font-family:'Bravura';font-weight:400;font-style:normal;src:url('../../fonts/bravura.woff2') format('woff2');}
+@page { size: 8.5in 11in; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #fff; color: #000; }
+body { font-family: 'Source Sans 3', sans-serif; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.page { width: 8.5in; height: 11in; position: relative; overflow: hidden; page-break-after: always; break-after: page;
+        padding: 0.42in 0.5in 0.38in; display: flex; flex-direction: column; }
+.page:last-child { page-break-after: auto; break-after: auto; }
+svg.ns { position: relative; z-index: 2; }
+.top { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2.2pt solid #000; padding-bottom: 6pt; }
+.h { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; letter-spacing: .01em; line-height: 1; }
+.top .t { font-size: 20pt; }
+.top .t small { display: block; font-family: 'Oswald'; font-weight: 300; text-transform: none; font-size: 12pt; letter-spacing: 0; margin-top: 4pt; }
+.tag { text-align: right; }
+.tag .lv { display: inline-block; background: #000; color: #fff; font-family: 'Oswald'; font-weight: 700; font-size: 15pt; padding: 3pt 9pt 4pt; border-radius: 4pt; letter-spacing: .04em; }
+.tag .lv.ak { background: #15296B; color: #fff; }
+.tag .ln { font-family: 'Oswald'; font-weight: 300; font-size: 10.5pt; margin-top: 3pt; }
+.name { display: flex; gap: 14pt; align-items: flex-end; font-size: 12pt; margin: 8pt 0 4pt; }
+.name span { flex: 1; border-bottom: 1pt solid #000; height: 15pt; }
+.name span.d { flex: 0 0 1.3in; }
+.name span.sc { flex: 0 0 .5in; }
+.part { font-size: 10.5pt; line-height: 1.28; margin: 7pt 0 9pt; }
+.part b { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 11.5pt; color: #15296B; margin-right: 4pt; }
+.foot { display: flex; justify-content: space-between; font-size: 8.5pt; color: #333; border-top: .8pt solid #000; padding-top: 3pt; }
+.wm { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%) rotate(-38deg); font-family: 'Oswald'; font-weight: 700;
+      font-size: 150pt; color: rgba(0,0,0,.13); letter-spacing: .06em; white-space: nowrap; pointer-events: none; z-index: 1; }
+.gr { display: grid; gap: 7pt 12pt; }
+.gr.c3 { grid-template-columns: repeat(3, 1fr); }
+.gr.c2 { grid-template-columns: repeat(2, 1fr); }
+.gr.c1 { grid-template-columns: 1fr; }
+.it { display: flex; gap: 4pt; align-items: flex-start; }
+.it .no { font-family: 'Oswald'; font-weight: 500; font-size: 10pt; width: 13pt; flex: 0 0 13pt; text-align: right; padding-top: 2pt; }
+.it .bd { flex: 1; min-width: 0; }
+.it svg.ns { display: block; }
+.ln2 { display: flex; align-items: flex-end; gap: 4pt; font-size: 10.5pt; margin-top: 3pt; }
+.ln2 .bk { flex: 1; border-bottom: 1pt solid #000; height: 14pt; }
+.ln2 .bk.s { flex: 0 0 46pt; }
+.ln2 .lab { font-family: 'Oswald'; font-weight: 500; font-size: 9.5pt; text-transform: uppercase; letter-spacing: .05em; white-space: nowrap; }
+.kn { font-family: 'Oswald'; font-weight: 700; font-size: 14pt; line-height: 1; margin: 0 0 3pt; }
+.kn small { font-weight: 300; font-size: 9.5pt; margin-left: 4pt; text-transform: none; }
+.boxes { display: flex; gap: 3pt; align-items: center; }
+.boxes .bx { flex: 1; height: 26pt; border: 1pt solid #000; border-radius: 2pt; display: flex; align-items: center; justify-content: center;
+             font-family: 'Oswald'; font-weight: 700; font-size: 12pt; }
+.boxes .bx.g { background: #E8ECF8; border-color: #000; }
+.kb { margin-top: 6pt; }
+.kb .kt { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 11pt; border-bottom: 1pt solid #000; padding-bottom: 2pt; margin-bottom: 3pt; display: flex; justify-content: space-between; }
+.kb .kt span { font-weight: 300; text-transform: none; font-size: 9.5pt; }
+.kb .pt { font-family: 'Oswald'; font-weight: 500; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .06em; margin: 3pt 0 1pt; color: #333; }
+.kg { display: grid; grid-template-columns: repeat(6, 1fr); }
+.kg.w3 { grid-template-columns: repeat(3, 1fr); }
+.kg.w2 { grid-template-columns: repeat(2, 1fr); }
+.kc { height: 19pt; line-height: 1; overflow: hidden; display: flex; align-items: baseline; gap: 3pt; padding: 4pt 3pt; border-bottom: .5pt solid #bbb; white-space: nowrap; }
+.kc i { font-style: normal; font-family: 'Oswald'; font-weight: 300; font-size: 8pt; width: 12pt; text-align: right; flex: 0 0 12pt; }
+.kc b { font-family: 'Oswald'; font-weight: 700; font-size: 12pt; color: #15296B; }
+.kc em { font-style: normal; font-family: 'Oswald'; font-weight: 500; font-size: 9pt; color: #333; margin-left: 4pt; }
+.mini { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3pt 8pt; }
+.mini .mi { display: flex; gap: 3pt; align-items: flex-start; }
+.mini .mi i { font-style: normal; font-family: 'Oswald'; font-weight: 300; font-size: 8pt; width: 11pt; flex: 0 0 11pt; text-align: right; padding-top: 1pt; }
+.mini.c4 { grid-template-columns: repeat(4, 1fr); }
+.mini.c2 { grid-template-columns: repeat(2, 1fr); }
+.doc h1 { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 28pt; margin: 0 0 4pt; line-height: 1; }
+.doc h2 { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 13.5pt; margin: 9pt 0 3pt; letter-spacing: .02em; }
+.doc p, .doc li { font-size: 10.5pt; line-height: 1.34; margin: 0 0 4pt; }
+.doc ul, .doc ol { margin: 0 0 3pt; padding-left: 18pt; }
+.doc .rule { border-bottom: 2.2pt solid #000; margin-bottom: 7pt; padding-bottom: 6pt; }
+.doc table { border-collapse: collapse; width: 100%; font-size: 9.5pt; margin: 2pt 0 4pt; }
+.doc td, .doc th { border: 1pt solid #000; padding: 1.6pt 6pt; text-align: left; vertical-align: top; }
+.doc th { font-family: 'Oswald'; font-weight: 500; text-transform: uppercase; font-size: 9pt; background: #000; color: #fff; }
+.small { font-size: 9pt !important; color: #333; }
+.tn p, .tn li { font-size: 9.8pt; line-height: 1.28; margin: 0 0 3pt; }
+.tn h2 { margin: 6pt 0 2pt; }
+.tn td, .tn th { padding: 1.2pt 6pt; }
+.steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8pt; margin: 5pt 0 6pt; }
+.steps div { border: 1.3pt solid #000; border-radius: 6pt; padding: 5pt 7pt; font-size: 10pt; line-height: 1.28; }
+.steps b { display: block; font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 11.5pt; }
+.steps b em { font-style: normal; color: #15296B; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 10pt; margin: 3pt 0 5pt; }
+.two .ex, .ex { border: 1.3pt solid #000; border-radius: 6pt; padding: 5pt 8pt 4pt; }
+.ex .rt { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 11pt; margin-bottom: 2pt; }
+.ex p { font-size: 9.8pt; line-height: 1.28; margin: 2pt 0 0; }
+.ex svg.ns { max-width: 100%; height: auto; }
+.pcover { padding: 0; }
+.pcover .sqwrap { width: 8.5in; height: 8.5in; overflow: hidden; position: relative; }
+.pcover .sqwrap .sq { position: absolute; left: 0; top: 0; transform: scale(.816); transform-origin: 0 0; }
+.pcover .inside { padding: .3in .6in 0; font-size: 11pt; line-height: 1.38; }
+.pcover .inside h3 { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 14pt; margin: 0 0 4pt; }
+.pcover .inside ul { margin: 0; padding-left: 18pt; columns: 2; column-gap: 24pt; }
+.pcover .inside li { margin: 0 0 3pt; break-inside: avoid; }
+.ac { font-family: 'Bravura'; font-size: 1.16em; font-weight: 400; line-height: 0; position: relative; display: inline-block; vertical-align: baseline; margin: 0 .04em 0 .05em; }
+.ac.s, .ac.n { top: -.35em; }
+.ac.f { top: -.217em; }
+
+.sq { width: 1000px; height: 1000px; position: relative; overflow: hidden; background: #fff; display: flex; flex-direction: column; align-items: center; }
+.sq .store { font-family: 'Oswald'; font-weight: 500; letter-spacing: .32em; text-transform: uppercase; font-size: 24px; margin-top: 30px; padding-left: .32em; }
+.sq .hd { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; text-align: center; line-height: 1; white-space: nowrap; }
+.sq .sub { font-family: 'Oswald'; font-weight: 300; text-align: center; white-space: nowrap; }
+.sq .band { position: absolute; left: 0; right: 0; bottom: 0; height: 84px; background: #000; color: #fff; text-align: center; font-family: 'Oswald';
+            font-weight: 500; text-transform: uppercase; letter-spacing: .08em; font-size: 38px; line-height: 84px; white-space: nowrap; }
+.sq .band em { font-style: normal; color: #9FB4F0; }
+.shot { background: #fff; border: 2px solid #000; box-shadow: 8px 8px 0 #000; padding: 9px; }
+.shot img { display: block; width: 100%; }
+.lbl { font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 25px; text-align: center; margin-top: 18px; }
+.lcard { border: 3px solid #000; border-radius: 12px; padding: 24px 16px 10px; background: #fff; }
+.lcard .ct { font-family: 'Oswald'; font-weight: 700; font-size: 26px; text-transform: uppercase; line-height: 1.05; margin-bottom: 6px; white-space: nowrap; }
+.lcard .ct b { color: #15296B; }
+.lcard .cp { font-family: 'Oswald'; font-weight: 300; font-size: 24px; line-height: 1.15; margin-top: 4px; white-space: nowrap; }
+.lcard svg { display: block; width: 100%; height: auto; }
+.ac { font-family: 'Bravura'; font-size: 1.16em; font-weight: 400; line-height: 0; position: relative; display: inline-block; vertical-align: baseline; margin: 0 .04em 0 .05em; }
+.ac.s, .ac.n { top: -.35em; }
+.ac.f { top: -.217em; }
+
+.cover .nav { position: absolute; left: 0; right: 0; top: 66px; height: 262px; background: #15296B; }
+.cover .t1 { position: absolute; top: 80px; left: 0; right: 0; margin: 0 auto; width: max-content; font-family: 'Oswald'; font-weight: 700; font-size: 118px; line-height: 1; letter-spacing: .01em; white-space: nowrap; color: #fff; }
+.cover .t2 { position: absolute; top: 208px; left: 0; right: 0; margin: 0 auto; width: max-content; font-family: 'Oswald'; font-weight: 700; font-size: 70px; line-height: 1; letter-spacing: .02em; white-space: nowrap; color: #fff; }
+.cover .t3 { position: absolute; top: 286px; left: 0; right: 0; margin: 0 auto; width: max-content; font-family: 'Oswald'; font-weight: 500; font-size: 30px; line-height: 1; letter-spacing: .1em; white-space: nowrap; color: #9FB4F0; }
+.cover .ccard { position: absolute; background: #fff; border: 3px solid #000; border-radius: 14px; text-align: center; }
+.cover .ccard svg { display: block; width: 100%; height: auto; }
+.cover .rbn { position: absolute; top: 348px; height: 52px; font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; font-size: 34px;
+              text-align: center; border-radius: 9px; line-height: 52px; white-space: nowrap; padding: 0 18px; }
+.cover .pill { display: inline-block; background: #000; color: #fff; font-family: 'Oswald'; font-weight: 700; font-size: 28px; padding: 2px 12px 3px;
+               border-radius: 6px; white-space: nowrap; line-height: 1.5; letter-spacing: .04em; }
+.cover .cap { font-family: 'Oswald'; font-weight: 500; font-size: 24px; text-align: center; line-height: 1.1; white-space: nowrap; letter-spacing: .03em; }
+.cover .mock { position: absolute; left: 826px; top: 716px; width: 140px; transform: rotate(3deg); border: 2px solid #000; box-shadow: 5px 5px 0 #000; background: #fff; z-index: 3; }
+.cover .mock img { display: block; width: 100%; }
+.cover .big { position: absolute; font-family: 'Oswald'; font-weight: 700; font-size: 40px; line-height: 1.12; text-transform: uppercase; color: #15296B; white-space: nowrap; }
+.cover .ac { font-size: 1.1em; }
+</style></head><body><section class="page doc" data-page="guide"><div class="wm">PREVIEW</div><div class="rule"><h1>Key Signatures and Major Scales</h1><div style="font-family:Oswald;font-weight:300;font-size:13pt">A student guide: the order, the key, the pattern, the relative minor</div></div><div class="steps"><div><b><em><span class="ac s">&#xE262;</span></em> Sharps</b>Add them in this order: <b style="display:inline;font-size:10.5pt">F C G D A E B</b>. This book uses up to four.</div><div><b><em><span class="ac f">&#xE260;</span></em> Flats</b>The reverse order: <b style="display:inline;font-size:10.5pt">B E A D G C F</b>. This book uses up to four.</div><div><b><em>W</em> W H W W W H</b>Every major scale: whole, whole, half, whole, whole, whole, half.</div><div><b><em>m</em> Relative minor</b>Starts three half steps below the major key note and shares its signature.</div></div><h2>Name the key from the signature</h2><div class="two"><div class="ex" data-ex="read" data-key="A" data-clef="treble"><div class="rt">Sharps: look at the last one</div><svg class="ns" data-ctx="ex:read-A" data-s="8.0" data-kind="row" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230.00 88.00" width="230.00pt" height="88.00pt" style="display:block"><line class="sl" x1="2.00" y1="30.40" x2="228.00" y2="30.40" stroke="#000" stroke-width="1.04"/><line class="sl" x1="2.00" y1="38.40" x2="228.00" y2="38.40" stroke="#000" stroke-width="1.04"/><line class="sl" x1="2.00" y1="46.40" x2="228.00" y2="46.40" stroke="#000" stroke-width="1.04"/><line class="sl" x1="2.00" y1="54.40" x2="228.00" y2="54.40" stroke="#000" stroke-width="1.04"/><line class="sl" x1="2.00" y1="62.40" x2="228.00" y2="62.40" stroke="#000" stroke-width="1.04"/><text class="clef" x="3.00" y="54.40" font-family="Bravura" font-size="32.00" fill="#000">&#xE050;</text><text class="ksa" x="32.47" y="30.40" font-family="Bravura" font-size="32.00" fill="#000" data-acc="#">&#xE262;</text><text class="ksa" x="45.27" y="42.40" font-family="Bravura" font-size="32.00" fill="#000" data-acc="#">&#xE262;</text><text class="ksa" x="58.07" y="26.40" font-family="Bravura" font-size="32.00" fill="#000" data-acc="#">&#xE262;</text></svg><p>Three sharps: F<span class="ac s">&#xE262;</span> C<span class="ac s">&#xE262;</span> G<span class="ac s">&#xE262;</span>. The key note is one half step above the last sharp: G<span class="ac s">&#xE262;</span> up to <b>A</b>. This is <b>A major</b>.</p></div><div class="ex" data-ex="read" data-key="Eb" data-clef="bass"><div class="rt">Flats: the next-to-last flat</div><svg class="ns" data-ctx="ex:read-Eb" data-s="8.0" data-kind="row" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230.00 88.00" width="230.00pt" height="88.00pt" style="display:block"><line class="sl" x1="2.00" y1="30.40" x2="228.00" y2="30.40" stroke="#000" stroke-width="1.04"/><line class="sl" x1="2.00" y1="38.40" x2="228.00" y2="38.40" stroke="#000" stroke-width="1.04"/><line class="sl" x1="2.00" y1="46.40" x2="228.00" y2="46.40" stroke="#000" stroke-width="1.04"/><line class="sl" x1="2.00" y1="54.40" x2="228.00" y2="54.40" stroke="#000" stroke-width="1.04"/><line class="sl" x1="2.00" y1="62.40" x2="228.00" y2="62.40" stroke="#000" stroke-width="1.04"/><text class="clef" x="3.00" y="38.40" font-family="Bravura" font-size="32.00" fill="#000">&#xE062;</text><text class="ksa" x="32.89" y="54.40" font-family="Bravura" font-size="32.00" fill="#000" data-acc="b">&#xE260;</text><text class="ksa" x="45.69" y="42.40" font-family="Bravura" font-size="32.00" fill="#000" data-acc="b">&#xE260;</text><text class="ksa" x="58.49" y="58.40" font-family="Bravura" font-size="32.00" fill="#000" data-acc="b">&#xE260;</text></svg><p>Three flats: B<span class="ac f">&#xE260;</span> E<span class="ac f">&#xE260;</span> A<span class="ac f">&#xE260;</span>. The next-to-last flat names the key: E<span class="ac f">&#xE260;</span>. This is <b>E<span class="ac f">&#xE260;</span> major</b>. (One flat is always F major.) No sharps or flats is C major.</p></div></div><h2>Build the scale: two ways</h2><div class="two"><div class="ex" data-ex="scale" data-key="G"><div class="rt">No signature: write each sign</div><svg class="ns" data-ctx="ex:scale-G" data-s="5.2" data-kind="scale" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250.00 72.80" width="250.00pt" height="72.80pt" style="display:block"><line class="sl" x1="2.00" y1="19.76" x2="248.00" y2="19.76" stroke="#000" stroke-width="0.68"/><line class="sl" x1="2.00" y1="24.96" x2="248.00" y2="24.96" stroke="#000" stroke-width="0.68"/><line class="sl" x1="2.00" y1="30.16" x2="248.00" y2="30.16" stroke="#000" stroke-width="0.68"/><line class="sl" x1="2.00" y1="35.36" x2="248.00" y2="35.36" stroke="#000" stroke-width="0.68"/><line class="sl" x1="2.00" y1="40.56" x2="248.00" y2="40.56" stroke="#000" stroke-width="0.68"/><text class="clef" x="3.00" y="35.36" font-family="Bravura" font-size="20.80" fill="#000">&#xE050;</text><g class="nt" data-item="n1"><text class="head" x="31.10" y="35.36" font-family="Bravura" font-size="20.80" fill="#000">&#xE0A2;</text></g><g class="nt" data-item="n2"><text class="head" x="57.77" y="32.76" font-family="Bravura" font-size="20.80" fill="#000">&#xE0A2;</text></g><g class="nt" data-item="n3"><text class="head" x="84.44" y="30.16" font-family="Bravura" font-size="20.80" fill="#000">&#xE0A2;</text></g><g class="nt" data-item="n4"><text class="head" x="111.11" y="27.56" font-family="Bravura" font-size="20.80" fill="#000">&#xE0A2;</text></g><g class="nt" data-item="n5"><text class="head" x="137.78" y="24.96" font-family="Bravura" font-size="20.80" fill="#000">&#xE0A2;</text></g><g class="nt" data-item="n6"><text class="head" x="164.46" y="22.36" font-family="Bravura" font-size="20.80" fill="#000">&#xE0A2;</text></g><g class="nt" data-item="n7"><text class="acc" x="182.95" y="19.76" font-family="Bravura" font-size="20.80" fill="#000" data-acc="#">&#xE262;</text><text class="head" x="191.13" y="19.76" font-family="Bravura" font-size="20.80" fill="#000">&#xE0A2;</text></g><g class="nt" data-item="n8"><text class="head" x="217.80" y="17.16" font-family="Bravura" font-size="20.80" fill="#000">&#xE0A2;</text></g><line class="bar" x1="245.40" y1="19.76" x2="245.40" y2="40.56" stroke="#000" stroke-width="0.83"/><line class="barf" x1="247.12" y1="19.76" x2="247.12" y2="40.56" stroke="#000" stroke-width="2.60"/><text class="wh" x="46.11" y="68.64" font-family="Oswald" font-weight="700" font-size="7.80" fill="#000" data-v="W">W</text><text class="wh" x="72.78" y="68.64" font-family="Oswald" font-weight="700" font-size="7.80" fill="#000" data-v="W">W</text><text class="wh" x="99.79" y="68.64" font-family="Oswald" font-weight="700" font-size="7.80" fill="#000" data-v="H">H</text><text class="wh" x="126.12" y="68.64" font-family="Oswald" font-weight="700" font-size="7.80" fill="#000" data-v="W">W</text><text class="wh" x="152.79" y="68.64" font-family="Oswald" font-weight="700" font-size="7.80" fill="#000" data-v="W">W</text><text class="wh" x="179.46" y="68.64" font-family="Oswald" font-weight="700" font-size="7.80" fill="#000" data-v="W">W</text><text class="wh" x="206.47" y="68.64" font-family="Oswald" font-weight="700" font-size="7.80" fill="#000" data-v="H">H</text></svg><p>G major: G A B C D E F<span class="ac s">&#xE262;</span> G. Every step is W except B to C and F<span class="ac s">&#xE262;</span> to G, which are H. F<span class="ac s">&#xE262;</span> needs a sharp written before the note.</p></div><div class="ex" data-ex="scale" data-key="Eb"><div class="rt">With a signature: the signs are already there</div><svg class="ns" data-ctx="ex:scale-Eb" data-s="5.2" data-kind="scale" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250.00 72.80" width="250.00pt" height="72.80pt" style="display:block"><line class="sl" x1="2.00" y1="19.76" x2="248.00" y2="19.76" stroke="#000" stroke-width="0.68"/><line class="sl" x1="2.00" y1="24.96" x2="248.00" y2="24.96" stroke="#000" stroke-width="0.68"/><line class="sl" x1="2.00" y1="30.16" x2="248.00" y2="30.16" stroke="#000" stroke-width="0.68"/><line class="sl" x1="2.00" y1="35.36" x2="248.00" y2="35.36" stroke="#000" stroke-width="0.68"/><line class="sl" x1="2.00" y1="40.56" x2="248.00" y2="40.56" stroke="#000" stroke-width="0.68"/><text class="clef" x="3.00" y="35.36" font-family="Bravura" font-size="20.80" fill="#000">&#xE050;</text><text class="ksa" x="22.16" y="30.16" font-family="Bravura" font-size="20.80" fill="#000" data-acc="b">&#xE260;</text><text class="ksa" x="30.48" y="22.36" font-family="Bravura" font-size="20.80" fill="#000" data-acc="b">&#xE260;</text><text class="ksa" x="38.80" y="32.76" font-family="Bravura" font-size="20.80" fill="#000" data-acc="b">&#xE260;</text><g class="nt" data-item="n1"><text class="head" x="59.36" y="40.56" font-family="Bravura" font-size="20.80" fill="#000">&#xE0A2;</text></g><g class="nt" data-item="n2"><text class="head" x="82.26" y="37.96" font-family="Bravura" font-size="20.80" fill="#000">&#xE0A2;</text></g><g class="nt" data-item="n3"><text class="head" x="105.16" y="35.36" font-family="Bravura" font-size="20.80" fill="#000">&#xE0A2;</text></g><g class="nt" data-item="n4"><text class="head" x="128.07" y="32.76" font-family="Bravura" font-size="20.80" fill="#000">&#xE0A2;</text></g><g class="nt" data-item="n5"><text class="head" x="150.97" y="30.16" font-family="Bravura" font-size="20.80" fill="#000">&#xE0A2;</text></g><g class="nt" data-item="n6"><text class="head" x="173.87" y="27.56" font-family="Bravura" font-size="20.80" fill="#000">&#xE0A2;</text></g><g class="nt" data-item="n7"><text class="head" x="196.78" y="24.96" font-family="Bravura" font-size="20.80" fill="#000">&#xE0A2;</text></g><g class="nt" data-item="n8"><text class="head" x="219.68" y="22.36" font-family="Bravura" font-size="20.80" fill="#000">&#xE0A2;</text></g><line class="bar" x1="245.40" y1="19.76" x2="245.40" y2="40.56" stroke="#000" stroke-width="0.83"/><line class="barf" x1="247.12" y1="19.76" x2="247.12" y2="40.56" stroke="#000" stroke-width="2.60"/><text class="wh" x="72.48" y="68.64" font-family="Oswald" font-weight="700" font-size="7.80" fill="#000" data-v="W">W</text><text class="wh" x="95.38" y="68.64" font-family="Oswald" font-weight="700" font-size="7.80" fill="#000" data-v="W">W</text><text class="wh" x="118.63" y="68.64" font-family="Oswald" font-weight="700" font-size="7.80" fill="#000" data-v="H">H</text><text class="wh" x="141.19" y="68.64" font-family="Oswald" font-weight="700" font-size="7.80" fill="#000" data-v="W">W</text><text class="wh" x="164.09" y="68.64" font-family="Oswald" font-weight="700" font-size="7.80" fill="#000" data-v="W">W</text><text class="wh" x="187.00" y="68.64" font-family="Oswald" font-weight="700" font-size="7.80" fill="#000" data-v="W">W</text><text class="wh" x="210.24" y="68.64" font-family="Oswald" font-weight="700" font-size="7.80" fill="#000" data-v="H">H</text></svg><p>E<span class="ac f">&#xE260;</span> major: E<span class="ac f">&#xE260;</span> F G A<span class="ac f">&#xE260;</span> B<span class="ac f">&#xE260;</span> C D E<span class="ac f">&#xE260;</span>. The three flats in the signature apply to every B, E and A, so no sign is written before the notes.</p></div></div><h2>Relative minors and the circle of fifths</h2><p>Count three half steps down from the major key note (or start on the 6th note of its scale) to find its relative minor. G major&rsquo;s is E; E<span class="ac f">&#xE260;</span> major&rsquo;s is C; A major&rsquo;s is F<span class="ac s">&#xE262;</span>. On the circle of fifths (page 4), each step clockwise goes up a perfect fifth and adds one sharp; each step counter-clockwise adds one flat.</p><p><b>Watch out:</b> a key signature has the same sharps or flats in every octave. The signs always go on the same lines and spaces, in order, left to right after the clef.</p><div style="flex:1"></div><div class="foot"><span>© 2026 Brian Lotze · Hudson Beat · For single-classroom use</span><span>Page 3</span></div></section></body></html>

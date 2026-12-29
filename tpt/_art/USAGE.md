@@ -93,3 +93,4 @@
 2026-12-28 | 180 | cover hero = four of the product's own cards (clap and count, find the syncopation, name the rest, write the counts; Levels 1-3) with a card-page mock-up, royal-purple left panel, title in white, drawn in code (no library picture)
 2026-12-28 | 181 | cover hero = a harmonic 5th (E and B whole notes on a treble staff) joined by an interval bracket with the size label '5th' plus the count E F G A B, full-bleed wine field, title in white, page mock-up, drawn in code (no library picture)
 2026-12-28 | 182 | hero.png (four-fader mixer, blue caps) on cover, PDF cover, deck title and closer
+2026-12-29 | 183 | cover hero = a drawn circle of fifths (nine major keys, relative minors, sharp/flat counts, grey 5+ section) plus D major treble and E-flat major bass signature cards and a page mock-up (navy block, title top), drawn in code (no library picture)
