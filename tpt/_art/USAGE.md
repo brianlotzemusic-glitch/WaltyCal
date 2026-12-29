@@ -94,3 +94,4 @@
 2026-12-28 | 181 | cover hero = a harmonic 5th (E and B whole notes on a treble staff) joined by an interval bracket with the size label '5th' plus the count E F G A B, full-bleed wine field, title in white, page mock-up, drawn in code (no library picture)
 2026-12-28 | 182 | hero.png (four-fader mixer, blue caps) on cover, PDF cover, deck title and closer
 2026-12-29 | 183 | cover hero = a drawn circle of fifths (nine major keys, relative minors, sharp/flat counts, grey 5+ section) plus D major treble and E-flat major bass signature cards and a page mock-up (navy block, title top), drawn in code (no library picture)
+2026-12-29 | 184 | cover hero = five day strips drawn in code (four family names with plain geometric symbols, largo-presto arrow with dynamics signs and a crescendo wedge, a bar road map with an end-repeat, career chips, a three-round listening log) plus a page mock-up on a lime block, drawn in code (no library picture)
