@@ -1,0 +1,24 @@
+{
+  "at": "2026-12-31T15:05:31.197Z",
+  "outcome": "created",
+  "id": "19057758",
+  "ids": [
+    "19057758"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Rhythm-Dictation-Levels-4-6-Sixteenths-Syncopation-Ties-6-8-Gr-4-9-19057758",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+16.4s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next"
+  ],
+  "blocked": [],
+  "network": [
+    "+8.1s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+8.8s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+10.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+11.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+12.9s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+14.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+21.6s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Rhythm-Dictation-Levels-4-6-Sixteenths-Syncopation-Ties-68-Gr-4-9-19057758"
+  ]
+}

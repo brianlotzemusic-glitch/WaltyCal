@@ -1,12 +1,29 @@
 {
-  "ran_at": "2026-12-30T12:15:04.230Z",
-  "published": [],
+  "ran_at": "2026-12-31T14:55:28.565Z",
+  "published": [
+    {
+      "item": "184-middle-school-music-sub-plans-grades-6-8-set-2",
+      "url": "https://www.teacherspayteachers.com/Product/Middle-School-Music-Sub-Plans-Grades-6-8-Set-2-5-Days-10-Min-Set-Up-No-Tech-19057727"
+    },
+    {
+      "item": "185-rhythm-dictation-levels-4-6",
+      "url": "https://www.teacherspayteachers.com/Product/Rhythm-Dictation-Levels-4-6-Sixteenths-Syncopation-Ties-6-8-Gr-4-9-19057758"
+    },
+    {
+      "item": "186-dotted-notes-and-ties-worksheets",
+      "url": "https://www.teacherspayteachers.com/Product/Dotted-Notes-And-Ties-Worksheets-Rhythm-Counting-Add-The-Dot-Tie-Gr-4-8-19057804"
+    }
+  ],
   "failed": [],
   "needs_login": false,
   "paused": false,
-  "pending_before": [],
+  "pending_before": [
+    "184-middle-school-music-sub-plans-grades-6-8-set-2",
+    "185-rhythm-dictation-levels-4-6",
+    "186-dotted-notes-and-ties-worksheets"
+  ],
   "reupload": {
-    "ran_at": "2026-12-30T12:15:04.390Z",
+    "ran_at": "2026-12-31T15:09:48.117Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -26,5 +43,6 @@
     ],
     "unverified": []
   },
+  "duplicate_check": "200 product links read, 0 duplicate title(s)",
   "ok": true
 }
