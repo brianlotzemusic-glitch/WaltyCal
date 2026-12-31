@@ -1,4 +1,4 @@
-# UPLOAD: Middle School Music Sub Plans Grades 6-8 Set 2 | 5 Days | No Prep, No Tech (TpT 184)
+# UPLOAD: Middle School Music Sub Plans Grades 6-8 Set 2 | 5 Days | 10-Min Set-Up, No Tech (TpT 184)
 
 These fields follow the order of TpT's "Add a resource" form. `tools/tpt.js publish` reads the title and description from the code blocks under 1 and 2, and everything else from `tpt.json`. This file is written by `gen.py`.
 
@@ -10,14 +10,14 @@ These fields follow the order of TpT's "Add a resource" form. `tools/tpt.js publ
 ## 1. Title
 
 ```
-Middle School Music Sub Plans Grades 6-8 Set 2 | 5 Days | No Prep, No Tech
+Middle School Music Sub Plans Grades 6-8 Set 2 | 5 Days | 10-Min Set-Up, No Tech
 ```
-(74 characters; the limit is 80.) No seasonal word, so it can be listed and found all year.
+(80 characters; the limit is 80.) No seasonal word, so it can be listed and found all year.
 
 ## 2. Description
 
 ```
-Need middle school music sub plans that a substitute who is not a music teacher can run? Set 2 gives you five more no-prep days that need only paper, pencils, a clock and the printed pages: no instruments, no devices, no recordings and no music reading. The sub reads plain-words scripts with timed steps and the exact words to say, and students in grades 6–8 read, write and think. The five days are different from Set 1, so you can use both sets.
+Need middle school music sub plans that a substitute who is not a music teacher can run? Set 2 gives you five more ready-to-print days that need only paper, pencils, a clock and the printed pages: no instruments, no devices, no recordings and no music reading. The sub reads plain-words scripts with timed steps and the exact words to say, and students in grades 6–8 read, write and think. The five days are different from Set 1, so you can use both sets.
 
 WHAT'S INCLUDED (32 pages, PDF, US Letter)
 • Cover (1 page)

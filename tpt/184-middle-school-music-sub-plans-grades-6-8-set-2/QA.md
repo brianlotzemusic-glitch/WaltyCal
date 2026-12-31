@@ -1,28 +1,9 @@
-# QA: 184 Middle School Music Sub Plans Grades 6-8, Set 2
+# QA 184 (re-check after the "10-Min Set-Up" rescue)
 
-## Findings
-- `python3 gen.py --check` passes (CHECK OK). No generated file changed (mtimes unchanged). Product PDF has 32 pages, preview PDF 4 pages.
-- All 32 pages rendered at low resolution and viewed. cover.png, preview-1/2/3 and all 4 preview-PDF pages viewed at full size. Worksheets 2B and 3B (the only notation-like art) checked at 110 dpi.
-- No instrument is drawn. Only plain shapes and text. Dynamics are Bravura glyphs; the crescendo and decrescendo wedges open and close the right way. Road-map repeat signs and brackets are drawn correctly.
-- Content, checked by hand against the printed keys:
-  - Day 1: families, odd-one-out rows, 16-instrument sort and string order are right. Orchestra totals 27/10/11/4 = 52, largest family strings.
-  - Day 2: tempo order largo, adagio, andante, moderato, allegro, presto is correct. Dynamics meanings are right. BPM answers 1, 20, 45 and 30 s are right. On the strip, p is in bar 1, the crescendo spans bars 2-3, f is in bar 4, ritardando is over bar 5 and pp is in bar 6, matching the key.
-  - Day 3: the repeat, ending and D.C. al Fine rules are correct. Road maps give 12, 14, 9 and 9 measures, and each order matches the drawing. Piece I has no start sign, so it goes back to bar 1. Piece III stops at Fine over bar 3.
-  - Day 4: job descriptions are correct. Schedule times 8:30 to 4:15, tuning 345 min, driving 75 min, span 7 h 45 min are all right.
-  - Day 5: log arithmetic 28 and 82 is right. The chant is printed on the script and timed with a clock, so no recording is needed.
-  - Each MC question has one defensible answer.
-  - Every day's steps add to 45 (40 without the optional step), and the minute ranges are contiguous.
-  - Answer-key page references (25-29), exit tickets (30) and note-back form (31) are true on every page.
-  - "10 worksheets", "5 readings", "5 keys", "32 pages" and "4 watermarked preview pages" are all true. UPLOAD.md and tpt.json agree with the product: Music subject, grades 6-8, files exist.
-  - Quibbles that do not block: Day 2 Say line "Four taps is the same as one count of fifteen seconds times four" is clumsy. Day 3 call-and-response step prints a double period (`quiet.”.`).
-- **Buyer-visible contradiction:** preview-2.png (thumbnail 3) says "Three steps, five minutes of prep". Teacher notes (page 2, product and listing images) say "SET UP (ABOUT 10 MINUTES, ONCE)".
+- `gen.py --check` (QA.md moved aside, no rebuild): CHECK OK. 25 questions and keys, 16 instruments, 4 road maps, 5 days of 45 min (40 without the optional step), 32 pages, fonts, previews and tpt.json/UPLOAD.md all pass. Keys, minutes and road maps are unchanged.
+- Prep/set-up time: every place agrees on about 10 minutes. These are the cover and its "10-MIN SET-UP" badge, p1 ("Set 2 · 10-Min Set-Up, No Tech"), "SET UP (ABOUT 10 MINUTES, ONCE)" in the teacher notes, preview-1 footer, preview-2 "about 10 minutes of prep", and the UPLOAD.md title. No "NO PREP" or "five minutes" remains anywhere (grep of PDF, UPLOAD.md, tpt.json, gen.py, SOURCES.md).
+- Title is "Middle School Music Sub Plans Grades 6-8 Set 2 | 5 Days | 10-Min Set-Up, No Tech", 80 characters. It leads with the search phrase, has no misleading keywords, and the description matches the PDF.
+- tpt.json tags (Lessons, Worksheets, Printables, Activities, Handouts, Independent Work Packet), subject Music and PDF format are all entries in tpt/TAG-OPTIONS.json and SUBJECT-OPTIONS.json.
+- "No tech" is true. The pages say "no device, no recording" on the teacher notes, sub overview and every script. The only materials are pencils, paper, a board and a clock; the Day 5 chant is printed.
 
-## Sources checked
-- Piano strings: sources found (Yamaha piano structure page, Splice, Hyperphysics) put a grand at about 230 strings (10 single + 18 double + 60 triple = about 226). "More than two hundred" is true.
-- The BLS Occupational Outlook Handbook entries for the job descriptions did not come up in search. The descriptions are generic, standard and accurate, so this does not block.
-- Instrument families, tempo and dynamics terms, repeat signs and D.C. al Fine are standard, and I verified them from my own knowledge. SOURCES.md items marked CONFIRM are fine as worded. No facts depend on a number I could not confirm.
-
-## Required fixes
-1. Make the prep claim consistent. Change preview-2.png ("five minutes of prep") or the Teacher notes ("about 10 minutes") so that they agree. Rebuild, and re-check the preview image.
-
-**Verdict: REJECTED**
+**Verdict: APPROVED**

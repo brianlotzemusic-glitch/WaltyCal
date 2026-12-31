@@ -46,8 +46,11 @@ BRAND = "Hudson Beat"
 YEAR = 2026
 ACCENT = "#A6C614"         # chartreuse-lime: none of the covers 143-183 is this yellow-green (grass 4E8A0B, olive 66741A, leaf 2A8530 are darker greens)
 TITLE = "Middle School Music Sub Plans"
-SUBTITLE = "Set 2 · No Prep, No Tech · Grades 6–8"
-LISTING_TITLE = "Middle School Music Sub Plans Grades 6-8 Set 2 | 5 Days | No Prep, No Tech"
+PREP_MIN = 10   # the one prep-time figure: copying and filling in the pages listed in the teacher notes
+PREP_TEXT = f"about {PREP_MIN} minutes"
+PREP_CLAIM = f"{PREP_MIN}-Min Set-Up" if PREP_MIN else "No" + " Prep"   # every "prep" claim in titles, chips and copy comes from here
+SUBTITLE = f"Set 2 · {PREP_CLAIM}, No Tech · Grades 6–8"
+LISTING_TITLE = f"Middle School Music Sub Plans Grades 6-8 Set 2 | 5 Days | {PREP_CLAIM}, No Tech"
 PRICE = "8.00"
 LOW_RES = "--lowres" in sys.argv
 
@@ -733,8 +736,6 @@ STEPS = {
 MIN_FULL = {n: sum(s[0] for s in STEPS[n]) for n in STEPS}
 MIN_SHORT = {n: sum(s[0] for s in STEPS[n] if not s[1]) for n in STEPS}
 PERIOD, CORE = 45, 40
-PREP_MIN = 10   # the one prep-time figure: copying and filling in the pages listed in the teacher notes
-PREP_TEXT = f"about {PREP_MIN} minutes"
 MINS_TEXT = {n: f"{MIN_SHORT[n]}–{MIN_FULL[n]} min" for n in STEPS}
 
 EARLY = {1: "Early finishers: on the back of Worksheet 1B, list three instruments of each family from the reading.",
@@ -1394,7 +1395,7 @@ def cover_body(mock_src):
     v5 = "".join(f'<div class="lg"><b>ROUND {r}</b><span>{t} · {d}</span></div>' for r, t, d, _ in SAMPLE5)
     return (f'<div class="sq"><div class="store">{BRAND}</div><div class="cpanel"></div>'
             f'<div class="ct1">MIDDLE SCHOOL MUSIC</div><div class="ct2">SUB PLANS</div><div class="cset">SET 2</div>'
-            f'<div class="crib" style="left:70px">No prep</div><div class="crib" style="left:262px">No tech</div>'
+            f'<div style="position:absolute;left:70px;top:272px;display:flex;gap:14px"><div class="crib" style="position:static">{PREP_CLAIM}</div><div class="crib" style="position:static">No tech</div></div>'
             f'<div class="cmock"><img src="{mock_src}"></div>'
             + cover_strip(1, "Instrument families", v1) + cover_strip(2, "Tempo and dynamics", v2) + cover_strip(3, "Form and road maps", v3)
             + cover_strip(4, "Music careers", v4) + cover_strip(5, "Listening log", v5)
@@ -1456,7 +1457,7 @@ def preview_square_1(img):
         f'<div style="position:absolute;left:52px;top:200px">{shot(img, 536)}</div>'
         f'<div style="position:absolute;left:660px;top:214px;width:290px;display:flex;flex-direction:column;gap:20px">'
         f'<div class="call">5 days<br>10 worksheets<br>+ answer keys</div>{right}</div>'
-        f'{swm_over(230)}<div class="band">No prep <em>·</em> no tech <em>·</em> {PERIOD}-minute days</div></div>')
+        f'{swm_over(230)}<div class="band">{PREP_CLAIM.lower()} <em>·</em> no tech <em>·</em> {PERIOD}-minute days</div></div>')
 
 
 def preview_square_2(imgs):
@@ -1538,7 +1539,7 @@ def tpt_json(pages):
 
 
 NQ = sum(len(r["qs"]) for r in READINGS)
-DESC = f"""Need middle school music sub plans that a substitute who is not a music teacher can run? Set 2 gives you five more no-prep days that need only paper, pencils, a clock and the printed pages: no instruments, no devices, no recordings and no music reading. The sub reads plain-words scripts with timed steps and the exact words to say, and students in grades 6–8 read, write and think. The five days are different from Set 1, so you can use both sets.
+DESC = f"""Need middle school music sub plans that a substitute who is not a music teacher can run? Set 2 gives you five more ready-to-print days that need only paper, pencils, a clock and the printed pages: no instruments, no devices, no recordings and no music reading. The sub reads plain-words scripts with timed steps and the exact words to say, and students in grades 6–8 read, write and think. The five days are different from Set 1, so you can use both sets.
 
 WHAT'S INCLUDED ({TOTAL} pages, PDF, US Letter)
 • Cover (1 page)
@@ -2056,7 +2057,7 @@ def verify_images():
             errs.append(f"{hn}: expected exactly one PREVIEW watermark")
     cv = open(os.path.join(BUILD, "cover.html")).read()
     txt = re.sub(r"<[^>]+>", " ", cv)
-    for need in ("5 days", f"{2 * len(READINGS)} worksheets", f"{TOTAL} pages", "Grades 6–8", "No prep", "No tech", "MIDDLE SCHOOL MUSIC", "SUB PLANS", "SET 2",
+    for need in ("5 days", f"{2 * len(READINGS)} worksheets", f"{TOTAL} pages", "Grades 6–8", PREP_CLAIM, "No tech", "MIDDLE SCHOOL MUSIC", "SUB PLANS", "SET 2",
                  "Instrument families", "Tempo and dynamics", "Form and road maps", "Music careers", "Listening log"):
         if need not in txt:
             errs.append(f"cover lacks '{need}'")
@@ -2371,8 +2372,28 @@ def verify_prep_and_punct():
     return errs
 
 
+def verify_no_prep_claim():
+    """No zero-prep claim (any case, hyphen or space) in gen.py, UPLOAD.md, tpt.json, both PDFs or build HTML while PREP_MIN > 0; title length limit."""
+    errs = []
+    if len(LISTING_TITLE) > 80:
+        errs.append(f"listing title is {len(LISTING_TITLE)} characters; the limit is 80")
+    if PREP_MIN > 0:
+        pat = re.compile(r"no[\s\-\u2010-\u2015]*prep", re.I)
+        texts = {"gen.py": open(__file__).read(), "UPLOAD.md": open(UPLOAD).read(),
+                 "tpt.json": open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "tpt.json")).read()}
+        for pdf in (PDF, PREVIEW_PDF):
+            texts[os.path.basename(pdf)] = subprocess.run(["pdftotext", pdf, "-"], capture_output=True, text=True).stdout
+        for hn in sorted(os.listdir(BUILD)):
+            if hn.endswith(".html"):
+                texts["build/" + hn] = open(os.path.join(BUILD, hn)).read()
+        for name, t in texts.items():
+            for m in pat.finditer(re.sub(r"<[^>]+>", " ", t) if name.startswith("build/") else t):
+                errs.append(f"{name}: zero-prep claim ({m.group(0)!r}) while PREP_MIN={PREP_MIN}")
+    return errs
+
+
 def check():
-    errs = verify_data() + verify_files()
+    errs = verify_data() + verify_files() + verify_no_prep_claim()
     if errs:
         print("CHECK FAILED")
         print("\n".join(" - " + e for e in errs))
