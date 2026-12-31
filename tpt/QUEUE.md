@@ -64,6 +64,16 @@ Why (no numbers here, the repo is public): sub plans and the core Logic Pro unit
 - [x] Music Intervals Worksheets: count the steps, write the interval above and below, 2nds to octaves, 20 pages, keys (grades 6–9; $4.75; evergreen); why: follow-on (theory worksheets)
 - [x] Major Scales and Key Signatures, Level 2: circle of fifths, relative minors, build the scale, fill-in pages, keys (grades 6–10; $5; evergreen); why: follow-on (theory worksheets)
 - [x] Middle School Music Sub Plans Grades 6-8, Set 2: 5 no-tech days a non-music sub can run, readings, worksheets, keys (grades 6–8; $8; evergreen); RESCUED and released 31 Dec (claim now '10-Min Set-Up')
+- [ ] Rhythm Dictation, Levels 4–6: teacher scripts, student pages with sixteenths, syncopation, ties and 6/8, answer keys, 30 exercises (grades 4–9; $4.50; evergreen); why: follow-on (Rhythm Dictation, Levels 1–3)
+- [ ] Dotted Notes and Ties Worksheets: count, add the dot, tie across the bar line, count-and-write pages, 20 pages, keys (grades 4–8; $4.50; evergreen); why: follow-on (rhythm counting, Rhythm Reading Level 3)
+- [ ] Solfege Sight-Singing Worksheets: do-re-mi to full major scale on the staff, write the syllables, name the key, 20 pages, keys (grades 3–8; $4.50; evergreen); why: follow-on (note naming, choir buyers)
+- [ ] Choir Daily Bell-Ringers: 30 no-prep warm-up pages on solfege, rhythm, voice parts, terms and note names, answer keys (grades 5–9; $5; evergreen); why: follow-on (Beginning Band Daily Bell-Ringers, Choir Emergency Sub Plans)
+- [ ] Orchestra Daily Bell-Ringers: 30 warm-up pages on treble, alto and bass clef, string-key scales, rhythm and terms, answer keys (grades 5–9; $5; evergreen); why: follow-on (Beginning Band Daily Bell-Ringers, Orchestra Emergency Sub Plans)
+- [ ] Key Signature Task Cards: 40 cards, name the major key or write the signature, sharps and flats, record sheet, scoot directions, key (grades 5–9; $4.50; evergreen); why: follow-on (Major Scales and Key Signatures Level 2, task cards)
+- [ ] Triads and Chords Worksheets: build major and minor triads on the staff, spell, name and identify roots, 20 pages, keys (grades 6–10; $5; evergreen); why: follow-on (Music Intervals Worksheets, theory worksheets)
+- [ ] Music Sub Plans for the Non-Music Sub, Grades 3–5, Set 2: 5 more no-prep lessons, readings, worksheets, keys, no instruments (grades 3–5; $6.50; evergreen); why: follow-on (No-Tech Music Sub Plans Grades 3–5, sub plans)
+- [ ] Band Second-Semester Goal Setting and Practice Plan: semester reflection, SMART goals, weekly practice plans, 10-week tracker, parent note (grades 5–9; $4; evergreen, best in January); why: follow-on (Music Goals and Practice Tracker, Practice Log)
+- [ ] Choir Semester Goals and Vocal Practice Pages: reflection, vocal and sight-singing goals, weekly practice plans, rehearsal self-check (grades 5–12; $4; evergreen, best in January); why: follow-on (Music Goals and Practice Tracker, Choir Emergency Sub Plans)
 
 ## Seasonal (slot 2; take the first line whose "build from" date has arrived)
 - [ ] Music In Our Schools Month Bell-Ringers: 20 daily warm-ups about why music matters, composers and instruments (grades 3–8; $4.50; March, list in February); build from 2027-01-04; why: season
