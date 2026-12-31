@@ -1,0 +1,27 @@
+{
+  "at": "2026-12-31T20:18:34.493Z",
+  "outcome": "created",
+  "id": "19062821",
+  "ids": [
+    "19062821"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Music-Listening-Journal-Form-And-Mood-12-Response-Pages-Any-Recording-Gr-4-8-19062821",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+8.0s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.4s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.6s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.5s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+7.8s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+15.6s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Music-Listening-Journal-Form-and-Mood-12-Response-Pages-Any-Recording-Gr-4-8-19062821"
+  ]
+}

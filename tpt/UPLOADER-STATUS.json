@@ -1,12 +1,19 @@
 {
-  "ran_at": "2026-12-31T17:15:17.054Z",
-  "published": [],
+  "ran_at": "2026-12-31T20:15:20.724Z",
+  "published": [
+    {
+      "item": "187-music-listening-journal-form-and-mood",
+      "url": "https://www.teacherspayteachers.com/Product/Music-Listening-Journal-Form-And-Mood-12-Response-Pages-Any-Recording-Gr-4-8-19062821"
+    }
+  ],
   "failed": [],
   "needs_login": false,
   "paused": false,
-  "pending_before": [],
+  "pending_before": [
+    "187-music-listening-journal-form-and-mood"
+  ],
   "reupload": {
-    "ran_at": "2026-12-31T17:15:19.653Z",
+    "ran_at": "2026-12-31T20:19:04.775Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -26,5 +33,6 @@
     ],
     "unverified": []
   },
+  "duplicate_check": "200 product links read, 0 duplicate title(s)",
   "ok": true
 }
