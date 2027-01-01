@@ -1,24 +1,12 @@
 {
-  "ran_at": "2027-01-01T14:41:50.498Z",
-  "published": [
-    {
-      "item": "188-solfege-sight-singing-worksheets",
-      "url": "https://www.teacherspayteachers.com/Product/Solfege-Sight-Singing-Worksheets-Do-Re-Mi-Major-Scale-Name-The-Key-Gr-3-8-19073217"
-    },
-    {
-      "item": "189-choir-daily-bell-ringers",
-      "url": "https://www.teacherspayteachers.com/Product/Choir-Bell-Ringers-30-Daily-Warm-Ups-Solfege-Rhythm-Voice-Parts-Gr-5-9-19073246"
-    }
-  ],
+  "ran_at": "2027-01-01T18:26:25.391Z",
+  "published": [],
   "failed": [],
   "needs_login": false,
   "paused": false,
-  "pending_before": [
-    "188-solfege-sight-singing-worksheets",
-    "189-choir-daily-bell-ringers"
-  ],
+  "pending_before": [],
   "reupload": {
-    "ran_at": "2027-01-01T14:46:39.117Z",
+    "ran_at": "2027-01-01T18:26:25.629Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -38,6 +26,5 @@
     ],
     "unverified": []
   },
-  "duplicate_check": "200 product links read, 0 duplicate title(s)",
   "ok": true
 }
