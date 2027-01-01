@@ -1,0 +1,27 @@
+{
+  "at": "2027-01-01T14:46:22.943Z",
+  "outcome": "created",
+  "id": "19073246",
+  "ids": [
+    "19073246"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Choir-Bell-Ringers-30-Daily-Warm-Ups-Solfege-Rhythm-Voice-Parts-Gr-5-9-19073246",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+6.9s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.3s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.0s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.9s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.9s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+11.3s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Choir-Bell-Ringers-30-Daily-Warm-Ups-Solfege-Rhythm-Voice-Parts-Gr-5-9-19073246"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "at": "2027-01-01T14:44:06.350Z",
+  "outcome": "created",
+  "id": "19073217",
+  "ids": [
+    "19073217"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Solfege-Sight-Singing-Worksheets-Do-Re-Mi-Major-Scale-Name-The-Key-Gr-3-8-19073217",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+6.9s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.2s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+0.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+1.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.2s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.0s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.0s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.9s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.9s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+11.8s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Solfege-Sight-Singing-Worksheets-Do-Re-Mi-Major-Scale-Name-the-Key-Gr-3-8-19073217"
+  ]
+}
