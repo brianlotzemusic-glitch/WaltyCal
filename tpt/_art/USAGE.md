@@ -100,3 +100,4 @@
 2026-12-31 | 187 | cover hero = an ABA form map (three boxes) and a dynamics curve (p, crescendo, f, decrescendo, p, Bravura glyphs) plus a response-page mock-up on a magenta block, drawn in code (no library picture)
 2027-01-01 | 188 | cover hero = the C major scale (do re mi fa sol la ti do, quarter notes in 4/4) drawn in code on a white card over a sky-blue panel, a D major signature card (2 sharps, do = D) and a worksheet mock-up, drawn in code (no library picture)
 2027-01-01 | 189 | cover hero = a solfege ladder (eight ascending steps do re mi fa sol la ti do, pine-green tints) and a day-11 sample bell-ringer card (G major) plus a page mock-up on a pine-green block, drawn in code (no library picture)
+2027-01-01 | 190 | cover hero = three unit cards drawn in code (treble notes E G B-flat, a 3/4 half+quarter measure, a B-flat major signature), an answer-key excerpt and a quiz-page mock-up on a cyan block, drawn in code (no library picture)
