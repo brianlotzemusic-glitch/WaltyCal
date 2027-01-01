@@ -1,12 +1,19 @@
 {
-  "ran_at": "2027-01-01T18:26:25.391Z",
-  "published": [],
+  "ran_at": "2027-01-01T20:15:06.449Z",
+  "published": [
+    {
+      "item": "190-music-theory-quizzes-unit-assessments",
+      "url": "https://www.teacherspayteachers.com/Product/Music-Theory-Quizzes-Unit-Assessments-Notes-Rhythm-Scales-Keys-Gr-5-8-19077195"
+    }
+  ],
   "failed": [],
   "needs_login": false,
   "paused": false,
-  "pending_before": [],
+  "pending_before": [
+    "190-music-theory-quizzes-unit-assessments"
+  ],
   "reupload": {
-    "ran_at": "2027-01-01T18:26:25.629Z",
+    "ran_at": "2027-01-01T20:16:46.252Z",
     "replaced": [],
     "failed": [],
     "waiting": [],
@@ -26,5 +33,6 @@
     ],
     "unverified": []
   },
+  "duplicate_check": "200 product links read, 0 duplicate title(s)",
   "ok": true
 }

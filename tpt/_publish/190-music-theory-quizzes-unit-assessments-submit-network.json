@@ -1,0 +1,25 @@
+{
+  "at": "2027-01-01T20:16:24.899Z",
+  "outcome": "created",
+  "id": "19077195",
+  "ids": [
+    "19077195"
+  ],
+  "url": "https://www.teacherspayteachers.com/Product/Music-Theory-Quizzes-Unit-Assessments-Notes-Rhythm-Scales-Keys-Gr-5-8-19077195",
+  "how": "TpT answered with the new product id",
+  "messages": [],
+  "saves": [
+    "+6.4s POST https://www.teacherspayteachers.com/My-Products/New/Digital-Next"
+  ],
+  "blocked": [],
+  "network": [
+    "+0.7s <- POST 200 https://www.teacherspayteachers.com/converter/convert_thumbs",
+    "+1.0s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+2.1s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+3.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+4.4s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+5.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+6.3s <- POST 200 https://www.teacherspayteachers.com/queue/results",
+    "+10.2s <- POST 302 https://www.teacherspayteachers.com/My-Products/New/Digital-Next -> /Product/Music-Theory-Quizzes-Unit-Assessments-Notes-Rhythm-Scales-Keys-Gr-5-8-19077195"
+  ]
+}
